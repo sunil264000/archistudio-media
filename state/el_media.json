@@ -1,7 +1,41 @@
-{"_note": "Final voiced reels live in ElevenLabs flow XIFO2SQSEX9I79uRPf3i (the cloud cannot download them). Get a fresh signed URL with creative_get_generations(flow_id, [final_gen]) -> full_res_url. URLs expire daily ~13:00 UTC (18:30 IST): refresh any Buffer/Metricool post that uses one on the day it publishes, before it publishes. Silent renders + covers are in v/<id>_silent.mp4.",
+{
+ "_note": "Final voiced reels live in ElevenLabs flow XIFO2SQSEX9I79uRPf3i (the cloud cannot download them). Get a fresh signed URL with creative_get_generations(flow_id, [final_gen]) -> full_res_url. URLs expire daily ~13:00 UTC (18:30 IST): refresh any Buffer/Metricool post that uses one on the day it publishes, before it publishes. Silent renders + covers are in v/<id>_silent.mp4.",
  "flow": "XIFO2SQSEX9I79uRPf3i",
- "cd08": {"final_gen": "ZtkMHhymJHfHBwC1kVul", "voice_gen": "WLm6HgT4PtCWVBaIDcCl", "dur": 43.56},
- "cd09": {"final_gen": "bksFmyTO9bZKMnU4vByK", "voice_gen": "dlaX9pzpzDgRw5o5OeMk", "dur": 42.52},
- "ae06": {"final_gen": "DX4udUbrYSI5QFbktVBT", "voice_gen": "C9IGVAbwIv0MTYDW7yy8", "dur": 39.73},
- "cd10": {"final_gen": "pFuMY8VHAWlog8fWyVKf", "voice_gen": "czc6PdoGjmY7id95Vpjm", "dur": 40.12}
+ "cd08": {
+  "final_gen": "ZtkMHhymJHfHBwC1kVul",
+  "voice_gen": "WLm6HgT4PtCWVBaIDcCl",
+  "dur": 43.56,
+  "due": "2026-12-17T17:30:00+05:30",
+  "buffer_ig": "6b1799afe9a01f6c1ca2823e",
+  "buffer_yt": "6b1799af7206e7ff62092abd",
+  "ig_thumb_ms": 43480
+ },
+ "cd09": {
+  "final_gen": "bksFmyTO9bZKMnU4vByK",
+  "voice_gen": "dlaX9pzpzDgRw5o5OeMk",
+  "dur": 42.52,
+  "due": "2026-12-21T17:30:00+05:30",
+  "buffer_ig": "6b1799b5e9a01f6c1ca28539",
+  "buffer_yt": "6b1799ddeec48920d0ebc846",
+  "ig_thumb_ms": 42440
+ },
+ "ae06": {
+  "final_gen": "DX4udUbrYSI5QFbktVBT",
+  "voice_gen": "C9IGVAbwIv0MTYDW7yy8",
+  "dur": 39.73,
+  "due": "2026-12-19T17:30:00+05:30",
+  "buffer_ig": "6b1799b27206e7ff62092cef",
+  "buffer_yt": "6b1799b3ee2d0d48821490bc",
+  "ig_thumb_ms": 39650
+ },
+ "cd10": {
+  "final_gen": "pFuMY8VHAWlog8fWyVKf",
+  "voice_gen": "czc6PdoGjmY7id95Vpjm",
+  "dur": 40.12,
+  "due": "2026-12-25T17:30:00+05:30",
+  "buffer_ig": "6b1799e3eec48920d0ebcbf2",
+  "buffer_yt": "6b1799e4ee2d0d488214a787",
+  "ig_thumb_ms": 40040
+ },
+ "_replaced_quizzes": "q10 q12 q14 q16 q18 were swapped out of Buffer for voiced reels (user approved 2026-12-08). Re-schedule them in later free slots."
 }
