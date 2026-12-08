@@ -2034,5 +2034,717 @@
     "dp": {}
    }
   ]
+ },
+ {
+  "ep": 23,
+  "short": "LANDSCAPE",
+  "title": [
+   "LANDSCAPE",
+   "BASICS"
+  ],
+  "hook": "Ped galat jagah lagaya, ghar garam ho gaya.",
+  "ask": "Tumhare ghar ke paas kaunsa ped hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "sun",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "South side pe patjhad wala (deciduous) ped kyun?",
+    "o": [
+     "Sasta hai",
+     "Garmi mein chhaya, sardi mein dhoop",
+     "Jaldi ugta hai"
+    ],
+    "a": 1,
+    "e": "Sardi mein patte girte hain, dhoop andar aati hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Lawn mein paani na ruke, iske liye slope lagbhag?",
+    "o": [
+     "0.2%",
+     "2%",
+     "20%"
+    ],
+    "a": 1,
+    "e": "Lagbhag 2% (1:50) se paani beh jaata hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Contour lines bahut paas-paas matlab?",
+    "o": [
+     "Zameen sapaat",
+     "Dhalaan tez",
+     "Paani zyada"
+    ],
+    "a": 1,
+    "e": "Kam doori mein zyada height change = steep slope",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Grass paver / permeable paving ka fayda?",
+    "o": [
+     "Paani zameen mein jaata hai",
+     "Gaadi tez chalti hai",
+     "Rang achha"
+    ],
+    "a": 0,
+    "e": "Runoff kam, groundwater recharge",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Neem aur Gulmohar mein saal bhar hara kaun rehta hai?",
+    "o": [
+     "Gulmohar",
+     "Neem",
+     "Dono nahi"
+    ],
+    "a": 1,
+    "e": "Gulmohar sardi-garmi mein patte girata hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "20 m lawn, 2% slope. Total girawat?",
+    "o": [
+     "0.04 m",
+     "0.4 m",
+     "4 m"
+    ],
+    "a": 1,
+    "e": "20 × 0.02 = 0.4 m",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 24,
+  "short": "MASTERS",
+  "title": [
+   "INDIAN",
+   "MASTERS"
+  ],
+  "hook": "Ye 6 naam nahi pata to architecture adhoora hai.",
+  "ask": "Tumhara favourite Indian architect kaun?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "arch",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "Pritzker Prize jeetne wale pehle Indian architect?",
+    "o": [
+     "Charles Correa",
+     "B.V. Doshi",
+     "Laurie Baker"
+    ],
+    "a": 1,
+    "e": "B.V. Doshi, 2018",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Doshi ka studio 'Sangath' kis sheher mein?",
+    "o": [
+     "Ahmedabad",
+     "Pune",
+     "Chennai"
+    ],
+    "a": 0,
+    "e": "Sangath, Ahmedabad",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Laurie Baker kis kaam ke liye famous?",
+    "o": [
+     "Glass towers",
+     "Kam kharch ki brick architecture, Kerala",
+     "Steel bridges"
+    ],
+    "a": 1,
+    "e": "Exposed brick, jaali, rat-trap bond",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Jawahar Kala Kendra, Jaipur kisne design kiya?",
+    "o": [
+     "Charles Correa",
+     "Raj Rewal",
+     "Le Corbusier"
+    ],
+    "a": 0,
+    "e": "Charles Correa, navgraha plan",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Pragati Maidan ka Hall of Nations kiska tha?",
+    "o": [
+     "Raj Rewal",
+     "Doshi",
+     "Baker"
+    ],
+    "a": 0,
+    "e": "Raj Rewal, 1972",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "'Open-to-sky space' ka idea kisne popular kiya?",
+    "o": [
+     "Charles Correa",
+     "Laurie Baker",
+     "Le Corbusier"
+    ],
+    "a": 0,
+    "e": "Correa: garam desh mein khule aangan",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 25,
+  "short": "FAR MATH",
+  "title": [
+   "URBAN",
+   "DESIGN"
+  ],
+  "hook": "FAR samajh aaya to plot ka paisa samajh aaya.",
+  "ask": "Tumhare sheher ka FAR kitna hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "plot",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "Plot 500 m², FAR 2. Max built-up area?",
+    "o": [
+     "250 m²",
+     "1000 m²",
+     "2000 m²"
+    ],
+    "a": 1,
+    "e": "500 × 2 = 1000 m²",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Usi plot pe ground coverage 40%. Footprint?",
+    "o": [
+     "200 m²",
+     "400 m²",
+     "40 m²"
+    ],
+    "a": 0,
+    "e": "500 × 0.4 = 200 m²",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "FAR 2 + coverage 40%. Kitne poore floors?",
+    "o": [
+     "2",
+     "5",
+     "10"
+    ],
+    "a": 1,
+    "e": "1000 ÷ 200 = 5 floors",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Mixed-use street safe kyun lagti hai?",
+    "o": [
+     "Police zyada",
+     "Din-raat log = eyes on the street",
+     "Roads chaudi"
+    ],
+    "a": 1,
+    "e": "Jane Jacobs ka idea",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Chandigarh ka ek sector lagbhag kitna bada?",
+    "o": [
+     "100 × 100 m",
+     "800 × 1200 m",
+     "5 × 5 km"
+    ],
+    "a": 1,
+    "e": "Lagbhag 800 m × 1200 m",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "High density area ko sabse zyada kya chahiye?",
+    "o": [
+     "Bade parking lots",
+     "Achha public transport",
+     "Zyada flyover"
+    ],
+    "a": 1,
+    "e": "Zyada log, kam gaadiyan",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 26,
+  "short": "ERGONOMICS",
+  "title": [
+   "INTERIOR",
+   "BASICS"
+  ],
+  "hook": "Kitchen mein kamar dard? Height galat hai.",
+  "ask": "Tumhare kitchen counter ki height naapo!",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "scale",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "Dining table ki normal height?",
+    "o": [
+     "450 mm",
+     "750 mm",
+     "1050 mm"
+    ],
+    "a": 1,
+    "e": "Lagbhag 720-760 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kitchen counter ki aam height?",
+    "o": [
+     "600 mm",
+     "850 mm",
+     "1200 mm"
+    ],
+    "a": 1,
+    "e": "Lagbhag 850-900 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Chair ki seat height lagbhag?",
+    "o": [
+     "250 mm",
+     "450 mm",
+     "700 mm"
+    ],
+    "a": 1,
+    "e": "Lagbhag 430-460 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Wheelchair ke liye door ki clear width kam se kam?",
+    "o": [
+     "600 mm",
+     "900 mm",
+     "1500 mm"
+    ],
+    "a": 1,
+    "e": "900 mm clear opening",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kitchen work triangle (sink-stove-fridge) ka total?",
+    "o": [
+     "1 m",
+     "Lagbhag 4 se 7.9 m",
+     "15 m"
+    ],
+    "a": 1,
+    "e": "Na bahut chhota, na bahut lamba",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Wardrobe ki standard depth?",
+    "o": [
+     "300 mm",
+     "600 mm",
+     "1000 mm"
+    ],
+    "a": 1,
+    "e": "Hanger ke liye lagbhag 600 mm",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 27,
+  "short": "ESTIMATION",
+  "title": [
+   "ESTIMATION",
+   "MATH"
+  ],
+  "hook": "Site pe eent kam padi? Galti estimate ki thi.",
+  "ask": "Apna answer comment karo!",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "bond",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "Mortar ke saath modular brick 200×100×100 mm. 1 m³ mein kitni?",
+    "o": [
+     "100",
+     "500",
+     "1000"
+    ],
+    "a": 1,
+    "e": "1 ÷ (0.2×0.1×0.1) = 500",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "10 m³ brickwork mein kitni eentein?",
+    "o": [
+     "500",
+     "5000",
+     "50,000"
+    ],
+    "a": 1,
+    "e": "10 × 500 = 5000",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "India mein cement ki ek bori kitne kg?",
+    "o": [
+     "25 kg",
+     "50 kg",
+     "100 kg"
+    ],
+    "a": 1,
+    "e": "50 kg",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Ek bori cement ka volume lagbhag?",
+    "o": [
+     "0.035 m³",
+     "0.35 m³",
+     "1 m³"
+    ],
+    "a": 0,
+    "e": "50 kg ÷ 1440 kg/m³ ≈ 0.035 m³",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "M20 ka nominal mix ratio?",
+    "o": [
+     "1:1:2",
+     "1:1.5:3",
+     "1:3:6"
+    ],
+    "a": 1,
+    "e": "Cement : sand : aggregate",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Wet volume se dry volume ka factor?",
+    "o": [
+     "1.0",
+     "1.54",
+     "3.0"
+    ],
+    "a": 1,
+    "e": "Voids aur bulking ke liye lagbhag 1.54",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 28,
+  "short": "DOORS",
+  "title": [
+   "DOORS &",
+   "WINDOWS"
+  ],
+  "hook": "Khidki choti, kamra andhera. Rule kya hai?",
+  "ask": "Tumhare kamre ki khidki kitni badi hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "wall",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "Main door ki aam height India mein?",
+    "o": [
+     "1800 mm",
+     "2100 mm",
+     "3000 mm"
+    ],
+    "a": 1,
+    "e": "Lagbhag 2100 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Window sill ki aam height?",
+    "o": [
+     "300 mm",
+     "900 mm",
+     "1800 mm"
+    ],
+    "a": 1,
+    "e": "Lagbhag 750-900 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Habitable room mein window area kam se kam floor ka?",
+    "o": [
+     "1/50",
+     "1/10",
+     "1/2"
+    ],
+    "a": 1,
+    "e": "Roshni ke liye lagbhag 1/10",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Lintel ki bearing har taraf kam se kam?",
+    "o": [
+     "50 mm",
+     "150 mm",
+     "600 mm"
+    ],
+    "a": 1,
+    "e": "Lagbhag 150 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Ventilator upar kyun lagta hai?",
+    "o": [
+     "Sasta hai",
+     "Garam hawa upar se nikalti hai",
+     "Chor na aaye"
+    ],
+    "a": 1,
+    "e": "Stack effect",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Do-track sliding window kitna khulti hai?",
+    "o": [
+     "100%",
+     "Lagbhag 50%",
+     "10%"
+    ],
+    "a": 1,
+    "e": "Ek shutter doosre ke peeche jaata hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 29,
+  "short": "CONCRETE",
+  "title": [
+   "CONCRETE",
+   "BASICS"
+  ],
+  "hook": "M20 ka '20' kya hai? 90% log galat bolte hain.",
+  "ask": "Site pe curing kitne din hoti hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "footing",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "M20 ka 20 kya batata hai?",
+    "o": [
+     "20 bags cement",
+     "28 din pe 20 N/mm² strength",
+     "20 din curing"
+    ],
+    "a": 1,
+    "e": "Characteristic compressive strength",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "OPC concrete ki curing kam se kam (IS 456)?",
+    "o": [
+     "1 din",
+     "7 din",
+     "60 din"
+    ],
+    "a": 1,
+    "e": "Kam se kam 7 din",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Paani zyada daala (w/c ratio badha) to?",
+    "o": [
+     "Strength badhegi",
+     "Strength ghategi",
+     "Kuch nahi"
+    ],
+    "a": 1,
+    "e": "Zyada paani = zyada pores",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Slump test kya naapta hai?",
+    "o": [
+     "Strength",
+     "Workability",
+     "Weight"
+    ],
+    "a": 1,
+    "e": "Concrete kitna aasani se behta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Slab ka nominal cover (mild exposure)?",
+    "o": [
+     "5 mm",
+     "20 mm",
+     "100 mm"
+    ],
+    "a": 1,
+    "e": "IS 456: mild exposure 20 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Concrete mein steel kyun?",
+    "o": [
+     "Rang ke liye",
+     "Concrete tension mein kamzor hai",
+     "Wazan kam"
+    ],
+    "a": 1,
+    "e": "Steel tension leta hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 30,
+  "short": "CLIMATE",
+  "title": [
+   "CLIMATE",
+   "ZONES"
+  ],
+  "hook": "Jaisalmer ka ghar Mumbai mein? Fail.",
+  "ask": "Tumhara sheher kaunse zone mein hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "sun",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "NBC ke hisaab se India mein kitne climate zones?",
+    "o": [
+     "3",
+     "5",
+     "8"
+    ],
+    "a": 1,
+    "e": "Hot-dry, warm-humid, composite, temperate, cold",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Jaisalmer kaunse zone mein?",
+    "o": [
+     "Hot-dry",
+     "Warm-humid",
+     "Cold"
+    ],
+    "a": 0,
+    "e": "Garam aur sookha",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Mumbai / Chennai?",
+    "o": [
+     "Composite",
+     "Warm-humid",
+     "Temperate"
+    ],
+    "a": 1,
+    "e": "Garam aur nami",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Delhi / Chandigarh?",
+    "o": [
+     "Composite",
+     "Cold",
+     "Hot-dry"
+    ],
+    "a": 0,
+    "e": "Garmi, sardi, barsaat sab",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Warm-humid mein sabse zaroori design idea?",
+    "o": [
+     "Moti deewar",
+     "Cross ventilation",
+     "Chhoti khidki"
+    ],
+    "a": 1,
+    "e": "Hawa chalegi to nami mein raahat",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Hot-dry mein moti mitti ki deewar kyun?",
+    "o": [
+     "Sasti",
+     "Thermal mass: garmi der se andar aati",
+     "Sundar"
+    ],
+    "a": 1,
+    "e": "Time lag: din ki garmi raat ko nikalti",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
  }
 ]

@@ -1,0 +1,183 @@
+{
+ "series": "Architecture Explained",
+ "ep": 11,
+ "voice_dur": 38.922,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 6.017,
+   "roman": "Ek patthar ki diwar, jisse roshni aati hai, hawa aati hai... par nazar nahi."
+  },
+  {
+   "t0": 6.057,
+   "t1": 7.022,
+   "roman": "Ye hai jaali."
+  },
+  {
+   "t0": 7.062,
+   "t1": 12.434000000000001,
+   "roman": "Tez dhoop chhote chhedon se guzar ke, naram roshni ban jaati hai. Glare kam."
+  },
+  {
+   "t0": 12.474,
+   "t1": 15.201,
+   "roman": "Hawa aati rehti hai, kamra band hote hue bhi saans leta hai."
+  },
+  {
+   "t0": 15.241,
+   "t1": 21.756,
+   "roman": "Andar wala bahar dekh sakta hai, bahar wala andar nahi. Privacy."
+  },
+  {
+   "t0": 21.796,
+   "t1": 26.257,
+   "roman": "Ahmedabad ki Sidi Saiyyed masjid ki ped wali jaali, solahvi sadi ki hai."
+  },
+  {
+   "t0": 26.297,
+   "t1": 32.012,
+   "roman": "Aaj bhi architects brick jaali aur concrete screen use karte hain."
+  },
+  {
+   "t0": 32.052,
+   "t1": 34.455,
+   "roman": "Garam desh ki purani technology... aaj bhi kaam ki."
+  },
+  {
+   "t0": 34.495,
+   "t1": 38.882,
+   "roman": "Comment karo: tumhare sheher mein jaali kahan dekhi?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 6.007000000000001,
+   "head": "ROSHNI HAAN,|NAZAR NAHI",
+   "size": 140,
+   "y": 300
+  },
+  {
+   "t0": 6.077,
+   "t1": 7.0120000000000005,
+   "head": "JAALI",
+   "size": 240
+  },
+  {
+   "t0": 7.082,
+   "t1": 12.424,
+   "head": "GLARE KAM",
+   "sub": "naram roshni",
+   "size": 180
+  },
+  {
+   "t0": 12.494,
+   "t1": 15.190999999999999,
+   "head": "HAWA|CHALTI RAHE",
+   "size": 160
+  },
+  {
+   "t0": 15.261,
+   "t1": 21.746,
+   "head": "PRIVACY",
+   "size": 210
+  },
+  {
+   "t0": 21.816,
+   "t1": 26.247,
+   "head": "SIDI SAIYYED",
+   "sub": "Ahmedabad · 16vi sadi",
+   "size": 150
+  },
+  {
+   "t0": 26.317,
+   "t1": 32.002,
+   "head": "BRICK JAALI|AAJ BHI",
+   "size": 150
+  },
+  {
+   "t0": 32.072,
+   "t1": 34.445,
+   "head": "PURANI TECH|AAJ BHI KAAM KI",
+   "size": 120
+  },
+  {
+   "t0": 34.515,
+   "t1": 38.872,
+   "head": "KAHAN|DEKHI?",
+   "size": 170
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.057,
+   "img": "r3_jaali_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 6.057,
+   "t1": 7.062,
+   "img": "r3_jaali_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 7.062,
+   "t1": 12.474,
+   "img": "ig_jaali_light",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.474,
+   "t1": 15.241,
+   "img": "r3_jaali_detail",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 15.241,
+   "t1": 21.796,
+   "img": "r3_jaali_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 21.796,
+   "t1": 26.297,
+   "img": "ig_jaali_pattern",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 26.297,
+   "t1": 32.052,
+   "img": "r3_jaali_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 32.052,
+   "t1": 34.495,
+   "img": "r3_jaali_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 34.495,
+   "t1": 42.321999999999996,
+   "img": "r3_jaali_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "NEXT",
+  "next_sub": "Naya episode jald",
+  "ask": "Tumhare sheher mein jaali kahan hai?"
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "series": "Drawing Basics",
+ "ep": 4,
+ "voice_dur": 30.198,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.318,
+   "roman": "Ek hi drawing... par lines alag-alag moti kyun?"
+  },
+  {
+   "t0": 3.358,
+   "t1": 8.779000000000002,
+   "roman": "Kyunki motai batati hai: kya kata, kya sirf dikh raha."
+  },
+  {
+   "t0": 8.819,
+   "t1": 11.522,
+   "roman": "Sabse moti line: jo cut hua. Diwarein, slab."
+  },
+  {
+   "t0": 11.562,
+   "t1": 14.668000000000001,
+   "roman": "Medium line: jo cut ke peeche dikh raha hai."
+  },
+  {
+   "t0": 14.708,
+   "t1": 17.431,
+   "roman": "Patli line: dimensions aur hatching."
+  },
+  {
+   "t0": 17.471,
+   "t1": 21.444000000000003,
+   "roman": "Dashed line: jo chhupa hai ya upar hai. Jaise beam, ya loft."
+  },
+  {
+   "t0": 21.484,
+   "t1": 25.26,
+   "roman": "Sab ek jaisi? Drawing flat ho jaati hai, padhi nahi jaati."
+  },
+  {
+   "t0": 25.3,
+   "t1": 30.158,
+   "roman": "Agli sheet pe try karo, fark khud dikhega. Follow karo."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 3.3080000000000003,
+   "head": "LINES ALAG|MOTI KYUN?",
+   "size": 140,
+   "y": 300
+  },
+  {
+   "t0": 3.378,
+   "t1": 8.769,
+   "head": "MOTAI =|MATLAB",
+   "size": 160
+  },
+  {
+   "t0": 8.839,
+   "t1": 11.511999999999999,
+   "head": "SABSE MOTI",
+   "sub": "jo cut hua",
+   "size": 170
+  },
+  {
+   "t0": 11.581999999999999,
+   "t1": 14.658,
+   "head": "MEDIUM",
+   "sub": "cut ke peeche",
+   "size": 190
+  },
+  {
+   "t0": 14.728,
+   "t1": 17.421,
+   "head": "PATLI",
+   "sub": "dimension · hatch",
+   "size": 200
+  },
+  {
+   "t0": 17.491,
+   "t1": 21.434,
+   "head": "DASHED",
+   "sub": "chhupa / upar",
+   "size": 200
+  },
+  {
+   "t0": 21.504,
+   "t1": 25.25,
+   "head": "SAB EK JAISI?|FLAT!",
+   "size": 130
+  },
+  {
+   "t0": 25.32,
+   "t1": 30.148,
+   "head": "TRY KARO",
+   "size": 190
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 3.358,
+   "img": "ig_db_section",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 3.358,
+   "t1": 8.819,
+   "img": "ig_db_lines",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 8.819,
+   "t1": 11.562,
+   "img": "ig_db_lines",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 11.562,
+   "t1": 14.708,
+   "img": "ig_db_section",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 14.708,
+   "t1": 17.471,
+   "img": "ig_db_plan",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 17.471,
+   "t1": 21.484,
+   "img": "ig_db_lines",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 21.484,
+   "t1": 25.3,
+   "img": "ig_db_plan",
+   "move": "out",
+   "credit": ""
+  },
+  {
+   "t0": 25.3,
+   "t1": 33.598,
+   "img": "ig_db_lines",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 05",
+  "next_sub": "1:100 ka matlab",
+  "ask": "Tum kitne pen use karte ho?"
+ }
+}

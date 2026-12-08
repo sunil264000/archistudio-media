@@ -1,0 +1,182 @@
+{
+ "series": "Drawing Basics",
+ "ep": 2,
+ "voice_dur": 35.971,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.183,
+   "t1": 4.112,
+   "roman": "Plan upar se dikhata hai. Section... andar se."
+  },
+  {
+   "t0": 4.152,
+   "t1": 7.42,
+   "roman": "Building ko upar se neeche tak, khada kaat do."
+  },
+  {
+   "t0": 7.46,
+   "t1": 12.231000000000002,
+   "roman": "Plan pe ek line hoti hai: A-A. Wahi cut ka raasta hai."
+  },
+  {
+   "t0": 12.271,
+   "t1": 15.044,
+   "roman": "Teer batata hai, tum kis taraf dekh rahe ho."
+  },
+  {
+   "t0": 15.084,
+   "t1": 20.087,
+   "roman": "Jo kata: slab, diwar, beam... moti line aur hatch."
+  },
+  {
+   "t0": 20.127,
+   "t1": 21.898,
+   "roman": "Jo peeche dikh raha hai, wo patli line mein."
+  },
+  {
+   "t0": 21.938,
+   "t1": 27.236,
+   "roman": "Section se milti hain heights, floor levels, seedhi aur roof."
+  },
+  {
+   "t0": 27.276,
+   "t1": 31.866,
+   "roman": "Plan batata hai kitna chauda. Section batata hai kitna ooncha."
+  },
+  {
+   "t0": 31.906,
+   "t1": 35.931,
+   "roman": "Kal: elevation, building ka chehra. Follow karo."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.20299999999999999,
+   "t1": 4.102,
+   "head": "ANDAR SE|DEKHO",
+   "size": 160,
+   "y": 300
+  },
+  {
+   "t0": 4.172,
+   "t1": 7.41,
+   "head": "KHADA|KAATO",
+   "size": 170
+  },
+  {
+   "t0": 7.4799999999999995,
+   "t1": 12.221,
+   "head": "A - A",
+   "sub": "cut ka raasta",
+   "size": 220
+  },
+  {
+   "t0": 12.291,
+   "t1": 15.033999999999999,
+   "head": "TEER =|DIRECTION",
+   "size": 150
+  },
+  {
+   "t0": 15.104,
+   "t1": 20.076999999999998,
+   "head": "MOTI LINE|+ HATCH",
+   "size": 140
+  },
+  {
+   "t0": 20.147,
+   "t1": 21.887999999999998,
+   "head": "PATLI =|PEECHE",
+   "size": 150
+  },
+  {
+   "t0": 21.958,
+   "t1": 27.226,
+   "head": "HEIGHT ·|LEVELS",
+   "size": 150
+  },
+  {
+   "t0": 27.296,
+   "t1": 31.855999999999998,
+   "head": "CHAUDA vs|OONCHA",
+   "size": 140
+  },
+  {
+   "t0": 31.926,
+   "t1": 35.921,
+   "head": "KAL:|ELEVATION",
+   "size": 150
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.152,
+   "img": "r3_house_low",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 4.152,
+   "t1": 7.46,
+   "img": "r3_house_hero",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 7.46,
+   "t1": 12.271,
+   "img": "ig_db_cutline",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.271,
+   "t1": 15.084,
+   "img": "ig_db_cutline",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 15.084,
+   "t1": 20.127,
+   "img": "ig_db_section",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 20.127,
+   "t1": 21.938,
+   "img": "ig_db_section",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 21.938,
+   "t1": 27.276,
+   "img": "ig_db_section",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 27.276,
+   "t1": 31.906,
+   "img": "r3_house_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 31.906,
+   "t1": 39.370999999999995,
+   "img": "ig_db_elevation",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 03",
+  "next_sub": "Elevation: building ka chehra",
+  "ask": "Section banana mushkil laga?"
+ }
+}

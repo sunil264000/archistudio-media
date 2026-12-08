@@ -1,0 +1,92 @@
+{
+ "series": "Drawing Basics",
+ "ep": 5,
+ "voice_dur": 19.148,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.483,
+   "roman": "1:100 ka matlab? Drawing ka 1 cm, asli mein 1 meter."
+  },
+  {
+   "t0": 5.523,
+   "t1": 9.444,
+   "roman": "10 meter lambi diwar? Paper pe sirf 10 cm."
+  },
+  {
+   "t0": 9.484,
+   "t1": 16.583000000000002,
+   "roman": "Plan aksar 1:100 ya 1:50. Detail 1:10 ya 1:5."
+  },
+  {
+   "t0": 16.623,
+   "t1": 19.108,
+   "roman": "Save karo, jury mein kaam aayega."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.473,
+   "head": "1 : 100",
+   "sub": "1 cm = 1 m",
+   "size": 220,
+   "y": 300
+  },
+  {
+   "t0": 5.542999999999999,
+   "t1": 9.434,
+   "head": "10 M = 10 CM",
+   "size": 150
+  },
+  {
+   "t0": 9.504,
+   "t1": 16.573,
+   "head": "PLAN 1:100|DETAIL 1:10",
+   "size": 130
+  },
+  {
+   "t0": 16.643,
+   "t1": 19.098,
+   "head": "SAVE KARO",
+   "size": 190
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.523,
+   "img": "ig_db_scale",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 5.523,
+   "t1": 9.484,
+   "img": "ig_db_scale",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 9.484,
+   "t1": 16.623,
+   "img": "ig_db_scale",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 16.623,
+   "t1": 22.548,
+   "img": "ig_db_plan",
+   "move": "out",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 06",
+  "next_sub": "Jald aa raha hai",
+  "ask": "Tumhari sheet kis scale pe hai?"
+ }
+}

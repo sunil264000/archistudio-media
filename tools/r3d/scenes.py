@@ -212,6 +212,64 @@ def rosegarden(M):
 
 SCENES.update(monuments=monuments, rosegarden=rosegarden)
 
+def house(M):
+    """Small house cut at 1.2 m (plan idea): walls cut, roof lifted away, furniture inside."""
+    ground(M); C, D = M["concrete"], M["concrete_dark"]
+    wallm = mat("plaster", (0.82, 0.80, 0.76), 0.85, noise=0.1, scale=20)
+    cutm = mat("cut", (0.08, 0.08, 0.09), 0.8)
+    floor = mat("floor", (0.55, 0.45, 0.34), 0.6, noise=0.2, scale=30)
+    plane(10, 8, floor, z=0.05, x=5, y=4)
+    h = 1.2; t = 0.23
+    walls = [(0, 0, 10, t), (0, 8 - t, 10, t), (0, 0, t, 8), (10 - t, 0, t, 8), (6, 0, t, 3.2), (6, 4.2, t, 3.8), (6, 4.6, 4, t), (0, 5, 2.6, t), (3.6, 5, 2.4, t)]
+    for x, y, sx, sy in walls:
+        box(x + sx / 2, y + sy / 2, 0, sx, sy, h, wallm); box(x + sx / 2, y + sy / 2, h, sx, sy, 0.03, cutm)   # dark cut face on top
+    box(8.2, 6.5, 0, 2.2, 2.0, 0.5, mat("bed", (0.85, 0.85, 0.9), 0.7)); box(0.65, 1.7, 0, 0.6, 2.6, 0.9, C)
+    box(3, 2.4, 0, 2.0, 0.9, 0.45, mat("sofa", (0.25, 0.35, 0.55), 0.7)); box(3, 3.6, 0, 1.0, 0.6, 0.45, mat("wood", (0.45, 0.3, 0.18), 0.6))
+    for i in range(6): tree(-6 + i * 4.5, 14, 3.2, 1.2, M["tree"], D)
+    return {"hero": ((12, -4, 10), (5, 4, 0), 24), "aerial": ((5, 4, 24), (5, 4.01, 0), 30),
+            "low": ((12, -5, 4), (5, 4, 0.5), 22), "detail": ((9, 1, 5), (3, 3, 0.6), 30)}
+
+def stepwell(M):
+    """Rani ki Vav (simplified): long stepped trench going down 7 levels to a round well, pillared pavilions."""
+    stone = mat("stone", (0.46, 0.36, 0.25), 0.85, noise=0.5, scale=15)
+    # ground with an opening for the trench (x -10..10, y -66..38)
+    plane(6000, 3000, M["grass"], z=0, y=-1566); plane(6000, 3000, M["grass"], z=0, y=1538)
+    plane(2990, 104, M["grass"], z=0, x=-1505, y=-14); plane(2990, 104, M["grass"], z=0, x=1505, y=-14)
+    hills(M, y=1800)
+    W2 = 9
+    for k in range(7):                       # each level: landing + stairs going down
+        y0 = -60 + k * 12; z = -k * 3.6
+        box(0, y0, z - 0.6, W2 * 2, 12, 0.6, stone)
+        for st in range(6): box(0, y0 + 6 + st, z - 0.6 - st * 0.6, W2 * 2 - 4, 1.0, 0.6, stone)
+        for sx in (-1, 1):
+            box(sx * (W2 + 0.6), y0, z - 0.6, 1.2, 12, 3.6 * k + 0.6, stone)                  # side walls up to ground level
+            if k:
+                for c in range(3): box(sx * (W2 - 1.5), y0 - 4 + c * 4, z, 0.7, 0.7, 3.0, stone)  # pillars
+        if k: box(0, y0 - 1, z + 3.0, W2 * 2, 4, 0.5, stone)                                # pavilion beam (not at ground level)
+    cyl(0, 30, -28, 6, 28, stone)                                                           # well shaft (hollow look via water)
+    cyl(0, 30, -27.5, 5.2, 0.2, M["water"])
+    for i in range(10): tree(-40 + i * 9, 60, 9, 4, M["tree"], M["concrete_dark"])
+    return {"hero": ((16, -78, 24), (0, -18, -16), 22), "aerial": ((30, -90, 70), (0, -15, -12), 28),
+            "low": ((0, -50, -5), (0, 20, -22), 18), "detail": ((5, -30, -10), (-8, -30, -10), 22)}
+
+def jaali(M):
+    """Room behind a stone jaali wall: sun comes through the holes as a pattern of light."""
+    stone = mat("stone", (0.70, 0.58, 0.42), 0.85, noise=0.4, scale=12)
+    floor = mat("floor", (0.55, 0.50, 0.44), 0.5, noise=0.2, scale=20)
+    plane(30, 30, floor, z=0)
+    box(0, -6, 0, 12, 0.3, 0.01, stone)
+    # wall with a grid of square holes: build as bars
+    for i in range(25):
+        x = -6 + i * 0.5; box(x, 0, 0, 0.22, 0.35, 5, stone)
+    for j in range(11):
+        z = j * 0.5; box(0, 0, z, 12.2, 0.35, 0.22, stone)
+    box(0, 0, 5, 12.4, 0.5, 0.4, stone)
+    box(-6.3, -4, 0, 0.4, 8, 5.4, stone); box(6.3, -4, 0, 0.4, 8, 5.4, stone); box(0, -8, 0, 12.6, 0.4, 5.4, stone); box(0, -4, 5.4, 12.6, 8.4, 0.3, stone)   # room on -y side (sun comes from +y)
+    return {"hero": ((-3.5, -7.2, 1.7), (1, 0, 1.0), 18), "low": ((0, -6.5, 0.6), (0, 0, 2.4), 16),
+            "aerial": ((-4, -7.5, 4.6), (0, -1, 0), 18), "detail": ((-1.0, -2.2, 1.6), (0, 0, 1.6), 24)}
+
+SCENES.update(house=house, stepwell=stepwell, jaali=jaali)
+
 if __name__ == "__main__":
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
     scene, out = argv[0], argv[1]; view = argv[2] if len(argv) > 2 else "hero"; samples = int(argv[3]) if len(argv) > 3 else 48

@@ -184,6 +184,126 @@ def ig_chair_timeline():
         label(d, (x + 60, y - 50), y0, c, 76, ANTON); label(d, (x + 60, y + 40), t, WH, 40, IB)
     save(im, "ig_chair_timeline")
 
+# ---------------- Drawing Basics plates (paper-drawing look) ----------------
+PAPER = (238, 234, 224); INKC = (28, 32, 40); RED2 = (210, 60, 50)
+def paper():
+    im = Image.new("RGB", (W, H), PAPER); d = ImageDraw.Draw(im)
+    for x in range(0, W, 40): d.line([(x, 0), (x, H)], fill=(226, 222, 210), width=1)
+    for y in range(0, H, 40): d.line([(0, y), (W, y)], fill=(226, 222, 210), width=1)
+    return im, d
+def plab(d, xy, s, size=40, col=INKC, anchor="la", font=IB): d.text(xy, s, font=F(font, size), fill=col, anchor=anchor)
+def house_plan(d, ox, oy, s, thick=14):
+    # 10 x 8 m house: living, bed, kitchen, toilet
+    def wall(x0, y0, x1, y1): d.rectangle([ox + x0 * s, oy + y0 * s, ox + x1 * s, oy + y1 * s], fill=INKC)
+    t = thick / s
+    wall(0, 0, 10, t); wall(0, 8 - t, 10, 8); wall(0, 0, t, 8); wall(10 - t, 0, 10, 8)
+    wall(6, 0, 6 + t, 3.2); wall(6, 4.2, 6 + t, 8); wall(6, 4.6, 10, 4.6 + t); wall(0, 5, 2.6, 5 + t); wall(3.6, 5, 6, 5 + t)
+    for (x0, x1, y) in ((2, 4, 0), (7.5, 9, 0), (1.5, 3.5, 8), (7.2, 8.8, 8)):   # windows: gap + thin lines
+        d.rectangle([ox + x0 * s, oy + y * s - thick, ox + x1 * s, oy + y * s + thick], fill=PAPER)
+        for k in (-6, 0, 6): d.line([(ox + x0 * s, oy + y * s + k), (ox + x1 * s, oy + y * s + k)], fill=INKC, width=2)
+    d.arc([ox + 2.6 * s - 1.0 * s, oy + 5 * s - 1.0 * s, ox + 2.6 * s + 1.0 * s, oy + 5 * s + 1.0 * s], 0, 90, fill=INKC, width=2)   # door swing
+    d.rectangle([ox + 7 * s, oy + 5.4 * s, ox + 9.4 * s, oy + 7.6 * s], outline=INKC, width=2)            # bed
+    d.rectangle([ox + 0.4 * s, oy + 0.4 * s, ox + 0.9 * s, oy + 3 * s], outline=INKC, width=2)            # kitchen counter
+    for name, x, y in (("LIVING", 3, 2.4), ("BED", 8, 2.2), ("KITCHEN", 1.5, 6.5), ("TOILET", 4.5, 6.6)):
+        plab(d, (ox + x * s, oy + y * s), name, 30, INKC, "mm")
+def ig_db_plan():
+    im, d = paper(); house_plan(d, 140, 640, 80)
+    plab(d, (W / 2, 1360), "GROUND FLOOR PLAN   1:100", 40, INKC, "ma", ANTON)
+    plab(d, (W / 2, 1430), "cut at 1.2 m, seen from above", 34, (90, 90, 90), "ma")
+    save(im, "ig_db_plan")
+def ig_db_cutline():
+    im, d = paper(); house_plan(d, 140, 640, 80)
+    y = 640 + 2.8 * 80; d.line([(80, y), (W - 80, y)], fill=RED2, width=5)
+    for x in (80, W - 80):
+        d.polygon([(x, y), (x - 18, y - 60), (x + 18, y - 60)], fill=RED2); plab(d, (x, y - 130), "A", 56, RED2, "ma", ANTON)
+    plab(d, (W / 2, 1360), "SECTION LINE  A - A", 44, RED2, "ma", ANTON)
+    save(im, "ig_db_cutline")
+def ig_db_section():
+    im, d = paper(); ox, oy, s = 140, 1250, 80
+    d.rectangle([ox - 40, oy, ox + 10 * s + 40, oy + 20], fill=INKC)                         # ground
+    for x0 in (0, 6, 10):
+        d.rectangle([ox + x0 * s - 8, oy - 3.0 * s, ox + x0 * s + 8, oy], fill=INKC)            # cut walls
+    d.rectangle([ox - 20, oy - 3.15 * s, ox + 10 * s + 20, oy - 3.0 * s], fill=INKC)           # cut slab
+    for k in range(0, 10 * s, 24): d.line([(ox + k, oy - 3.15 * s), (ox + k + 12, oy - 3.0 * s)], fill=PAPER, width=2)
+    d.rectangle([ox + 2 * s, oy - 2.1 * s, ox + 3.6 * s, oy - 0.9 * s], outline=(120, 120, 120), width=2)   # window beyond (thin)
+    d.rectangle([ox + 7 * s, oy - 2.1 * s, ox + 7.9 * s, oy], outline=(120, 120, 120), width=2)              # door beyond
+    for lvl, y in (("+0.00", oy), ("+3.00", oy - 3.0 * s)):
+        d.line([(ox + 10 * s + 50, y), (ox + 10 * s + 110, y)], fill=INKC, width=2); plab(d, (ox + 10 * s + 60, y - 44), lvl, 30)
+    plab(d, (W / 2, oy + 90), "SECTION A-A   1:100", 44, INKC, "ma", ANTON)
+    plab(d, (W / 2, oy + 160), "moti line = kata hua · patli = peeche", 32, (90, 90, 90), "ma")
+    save(im, "ig_db_section")
+def ig_db_elevation():
+    im, d = paper(); ox, oy, s = 140, 1200, 80
+    d.line([(ox - 60, oy), (ox + 10 * s + 60, oy)], fill=INKC, width=6)
+    d.rectangle([ox, oy - 3.2 * s, ox + 10 * s, oy], outline=INKC, width=4)
+    d.polygon([(ox - 30, oy - 3.2 * s), (ox + 5 * s, oy - 5.0 * s), (ox + 10 * s + 30, oy - 3.2 * s)], outline=INKC, width=4)
+    for x0 in (1.2, 6.6): d.rectangle([ox + x0 * s, oy - 2.3 * s, ox + (x0 + 1.8) * s, oy - 1.0 * s], outline=INKC, width=3)
+    d.rectangle([ox + 4.2 * s, oy - 2.2 * s, ox + 5.4 * s, oy], outline=INKC, width=3)
+    plab(d, (W / 2, oy + 70), "FRONT ELEVATION   1:100", 44, INKC, "ma", ANTON)
+    for i, t in enumerate(("FRONT", "REAR", "LEFT", "RIGHT")):
+        x = 150 + i * 200; d.rounded_rectangle([x, 520, x + 170, 600], 12, outline=INKC, width=3); plab(d, (x + 85, 540), t, 30, INKC, "ma")
+    save(im, "ig_db_elevation")
+def ig_db_lines():
+    im, d = paper(); x0, x1 = 150, 930
+    for i, (w, dash, name, note) in enumerate(((14, 0, "SABSE MOTI", "jo cut hua: diwar, slab"), (7, 0, "MEDIUM", "cut ke peeche dikhta"),
+                                                (2, 0, "PATLI", "dimension, hatching"), (4, 1, "DASHED", "chhupa / upar: beam, loft"))):
+        y = 560 + i * 260
+        if dash:
+            for k in range(x0, x1, 50): d.line([(k, y), (k + 28, y)], fill=INKC, width=w)
+        else: d.line([(x0, y), (x1, y)], fill=INKC, width=w)
+        plab(d, (x0, y + 30), name, 44, INKC, "la", ANTON); plab(d, (x0 + 330, y + 40), note, 34, (80, 80, 80))
+    save(im, "ig_db_lines")
+def ig_db_scale():
+    im, d = paper(); cx = W / 2
+    d.line([(140, 800), (940, 800)], fill=INKC, width=8)
+    for k in range(9): d.line([(140 + k * 100, 780), (140 + k * 100, 820)], fill=INKC, width=3)
+    plab(d, (cx, 700), "1 cm  =  1 m", 90, RED2, "ma", ANTON); plab(d, (cx, 850), "paper pe 8 cm  →  asli 8 m", 38, INKC, "ma")
+    for i, (sc, use) in enumerate((("1:100", "plan"), ("1:50", "plan / section"), ("1:10", "detail"), ("1:5", "detail"))):
+        y = 1040 + i * 130; d.rounded_rectangle([200, y, 880, y + 100], 16, outline=INKC, width=3)
+        plab(d, (250, y + 22), sc, 52, INKC, "la", ANTON); plab(d, (520, y + 32), use, 38)
+    save(im, "ig_db_scale")
+
+# ---------------- India: Rani ki Vav + Jaali ----------------
+def ig_vav_section():
+    im, d = base(); x0, y0 = 90, 640
+    for k in range(7):                                                       # 7 stepped levels going down
+        x = x0 + k * 120; y = y0 + k * 120
+        d.rectangle([x, y, x + 120, y + 14], fill=GOLD)
+        d.rectangle([x + 100, y, x + 112, y + 120], fill=GOLD)
+        for c in range(2): d.rectangle([x + 20 + c * 40, y - 100, x + 26 + c * 40, y], fill=(200, 170, 110))   # pillared pavilion
+    d.rectangle([x0 + 7 * 120, y0 + 7 * 120 - 300, x0 + 7 * 120 + 80, y0 + 7 * 120 + 140], outline=CY, width=6)   # well shaft
+    d.rectangle([x0 + 7 * 120 + 6, y0 + 7 * 120 + 40, x0 + 7 * 120 + 74, y0 + 7 * 120 + 134], fill=(40, 120, 200))
+    label(d, (W / 2, 1640), "7 levels · neeche paani", GOLD, 46, IB, "ma"); label(d, (900, y0 + 7 * 120 - 360), "kuan", CY, 38, IB, "ma")
+    save(im, "ig_vav_section")
+def ig_vav_numbers():
+    im, d = base(); cx = W / 2
+    for i, (n, t) in enumerate((("11vi sadi", "Patan, Gujarat"), ("500+", "badi murtiyan"), ("2014", "UNESCO World Heritage"), ("₹100", "naye note pe"))):
+        y = 520 + i * 300; d.rounded_rectangle([140, y, 940, y + 240], 28, outline=GOLD, width=5)
+        label(d, (cx, y + 26), n, GOLD, 100, ANTON, "ma"); label(d, (cx, y + 160), t, WH, 42, IB, "ma")
+    save(im, "ig_vav_numbers")
+def ig_jaali_light():
+    im, d = base(); wx = 300
+    d.rectangle([wx, 420, wx + 60, 1500], fill=(190, 150, 100))
+    for k in range(14):
+        y = 470 + k * 74; d.ellipse([wx + 8, y, wx + 52, y + 44], fill=(20, 26, 40))
+        d.polygon([(wx + 60, y + 10), (wx + 60, y + 34), (W - 60, y + 34 + 60), (W - 60, y + 10 - 60)], fill=(255, 220, 140, 60))
+    for k in range(6): arrow(d, (80, 520 + k * 170), (wx - 20, 520 + k * 170), (255, 190, 70), 6, 22)
+    label(d, (150, 420), "TEZ DHOOP", (255, 190, 70), 40, IB, "ma"); label(d, (760, 1560), "naram roshni + hawa", CY, 44, IB, "ma")
+    save(im, "ig_jaali_light")
+def ig_jaali_pattern():
+    im, d = base(); cx, cy = W / 2, 1000
+    d.arc([cx - 420, cy - 620, cx + 420, cy + 220], 180, 360, fill=GOLD, width=10)
+    d.line([(cx - 420, cy - 200), (cx - 420, cy + 520)], fill=GOLD, width=10); d.line([(cx + 420, cy - 200), (cx + 420, cy + 520)], fill=GOLD, width=10)
+    d.line([(cx - 420, cy + 520), (cx + 420, cy + 520)], fill=GOLD, width=10)
+    for k in range(-6, 7):
+        a = math.radians(90 + k * 13); r0 = 60; r1 = 360 + 40 * math.cos(k)
+        d.line([(cx, cy + 480), (cx + r1 * math.cos(a) * 1.0, cy + 480 - r1 * 1.6 * math.sin(a))], fill=(220, 200, 150), width=6)
+    for k in range(40):
+        a = math.radians(30 + k * 3); r = 320 + 120 * math.sin(k * 1.7)
+        d.ellipse([cx + r * math.cos(a) * (1 if k % 2 else -1) - 14, cy + 420 - r * 1.4 * math.sin(a) - 14, cx + r * math.cos(a) * (1 if k % 2 else -1) + 14, cy + 420 - r * 1.4 * math.sin(a) + 14], outline=(220, 200, 150), width=4)
+    label(d, (cx, cy + 580), "ped wali jaali (simplified)", WH, 40, IB, "ma")
+    save(im, "ig_jaali_pattern")
+
 if __name__ == "__main__":
     os.makedirs(f"{ROOT}/r3d", exist_ok=True)
-    for fn in (ig_openhand_scale, ig_highcourt_section, ig_shadows_plan, ig_secretariat_blocks, ig_assembly_section, ig_periphery, ig_edict, ig_rose, ig_chair_auction, ig_daynight, ig_chair_timeline): fn()
+    for fn in (ig_openhand_scale, ig_highcourt_section, ig_shadows_plan, ig_secretariat_blocks, ig_assembly_section, ig_periphery, ig_edict, ig_rose, ig_chair_auction, ig_daynight, ig_chair_timeline, ig_db_plan, ig_db_cutline, ig_db_section, ig_db_elevation, ig_db_lines, ig_db_scale, ig_vav_section, ig_vav_numbers, ig_jaali_light, ig_jaali_pattern): fn()

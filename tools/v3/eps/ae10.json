@@ -1,0 +1,225 @@
+{
+ "series": "Architecture Explained",
+ "ep": 10,
+ "voice_dur": 46.681,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.303,
+   "roman": "Gujarat mein ek mandir hai... jo zameen ke andar, ulta bana hai."
+  },
+  {
+   "t0": 5.343,
+   "t1": 7.972,
+   "roman": "Ye hai Rani ki Vav, Patan mein. Ek stepwell."
+  },
+  {
+   "t0": 8.012,
+   "t1": 12.097000000000001,
+   "roman": "11vi sadi mein ek raja ki yaad mein bani. Shrey jaata hai Rani Udayamati ko."
+  },
+  {
+   "t0": 12.137,
+   "t1": 16.834,
+   "roman": "Design ek ulte mandir jaisa, kyunki paani ko pavitra maana gaya."
+  },
+  {
+   "t0": 16.874,
+   "t1": 21.756,
+   "roman": "Saat levels mein seedhiyan neeche utarti hain, paani tak."
+  },
+  {
+   "t0": 21.796,
+   "t1": 25.467000000000002,
+   "roman": "Diwaron pe 500 se zyada badi murtiyan, aur hazaar se zyada chhoti."
+  },
+  {
+   "t0": 25.507,
+   "t1": 29.094,
+   "roman": "Neeche dhoop nahi pahunchti, isliye wahan thandak rehti thi."
+  },
+  {
+   "t0": 29.134,
+   "t1": 34.086,
+   "roman": "Phir Saraswati ki baadh ne ise mitti mein dabaa diya... aur isi ne ise sadiyon tak bachaaya."
+  },
+  {
+   "t0": 34.126,
+   "t1": 40.04,
+   "roman": "2014 mein ye UNESCO World Heritage Site bani."
+  },
+  {
+   "t0": 40.08,
+   "t1": 43.096000000000004,
+   "roman": "Aur haan, sau rupaye ke naye note pe bhi yahi hai. Check karo!"
+  },
+  {
+   "t0": 43.136,
+   "t1": 46.641,
+   "roman": "Comment karo: aur kaunsa stepwell jaante ho?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.293,
+   "head": "ULTA|MANDIR?",
+   "size": 170,
+   "y": 300
+  },
+  {
+   "t0": 5.3629999999999995,
+   "t1": 7.962000000000001,
+   "head": "RANI KI VAV",
+   "sub": "Patan, Gujarat",
+   "size": 150
+  },
+  {
+   "t0": 8.032,
+   "t1": 12.087,
+   "head": "11VI SADI",
+   "sub": "Rani Udayamati",
+   "size": 170
+  },
+  {
+   "t0": 12.157,
+   "t1": 16.823999999999998,
+   "head": "ULTA|MANDIR",
+   "size": 170
+  },
+  {
+   "t0": 16.894,
+   "t1": 21.746,
+   "head": "# LEVELS",
+   "count": [
+    0,
+    7
+   ],
+   "size": 200
+  },
+  {
+   "t0": 21.816,
+   "t1": 25.457,
+   "head": "500+",
+   "sub": "badi murtiyan",
+   "size": 220
+  },
+  {
+   "t0": 25.527,
+   "t1": 29.084,
+   "head": "NEECHE|THANDAK",
+   "size": 170
+  },
+  {
+   "t0": 29.154,
+   "t1": 34.076,
+   "head": "BAADH NE|BACHAYA",
+   "size": 150
+  },
+  {
+   "t0": 34.146,
+   "t1": 40.03,
+   "head": "UNESCO|2014",
+   "size": 170
+  },
+  {
+   "t0": 40.1,
+   "t1": 43.086000000000006,
+   "head": "₹100",
+   "sub": "naye note pe",
+   "size": 220
+  },
+  {
+   "t0": 43.156000000000006,
+   "t1": 46.631,
+   "head": "AUR KAUNSA|STEPWELL?",
+   "size": 140
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.343,
+   "img": "r3_stepwell_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.343,
+   "t1": 8.012,
+   "img": "r3_stepwell_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.012,
+   "t1": 12.137,
+   "img": "ig_vav_numbers",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.137,
+   "t1": 16.874,
+   "img": "r3_stepwell_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 16.874,
+   "t1": 21.796,
+   "img": "ig_vav_section",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 21.796,
+   "t1": 25.507,
+   "img": "ig_vav_numbers",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 25.507,
+   "t1": 29.134,
+   "img": "r3_stepwell_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 29.134,
+   "t1": 34.126,
+   "img": "r3_stepwell_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 34.126,
+   "t1": 40.08,
+   "img": "ig_vav_numbers",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 40.08,
+   "t1": 43.136,
+   "img": "ig_vav_numbers",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 43.136,
+   "t1": 50.080999999999996,
+   "img": "r3_stepwell_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "NEXT",
+  "next_sub": "Jaali ka jaadu",
+  "ask": "Kaunsa stepwell dekha hai?"
+ }
+}

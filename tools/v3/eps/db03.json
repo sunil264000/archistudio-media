@@ -1,0 +1,110 @@
+{
+ "series": "Drawing Basics",
+ "ep": 3,
+ "voice_dur": 19.069,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 4.239,
+   "roman": "Elevation matlab building ka chehra... seedha saamne se."
+  },
+  {
+   "t0": 4.279,
+   "t1": 8.739,
+   "roman": "Koi perspective nahi. Door ki cheez chhoti nahi hoti."
+  },
+  {
+   "t0": 8.779,
+   "t1": 11.637,
+   "roman": "Har cheez asli naap mein, scale ke saath."
+  },
+  {
+   "t0": 11.677,
+   "t1": 15.913,
+   "roman": "Front, rear, left, right: chaar elevation, chaar chehre."
+  },
+  {
+   "t0": 15.953,
+   "t1": 19.029,
+   "roman": "Kal: line weights ka raaz. Follow karo."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 4.229,
+   "head": "BUILDING KA|CHEHRA",
+   "size": 150,
+   "y": 300
+  },
+  {
+   "t0": 4.2989999999999995,
+   "t1": 8.729,
+   "head": "NO|PERSPECTIVE",
+   "size": 160
+  },
+  {
+   "t0": 8.799,
+   "t1": 11.626999999999999,
+   "head": "SCALE KE|SAATH",
+   "size": 150
+  },
+  {
+   "t0": 11.697,
+   "t1": 15.902999999999999,
+   "head": "4 CHEHRE",
+   "sub": "front · rear · left · right",
+   "size": 190
+  },
+  {
+   "t0": 15.972999999999999,
+   "t1": 19.019,
+   "head": "KAL: LINE|WEIGHTS",
+   "size": 140
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.279,
+   "img": "ig_db_elevation",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 4.279,
+   "t1": 8.779,
+   "img": "r3_house_low",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.779,
+   "t1": 11.677,
+   "img": "ig_db_elevation",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 11.677,
+   "t1": 15.953,
+   "img": "ig_db_elevation",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 15.953,
+   "t1": 22.468999999999998,
+   "img": "ig_db_lines",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 04",
+  "next_sub": "Line weights ka raaz",
+  "ask": "Kaunsa elevation pehle banate ho?"
+ }
+}

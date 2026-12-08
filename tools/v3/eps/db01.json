@@ -1,0 +1,147 @@
+{
+ "series": "Drawing Basics",
+ "ep": 1,
+ "voice_dur": 29.388,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.199,
+   "t1": 4.78,
+   "roman": "Floor plan ek photo nahi hai... ye ek cut hai."
+  },
+  {
+   "t0": 4.82,
+   "t1": 9.523000000000001,
+   "roman": "Socho, building ko lagbhag 1.2 meter ki height pe aadha kaat diya."
+  },
+  {
+   "t0": 9.563,
+   "t1": 13.216000000000001,
+   "roman": "Upar ka hissa hatao, aur seedha upar se neeche dekho."
+  },
+  {
+   "t0": 13.256,
+   "t1": 16.258,
+   "roman": "Jo diwarein kati, wo moti line mein dikhti hain."
+  },
+  {
+   "t0": 16.298,
+   "t1": 20.637,
+   "roman": "Darwaze, khidkiyan, furniture... sab apni asli jagah pe."
+  },
+  {
+   "t0": 20.677,
+   "t1": 25.166,
+   "roman": "Plan batata hai: kamra kahan, kitna bada, aur aana-jaana kaise."
+  },
+  {
+   "t0": 25.206,
+   "t1": 29.348000000000003,
+   "roman": "Kal: section. Building ko khada kaatenge. Follow karo."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.219,
+   "t1": 4.7700000000000005,
+   "head": "PHOTO NAHI,|CUT HAI",
+   "size": 150,
+   "y": 300
+  },
+  {
+   "t0": 4.84,
+   "t1": 9.513,
+   "head": "1.2 M",
+   "sub": "pe aadha kaato",
+   "size": 220
+  },
+  {
+   "t0": 9.583,
+   "t1": 13.206,
+   "head": "UPAR SE|DEKHO",
+   "size": 160
+  },
+  {
+   "t0": 13.276,
+   "t1": 16.247999999999998,
+   "head": "MOTI LINE =|KATI DIWAR",
+   "size": 120
+  },
+  {
+   "t0": 16.317999999999998,
+   "t1": 20.627,
+   "head": "ASLI JAGAH",
+   "sub": "darwaze · furniture",
+   "size": 160
+  },
+  {
+   "t0": 20.697,
+   "t1": 25.156,
+   "head": "KAHAN · KITNA|KAISE",
+   "size": 130
+  },
+  {
+   "t0": 25.226,
+   "t1": 29.338,
+   "head": "KAL:|SECTION",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.82,
+   "img": "r3_house_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 4.82,
+   "t1": 9.563,
+   "img": "r3_house_low",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 9.563,
+   "t1": 13.256,
+   "img": "r3_house_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 13.256,
+   "t1": 16.298,
+   "img": "ig_db_plan",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 16.298,
+   "t1": 20.677,
+   "img": "r3_house_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 20.677,
+   "t1": 25.206,
+   "img": "ig_db_plan",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 25.206,
+   "t1": 32.788000000000004,
+   "img": "r3_house_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "DB 02",
+  "next_sub": "Section: khada kaato",
+  "ask": "Apna ghar ka plan banaya hai?"
+ }
+}
