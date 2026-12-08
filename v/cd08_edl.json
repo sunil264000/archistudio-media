@@ -1,0 +1,100 @@
+{
+ "dur": 43.4,
+ "cover_t": 2.4,
+ "ncov": 6,
+ "voice_dur": 40.0,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.08,
+   "img": "p1_statues",
+   "move": "in_fast",
+   "credit": "Ian Brown, CC BY 2.0"
+  },
+  {
+   "t0": 4.08,
+   "t1": 9.4,
+   "img": "p2_entrance",
+   "move": "right",
+   "credit": "Sandaru, CC BY-SA 4.0"
+  },
+  {
+   "t0": 9.4,
+   "t1": 18.4,
+   "img": "p3_detail",
+   "move": "in",
+   "credit": "Adam Jones, CC BY-SA 2.0"
+  },
+  {
+   "t0": 18.4,
+   "t1": 21.76,
+   "img": "p8_vinay",
+   "move": "in_slow",
+   "credit": "Vinay8861, CC BY-SA 3.0"
+  },
+  {
+   "t0": 21.76,
+   "t1": 26.44,
+   "img": "p2_entrance",
+   "move": "out",
+   "credit": "Sandaru, CC BY-SA 4.0"
+  },
+  {
+   "t0": 26.44,
+   "t1": 32.08,
+   "img": "p1_statues",
+   "move": "left",
+   "credit": "Ian Brown, CC BY 2.0"
+  },
+  {
+   "t0": 32.08,
+   "t1": 36.48,
+   "img": "p8_vinay",
+   "move": "up",
+   "credit": "Vinay8861, CC BY-SA 3.0"
+  },
+  {
+   "t0": 36.48,
+   "t1": 43.4,
+   "img": "p3_detail",
+   "move": "out",
+   "credit": "Adam Jones, CC BY-SA 2.0"
+  }
+ ],
+ "map": {
+  "t0": 14.5,
+  "t1": 18.4,
+  "center": [
+   30.7505,
+   76.8095
+  ],
+  "z0": 1.1,
+  "z1": 1.7,
+  "zones": [
+   {
+    "at": [
+     30.752,
+     76.807
+    ],
+    "r": 130,
+    "label": "FOREST BUFFER"
+   }
+  ],
+  "pins": [
+   {
+    "at": [
+     30.752,
+     76.807
+    ],
+    "label": "ROCK GARDEN"
+   },
+   {
+    "at": [
+     30.7421,
+     76.8188
+    ],
+    "label": "SUKHNA LAKE"
+   }
+  ]
+ }
+}
