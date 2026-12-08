@@ -1,1 +1,7 @@
-{"elevenlabs_tier": "free", "note": "Set to \"creator\" once the ElevenLabs Creator plan is active: then 3 voiced reels a day (09 cd, 17 db, 20 ae) + quiz 14:00."}
+{
+ "elevenlabs_tier": "starter",
+ "plan_since": "2026-12-08",
+ "credits_month": 30000,
+ "reset": "~8th of each month (next 2027-01-08)",
+ "note": "Starter: commercial licence, no ElevenLabs credit line needed in captions (keep the AI voiceover line). 2 voiced reels/day: 09:00 cd or 17:00 db on alternate days, 20:00 ae, plus 14:00 quiz. Lengths vary 15-60 s."
+}

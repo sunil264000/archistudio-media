@@ -32,6 +32,9 @@ for i in range(days + 1):
     slots = [("14:00", "quiz")]
     if TIER in ("creator", "pro"):
         slots += [("09:00", "cd"), ("17:00", "db"), ("20:00", "ae")]
+    elif TIER == "starter":
+        # 30k credits/month, reels 15-60 s (~250-700 chars): 2 voiced a day
+        slots += [("09:00", "cd") if d.toordinal() % 2 else ("17:00", "db"), ("20:00", "ae")]
     elif d >= ANCHOR:
         k = (d - ANCHOR).days % 3
         slots += [[("09:00", "cd")], [("20:00", "ae")], [("17:00", "db")]][k]

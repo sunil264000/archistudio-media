@@ -206,3 +206,72 @@ json.dump(S, open("/home/claude/story/scripts.json", "w"), ensure_ascii=False, i
 for k, v in S.items():
     txt = "\n\n".join(l[1] for l in v["lines"]); print(k, len(txt))
 print(sum(len("\n\n".join(l[1] for l in v["lines"])) for v in S.values()))
+
+# ===== Batch 3 (Starter plan, 2026-12-08): varied lengths 15-45 s =====
+S["db01"] = dict(series="DRAWING BASICS", ep=1, title="Floor plan kya hota hai?", lines=[
+ ("Floor plan ek photo nahi hai... ye ek cut hai.", "[intrigued] Floor plan एक photo नहीं है... ये एक cut है।", ["cut"]),
+ ("Socho, building ko lagbhag 1.2 meter ki height pe aadha kaat diya.", "सोचो, building को लगभग एक point दो meter की height पे, आड़ा काट दिया।", ["1.2", "meter"]),
+ ("Upar ka hissa hatao, aur seedha upar se neeche dekho.", "ऊपर का हिस्सा हटाओ, और सीधा ऊपर से नीचे देखो।", ["upar"]),
+ ("Jo diwarein kati, wo moti line mein dikhti hain.", "जो दीवारें कटीं, वो मोटी line में दिखती हैं।", ["moti"]),
+ ("Darwaze, khidkiyan, furniture... sab apni asli jagah pe.", "दरवाज़े, खिड़कियाँ, furniture... सब अपनी असली जगह पे।", ["furniture..."]),
+ ("Plan batata hai: kamra kahan, kitna bada, aur aana-jaana kaise.", "Plan बताता है: कमरा कहाँ, कितना बड़ा, और आना जाना कैसे।", ["kitna", "bada,"]),
+ ("Kal: section. Building ko khada kaatenge. Follow karo.", "[warm] कल: section... building को खड़ा काटेंगे। Follow करो।", ["section."]),
+])
+S["db02"] = dict(series="DRAWING BASICS", ep=2, title="Section: kaato aur dekho", lines=[
+ ("Plan upar se dikhata hai. Section... andar se.", "[intrigued] Plan ऊपर से दिखाता है। Section... अंदर से।", ["andar"]),
+ ("Building ko upar se neeche tak, khada kaat do.", "Building को ऊपर से नीचे तक, खड़ा काट दो।", ["khada"]),
+ ("Plan pe ek line hoti hai: A-A. Wahi cut ka raasta hai.", "Plan पे एक line होती है: A A... वही cut का रास्ता है।", ["A-A."]),
+ ("Teer batata hai, tum kis taraf dekh rahe ho.", "तीर बताता है, तुम किस तरफ़ देख रहे हो।", ["Teer"]),
+ ("Jo kata: slab, diwar, beam... moti line aur hatch.", "जो कटा: slab, दीवार, beam... मोटी line और hatch।", ["hatch."]),
+ ("Jo peeche dikh raha hai, wo patli line mein.", "जो पीछे दिख रहा है, वो पतली line में।", ["patli"]),
+ ("Section se milti hain heights, floor levels, seedhi aur roof.", "Section से मिलती हैं heights, floor levels, सीढ़ी और roof।", ["heights,"]),
+ ("Plan batata hai kitna chauda. Section batata hai kitna ooncha.", "Plan बताता है कितना चौड़ा। Section बताता है... कितना ऊँचा।", ["ooncha."]),
+ ("Kal: elevation, building ka chehra. Follow karo.", "[warm] कल: elevation... building का चेहरा। Follow करो।", ["elevation,"]),
+])
+S["db03"] = dict(series="DRAWING BASICS", ep=3, title="Elevation: building ka chehra", lines=[
+ ("Elevation matlab building ka chehra... seedha saamne se.", "[intrigued] Elevation मतलब building का चेहरा... सीधा सामने से।", ["chehra..."]),
+ ("Koi perspective nahi. Door ki cheez chhoti nahi hoti.", "कोई perspective नहीं। दूर की चीज़ छोटी नहीं होती।", ["perspective."]),
+ ("Har cheez asli naap mein, scale ke saath.", "हर चीज़ असली नाप में, scale के साथ।", ["scale"]),
+ ("Front, rear, left, right: chaar elevation, chaar chehre.", "Front, rear, left, right... चार elevation, चार चेहरे।", ["chaar"]),
+ ("Kal: line weights ka raaz. Follow karo.", "[warm] कल: line weights का राज़। Follow करो।", ["raaz."]),
+])
+S["db04"] = dict(series="DRAWING BASICS", ep=4, title="Line weights ka raaz", lines=[
+ ("Ek hi drawing... par lines alag-alag moti kyun?", "[curious] एक ही drawing... पर lines अलग अलग मोटी क्यों?", ["moti"]),
+ ("Kyunki motai batati hai: kya kata, kya sirf dikh raha.", "क्योंकि मोटाई बताती है: क्या कटा, क्या सिर्फ़ दिख रहा।", ["motai"]),
+ ("Sabse moti line: jo cut hua. Diwarein, slab.", "सबसे मोटी line: जो cut हुआ। दीवारें, slab।", ["cut"]),
+ ("Medium line: jo cut ke peeche dikh raha hai.", "Medium line: जो cut के पीछे दिख रहा है।", ["Medium"]),
+ ("Patli line: dimensions aur hatching.", "पतली line: dimensions और hatching।", ["Patli"]),
+ ("Dashed line: jo chhupa hai ya upar hai. Jaise beam, ya loft.", "Dashed line: जो छुपा है, या ऊपर है। जैसे beam, या loft।", ["Dashed"]),
+ ("Sab ek jaisi? Drawing flat ho jaati hai, padhi nahi jaati.", "सब एक जैसी? Drawing flat हो जाती है... पढ़ी नहीं जाती।", ["flat"]),
+ ("Agli sheet pe try karo, fark khud dikhega. Follow karo.", "[warm] अगली sheet पे try करो, फ़र्क खुद दिखेगा। Follow करो।", ["fark"]),
+])
+S["db05"] = dict(series="DRAWING BASICS", ep=5, title="1:100 ka matlab", lines=[
+ ("1:100 ka matlab? Drawing ka 1 cm, asli mein 1 meter.", "[curious] एक बटा सौ का मतलब? Drawing का एक centimetre, असली में एक meter।", ["1", "meter."]),
+ ("10 meter lambi diwar? Paper pe sirf 10 cm.", "दस meter लंबी दीवार? Paper पे सिर्फ़ दस centimetre।", ["10", "cm."]),
+ ("Plan aksar 1:100 ya 1:50. Detail 1:10 ya 1:5.", "Plan अक्सर एक बटा सौ, या एक बटा पचास। Detail... एक बटा दस, या एक बटा पाँच।", ["Detail"]),
+ ("Save karo, jury mein kaam aayega.", "[warm] Save करो... jury में काम आएगा।", ["Save"]),
+])
+S["ae10"] = dict(series="ARCHITECTURE EXPLAINED", ep=10, title="Rani ki Vav: ulta mandir", lines=[
+ ("Gujarat mein ek mandir hai... jo zameen ke andar, ulta bana hai.", "[intrigued] Gujarat में एक मंदिर है... जो ज़मीन के अंदर, उल्टा बना है।", ["ulta"]),
+ ("Ye hai Rani ki Vav, Patan mein. Ek stepwell.", "ये है रानी की वाव, पाटन में। एक stepwell।", ["Rani", "Vav,"]),
+ ("11vi sadi mein ek raja ki yaad mein bani. Shrey jaata hai Rani Udayamati ko.", "ग्यारहवीं सदी में, एक राजा की याद में बनी। श्रेय जाता है रानी उदयमती को।", ["Udayamati."]),
+ ("Design ek ulte mandir jaisa, kyunki paani ko pavitra maana gaya.", "Design एक उल्टे मंदिर जैसा... क्योंकि पानी को पवित्र माना गया।", ["pavitra"]),
+ ("Saat levels mein seedhiyan neeche utarti hain, paani tak.", "सात levels में सीढ़ियाँ नीचे उतरती हैं... पानी तक।", ["Saat"]),
+ ("Diwaron pe 500 se zyada badi murtiyan, aur hazaar se zyada chhoti.", "दीवारों पे पाँच सौ से ज़्यादा बड़ी मूर्तियाँ, और हज़ार से ज़्यादा छोटी।", ["500"]),
+ ("Neeche dhoop nahi pahunchti, isliye wahan thandak rehti thi.", "नीचे धूप नहीं पहुँचती... इसलिए वहाँ ठंडक रहती थी।", ["thandak"]),
+ ("Phir Saraswati ki baadh ne ise mitti mein dabaa diya... aur isi ne ise sadiyon tak bachaaya.", "फिर सरस्वती की बाढ़ ने इसे मिट्टी में दबा दिया... और इसी ने इसे सदियों तक बचाया।", ["bachaaya."]),
+ ("2014 mein ye UNESCO World Heritage Site bani.", "दो हज़ार चौदह में ये UNESCO World Heritage Site बनी।", ["UNESCO"]),
+ ("Aur haan, sau rupaye ke naye note pe bhi yahi hai. Check karo!", "[excited] और हाँ... सौ रुपये के नए note पे भी यही है। Check करो!", ["note"]),
+ ("Comment karo: aur kaunsa stepwell jaante ho?", "[warm] Comment करो: और कौन सा stepwell जानते हो?", ["stepwell"]),
+])
+S["ae11"] = dict(series="ARCHITECTURE EXPLAINED", ep=11, title="Jaali ka jaadu", lines=[
+ ("Ek patthar ki diwar, jisse roshni aati hai, hawa aati hai... par nazar nahi.", "[intrigued] एक पत्थर की दीवार, जिससे रोशनी आती है, हवा आती है... पर नज़र नहीं।", ["nazar"]),
+ ("Ye hai jaali.", "ये है... जाली।", ["jaali."]),
+ ("Tez dhoop chhote chhedon se guzar ke, naram roshni ban jaati hai. Glare kam.", "तेज़ धूप छोटे छेदों से गुज़र के, नरम रोशनी बन जाती है। Glare कम।", ["Glare"]),
+ ("Hawa aati rehti hai, kamra band hote hue bhi saans leta hai.", "हवा आती रहती है... कमरा बंद होते हुए भी साँस लेता है।", ["saans"]),
+ ("Andar wala bahar dekh sakta hai, bahar wala andar nahi. Privacy.", "अंदर वाला बाहर देख सकता है, बाहर वाला अंदर नहीं। Privacy।", ["Privacy."]),
+ ("Ahmedabad ki Sidi Saiyyed masjid ki ped wali jaali, solahvi sadi ki hai.", "अहमदाबाद की सीदी सैयद मस्जिद की पेड़ वाली जाली... सोलहवीं सदी की है।", ["Sidi", "Saiyyed"]),
+ ("Aaj bhi architects brick jaali aur concrete screen use karte hain.", "आज भी architects, brick जाली और concrete screen use करते हैं।", ["brick"]),
+ ("Garam desh ki purani technology... aaj bhi kaam ki.", "गरम देश की पुरानी technology... आज भी काम की।", ["purani"]),
+ ("Comment karo: tumhare sheher mein jaali kahan dekhi?", "[warm] Comment करो: तुम्हारे शहर में जाली कहाँ देखी?", ["jaali"]),
+])

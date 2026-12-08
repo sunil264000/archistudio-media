@@ -80,7 +80,8 @@ The session also needs **network: All domains** (Settings → Capabilities). Wit
   - So **don't fill Buffer far into the future.** Schedule only the next 3 days of slots, in date order.
   - Until Dec 25, 2026, the queue is held by Quiz Ep 09–18. Until then only one slot frees per day, so fill the earliest empty slot each day.
 - **ElevenLabs free:** 10,000 characters per month. Credits reset on the **23rd of every month around 07:44 IST** (next reset: 2026-12-23). One voiced reel uses about 500 characters. Check `account_get_usage` before generating. When credits run out, make quizzes only (no voice needed) until the reset date.
-- **ElevenLabs licence:** free plan requires attribution. Voiced captions must keep the line `Voiceover: ElevenLabs (elevenlabs.io)`.
+- **ElevenLabs plan: STARTER since 2026-12-08** (30,000 credits/month, resets ~8th; next 2027-01-08). Paid plan = commercial licence, so the `Voiceover: ElevenLabs (elevenlabs.io)` credit line is NOT needed any more. Keep `(AI voiceover. Facts checked from published sources.)` and IG isAiGenerated:true.
+- **Reel length varies 15-60 s.** Mix shorts (4-5 lines, ~250 chars) with full ones (9-11 lines, ~650 chars). Every reel opens with a hook line in the first 2 s. Use eleven_v4 tags only at the start of a line: [intrigued]/[curious] for hooks, [excited] for a reveal, [warm] for the CTA.
 - **Repo size:** GitHub soft limit is about 5 GB. If `v/` gets close, delete videos posted more than 14 days ago (rows with status `posted`).
 
 ## 4b. Posting calendar (decided by `tools/plan.py`, never by guesswork)
@@ -258,7 +259,6 @@ Imagery: Esri, Maxar, Earthstar Geographics.
 #chandigarh #chandigarhcity #lecorbusier #citybeautiful #urbanplanning #architecture #tricity #chandigarhdiaries #mohali #panchkula
 
 (AI voiceover. Facts checked from published sources.)
-Voiceover: ElevenLabs (elevenlabs.io)
 ```
 YT title: `<title> | Chandigarh Decoded Ep NN #shorts`
 
@@ -304,3 +304,15 @@ Roz nayi quiz. Follow @strugglingarchistudent
 - After the 2026-12-23 reset, script and voice the next month of cd/ae episodes from the tracker ideas.
 - The trailer has no renderer yet. Build a 15 s montage from existing reels with the trailer audio, then pin it.
 - Quiz Ep 19 (Dec 26 14:00) gets added to Buffer by a one-time task on Dec 16.
+
+## Batch 3 audio (Starter, generated 2026-12-08), flow `XIFO2SQSEX9I79uRPf3i`, one take each
+| id | generation id | credits |
+|---|---|---|
+| db01 | p3xIpbPlN3YMoSLi1pQI | 393 |
+| db02 | Ktm9kblCMSTcFejYqY4r | 456 |
+| db03 | CPiJ9LlNVn6DEFpL0eQ7 | 251 |
+| db04 | yAUwzehpYTVMH7gdbo3Z | 406 |
+| db05 | tq1Z78aybDFwi98Hpacb | 241 |
+| ae10 | 5xgVsXS3bfLTk6N0ZDG3 | 679 |
+| ae11 | OhYBSEd8OIAjD2x4mCGb | 508 |
+Fetch: `creative_get_generations(flow_id, [ids])` -> full_res_url -> `tools/fetch_audio.py <id> "<url>"`. Scripts are in pipeline/story/scripts.py. db episodes need SPEC entries (mode board) with new D_* drawing diagrams before render.
