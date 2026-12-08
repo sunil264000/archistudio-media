@@ -1765,5 +1765,274 @@
    "oh": 120,
    "label": ""
   }
+ },
+ {
+  "ep": 20,
+  "short": "ACCESS",
+  "title": [
+   "BARRIER-FREE",
+   "DESIGN"
+  ],
+  "hook": "Wheelchair wala andar aa payega?",
+  "ask": "Tumhare college mein ramp hai? Sahi slope wala?",
+  "next": "Next: Fire safety quiz",
+  "intro_dg": "stair",
+  "intro_dp": {
+   "r": "",
+   "tr": ""
+  },
+  "qs": [
+   {
+    "q": "Ramp 1:12, rise 0.5 m. Ramp kitna lamba?",
+    "o": [
+     "3 m",
+     "6 m",
+     "12 m"
+    ],
+    "a": 1,
+    "e": "0.5 × 12 = 6 m. Har 1 cm upar = 12 cm aage",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Ramp 1:12, rise 0.6 m. Length?",
+    "o": [
+     "5 m",
+     "7.2 m",
+     "9.6 m"
+    ],
+    "a": 1,
+    "e": "0.6 × 12 = 7.2 m. Isliye lambe ramp mein landing chahiye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Ramp ki minimum clear width (India guidelines)?",
+    "o": [
+     "900 mm",
+     "1200 mm",
+     "2000 mm"
+    ],
+    "a": 1,
+    "e": "Harmonised guidelines: 1200 mm clear",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Lambe ramp mein beech mein landing kyun?",
+    "o": [
+     "Sundar lagta hai",
+     "Rest + speed control",
+     "Sasta padta hai"
+    ],
+    "a": 1,
+    "e": "Wheelchair user ko rukne aur control ki jagah",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Entrance pe chhota sa step kyun galat?",
+    "o": [
+     "Wheelchair atak jaati hai",
+     "Paint kharab hota",
+     "Koi farak nahi"
+    ],
+    "a": 0,
+    "e": "Level difference = barrier. Ramp ya flush threshold do",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Universal design kiske liye hai?",
+    "o": [
+     "Sirf wheelchair",
+     "Sabke liye: buzurg, bachche, stroller",
+     "Sirf hospital"
+    ],
+    "a": 1,
+    "e": "Jo sabke liye kaam kare, wahi achha design",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 21,
+  "short": "FIRE",
+  "title": [
+   "FIRE",
+   "SAFETY"
+  ],
+  "hook": "Aag lagi. Tum kahan se bhagoge?",
+  "ask": "Tumhari building mein do exit hain? Check karo.",
+  "next": "Next: Plumbing quiz",
+  "intro_dg": "stair",
+  "intro_dp": {
+   "r": "",
+   "tr": ""
+  },
+  "qs": [
+   {
+    "q": "NBC mein high-rise kab maana jaata hai?",
+    "o": [
+     "10 m+",
+     "15 m+",
+     "30 m+"
+    ],
+    "a": 1,
+    "e": "15 m ya usse zyada height = high-rise",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Do exits paas-paas kyun nahi?",
+    "o": [
+     "Ek block ho to doosra bache",
+     "Mehenga hai",
+     "Sundar nahi lagta"
+    ],
+    "a": 0,
+    "e": "Exits remote hone chahiye: ek aag mein phase to doosra khula",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Aag mein lift kyun nahi?",
+    "o": [
+     "Slow hai",
+     "Power cut + shaft mein dhuan",
+     "Bheed hoti"
+    ],
+    "a": 1,
+    "e": "Lift fas sakti hai. Fire lift sirf firefighters ke liye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Exit width 500 mm units mein. 1.5 m stair = kitne units?",
+    "o": [
+     "2",
+     "3",
+     "5"
+    ],
+    "a": 1,
+    "e": "1500 ÷ 500 = 3 units",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Refuge area kab zaroori?",
+    "o": [
+     "24 m se upar",
+     "Har building mein",
+     "Sirf basement"
+    ],
+    "a": 0,
+    "e": "Unchi building mein beech mein safe jagah rukne ke liye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Staircase ka fire door self-closing kyun?",
+    "o": [
+     "Dhuan stair mein na ghuse",
+     "Chori rokne",
+     "Awaaz rokne"
+    ],
+    "a": 0,
+    "e": "Stair = escape route. Usse smoke-free rakhna zaroori",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 22,
+  "short": "PLUMBING",
+  "title": [
+   "PLUMBING",
+   "& SERVICES"
+  ],
+  "hook": "Bathroom se badbu kyun aati hai?",
+  "ask": "Ghar ka nahani trap kabhi sookha mila hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "rain",
+  "intro_dp": {
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "Trap ka asli kaam?",
+    "o": [
+     "Paani bachana",
+     "Water seal se gas/badbu rokna",
+     "Pressure badhana"
+    ],
+    "a": 1,
+    "e": "Trap mein ruka paani = gas ke liye deewar",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Trap ki minimum water seal?",
+    "o": [
+     "10 mm",
+     "50 mm",
+     "200 mm"
+    ],
+    "a": 1,
+    "e": "Lagbhag 50 mm seal; floor trap mein 40 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "100 mm drain pipe ka slope?",
+    "o": [
+     "1 in 10",
+     "1 in 40",
+     "1 in 400"
+    ],
+    "a": 1,
+    "e": "1:40 se self-cleansing flow milta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "150 mm pipe 1:60 pe bhi chal jaata hai. Kyun?",
+    "o": [
+     "Bada pipe, zyada flow, speed mil jaati",
+     "Galti hai",
+     "Sasta hai"
+    ],
+    "a": 0,
+    "e": "Bade pipe ko kam slope chahiye self-cleansing ke liye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Vent pipe kyun lagate hain?",
+    "o": [
+     "Siphonage se trap seal tootne na de",
+     "Paani bharne",
+     "Decoration"
+    ],
+    "a": 0,
+    "e": "Hawa ka raasta do, warna flow trap ka paani kheench leta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "30 m pipe, slope 1:40. Total girawat?",
+    "o": [
+     "0.4 m",
+     "0.75 m",
+     "1.2 m"
+    ],
+    "a": 1,
+    "e": "30 ÷ 40 = 0.75 m. Site pe invert level pehle socho",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
  }
 ]
