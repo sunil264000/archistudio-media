@@ -38,14 +38,14 @@ q17,Archi Quiz,17,Chandigarh Planning,,scheduled,no,2026-12-24 14:00,Buffer,http
 q18,Archi Quiz,18,Site Logic,,ready,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q18.mp4,,2026-12-08: Buffer slot given to a voiced reel; reschedule later.
 q19,Archi Quiz,19,Green Building,,scheduled,no,2026-12-26 14:00,Buffer (auto-add Dec 16),https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q19.mp4,,
 trailer,Channel trailer,0,"Architecture seekhna hai, aasan bhasha mein?",,audio_ready,yes,,,,,Pin on profile; audio done
-cd11,Chandigarh Decoded,11,Leisure Valley: sheher ke phephde,8 km green spine along a seasonal choe; parks chain,idea,yes,,,,,
-cd12,Chandigarh Decoded,12,Pierre Jeanneret ka Panjab University,"Campus planning, Gandhi Bhawan",idea,yes,,,,,
-cd13,Chandigarh Decoded,13,Jan Marg aur Madhya Marg,"V2 roads, ceremonial axes",idea,yes,,,,,
-cd14,Chandigarh Decoded,14,Chandigarh ka furniture jo duniya le gayi,"Jeanneret chairs, heritage auctions",idea,yes,,,,,
-cd15,Chandigarh Decoded,15,Tower of Shadows,"Sun study in concrete, Capitol",idea,yes,,,,,
-cd16,Chandigarh Decoded,16,Sarkari housing ke 13 type,Govt housing categories by income,idea,yes,,,,,
-cd17,Chandigarh Decoded,17,Periphery Act: hare ghere ka kanoon,"1952 act, 16 km belt",idea,yes,,,,,
-cd18,Chandigarh Decoded,18,Rose Garden: Asia ka sabse bada,"Zakir Hussain Rose Garden, Sector 16",idea,yes,,,,,
+cd11,Chandigarh Decoded,11,Open Hand: 50 ton ka ghoomta haath,8 km green spine along a seasonal choe; parks chain,audio_ready,yes,,,,en.wikipedia.org/wiki/Open_Hand_Monument,v3; voice gen YntmDqKvxQZLwbIUuO1M flow L3RPpnYqt4AgviEfr9IY
+cd12,Chandigarh Decoded,12,Vidhan Sabha pe cooling tower?,"Campus planning, Gandhi Bhawan",audio_ready,yes,,,,en.wikipedia.org/wiki/Palace_of_Assembly; tribuneindia 2013 spectrum; arkitok,v3; voice gen Y3m1PD7omgJpvSujTnsc flow L3RPpnYqt4AgviEfr9IY
+cd13,Chandigarh Decoded,13,High Court: do chhaton ka raaz,"V2 roads, ceremonial axes",audio_ready,yes,,,,highcourtchd.gov.in; tribuneindia,v3; voice gen S8f2Vufl3T346fqyb9sw flow L3RPpnYqt4AgviEfr9IY
+cd14,Chandigarh Decoded,14,254 meter ki building,"Jeanneret chairs, heritage auctions",audio_ready,yes,,,,archdaily AD Classics Secretariat; wikipedia Capitol Complex,v3; voice gen Dro5Dy72mNNtWHAdAWzN flow L3RPpnYqt4AgviEfr9IY
+cd15,Chandigarh Decoded,15,Tower of Shadows,"Sun study in concrete, Capitol",audio_ready,yes,,,,wikipedia Capitol Complex; tribuneindia,v3; voice gen qNSOQtRAB4dpXAJPbo6Z flow L3RPpnYqt4AgviEfr9IY
+cd16,Chandigarh Decoded,16,Nakli pahadi aur adhoora memorial,Govt housing categories by income,audio_ready,yes,,,,chandigarhtourism.gov.in; wikipedia,v3; voice gen JnbwZ67rbRD9hEplTo0z flow L3RPpnYqt4AgviEfr9IY
+cd17,Chandigarh Decoded,17,Kabaad se crore tak: Chandigarh chair,"1952 act, 16 km belt",audio_ready,yes,,,,tribuneindia auction reports; wikipedia Chandigarh chair,v3; voice gen Htw4h4djadbdSMiJA3Md flow L3RPpnYqt4AgviEfr9IY
+cd18,Chandigarh Decoded,18,Statue lagana mana hai,"Zakir Hussain Rose Garden, Sector 16",audio_ready,yes,,,,gktoday Edict; tribuneindia 2003,v3; voice gen lWopStuFEIvJUlWDtDX9 flow L3RPpnYqt4AgviEfr9IY
 q20,Archi Quiz,20,Barrier-Free Design,"Ramps 1:12, door widths, NBC",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q20.mp4,https://www.gktoday.in/guidelines-for-universal-accessibility-in-india-2021/ ; https://tcp.goa.gov.in/wp-content/uploads/2022/07/Harmonised-guidelinesd.pdf,2026-12-08 run: rendered for 20:00 Dec 13-15 quiz slots; not scheduled: Metricool 20/20 Dec used + Buffer 10/10 per channel
 q21,Archi Quiz,21,Fire Safety,"Exits, travel distance, NBC Part 4",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q21.mp4,https://www.studiomatrx.org/students/building-codes/fire-and-life-safety ; https://nmcnagpur.gov.in/assets/300/2025/03/mediafiles/NBC2016-Part-IV.pdf,2026-12-08 run: rendered for 20:00 Dec 13-15 quiz slots; not scheduled: Metricool 20/20 Dec used + Buffer 10/10 per channel
 q22,Archi Quiz,22,Plumbing & Services,"Traps, slopes, shafts",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q22.mp4,https://www.slideshare.net/slideshow/building-drainage-system/84839051,2026-12-08 run: rendered for 20:00 Dec 13-15 quiz slots; not scheduled: Metricool 20/20 Dec used + Buffer 10/10 per channel
@@ -81,3 +81,45 @@ db12,Drawing Basics,12,Hatching: material ka code,"Brick, concrete, earth, insul
 db13,Drawing Basics,13,Title block aur sheet layout,"A1/A2 sheets, title block, margins",idea,yes,,,,,
 db14,Drawing Basics,14,Plan se 3D sochna,Reading plan + section + elevation together,idea,yes,,,,,
 db15,Drawing Basics,15,Design shuru kaise karein: bubble diagram,"Zoning, adjacency, circulation",idea,yes,,,,,
+cd19,Chandigarh Decoded,19,Sheher ki invisible deewar,,audio_ready,yes,,,,indiacode Periphery Control Act 1952,v3; voice gen W4Hu7JT8QynXkaeq3Cu0 flow L3RPpnYqt4AgviEfr9IY
+cd20,Chandigarh Decoded,20,Asia ka sabse bada rose garden,,audio_ready,yes,,,,incredibleindia.gov.in; wikipedia Rose Garden,v3; voice gen AvA8q7hQ5Uiv1jRf106y flow L3RPpnYqt4AgviEfr9IY
+cd21,Chandigarh Decoded,21,Modulor: Le Corbusier ka naap,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd22,Chandigarh Decoded,22,Sector = 800 x 1200 m ka gaon,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd23,Chandigarh Decoded,23,Sector 22: sabse pehla sector,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd24,Chandigarh Decoded,24,Leisure Valley: 8 km lamba green belt,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd25,Chandigarh Decoded,25,Sector 17 ka Plaza aur fountain,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd26,Chandigarh Decoded,26,Neelam theatre aur Sector 17 ka cinema,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd27,Chandigarh Decoded,27,"Government Museum & Art Gallery (Le Corbusier, Sector 10)",,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd28,Chandigarh Decoded,28,Government College of Art building,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd29,Chandigarh Decoded,29,"Le Corbusier Centre, Sector 19",,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd30,Chandigarh Decoded,30,"Pierre Jeanneret House Museum, Sector 5",,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd31,Chandigarh Decoded,31,"Gandhi Bhawan, Panjab University",,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd32,Chandigarh Decoded,32,Panjab University campus plan,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd33,Chandigarh Decoded,33,Jane Drew & Maxwell Fry: Chandigarh ke ghar,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd34,Chandigarh Decoded,34,13 types of government housing,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd35,Chandigarh Decoded,35,Brick jaali walls of Chandigarh,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd36,Chandigarh Decoded,36,Chandigarh ki sadakon ke ped: avenue tree plan,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd37,Chandigarh Decoded,37,Chandigarh ka railway station kyun door hai,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd38,Chandigarh Decoded,38,Industrial area: sheher ke 'pair',,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd39,Chandigarh Decoded,39,Capitol ka jheel aur pool reflections,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd40,Chandigarh Decoded,40,Brise-soleil: concrete ki dhoop chhatri,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd41,Chandigarh Decoded,41,Beton brut: kachcha concrete kyun,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd42,Chandigarh Decoded,42,Chandigarh UT kaise bana (1966),,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd43,Chandigarh Decoded,43,Do states ki ek capital,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd44,Chandigarh Decoded,44,Mohali-Panchkula: tricity kaise bani,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd45,Chandigarh Decoded,45,Albert Mayer ka 'patta' plan vs grid,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd46,Chandigarh Decoded,46,Matthew Nowicki ke sketches,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd47,Chandigarh Decoded,47,Le Corbusier ki diary aur Chandigarh,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd48,Chandigarh Decoded,48,Nek Chand ki kahani (part 2),,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd49,Chandigarh Decoded,49,Tagore Theatre (Aditya Prakash),,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd50,Chandigarh Decoded,50,"Indian architects of Chandigarh: Aditya Prakash, MN Sharma, BP Mathur",,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd51,Chandigarh Decoded,51,Chandigarh College of Architecture (1961),,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd52,Chandigarh Decoded,52,PGI ka campus design,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd53,Chandigarh Decoded,53,Chandigarh ke chowk aur roundabouts,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd54,Chandigarh Decoded,54,Fuel stations bhi heritage? (Jeanneret designs),,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd55,Chandigarh Decoded,55,Chandigarh ki street lights aur signage,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd56,Chandigarh Decoded,56,Sukhna Lake ka regulator end,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd57,Chandigarh Decoded,57,Capitol Complex ka 'Governor Palace' jo bana hi nahi,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd58,Chandigarh Decoded,58,"Chandigarh ka 'head, heart, lungs' recap",,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd59,Chandigarh Decoded,59,Phase 2 sectors kaise alag hain,,idea,yes,,,,,planned 2026-12-08; research facts before script
+cd60,Chandigarh Decoded,60,Chandigarh ka future: Metro aur heritage,,idea,yes,,,,,planned 2026-12-08; research facts before script

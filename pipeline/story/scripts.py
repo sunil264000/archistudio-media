@@ -275,3 +275,100 @@ S["ae11"] = dict(series="ARCHITECTURE EXPLAINED", ep=11, title="Jaali ka jaadu",
  ("Garam desh ki purani technology... aaj bhi kaam ki.", "गरम देश की पुरानी technology... आज भी काम की।", ["purani"]),
  ("Comment karo: tumhare sheher mein jaali kahan dekhi?", "[warm] Comment करो: तुम्हारे शहर में जाली कहाँ देखी?", ["jaali"]),
 ])
+
+# ===== Chandigarh Decoded batch A (Ep 11-20), 2026-12-08 =====
+S["cd11"] = dict(series="CHANDIGARH DECODED", ep=11, title="Open Hand: 50 ton ka ghoomta haath", lines=[
+ ("Chandigarh ka symbol ek haath hai... jo hawa ke saath ghoomta hai.", "[intrigued] चंडीगढ़ का symbol एक हाथ है... जो हवा के साथ घूमता है।", ["ghoomta"]),
+ ("Ye hai Open Hand. Capitol Complex, Sector 1.", "ये है Open Hand। Capitol Complex, Sector एक।", ["Open", "Hand."]),
+ ("Poora monument 26 meter ooncha hai.", "पूरा monument छब्बीस meter ऊँचा है।", ["26"]),
+ ("Upar ka dhaatu ka haath 14 meter ka... aur lagbhag 50 ton bhaari.", "ऊपर का धातु का हाथ चौदह meter का... और लगभग पचास टन भारी।", ["50", "ton"]),
+ ("Phir bhi ise hawa mein ghoomne ke liye design kiya gaya, weather vane ki tarah.", "फिर भी इसे हवा में घूमने के लिए design किया गया... weather vane की तरह।", ["weather", "vane"]),
+ ("Sandesh: dene ke liye khula haath, lene ke liye khula haath.", "संदेश: देने के लिए खुला हाथ... लेने के लिए खुला हाथ।", ["dene", "lene"]),
+ ("Aaj ye Chandigarh ka official emblem hai.", "आज ये चंडीगढ़ का official emblem है।", ["emblem"]),
+ ("Agli baar jaao, to dekhna haath kis taraf ghooma hai. Comment karo, dekha hai?", "[warm] अगली बार जाओ, तो देखना हाथ किस तरफ़ घूमा है। Comment करो, देखा है?", ["dekhna"]),
+])
+S["cd12"] = dict(series="CHANDIGARH DECODED", ep=12, title="Vidhan Sabha pe cooling tower?", lines=[
+ ("Chandigarh ki Vidhan Sabha ki chhat pe... cooling tower jaisa kya hai?", "[intrigued] चंडीगढ़ की विधान सभा की छत पे... cooling tower जैसा क्या है?", ["cooling", "tower"]),
+ ("Ye hai Palace of Assembly. Le Corbusier ka design, 1962 mein poora hua.", "ये है Palace of Assembly। Le Corbusier का design, उन्नीस सौ बासठ में पूरा हुआ।", ["1962"]),
+ ("Andar hai gol assembly chamber... aur uske upar ye hyperbolic tower.", "अंदर है गोल assembly chamber... और उसके ऊपर ये hyperbolic tower।", ["hyperbolic"]),
+ ("Iski shape power plants ke cooling towers se inspired maani jaati hai.", "इसकी shape, power plants के cooling towers से inspired मानी जाती है।", ["inspired"]),
+ ("Upar skylight hai, aur roshni seedha chamber mein utarti hai.", "ऊपर skylight है... और रोशनी सीधा chamber में उतरती है।", ["skylight"]),
+ ("Saamne bada portico, jiski chhat kinaron pe upar mudi hai.", "सामने बड़ा portico... जिसकी छत किनारों पे ऊपर मुड़ी है।", ["portico"]),
+ ("Aur entrance pe enamel ka ek darwaza... lagbhag 25 feet ka, Paris se aaya.", "और entrance पे enamel का एक दरवाज़ा... लगभग पच्चीस feet का, Paris से आया।", ["Paris"]),
+ ("Nehru ne kaha: symbols aap khud banaiye. To us pe hain nadi, ped, bail aur kachhue.", "नेहरू ने कहा: symbols आप खुद बनाइए। तो उस पे हैं नदी, पेड़, बैल और कछुए।", ["Nehru"]),
+ ("2016 mein ye UNESCO World Heritage ka hissa bana.", "दो हज़ार सोलह में ये UNESCO World Heritage का हिस्सा बना।", ["UNESCO"]),
+ ("Comment karo: is darwaze pe tum kaunsa symbol banate?", "[warm] Comment करो: इस दरवाज़े पे तुम कौन सा symbol बनाते?", ["symbol"]),
+])
+S["cd13"] = dict(series="CHANDIGARH DECODED", ep=13, title="High Court: do chhaton ka raaz", lines=[
+ ("Chandigarh ka High Court... do chhaton wali building hai.", "[intrigued] चंडीगढ़ का High Court... दो छतों वाली building है।", ["do", "chhaton"]),
+ ("Capitol Complex ki ye pehli building thi. January 1955 se court yahan chal raha hai.", "Capitol Complex की ये पहली building थी। जनवरी उन्नीस सौ पचपन से court यहाँ चल रहा है।", ["1955"]),
+ ("Neeche offices ki chhat, aur upar ek alag chhat... chhatri jaisi.", "नीचे offices की छत, और ऊपर एक अलग छत... छतरी जैसी।", ["chhatri"]),
+ ("Upar wali chhat dhoop rokti hai, aur beech ke gap se hawa guzarti hai.", "ऊपर वाली छत धूप रोकती है... और बीच के gap से हवा गुज़रती है।", ["hawa"]),
+ ("Is chhatri ke neeche arches ki ek lambi line hai.", "इस छतरी के नीचे, arches की एक लंबी line है।", ["arches"]),
+ ("Aur entrance pe teen vishaal pillars: laal, peela aur hara.", "और entrance पे तीन विशाल pillars: लाल, पीला और हरा।", ["laal,", "peela", "hara."]),
+ ("Ye judges ke liye ek oonchi, alag entrance hai.", "ये judges के लिए एक ऊँची, अलग entrance है।", ["judges"]),
+ ("Garam Punjab ke liye, Le Corbusier ka climate ka jawab.", "गरम पंजाब के लिए... Le Corbusier का climate का जवाब।", ["climate"]),
+ ("Next: 254 meter lambi Secretariat. Follow karo.", "[warm] Next: दो सौ चौवन meter लंबी Secretariat। Follow करो।", ["254"]),
+])
+S["cd14"] = dict(series="CHANDIGARH DECODED", ep=14, title="254 meter ki building", lines=[
+ ("Chandigarh ki ek building... 254 meter lambi hai.", "[intrigued] चंडीगढ़ की एक building... दो सौ चौवन meter लंबी है।", ["254"]),
+ ("Ye hai Secretariat. 1953 mein bani.", "ये है Secretariat। उन्नीस सौ तिरपन में बनी।", ["Secretariat."]),
+ ("42 meter oonchi, aath manzilein.", "बयालीस meter ऊँची, आठ मंज़िलें।", ["42"]),
+ ("Asal mein ye chhe blocks hain, jo expansion joints se jude hain.", "असल में ये छह blocks हैं... जो expansion joints से जुड़े हैं।", ["expansion"]),
+ ("Facade pe brise-soleil: concrete ke sun-breakers jo dhoop rokte hain.", "Facade पे brise soleil: concrete के sun breakers, जो धूप रोकते हैं।", ["brise-soleil:"]),
+ ("Aur bahar ek bada ramp, jo upar tak le jaata hai.", "और बाहर एक बड़ा ramp... जो ऊपर तक ले जाता है।", ["ramp,"]),
+ ("Punjab aur Haryana, dono ke Chief Secretary isi building mein baithte hain.", "पंजाब और हरियाणा... दोनों के Chief Secretary इसी building में बैठते हैं।", ["dono"]),
+ ("Comment karo: itni lambi building aur kahan dekhi hai?", "[warm] Comment करो: इतनी लंबी building और कहाँ देखी है?", ["lambi"]),
+])
+S["cd15"] = dict(series="CHANDIGARH DECODED", ep=15, title="Tower of Shadows", lines=[
+ ("Chandigarh mein ek tower hai... jisme direct dhoop andar nahi aati.", "[intrigued] चंडीगढ़ में एक tower है... जिसमें direct धूप अंदर नहीं आती।", ["dhoop"]),
+ ("Naam: Tower of Shadows. Teen taraf sun-breakers.", "नाम: Tower of Shadows। तीन तरफ़ sun breakers।", ["Shadows."]),
+ ("Uttar wali side khuli hai, kyunki wahan se suraj aata hi nahi.", "उत्तर वाली side खुली है... क्योंकि वहाँ से सूरज आता ही नहीं।", ["Uttar"]),
+ ("Yahi formula Le Corbusier ne poore Capitol mein lagaya.", "यही formula, Le Corbusier ने पूरे Capitol में लगाया।", ["formula"]),
+ ("Save karo. Sun-shading ka sabse simple lesson.", "[warm] Save करो। Sun shading का सबसे simple lesson।", ["Save"]),
+])
+S["cd16"] = dict(series="CHANDIGARH DECODED", ep=16, title="Nakli pahadi aur adhoora memorial", lines=[
+ ("Capitol Complex mein ek pahadi hai... jo asli nahi hai.", "[intrigued] Capitol Complex में एक पहाड़ी है... जो असली नहीं है।", ["asli"]),
+ ("Ye hai Geometric Hill. Mitti se banaya gaya teela.", "ये है Geometric Hill। मिट्टी से बनाया गया टीला।", ["Geometric"]),
+ ("Neeche concrete relief: din aur raat ke santulan ka diagram.", "नीचे concrete relief: दिन और रात के संतुलन का diagram।", ["din", "raat"]),
+ ("Le Corbusier maante the, yahi rhythm insaan ki activity chalata hai.", "Le Corbusier मानते थे... यही rhythm इंसान की activity चलाता है।", ["rhythm"]),
+ ("Paas hi Martyrs' Memorial: Punjab ke batwaare ke shaheedon ki yaad.", "पास ही Martyrs Memorial: पंजाब के बँटवारे के शहीदों की याद।", ["Martyrs'"]),
+ ("Ek square enclosure, jiska ek hissa lamba ramp ban jaata hai.", "एक square enclosure, जिसका एक हिस्सा लंबा ramp बन जाता है।", ["ramp"]),
+ ("Ye 1956 mein shuru hue... par kabhi poore nahi ho paaye.", "ये उन्नीस सौ छप्पन में शुरू हुए... पर कभी पूरे नहीं हो पाए।", ["1956"]),
+ ("Comment karo: Capitol ka tour kiya hai?", "[warm] Comment करो: Capitol का tour किया है?", ["tour"]),
+])
+S["cd17"] = dict(series="CHANDIGARH DECODED", ep=17, title="Kabaad se crore tak: Chandigarh chair", lines=[
+ ("Chandigarh ke sarkari daftar ki ek kursi... ab crore mein bikti hai.", "[intrigued] चंडीगढ़ के सरकारी दफ़्तर की एक कुर्सी... अब crore में बिकती है।", ["crore"]),
+ ("Ye furniture Pierre Jeanneret aur unki team ne 1950s mein banaya.", "ये furniture Pierre Jeanneret और उनकी team ने उन्नीस सौ पचास के दशक में बनाया।", ["Jeanneret"]),
+ ("Teak ki lakdi, cane ki bunai, aur bilkul seedha design.", "Teak की लकड़ी, cane की बुनाई... और बिल्कुल सीधा design।", ["Teak"]),
+ ("80s aur 90s mein ise purana samajh ke kabaad mein nikaal diya gaya.", "अस्सी और नब्बे के दशक में, इसे पुराना समझ के कबाड़ में निकाल दिया गया।", ["kabaad"]),
+ ("Phir ye duniya ke auction houses mein pahunchi.", "फिर ये दुनिया के auction houses में पहुँची।", ["auction"]),
+ ("Panjab University ki ek jodi kursi... Chicago mein 1 crore 14 lakh mein biki.", "[excited] Panjab University की एक जोड़ी कुर्सी... Chicago में एक crore चौदह लाख में बिकी।", ["1", "crore", "14"]),
+ ("2011 mein sarkar ne inke bechne pe rok lagayi... par auctions ab bhi hote hain.", "दो हज़ार ग्यारह में सरकार ने इनके बेचने पे रोक लगाई... पर auctions अब भी होते हैं।", ["2011"]),
+ ("Jo design aaj kabaad lagta hai... kal heritage ban sakta hai.", "जो design आज कबाड़ लगता है... कल heritage बन सकता है।", ["heritage"]),
+ ("Comment karo: tumne aisi kursi kahin dekhi hai?", "[warm] Comment करो: तुमने ऐसी कुर्सी कहीं देखी है?", ["kursi"]),
+])
+S["cd18"] = dict(series="CHANDIGARH DECODED", ep=18, title="Statue lagana mana hai", lines=[
+ ("Chandigarh ke parks mein netaon ke statues kyun nahi dikhte?", "[curious] चंडीगढ़ के parks में नेताओं के statues क्यों नहीं दिखते?", ["statues"]),
+ ("Le Corbusier ne sheher ke liye ek rule book chhodi: Edict of Chandigarh.", "Le Corbusier ने शहर के लिए एक rule book छोड़ी: Edict of Chandigarh।", ["Edict"]),
+ ("Usme likha hai: personal statues ka zamana ja chuka hai.", "उसमें लिखा है: personal statues का ज़माना जा चुका है।", ["zamana"]),
+ ("Sheher ya parks mein koi personal statue nahi lagega. Yaad ke liye bas bronze plaques.", "शहर या parks में कोई personal statue नहीं लगेगा। याद के लिए बस bronze plaques।", ["plaques."]),
+ ("Sheher khud monument hai. Follow karo.", "[warm] शहर खुद monument है। Follow करो।", ["monument"]),
+])
+S["cd19"] = dict(series="CHANDIGARH DECODED", ep=19, title="Sheher ki invisible deewar", lines=[
+ ("Chandigarh ke chaaron taraf ek invisible deewar hai.", "[intrigued] चंडीगढ़ के चारों तरफ़ एक invisible दीवार है।", ["invisible"]),
+ ("Naam: Periphery Control Act, 1952.", "नाम: Periphery Control Act, उन्नीस सौ बावन।", ["1952."]),
+ ("Sheher ke aas-paas ek bada belt, jahan bina ijazat construction mana tha.", "शहर के आस पास एक बड़ा belt, जहाँ बिना इजाज़त construction मना था।", ["mana"]),
+ ("Maqsad: kheti, hariyali aur gaon, sheher ke saath bache rahein.", "मकसद: खेती, हरियाली और गाँव... शहर के साथ बचे रहें।", ["hariyali"]),
+ ("Par aaj Mohali aur Panchkula ke saath poori tricity ban gayi.", "पर आज, मोहाली और पंचकूला के साथ पूरी tricity बन गई।", ["tricity"]),
+ ("Comment karo: ye rule sahi tha ya galat?", "[warm] Comment करो: ये rule सही था या ग़लत?", ["sahi"]),
+])
+S["cd20"] = dict(series="CHANDIGARH DECODED", ep=20, title="Asia ka sabse bada rose garden", lines=[
+ ("Asia ka sabse bada rose garden... Chandigarh mein hai.", "[intrigued] Asia का सबसे बड़ा rose garden... चंडीगढ़ में है।", ["Asia"]),
+ ("Zakir Hussain Rose Garden, Sector 16.", "ज़ाकिर हुसैन Rose Garden, Sector सोलह।", ["Sector", "16."]),
+ ("1967 mein bana, Dr M.S. Randhawa ki guidance mein... Chandigarh ke pehle chief commissioner.", "उन्नीस सौ सड़सठ में बना, Doctor M S रंधावा की guidance में... चंडीगढ़ के पहले chief commissioner।", ["1967"]),
+ ("Lagbhag 30 acre mein phaila hua.", "लगभग तीस acre में फैला हुआ।", ["30", "acre"]),
+ ("Aur yahan 50 hazaar se zyada gulab ke paudhe hain.", "और यहाँ पचास हज़ार से ज़्यादा गुलाब के पौधे हैं।", ["50", "hazaar"]),
+ ("Har saal yahan Rose Festival hota hai.", "हर साल यहाँ Rose Festival होता है।", ["Festival"]),
+ ("Comment karo: Rose Festival gaye ho kabhi?", "[warm] Comment करो: Rose Festival गए हो कभी?", ["Rose"]),
+])
