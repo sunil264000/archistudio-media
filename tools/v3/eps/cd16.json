@@ -1,0 +1,165 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 16,
+ "voice_dur": 33.07,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 4.44,
+   "roman": "Capitol Complex mein ek pahadi hai... jo asli nahi hai."
+  },
+  {
+   "t0": 4.48,
+   "t1": 8.46,
+   "roman": "Ye hai Geometric Hill. Mitti se banaya gaya teela."
+  },
+  {
+   "t0": 8.5,
+   "t1": 12.75,
+   "roman": "Neeche concrete relief: din aur raat ke santulan ka diagram."
+  },
+  {
+   "t0": 12.79,
+   "t1": 17.560000000000002,
+   "roman": "Le Corbusier maante the, yahi rhythm insaan ki activity chalata hai."
+  },
+  {
+   "t0": 17.6,
+   "t1": 22.17,
+   "roman": "Paas hi Martyrs' Memorial: Punjab ke batwaare ke shaheedon ki yaad."
+  },
+  {
+   "t0": 22.21,
+   "t1": 26.51,
+   "roman": "Ek square enclosure, jiska ek hissa lamba ramp ban jaata hai."
+  },
+  {
+   "t0": 26.55,
+   "t1": 30.37,
+   "roman": "Ye 1956 mein shuru hue... par kabhi poore nahi ho paaye."
+  },
+  {
+   "t0": 30.41,
+   "t1": 33.03,
+   "roman": "Comment karo: Capitol ka tour kiya hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 4.430000000000001,
+   "head": "NAKLI|PAHADI?",
+   "size": 170,
+   "y": 300
+  },
+  {
+   "t0": 4.5,
+   "t1": 8.45,
+   "head": "GEOMETRIC|HILL",
+   "size": 150
+  },
+  {
+   "t0": 8.52,
+   "t1": 12.739999999999998,
+   "head": "DIN + RAAT",
+   "sub": "concrete relief",
+   "size": 150
+  },
+  {
+   "t0": 12.809999999999999,
+   "t1": 17.55,
+   "head": "24 GHANTE|KA RHYTHM",
+   "size": 130
+  },
+  {
+   "t0": 17.62,
+   "t1": 22.16,
+   "head": "MARTYRS'|MEMORIAL",
+   "size": 140
+  },
+  {
+   "t0": 22.23,
+   "t1": 26.5,
+   "head": "SQUARE +|RAMP",
+   "size": 150
+  },
+  {
+   "t0": 26.57,
+   "t1": 30.36,
+   "head": "1956",
+   "sub": "kabhi poore nahi hue",
+   "size": 220
+  },
+  {
+   "t0": 30.43,
+   "t1": 33.02,
+   "head": "TOUR|KIYA HAI?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.48,
+   "img": "r3_monuments_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 4.48,
+   "t1": 8.5,
+   "img": "r3_monuments_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.5,
+   "t1": 12.79,
+   "img": "r3_monuments_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 12.79,
+   "t1": 17.6,
+   "img": "ig_daynight",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 17.6,
+   "t1": 22.21,
+   "img": "r3_monuments_detail",
+   "move": "left",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 22.21,
+   "t1": 26.55,
+   "img": "r3_monuments_aerial",
+   "move": "up",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 26.55,
+   "t1": 30.41,
+   "img": "r3_monuments_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 30.41,
+   "t1": 36.47,
+   "img": "r3_monuments_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 17",
+  "next_sub": "Kabaad se crore tak: kursi",
+  "ask": "Capitol ka tour kiya hai?"
+ }
+}

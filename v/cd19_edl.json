@@ -1,0 +1,51 @@
+{
+ "dur": 28.009999999999998,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 24.61,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.36,
+   "img": "ig_periphery",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 4.36,
+   "t1": 7.23,
+   "img": "ig_periphery",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 7.23,
+   "t1": 13.08,
+   "img": "r3_sector_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 13.08,
+   "t1": 17.01,
+   "img": "r3_sector_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 17.01,
+   "t1": 21.48,
+   "img": "ig_periphery",
+   "move": "out",
+   "credit": ""
+  },
+  {
+   "t0": 21.48,
+   "t1": 28.009999999999998,
+   "img": "r3_sector_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": null
+}

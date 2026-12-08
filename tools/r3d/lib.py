@@ -123,7 +123,7 @@ def tree(x, y, h=9, r=3.5, m=None, trunk=None):
     return add(o, m)
 
 def camera(loc, target, lens=24, shift_y=0.0):
-    cd = bpy.data.cameras.new("Cam"); cd.lens = lens; cd.shift_y = shift_y
+    cd = bpy.data.cameras.new("Cam"); cd.lens = lens; cd.shift_y = shift_y; cd.clip_end = 200000
     co = bpy.data.objects.new("Cam", cd); bpy.context.collection.objects.link(co); co.location = loc
     d = Vector(target) - Vector(loc); co.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
     bpy.context.scene.camera = co; return co

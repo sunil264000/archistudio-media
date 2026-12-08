@@ -162,6 +162,28 @@ def ig_chair_auction():
     label(d, (W / 2, 230), "KABAAD → HERITAGE", WH, 92, ANTON, "ma")
     save(im, "ig_chair_auction")
 
+def ig_daynight():
+    im, d = base(); cx, cy = W / 2, 1000
+    d.line([(100, cy), (W - 100, cy)], fill=DIM, width=4)
+    d.arc([cx - 380, cy - 380, cx + 380, cy + 380], 180, 360, fill=GOLD, width=10)
+    d.arc([cx - 380, cy - 380, cx + 380, cy + 380], 0, 180, fill=CY, width=10)
+    for k in range(13):
+        a = math.pi + k * math.pi / 12; x, y = cx + 380 * math.cos(a), cy + 380 * math.sin(a)
+        d.ellipse([x - 10, y - 10, x + 10, y + 10], fill=GOLD)
+    d.ellipse([cx - 50, cy - 430, cx + 50, cy - 330], fill=GOLD); d.ellipse([cx - 40, cy + 340, cx + 40, cy + 420], outline=CY, width=8)
+    label(d, (cx, cy - 520), "DIN · 12 GHANTE", GOLD, 56, ANTON, "ma"); label(d, (cx, cy + 470), "RAAT · 12 GHANTE", CY, 56, ANTON, "ma")
+    label(d, (cx, cy + 600), "24 ghante ka rhythm", WH, 42, IB, "ma")
+    save(im, "ig_daynight")
+
+def ig_chair_timeline():
+    im, d = base(); x = 200
+    rows = (("1950s", "sarkari daftar ke liye bani", WH), ("80s-90s", "kabaad mein nikali", RED), ("2000s", "auction houses tak", CY), ("2011", "bechne pe rok", GOLD), ("AAJ", "crore mein bikti", (120, 230, 140)))
+    d.line([(x, 560), (x, 1560)], fill=DIM, width=6)
+    for i, (y0, t, c) in enumerate(rows):
+        y = 580 + i * 230; d.ellipse([x - 22, y - 22, x + 22, y + 22], fill=c)
+        label(d, (x + 60, y - 50), y0, c, 76, ANTON); label(d, (x + 60, y + 40), t, WH, 40, IB)
+    save(im, "ig_chair_timeline")
+
 if __name__ == "__main__":
     os.makedirs(f"{ROOT}/r3d", exist_ok=True)
-    for fn in (ig_openhand_scale, ig_highcourt_section, ig_shadows_plan, ig_secretariat_blocks, ig_assembly_section, ig_periphery, ig_edict, ig_rose, ig_chair_auction): fn()
+    for fn in (ig_openhand_scale, ig_highcourt_section, ig_shadows_plan, ig_secretariat_blocks, ig_assembly_section, ig_periphery, ig_edict, ig_rose, ig_chair_auction, ig_daynight, ig_chair_timeline): fn()

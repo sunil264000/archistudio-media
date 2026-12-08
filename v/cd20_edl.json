@@ -1,0 +1,77 @@
+{
+ "dur": 27.849999999999998,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 24.45,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 3.92,
+   "img": "r3_rosegarden_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 3.92,
+   "t1": 6.95,
+   "img": "r3_rosegarden_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 6.95,
+   "t1": 13.33,
+   "img": "ig_rose",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 13.33,
+   "t1": 15.56,
+   "img": "r3_rosegarden_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 15.56,
+   "t1": 19.27,
+   "img": "r3_rosegarden_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 19.27,
+   "t1": 21.65,
+   "img": "r3_rosegarden_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 21.65,
+   "t1": 27.849999999999998,
+   "img": "r3_rosegarden_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": {
+  "center": [
+   30.7461,
+   76.7819
+  ],
+  "z0": 1.3,
+  "z1": 2.0,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.7461,
+     76.7819
+    ],
+    "label": "ROSE GARDEN"
+   }
+  ],
+  "t0": 3.92,
+  "t1": 6.95
+ }
+}

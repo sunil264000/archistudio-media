@@ -1,0 +1,130 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 19,
+ "voice_dur": 24.61,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.13,
+   "t1": 4.32,
+   "roman": "Chandigarh ke chaaron taraf ek invisible deewar hai."
+  },
+  {
+   "t0": 4.36,
+   "t1": 7.19,
+   "roman": "Naam: Periphery Control Act, 1952."
+  },
+  {
+   "t0": 7.23,
+   "t1": 13.040000000000001,
+   "roman": "Sheher ke aas-paas ek bada belt, jahan bina ijazat construction mana tha."
+  },
+  {
+   "t0": 13.08,
+   "t1": 16.970000000000002,
+   "roman": "Maqsad: kheti, hariyali aur gaon, sheher ke saath bache rahein."
+  },
+  {
+   "t0": 17.01,
+   "t1": 21.44,
+   "roman": "Par aaj Mohali aur Panchkula ke saath poori tricity ban gayi."
+  },
+  {
+   "t0": 21.48,
+   "t1": 24.57,
+   "roman": "Comment karo: ye rule sahi tha ya galat?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.15,
+   "t1": 4.3100000000000005,
+   "head": "INVISIBLE|DEEWAR",
+   "size": 160,
+   "y": 300
+  },
+  {
+   "t0": 4.38,
+   "t1": 7.180000000000001,
+   "head": "1952",
+   "sub": "Periphery Control Act",
+   "size": 220
+  },
+  {
+   "t0": 7.25,
+   "t1": 13.03,
+   "head": "NO|CONSTRUCTION",
+   "sub": "bina ijazat",
+   "size": 150
+  },
+  {
+   "t0": 13.1,
+   "t1": 16.96,
+   "head": "KHETI +|HARIYALI",
+   "size": 150
+  },
+  {
+   "t0": 17.03,
+   "t1": 21.43,
+   "head": "TRICITY",
+   "sub": "Mohali · Panchkula",
+   "size": 190
+  },
+  {
+   "t0": 21.5,
+   "t1": 24.56,
+   "head": "SAHI YA|GALAT?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.36,
+   "img": "ig_periphery",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 4.36,
+   "t1": 7.23,
+   "img": "ig_periphery",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 7.23,
+   "t1": 13.08,
+   "img": "r3_sector_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 13.08,
+   "t1": 17.01,
+   "img": "r3_sector_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 17.01,
+   "t1": 21.48,
+   "img": "ig_periphery",
+   "move": "out",
+   "credit": ""
+  },
+  {
+   "t0": 21.48,
+   "t1": 28.009999999999998,
+   "img": "r3_sector_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 20",
+  "next_sub": "Asia ka sabse bada rose garden",
+  "ask": "Ye rule sahi tha ya galat?"
+ }
+}

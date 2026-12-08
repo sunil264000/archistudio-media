@@ -1,0 +1,44 @@
+{
+ "dur": 22.889999999999997,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 19.49,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.06,
+   "img": "r3_shadows_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.06,
+   "t1": 8.54,
+   "img": "r3_shadows_detail",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.54,
+   "t1": 12.24,
+   "img": "ig_shadows_plan",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.24,
+   "t1": 15.73,
+   "img": "r3_shadows_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 15.73,
+   "t1": 22.889999999999997,
+   "img": "r3_shadows_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": null
+}

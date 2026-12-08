@@ -6,6 +6,7 @@ Raw URL for attaching: https://raw.githubusercontent.com/sunil264000/archistudio
 import sys, os, json, base64
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 key = sys.argv[1]
+
 A = json.load(open(f"{ROOT}/state/el_assets.json")) if os.path.exists(f"{ROOT}/state/el_assets.json") else {"flow": "", "nodes": {}}
 EM = json.load(open(f"{ROOT}/state/el_media.json"))
 edl = json.load(open(f"{ROOT}/v/{key}_edl.json"))
@@ -23,9 +24,11 @@ inputs.append({"generation_id": EM[key]["voice_gen"], "filename": "voice.mp3"})
 env = " ".join(f"{i.upper()}=in/{i}.jpg" for i in imgs)
 b1 = base64.b64encode(open(f"{ROOT}/tools/v3/compose.sh", "rb").read()).decode()
 b2 = base64.b64encode(json.dumps(edl).encode()).decode()
-cmd = (f"cd /workspace && mkdir -p tmpc && echo {b1} | base64 -d > compose.sh && echo {b2} | base64 -d > edl.json && "
+short = "--short" in sys.argv
+cmd = (f"cd /workspace && mkdir -p tmpc && " + ("" if short else f"echo {b1} | base64 -d > compose.sh && ") + f"echo {b2} | base64 -d > edl.json && "
        f"{env} OV=in/ov.webm VOICE=in/voice.mp3 EDL_FILE=edl.json TMP=tmpc bash compose.sh 2>&1 | grep -v 'swscaler\\|repeated\\|Thread message' | tail -5; "
-       f"ffprobe -v error -show_entries format=duration -of csv=p=0 \"$OUT\"/reel.mp4")
+       f"ffprobe -v error -show_entries format=duration -of csv=p=0 \"$OUT\"/reel.mp4; "
+       f"ffmpeg -v error -i \"$OUT\"/reel.mp4 -vf \"fps=1/4,scale=270:480,tile=6x2\" -frames:v 1 -update 1 \"$OUT\"/sheet_{key}.jpg")
 out = {"missing": [(m, path_of(m) or f"v/{m}.webm") for m in missing], "inputs": inputs}
 json.dump(out, open(f"/tmp/sbx_{key}.json", "w"), indent=1)
 open(f"/tmp/sbx_{key}.cmd", "w").write(cmd)

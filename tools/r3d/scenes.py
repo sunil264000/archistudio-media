@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import bpy
 from lib import *
 
-def ground(M, size=5000):
+def ground(M, size=80000):
     plane(size, size, M["grass"], z=0)
 
 def fins(x0, y0, z0, length, height, axis="x", pitch=2.2, depth=1.6, thick=0.25, m=None, levels=None):
@@ -68,7 +68,8 @@ def highcourt(M):
     for x, m in ((-6, M["green"]), (0, M["yellow"]), (6, M["red"])):   # three coloured pylons
         box(x, -22, 0, 3.2, 3.2, 24, m)
     for i in range(10): tree(-110 + i * 24, 60, 10, 4.5, M["tree"], D)
-    return {"hero": ((70, -150, 12), (0, 0, 16), 28), "low": ((8, -60, 2), (0, -20, 22), 18),
+    hills(M, y=1800)
+    return {"hero": ((52, -112, 9), (0, 0, 15), 34), "low": ((8, -60, 2), (0, -20, 22), 18),
             "aerial": ((150, -220, 130), (0, 0, 8), 32), "detail": ((-14, -50, 4), (0, -22, 18), 35)}
 
 def secretariat(M):
@@ -79,15 +80,16 @@ def secretariat(M):
         box(-L / 2 - 6, -5, zr - 4, 10, 10, 4, C)            # ramp tower hint
     box(-L / 2 - 6, -5, 0, 12, 12, 32, C)
     for i in range(16): tree(-200 + i * 26, -60 - (i % 2) * 10, 11, 5, M["tree"], D)
-    return {"hero": ((-60, -260, 30), (40, 0, 16), 24), "low": ((-150, -80, 3), (60, 0, 20), 18),
-            "aerial": ((0, -380, 220), (0, 0, 0), 30), "detail": ((-110, -40, 12), (-80, 0, 18), 35)}
+    hills(M, y=1800)
+    return {"hero": ((-45, -105, 5), (35, 0, 16), 22), "low": ((-150, -80, 3), (60, 0, 20), 18),
+            "aerial": ((-50, -190, 85), (30, 0, 6), 22), "detail": ((-110, -40, 12), (-80, 0, 18), 35)}
 
-def hills(M, y=700, n=14, seed=5):
+def hills(M, y=1800, n=14, seed=5):
     import random; random.seed(seed)
-    hm = M.get("hill") or mat("hill", (0.30, 0.36, 0.30), 0.95, noise=0.4, scale=4)
+    hm = M.get("hill") or mat("hill", (0.16, 0.22, 0.17), 0.95, noise=0.5, scale=3)
     M["hill"] = hm
     for i in range(n):
-        x = -1400 + i * 210 + random.uniform(-60, 60); r = random.uniform(160, 300)
+        x = -3000 + i * 460 + random.uniform(-120, 120); r = random.uniform(380, 650)
         bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(x, y + random.uniform(0, 300), -r * 0.55))
         o = bpy.context.object; o.scale = (r * 1.4, r, r * random.uniform(0.75, 1.0)); add(o, hm)
 
@@ -108,20 +110,24 @@ def openhand(M):
     o.modifiers.new("s", "SOLIDIFY").thickness = 0.45; bv = o.modifiers.new("b", "BEVEL"); bv.width = 0.12; bv.segments = 2
     o.rotation_euler = (math.radians(6), 0, math.radians(-25)); add(o, steel)
     for i in range(14): tree(-110 + i * 16, 80, 11, 4.5, M["tree"], D)
-    hills(M)
+    hills(M, y=1800)
     return {"hero": ((24, -40, 5), (0, 10, 19), 30), "low": ((7, -13, 1.6), (0, 10, 22), 22),
             "aerial": ((55, -70, 38), (0, 12, 14), 38), "detail": ((9, -7, 21), (0, 10, 21.5), 55)}
 
 def shadows(M):
     ground(M); C, D = M["concrete"], M["concrete_dark"]
-    box(0, 0, 0, 24, 18, 0.6, C)
-    for i in range(7):
-        box(-12 + i * 4, -9, 0.6, 0.6, 18, 14, C)                   # vertical sun-breakers
-    for z in (4.5, 9.0, 14.0): box(0, 0, z, 24, 18, 0.5, C)
-    for i in range(6): box(-12, -9 + i * 3.6, 0.6, 24, 0.5, 0.5, D)
+    plane(70, 70, M["paving"], z=0.04)
+    box(0, 0, 0, 20, 20, 0.8, C)                                   # plinth
+    box(0, 0, 0.8, 16, 16, 14, D)                                  # dark inner volume (shade)
+    box(0, 0, 15.2, 21, 21, 0.7, C)                                # roof slab
+    lv = [0.8 + k * 1.8 for k in range(8)]
+    fins(-10, -10, 0.8, 20, 14.4, "x", pitch=1.8, depth=2.2, thick=0.22, m=C, levels=lv)   # south: dense grid
+    fins(10, -10, 0.8, 20, 14.4, "y", pitch=2.5, depth=2.6, thick=0.25, m=C, levels=lv[::2])  # east
+    fins(-10, -10, 0.8, 20, 14.4, "y", pitch=2.5, depth=2.6, thick=0.25, m=C, levels=lv[::2])  # west
     for i in range(10): tree(-70 + i * 15, 50, 9, 4, M["tree"], D)
-    return {"hero": ((40, -45, 8), (0, 0, 7), 26), "low": ((14, -20, 1.6), (0, 0, 9), 18),
-            "aerial": ((70, -90, 60), (0, 0, 4), 35), "detail": ((2, -12, 5), (0, 4, 8), 24)}
+    hills(M, y=1800)
+    return {"hero": ((30, -42, 6), (0, 0, 8), 28), "low": ((7, -16, 1.6), (0, -6, 10), 18),
+            "aerial": ((55, -70, 45), (0, 0, 5), 32), "detail": ((3, -14, 6), (0, -9, 9), 30)}
 
 def sector(M):
     """A neighbourhood sector: 800 x 1200 m, green belt through the middle, market street, houses."""
@@ -142,6 +148,48 @@ def sector(M):
             "low": ((-120, -640, 30), (0, 0, 0), 24), "detail": ((260, -200, 60), (180, 0, 0), 30)}
 
 SCENES = {"palace": palace, "highcourt": highcourt, "secretariat": secretariat, "openhand": openhand, "shadows": shadows, "sector": sector}
+
+def monuments(M):
+    """Geometric Hill (earth mound with relief) + Martyrs' Memorial (square enclosure with ramp), simplified"""
+    ground(M); C, D = M["concrete"], M["concrete_dark"]
+    plane(160, 120, M["paving"], z=0.04)
+    earth = mat("earth", (0.42, 0.40, 0.28), 0.95, noise=0.4, scale=8)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(-40, 20, -6)); o = bpy.context.object; o.scale = (26, 16, 14); add(o, M["grass"])
+    box(-40, 3, 0, 40, 1.2, 4.5, C)                                # relief wall at the foot
+    for k in range(6):                                             # sun / moon arc reliefs
+        cyl(-56 + k * 6.4, 2.2, 2.2, 1.3, 0.5, D)
+    # Martyrs' Memorial: square walled enclosure, one side becomes a ramp
+    box(30, 0, 0, 26, 1.2, 6, C); box(30, 26, 0, 26, 1.2, 6, C); box(17, 13, 0, 1.2, 26, 6, C)
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(48, 13, 3)); r = bpy.context.object
+    r.scale = (22, 4, 0.6); r.rotation_euler[1] = math.radians(-15); bpy.ops.object.transform_apply(scale=True); add(r, C)
+    box(43, 13, 0, 1.2, 26, 3, D)
+    for i in range(12): tree(-100 + i * 18, 70, 10, 4.5, M["tree"], D)
+    hills(M, y=1800)
+    return {"hero": ((-5, -75, 9), (-10, 15, 6), 26), "low": ((-40, -14, 1.6), (-40, 6, 4), 22),
+            "aerial": ((20, -110, 70), (0, 15, 0), 28), "detail": ((34, -22, 3), (36, 13, 4), 26)}
+
+def rosegarden(M):
+    """Rose garden: lawns, curved paths, flower beds, fountain (generic, simplified)"""
+    import random; random.seed(7)
+    ground(M); D = M["concrete_dark"]
+    rose = [mat("rose1", (0.75, 0.05, 0.12), 0.6), mat("rose2", (0.95, 0.45, 0.6), 0.6), mat("rose3", (0.95, 0.85, 0.3), 0.6), mat("rose4", (0.98, 0.95, 0.92), 0.6)]
+    leaf = mat("leaf", (0.06, 0.22, 0.06), 0.8)
+    for ring in range(1, 6):
+        R = ring * 14
+        for k in range(int(R * 0.9)):
+            a = 2 * math.pi * k / int(R * 0.9)
+            if (k // 6) % 3 == 2: continue
+            x, y = R * math.cos(a), R * math.sin(a)
+            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.9, location=(x, y, 0.7)); add(bpy.context.object, leaf)
+            bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=0.42, location=(x + random.uniform(-.3, .3), y + random.uniform(-.3, .3), 1.45)); add(bpy.context.object, rose[(ring + k // 6) % 4])
+        cyl(0, 0, 0.0, R - 5, 0.05, M["paving"]) if ring == 1 else None
+    cyl(0, 0, 0.06, 6, 0.8, M["concrete"]); cyl(0, 0, 0.1, 5.2, 0.8, M["water"]); cyl(0, 0, 0.8, 0.6, 3, M["concrete"])
+    for i in range(16): tree(-120 + i * 16, 95, 11, 5, M["tree"], D)
+    hills(M, y=1800)
+    return {"hero": ((30, -62, 8), (0, 0, 1), 28), "low": ((22, -30, 1.4), (0, 0, 1.6), 30),
+            "aerial": ((0, -95, 85), (0, 0, 0), 26), "detail": ((12, -20, 2.2), (6, -10, 1.2), 45)}
+
+SCENES.update(monuments=monuments, rosegarden=rosegarden)
 
 if __name__ == "__main__":
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]

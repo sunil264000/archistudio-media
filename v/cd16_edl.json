@@ -1,0 +1,65 @@
+{
+ "dur": 36.47,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 33.07,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.48,
+   "img": "r3_monuments_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 4.48,
+   "t1": 8.5,
+   "img": "r3_monuments_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.5,
+   "t1": 12.79,
+   "img": "r3_monuments_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 12.79,
+   "t1": 17.6,
+   "img": "ig_daynight",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 17.6,
+   "t1": 22.21,
+   "img": "r3_monuments_detail",
+   "move": "left",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 22.21,
+   "t1": 26.55,
+   "img": "r3_monuments_aerial",
+   "move": "up",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 26.55,
+   "t1": 30.41,
+   "img": "r3_monuments_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 30.41,
+   "t1": 36.47,
+   "img": "r3_monuments_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": null
+}

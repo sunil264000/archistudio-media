@@ -1,0 +1,72 @@
+{
+ "dur": 42.48,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 39.08,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.98,
+   "img": "ig_chair_auction",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 4.98,
+   "t1": 10.13,
+   "img": "r3_secretariat_low",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 10.13,
+   "t1": 14.4,
+   "img": "ig_chair_auction",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 14.4,
+   "t1": 17.5,
+   "img": "ig_chair_timeline",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 17.5,
+   "t1": 21.67,
+   "img": "ig_chair_timeline",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 21.67,
+   "t1": 27.47,
+   "img": "ig_chair_auction",
+   "move": "out",
+   "credit": ""
+  },
+  {
+   "t0": 27.47,
+   "t1": 32.44,
+   "img": "ig_chair_timeline",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 32.44,
+   "t1": 35.86,
+   "img": "r3_secretariat_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 35.86,
+   "t1": 42.48,
+   "img": "ig_chair_auction",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": null
+}

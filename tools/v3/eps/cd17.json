@@ -1,0 +1,185 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 17,
+ "voice_dur": 39.08,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 4.94,
+   "roman": "Chandigarh ke sarkari daftar ki ek kursi... ab crore mein bikti hai."
+  },
+  {
+   "t0": 4.98,
+   "t1": 10.090000000000002,
+   "roman": "Ye furniture Pierre Jeanneret aur unki team ne 1950s mein banaya."
+  },
+  {
+   "t0": 10.13,
+   "t1": 14.360000000000001,
+   "roman": "Teak ki lakdi, cane ki bunai, aur bilkul seedha design."
+  },
+  {
+   "t0": 14.4,
+   "t1": 17.46,
+   "roman": "80s aur 90s mein ise purana samajh ke kabaad mein nikaal diya gaya."
+  },
+  {
+   "t0": 17.5,
+   "t1": 21.630000000000003,
+   "roman": "Phir ye duniya ke auction houses mein pahunchi."
+  },
+  {
+   "t0": 21.67,
+   "t1": 27.43,
+   "roman": "Panjab University ki ek jodi kursi... Chicago mein 1 crore 14 lakh mein biki."
+  },
+  {
+   "t0": 27.47,
+   "t1": 32.4,
+   "roman": "2011 mein sarkar ne inke bechne pe rok lagayi... par auctions ab bhi hote hain."
+  },
+  {
+   "t0": 32.44,
+   "t1": 35.82,
+   "roman": "Jo design aaj kabaad lagta hai... kal heritage ban sakta hai."
+  },
+  {
+   "t0": 35.86,
+   "t1": 39.04,
+   "roman": "Comment karo: tumne aisi kursi kahin dekhi hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 4.930000000000001,
+   "head": "KURSI =|CRORE?",
+   "size": 170,
+   "y": 300
+  },
+  {
+   "t0": 5.0,
+   "t1": 10.08,
+   "head": "PIERRE|JEANNERET",
+   "sub": "1950s",
+   "size": 140
+  },
+  {
+   "t0": 10.15,
+   "t1": 14.35,
+   "head": "TEAK +|CANE",
+   "size": 160
+  },
+  {
+   "t0": 14.42,
+   "t1": 17.45,
+   "head": "KABAAD!",
+   "sub": "80s aur 90s",
+   "size": 190
+  },
+  {
+   "t0": 17.52,
+   "t1": 21.62,
+   "head": "AUCTION|HOUSES",
+   "size": 150
+  },
+  {
+   "t0": 21.69,
+   "t1": 27.419999999999998,
+   "head": "₹1.14 CR",
+   "sub": "ek jodi · Chicago",
+   "size": 170
+  },
+  {
+   "t0": 27.49,
+   "t1": 32.39,
+   "head": "2011 BAN",
+   "sub": "par auction jaari",
+   "size": 180
+  },
+  {
+   "t0": 32.46,
+   "t1": 35.81,
+   "head": "KABAAD →|HERITAGE",
+   "size": 130
+  },
+  {
+   "t0": 35.88,
+   "t1": 39.03,
+   "head": "KAHIN|DEKHI?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.98,
+   "img": "ig_chair_auction",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 4.98,
+   "t1": 10.13,
+   "img": "r3_secretariat_low",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 10.13,
+   "t1": 14.4,
+   "img": "ig_chair_auction",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 14.4,
+   "t1": 17.5,
+   "img": "ig_chair_timeline",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 17.5,
+   "t1": 21.67,
+   "img": "ig_chair_timeline",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 21.67,
+   "t1": 27.47,
+   "img": "ig_chair_auction",
+   "move": "out",
+   "credit": ""
+  },
+  {
+   "t0": 27.47,
+   "t1": 32.44,
+   "img": "ig_chair_timeline",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 32.44,
+   "t1": 35.86,
+   "img": "r3_secretariat_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 35.86,
+   "t1": 42.48,
+   "img": "ig_chair_auction",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "EP 18",
+  "next_sub": "Statue lagana mana hai",
+  "ask": "Aisi kursi kahin dekhi hai?"
+ }
+}

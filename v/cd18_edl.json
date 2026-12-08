@@ -1,0 +1,44 @@
+{
+ "dur": 23.91,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 20.51,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 3.71,
+   "img": "r3_rosegarden_aerial",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 3.71,
+   "t1": 8.39,
+   "img": "ig_edict",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 8.39,
+   "t1": 12.1,
+   "img": "ig_edict",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 12.1,
+   "t1": 17.74,
+   "img": "r3_rosegarden_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 17.74,
+   "t1": 23.91,
+   "img": "r3_openhand_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": null
+}

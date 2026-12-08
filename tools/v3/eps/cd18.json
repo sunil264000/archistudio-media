@@ -1,0 +1,109 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 18,
+ "voice_dur": 20.51,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.67,
+   "roman": "Chandigarh ke parks mein netaon ke statues kyun nahi dikhte?"
+  },
+  {
+   "t0": 3.71,
+   "t1": 8.350000000000001,
+   "roman": "Le Corbusier ne sheher ke liye ek rule book chhodi: Edict of Chandigarh."
+  },
+  {
+   "t0": 8.39,
+   "t1": 12.06,
+   "roman": "Usme likha hai: personal statues ka zamana ja chuka hai."
+  },
+  {
+   "t0": 12.1,
+   "t1": 17.7,
+   "roman": "Sheher ya parks mein koi personal statue nahi lagega. Yaad ke liye bas bronze plaques."
+  },
+  {
+   "t0": 17.74,
+   "t1": 20.470000000000002,
+   "roman": "Sheher khud monument hai. Follow karo."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 3.66,
+   "head": "STATUE|KAHAN HAI?",
+   "size": 160,
+   "y": 300
+  },
+  {
+   "t0": 3.73,
+   "t1": 8.34,
+   "head": "EDICT OF|CHANDIGARH",
+   "size": 140
+  },
+  {
+   "t0": 8.41,
+   "t1": 12.049999999999999,
+   "head": "STATUE|KA ZAMANA GAYA",
+   "size": 120
+  },
+  {
+   "t0": 12.12,
+   "t1": 17.689999999999998,
+   "head": "SIRF|PLAQUES",
+   "size": 170
+  },
+  {
+   "t0": 17.759999999999998,
+   "t1": 20.46,
+   "head": "SHEHER =|MONUMENT",
+   "size": 150
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 3.71,
+   "img": "r3_rosegarden_aerial",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 3.71,
+   "t1": 8.39,
+   "img": "ig_edict",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 8.39,
+   "t1": 12.1,
+   "img": "ig_edict",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 12.1,
+   "t1": 17.74,
+   "img": "r3_rosegarden_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 17.74,
+   "t1": 23.91,
+   "img": "r3_openhand_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 19",
+  "next_sub": "Sheher ki invisible deewar",
+  "ask": "Kaunsa rule pasand aaya?"
+ }
+}

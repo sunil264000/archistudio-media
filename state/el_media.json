@@ -70,7 +70,10 @@
  "cd12": {
   "voice_gen": "Y3m1PD7omgJpvSujTnsc",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
-  "style": "v3"
+  "style": "v3",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "final_gen": "AaRYKBnVspWBCSeR3wU9",
+  "reel_node": "bovXmSIKhuz9A49ejC5w"
  },
  "cd13": {
   "voice_gen": "S8f2Vufl3T346fqyb9sw",

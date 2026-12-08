@@ -1,0 +1,173 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 20,
+ "voice_dur": 24.45,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.88,
+   "roman": "Asia ka sabse bada rose garden... Chandigarh mein hai."
+  },
+  {
+   "t0": 3.92,
+   "t1": 6.91,
+   "roman": "Zakir Hussain Rose Garden, Sector 16."
+  },
+  {
+   "t0": 6.95,
+   "t1": 13.290000000000001,
+   "roman": "1967 mein bana, Dr M.S. Randhawa ki guidance mein... Chandigarh ke pehle chief commissioner."
+  },
+  {
+   "t0": 13.33,
+   "t1": 15.520000000000001,
+   "roman": "Lagbhag 30 acre mein phaila hua."
+  },
+  {
+   "t0": 15.56,
+   "t1": 19.23,
+   "roman": "Aur yahan 50 hazaar se zyada gulab ke paudhe hain."
+  },
+  {
+   "t0": 19.27,
+   "t1": 21.61,
+   "roman": "Har saal yahan Rose Festival hota hai."
+  },
+  {
+   "t0": 21.65,
+   "t1": 24.41,
+   "roman": "Comment karo: Rose Festival gaye ho kabhi?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 3.87,
+   "head": "ASIA KA|NO. 1?",
+   "size": 170,
+   "y": 300
+  },
+  {
+   "t0": 3.94,
+   "t1": 6.9,
+   "head": "SECTOR 16",
+   "sub": "Zakir Hussain Rose Garden",
+   "size": 180
+  },
+  {
+   "t0": 6.97,
+   "t1": 13.28,
+   "head": "1967",
+   "sub": "Dr M.S. Randhawa",
+   "size": 220
+  },
+  {
+   "t0": 13.35,
+   "t1": 15.51,
+   "head": "# ACRE",
+   "count": [
+    0,
+    30
+   ],
+   "size": 200
+  },
+  {
+   "t0": 15.58,
+   "t1": 19.22,
+   "head": "50,000+",
+   "sub": "gulab ke paudhe",
+   "size": 190
+  },
+  {
+   "t0": 19.29,
+   "t1": 21.599999999999998,
+   "head": "ROSE|FESTIVAL",
+   "sub": "har saal",
+   "size": 150
+  },
+  {
+   "t0": 21.669999999999998,
+   "t1": 24.4,
+   "head": "GAYE HO|KABHI?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 3.92,
+   "img": "r3_rosegarden_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 3.92,
+   "t1": 6.95,
+   "img": "r3_rosegarden_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 6.95,
+   "t1": 13.33,
+   "img": "ig_rose",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 13.33,
+   "t1": 15.56,
+   "img": "r3_rosegarden_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 15.56,
+   "t1": 19.27,
+   "img": "r3_rosegarden_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 19.27,
+   "t1": 21.65,
+   "img": "r3_rosegarden_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 21.65,
+   "t1": 27.849999999999998,
+   "img": "r3_rosegarden_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 21",
+  "next_sub": "Modulor: insaan ka naap",
+  "ask": "Rose Festival gaye ho?"
+ },
+ "map": {
+  "center": [
+   30.7461,
+   76.7819
+  ],
+  "z0": 1.3,
+  "z1": 2.0,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.7461,
+     76.7819
+    ],
+    "label": "ROSE GARDEN"
+   }
+  ],
+  "t0": 3.92,
+  "t1": 6.95
+ }
+}
