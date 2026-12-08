@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:59+05:30",
+ "updated": "2026-12-08T12:38+05:30",
  "fetched": "2026-12-08T12:00+05:30",
  "kpis": {
   "ig_followers": 2051.0,
@@ -9,8 +9,8 @@
   "yt_views": 0,
   "posted": 0,
   "scheduled": 31,
-  "ready": 8,
-  "ideas": 26,
+  "ready": 11,
+  "ideas": 40,
   "buffer_queue": 20,
   "el_credits_left": 28
  },
@@ -119,9 +119,9 @@
    "scheduler": "Metricool"
   },
   {
-   "id": "cd01",
+   "id": "cd02",
    "series": "Chandigarh Decoded",
-   "title": "Chandigarh kyun bana",
+   "title": "Pehla plan kiska tha?",
    "when": "2026-12-09 09:00",
    "scheduler": "Metricool"
   },
@@ -140,9 +140,9 @@
    "scheduler": "Metricool"
   },
   {
-   "id": "cd02",
+   "id": "cd03",
    "series": "Chandigarh Decoded",
-   "title": "Pehla plan kiska tha?",
+   "title": "Sheher = insaan ka shareer",
    "when": "2026-12-10 09:00",
    "scheduler": "Metricool"
   },
@@ -161,9 +161,9 @@
    "scheduler": "Metricool"
   },
   {
-   "id": "cd03",
+   "id": "cd04",
    "series": "Chandigarh Decoded",
-   "title": "Sheher = insaan ka shareer",
+   "title": "Ek sector, ek chhota sheher",
    "when": "2026-12-11 09:00",
    "scheduler": "Metricool"
   },
@@ -182,9 +182,9 @@
    "scheduler": "Metricool"
   },
   {
-   "id": "cd04",
+   "id": "cd05",
    "series": "Chandigarh Decoded",
-   "title": "Ek sector, ek chhota sheher",
+   "title": "Sector 13 kahan gaya?",
    "when": "2026-12-12 09:00",
    "scheduler": "Metricool"
   }
@@ -239,31 +239,32 @@
    "notes": "Zakir Hussain Rose Garden, Sector 16"
   },
   {
-   "id": "ae10",
-   "series": "Architecture Explained",
-   "title": "Plinth kyun uthate hain",
-   "notes": "Plinth height, protection, byelaws"
+   "id": "q23",
+   "series": "Archi Quiz",
+   "title": "Landscape Basics",
+   "notes": "Tree selection, grading"
   },
   {
-   "id": "ae11",
-   "series": "Architecture Explained",
-   "title": "Drip course: paani ka jugaad",
-   "notes": "Sill/chhajja drip groove"
+   "id": "q24",
+   "series": "Archi Quiz",
+   "title": "Indian Masters",
+   "notes": "Doshi, Correa, Baker, Rewal"
   },
   {
-   "id": "ae12",
-   "series": "Architecture Explained",
-   "title": "Shear wall",
-   "notes": "Lateral loads, earthquake"
+   "id": "q25",
+   "series": "Archi Quiz",
+   "title": "Urban Design",
+   "notes": "Density, FAR, street sections"
   },
   {
-   "id": "ae13",
-   "series": "Architecture Explained",
-   "title": "Truss: triangle ki taakat",
-   "notes": "Members in tension/compression"
+   "id": "q26",
+   "series": "Archi Quiz",
+   "title": "Interior Basics",
+   "notes": "Ergonomics, clearances"
   }
  ],
  "runlog": [
+  "2026-12-08 12:19 IST · cloud scheduled run 2026-12-08 manual · q20-q22 rendered+pushed; nothing scheduled (Metricool 20/20, Buffer 10/10); EL 28 chars; audio fetch still 403",
   "2026-12-08 11:48 IST · cloud scheduled run 2026-12-08 · audio fetch blocked: proxy 403 elevenlabsusercontent.com; nothing rendered/scheduled; Buffer 10/10, EL 28 chars left",
   "2026-12-08 11:39 IST · setup-test · system setup: lock, START_HERE, planner"
  ],

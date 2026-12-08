@@ -12,12 +12,13 @@ Rules (see MASTER.md section 4b):
 - Before the anchor date, any empty 20:00 slot gets an extra quiz.
 - A slot already taken in content/tracker.csv (status scheduled or posted) is skipped.
 """
-import csv, os, sys, datetime as dt
+import csv, json, os, sys, datetime as dt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANCHOR = dt.date(2026, 12, 16)
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 days = int(sys.argv[1]) if len(sys.argv) > 1 else 10
+TIER = json.load(open(f"{ROOT}/state/plan.json")).get("elevenlabs_tier", "free") if os.path.exists(f"{ROOT}/state/plan.json") else "free"
 
 taken = set()
 for r in csv.DictReader(open(f"{ROOT}/content/tracker.csv", encoding="utf-8")):
@@ -29,9 +30,11 @@ out = []
 for i in range(days + 1):
     d = now.date() + dt.timedelta(days=i)
     slots = [("14:00", "quiz")]
-    if d >= ANCHOR:
+    if TIER in ("creator", "pro"):
+        slots += [("09:00", "cd"), ("17:00", "db"), ("20:00", "ae")]
+    elif d >= ANCHOR:
         k = (d - ANCHOR).days % 3
-        slots += [[("09:00", "cd")], [("20:00", "ae")], [("20:00", "quiz")]][k]
+        slots += [[("09:00", "cd")], [("20:00", "ae")], [("17:00", "db")]][k]
     else:
         slots.append(("20:00", "quiz"))
     for t, kind in sorted(slots):

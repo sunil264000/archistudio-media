@@ -15,6 +15,13 @@ Owner: Sunill (B.Arch student). Instagram **@strugglingarchistudent**, YouTube *
 | Chandigarh Decoded | `cdNN` | ElevenLabs | satellite map (`story2.py`, mode `map`) | 09:00 |
 | Archi Quiz | `qNN` | none (music + SFX) | quiz board (`q3/quiz2.py`) | 14:00 |
 | Architecture Explained | `aeNN` | ElevenLabs | blueprint board with diagram (`story2.py`, mode `board`) | 20:00 |
+| Drawing Basics | `dbNN` | ElevenLabs | blueprint board (`story2.py`, mode `board`), new `D_*` drawing diagrams | 17:00 |
+
+**Content direction (owner, 8 Dec 2026). Reels only, no long videos.**
+- **Chandigarh Decoded:** the city's planning stories.
+- **Architecture Explained:** India's major architecture concepts, explained simply. Examples: stepwells, jaali, Konark, Laurie Baker, Doshi, Correa, courtyard houses. Mix in construction basics now and then.
+- **Drawing Basics:** how to read and make architecture drawings. Covers floor plan, section, elevation, line weights, scale, dimensioning, symbols, hatching, detailing, sheet layout and first design steps (bubble diagram). Every episode shows the drawing itself on the board, built up step by step.
+- **Archi Quiz:** reasoning questions.
 
 - Output is 1080x1920 at 30 fps, H.264, loudnorm -14 LUFS, about 35–70 s long.
 - Style rules:
@@ -82,6 +89,7 @@ Run `python3 tools/plan.py 10` to list the next free slots, earliest first, and 
 
 - **14:00 every day: Archi Quiz.** Quizzes need no voice, so there is no limit on them.
 - **From 2026-12-16, a repeating 3-day pattern:** 09:00 Chandigarh Decoded → next day 20:00 Architecture Explained → next day 20:00 extra Archi Quiz. That comes to about **20 voiced reels per 30 days**, which matches one month of ElevenLabs credits. Voiced reels keep posting steadily all month, and new credits arrive on the 23rd before the stock runs out.
+- **Tier switch:** `state/plan.json` → `elevenlabs_tier`. On `free`, the 3-day voiced pattern rotates cd / ae / db. On `creator`, every day has 09:00 cd, 14:00 quiz, 17:00 db and 20:00 ae. That is about 90 voiced reels a month, roughly 45k of the 121k credits.
 - **Credits are spent right after the reset.** The cycle after the 23rd should script and voice enough reels for the whole next month, about 18–19 reels at roughly 500 characters each. Keep about 200 characters spare.
 - **Ready voiced reels are released one pattern slot at a time.** Never put two voiced reels on one day. Before the 23rd, if voiced stock is about to run out, the cd/ae slot that day becomes an extra quiz rather than staying empty.
 
@@ -89,6 +97,14 @@ Run `python3 tools/plan.py 10` to list the next free slots, earliest first, and 
 1. **Metricool first.** On the 1st of each month there are 20 new posts. Fill the earliest slots from `plan.py` until all 20 for that month are used. One Metricool post covers both IG and YT.
 2. **Then Buffer.** Each day, fill as many slots as Buffer has free (10 per channel). Every post going out frees one slot. Keep going in date order so the calendar continues without gaps.
 3. **If both are full,** the reel stays `rendered` in the tracker and the next day's cycle schedules it. Nothing is lost.
+
+## 4b-2. Failed posts (YouTube quota)
+
+Metricool's YouTube upload can fail with "Quota exceeded … Video Uploads per day". That is Metricool's shared API quota, not ours.
+- Every run checks the tracker notes and Buffer for reels whose YouTube upload failed.
+- It re-posts them to YouTube through Buffer (`create_post`, youtube metadata) when a YouTube slot is free.
+- Until then the row's notes say `YT pending`.
+- Never delete or draft other posts to make room.
 
 ## 4c. Daily stories (Instagram only)
 
