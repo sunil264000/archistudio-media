@@ -2,11 +2,23 @@
  "flow": "Olj3bTSnUzhivNfzvIKX",
  "nodes": {
   "ig_assembly_section": "XowEKInixuocpOZekxgq",
-  "cd12_ov": "FondxrQLoUWc0NLvsGXQ",
   "ig_highcourt_section": "iLnoTF4q7C4hkE9tW0Zj",
-  "cd13_ov": "NhO3M2YMMFUSv5P2DJIj",
   "ig_secretariat_blocks": "S2ItZVcsjatBscQpRb3w",
-  "cd14_ov": "ERNg7pr3X7S397KzSLKt"
+  "r3_palace_hero": "V5CgMVOYutx3B9rXa611",
+  "r3_palace_aerial": "BjjrghxAhs9sCaApHCVg",
+  "r3_palace_low": "RWmafYoTYupXy2DxEnsQ",
+  "r3_palace_detail": "naqggLkuYwfs8X9NMcYd",
+  "r3_highcourt_hero": "A0KVpSAdDXl6nJHHHtKW",
+  "r3_highcourt_aerial": "Q92nN0tN2MIoPFNCuzYN",
+  "r3_highcourt_low": "Thp6AQJNJcw3F0AgAp1j",
+  "r3_highcourt_detail": "PiDjCmc14sH6jjMXN0fL",
+  "r3_secretariat_hero": "50yPo15jekMeTNKE36N8",
+  "r3_secretariat_aerial": "ceWB4KdgI8AX1hSL4lLM",
+  "r3_secretariat_low": "NGipG9y247oYhR6W5fMf",
+  "r3_secretariat_detail": "4wkX8WUOQ5hhL6C8R9sN",
+  "cd12_ov": "FondxrQLoUWc0NLvsGXQ",
+  "cd13_ov": "Cda7gGmwdsCaR52WXHft",
+  "cd14_ov": "BPnoBZa2DRtG3SmkjCCb"
  },
  "publish_node": "d63Cp9LzPwv4G571Zm9L",
  "sheet_node": "oQ4hkbC9ePZl3zH4YcXU"
