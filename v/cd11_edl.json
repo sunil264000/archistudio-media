@@ -1,0 +1,91 @@
+{
+ "dur": 35.839999999999996,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 32.44,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.18,
+   "img": "r3_openhand_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.18,
+   "t1": 8.48,
+   "img": "r3_openhand_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.48,
+   "t1": 10.97,
+   "img": "ig_openhand_scale",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 10.97,
+   "t1": 15.03,
+   "img": "r3_openhand_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 15.03,
+   "t1": 20.31,
+   "img": "r3_openhand_low",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 20.31,
+   "t1": 24.66,
+   "img": "r3_openhand_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 24.66,
+   "t1": 27.53,
+   "img": "r3_openhand_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 27.53,
+   "t1": 35.839999999999996,
+   "img": "r3_openhand_low",
+   "move": "up",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": {
+  "center": [
+   30.76,
+   76.805
+  ],
+  "z0": 1.2,
+  "z1": 1.9,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.758974,
+     76.807348
+    ],
+    "label": "OPEN HAND"
+   },
+   {
+    "at": [
+     30.76111,
+     76.80306
+    ],
+    "label": "VIDHAN SABHA"
+   }
+  ],
+  "t0": 5.18,
+  "t1": 8.48
+ }
+}

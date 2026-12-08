@@ -82,23 +82,35 @@ def secretariat(M):
     return {"hero": ((-60, -260, 30), (40, 0, 16), 24), "low": ((-150, -80, 3), (60, 0, 20), 18),
             "aerial": ((0, -380, 220), (0, 0, 0), 30), "detail": ((-110, -40, 12), (-80, 0, 18), 35)}
 
+def hills(M, y=700, n=14, seed=5):
+    import random; random.seed(seed)
+    hm = M.get("hill") or mat("hill", (0.30, 0.36, 0.30), 0.95, noise=0.4, scale=4)
+    M["hill"] = hm
+    for i in range(n):
+        x = -1400 + i * 210 + random.uniform(-60, 60); r = random.uniform(160, 300)
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(x, y + random.uniform(0, 300), -r * 0.55))
+        o = bpy.context.object; o.scale = (r * 1.4, r, r * random.uniform(0.75, 1.0)); add(o, hm)
+
 def openhand(M):
-    ground(M); plane(60, 60, M["paving"], z=0.04)
-    C = M["concrete"]; gold = M["gold"]
-    # sunken 'Trench of Consideration' hint
-    box(0, -28, -4, 40, 14, 4.05, M["concrete_dark"])
-    cyl(0, 10, 0, 0.5, 14, M["concrete_dark"])
+    ground(M); plane(90, 90, mat("pav2", (0.36, 0.33, 0.29), 0.9, noise=0.3, scale=40), z=0.04)
+    D = M["concrete_dark"]
+    steel = mat("steel", (0.62, 0.64, 0.68), 0.32, noise=0.15, scale=10, metal=0.85)
+    # sunken 'Trench of Consideration' with stepped seats
+    for k in range(4): box(0, -30 + k * 1.2, -3 + k * 0.75, 34 - k * 2, 12 - k * 2.4, 0.75, D)
+    box(0, 10, 0, 6, 6, 1.2, D)
+    cyl(0, 10, 1.2, 0.45, 12.6, steel)
     import bmesh
-    # stylised open hand / dove silhouette, extruded metal sheet
     pts = [(-6, 0), (-6.5, 4), (-8.5, 9.5), (-7.2, 10.2), (-5.2, 7), (-4.4, 12.5), (-2.8, 12.6), (-2.2, 7.8), (-1, 13.4), (0.8, 13.3), (0.8, 7.8),
            (2.2, 12.6), (3.8, 12.2), (3.2, 7), (5.6, 9.8), (7, 8.6), (5.4, 3.2), (4.2, 0)]
     me = bpy.data.meshes.new("hand"); bm = bmesh.new()
-    vs = [bm.verts.new((x, 0, y)) for x, y in pts]; bm.faces.new(vs); bm.to_mesh(me); bm.free()
-    o = bpy.data.objects.new("hand", me); bpy.context.collection.objects.link(o); o.location = (0, 10, 13.5)
-    o.modifiers.new("s", "SOLIDIFY").thickness = 0.35; o.rotation_euler[2] = math.radians(-20); add(o, gold)
-    for i in range(12): tree(-90 + i * 16, 70, 10, 4, M["tree"], M["concrete_dark"])
-    return {"hero": ((22, -38, 6), (0, 10, 18), 32), "low": ((6, -12, 1.5), (0, 10, 22), 22),
-            "aerial": ((60, -80, 50), (0, 10, 10), 40), "detail": ((8, -6, 20), (0, 10, 21), 60)}
+    vs = [bm.verts.new((x * 0.95, 0, y)) for x, y in pts]; bm.faces.new(vs); bm.to_mesh(me); bm.free()
+    o = bpy.data.objects.new("hand", me); bpy.context.collection.objects.link(o); o.location = (0, 10, 13.6)
+    o.modifiers.new("s", "SOLIDIFY").thickness = 0.45; bv = o.modifiers.new("b", "BEVEL"); bv.width = 0.12; bv.segments = 2
+    o.rotation_euler = (math.radians(6), 0, math.radians(-25)); add(o, steel)
+    for i in range(14): tree(-110 + i * 16, 80, 11, 4.5, M["tree"], D)
+    hills(M)
+    return {"hero": ((24, -40, 5), (0, 10, 19), 30), "low": ((7, -13, 1.6), (0, 10, 22), 22),
+            "aerial": ((55, -70, 38), (0, 12, 14), 38), "detail": ((9, -7, 21), (0, 10, 21.5), 55)}
 
 def shadows(M):
     ground(M); C, D = M["concrete"], M["concrete_dark"]

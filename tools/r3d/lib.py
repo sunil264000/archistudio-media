@@ -21,6 +21,9 @@ def reset():
         try: sc.view_settings.view_transform = "Filmic"
         except Exception: pass
     sc.cycles.max_bounces = 4
+    sc.cycles.time_limit = 150
+    sc.cycles.use_adaptive_sampling = True
+    sc.render.use_persistent_data = True
     sc.view_settings.exposure = -0.9
     return sc
 
