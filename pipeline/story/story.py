@@ -310,7 +310,7 @@ SPEC = {
  "ae06": dict(mode="board", diag={0: ("lintel", {"hl": 0}), 1: ("lintel", {"hl": 1}), 2: ("lintel", {"hl": 1}), 3: ("lintel", {"hl": 2}), 4: ("lintel", {"hl": 3}), 5: ("lintel", {"hl": 4}), 6: ("lintel", {"hl": 5}), 7: ("lintel", {"hl": 5}), 8: ("lintel", {"hl": 5})},
       big={1: ("LINTEL", None), 5: ("60°", "load triangle")}),
  "ae07": dict(mode="board", diag={0: ("chajja", {"hl": 0}), 1: ("chajja", {"hl": 2}), 2: ("chajja", {"hl": 2}), 3: ("chajja", {"hl": 4}), 4: ("chajja", {"hl": 4}), 5: ("chajja", {"hl": 5}), 6: ("chajja", {"hl": 5}), 7: ("chajja", {"hl": 5}), 8: ("chajja", {"hl": 5})},
-      big={0: ("GEOMETRY", None), 3: ("P = H / tan θ", None), 5: ("≈ 0.87 m", None), 7: ("FINS", "east · west")}),
+      big={0: ("GEOMETRY", None), 3: ("P = H / TAN", "sun angle"), 5: ("0.87 M", "lagbhag"), 7: ("FINS", "east · west")}),
  "ae08": dict(mode="board", diag={0: ("dpc", {"hl": 1}), 1: ("dpc", {"hl": 1}), 2: ("dpc", {"hl": 2}), 3: ("dpc", {"hl": 3}), 4: ("dpc", {"hl": 3}), 5: ("dpc", {"hl": 3}), 6: ("dpc", {"hl": 4}), 7: ("dpc", {"hl": 5}), 8: ("dpc", {"hl": 3})},
       big={0: ("SEELAN?", None), 2: ("DPC", "damp proof course"), 6: ("1 GAP", "= leak")}),
  "ae09": dict(mode="board", diag={0: ("ejoint", {"hl": 2}), 1: ("ejoint", {"hl": 0}), 2: ("ejoint", {"hl": 1}), 3: ("ejoint", {"hl": 3}), 4: ("ejoint", {"hl": 3}), 5: ("ejoint", {"hl": 5}), 6: ("ejoint", {"hl": 5}), 7: ("ejoint", {"hl": 5}), 8: ("ejoint", {"hl": 5})},
