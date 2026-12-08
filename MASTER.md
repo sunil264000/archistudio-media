@@ -1,5 +1,7 @@
 # ArchiStudio Reels Autopilot: Master File
 
+Using a new or different Claude account? Read **START_HERE.md** first.
+
 This file has everything needed to keep the reel pipeline running from any Claude account or chat. A new Claude session should read this file first. It should not need to ask the owner anything except for logins.
 
 Owner: Sunill (B.Arch student). Instagram **@strugglingarchistudent**, YouTube **The Arch Studio**. Language: Hinglish (Roman Hindi + English). Voiceover scripts are in Devanagari with English technical words.
@@ -100,6 +102,7 @@ Run `python3 tools/plan.py 10` to list the next free slots, earliest first, and 
 
 ## 6. One autopilot cycle (what the daily task does)
 
+0. **Lock.** After cloning (step 1), run `python3 tools/lock.py acquire "<account email or chat name>"`. If it exits 3, another run is active: stop and report that. Read `state/runlog.md` to see what earlier runs did. See START_HERE.md for how multiple accounts work together.
 1. **Setup.** `add_repo` sunil264000/archistudio-media with push access. Clone it with a partial clone so old videos aren't downloaded:
    `git clone --filter=blob:none https://github.com/sunil264000/archistudio-media && cd archistudio-media && bash setup.sh`
 2. **Count free slots.**
@@ -142,7 +145,7 @@ Run `python3 tools/plan.py 10` to list the next free slots, earliest first, and 
    - `git add` + commit + `git -c push.negotiate=true push`.
    - Check that the raw URL answers HTTP 200.
 6. **Write captions.** Follow the templates in section 8. Voiced reels get the AI line and the ElevenLabs credit; quizzes don't.
-7. **Schedule.**
+7. **Schedule.** Check for duplicates first: if Metricool `getScheduledPosts` or Buffer `list_posts` already has a post with this video URL, don't create another; just mark the row `scheduled`.
    - Metricool `createScheduledPost`: IG reel + YT short. Set YT title, privacy public, category Education, madeForKids false. Set the IG AI flag as in section 5.
    - Otherwise Buffer `create_post`:
      - schedulingType `automatic`, mode `customScheduled`, dueAt like `2026-12-27T09:00:00+05:30`
@@ -150,7 +153,8 @@ Run `python3 tools/plan.py 10` to list the next free slots, earliest first, and 
      - IG metadata `{instagram:{type:"reel",shouldShareToFeed:true,isAiGenerated:<voiced>}}`
      - YT metadata `{youtube:{type:"short",title:"…",categoryId:"27",madeForKids:false,privacy:"public"}}`
 8. **Log it.** Set the row's status to `scheduled` with `post_date_ist` and `scheduler`. Set rows whose date has passed to `posted`. Rebuild `tracker.xlsx`, commit and push.
-9. **Report** in Hinglish, 5 lines max: what got scheduled, slots left, credits left, any blockers.
+9. **Unlock.** Run `python3 tools/lock.py release "<one-line summary>"`. Do this even if the run failed partway.
+10. **Report** in Hinglish, 5 lines max: what got scheduled, slots left, credits left, any blockers.
 
 Never stop the whole cycle because one item fails. Mark that row `blocked` with the reason in `notes` and continue with the rest.
 
