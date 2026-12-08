@@ -1,14 +1,16 @@
 {
- "_note": "Final voiced reels live in ElevenLabs flow XIFO2SQSEX9I79uRPf3i (the cloud cannot download them). Get a fresh signed URL with creative_get_generations(flow_id, [final_gen]) -> full_res_url. URLs expire daily ~13:00 UTC (18:30 IST): refresh any Buffer/Metricool post that uses one on the day it publishes, before it publishes. Silent renders + covers are in v/<id>_silent.mp4.",
+ "_note": "Final voiced reels live in ElevenLabs flow XIFO2SQSEX9I79uRPf3i (the cloud cannot download them). Get a fresh signed URL with creative_get_generations(flow_id, [final_gen]) -> full_res_url. URLs expire daily ~13:00 UTC (18:30 IST): refresh any Buffer/Metricool post that uses one on the day it publishes, before it publishes. Silent renders + covers are in v/<id>_silent.mp4. Entries may carry their own 'flow' (v3 reels); default flow otherwise.",
  "flow": "XIFO2SQSEX9I79uRPf3i",
  "cd08": {
-  "final_gen": "ZtkMHhymJHfHBwC1kVul",
+  "final_gen": "DrlBD8MsamUzBt7mzkAO",
   "voice_gen": "WLm6HgT4PtCWVBaIDcCl",
-  "dur": 43.56,
+  "dur": 43.6,
   "due": "2026-12-17T17:30:00+05:30",
   "buffer_ig": "6b1799afe9a01f6c1ca2823e",
   "buffer_yt": "6b1799af7206e7ff62092abd",
-  "ig_thumb_ms": 43480
+  "ig_thumb_ms": 43520,
+  "flow": "NbwkUsp8HAxab2tA8ZUw",
+  "style": "v3"
  },
  "cd09": {
   "final_gen": "bksFmyTO9bZKMnU4vByK",

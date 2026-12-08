@@ -324,3 +324,12 @@ The cloud proxy blocks elevenlabsusercontent.com, so audio never comes into the 
 3. In flow XIFO2SQSEX9I79uRPf3i: `creative_attach_reference_file(url=raw github silent mp4)`, `creative_add_flow_asset_node(generation_id=voice)`, add a sandbox node "<id> final reel" (copy the script from "cd08 final reel": voice EQ/compress, sidechain-duck the bed, loudnorm -14), connect clip+voice, run with generations_count 1 (costs ~0 credits).
 4. `creative_get_generations` -> full_res_url = the final mp4. Record it in `state/el_media.json`.
 5. The URL expires daily ~18:30 IST. Schedule voiced posts for 17:30 IST and refresh the post's video URL the same morning (daily autopilot step).
+
+## 4g. v3 reels (real photos + kinetic graphics), since 2026-12-08
+- Spec per episode: `tools/v3/eps/<id>.json` (lines with word times from ElevenLabs Scribe, beats/headlines/counters, plates = photos with move + credit, optional map beat, end card).
+- `python3 tools/v3/overlay.py <id>` -> `v/<id>_ov.webm` (transparent graphics + music/SFX bed + cover frames) and `v/<id>_edl.json`. Push both.
+- Photos: Wikimedia Commons (check licence + author first; credit on screen and in caption). ElevenLabs fetches them with `creative_attach_reference_file` (Commons often answers 429: retry later or use the Flickr original `live.staticflickr.com/..._b.jpg`).
+- Word timings: `creative_transcribe_audio` on the voice node (0 credits).
+- Compose in ElevenLabs: `creative_execute_sandbox` (size large) with inputs photos + ov.webm + voice, command = base64 of `tools/v3/compose.sh` + EDL, env P<n>_<NAME>=in/... -> reel.mp4 (~100 s). Then a "Publish copy" sandbox node (cp) gives a generation id with a URL; check with a "contact sheet" node (image output, preview visible).
+- Prototype: cd08 in flow NbwkUsp8HAxab2tA8ZUw (final gen DrlBD8MsamUzBt7mzkAO), scheduled Dec 17 17:30.
+- Strategy: content/strategy_v3.md
