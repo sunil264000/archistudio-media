@@ -250,7 +250,7 @@ def stepwell(M):
     cyl(0, 30, -27.5, 5.2, 0.2, M["water"])
     for i in range(10): tree(-40 + i * 9, 60, 9, 4, M["tree"], M["concrete_dark"])
     return {"hero": ((16, -78, 24), (0, -18, -16), 22), "aerial": ((30, -90, 70), (0, -15, -12), 28),
-            "low": ((0, -50, -5), (0, 20, -22), 18), "detail": ((5, -30, -10), (-8, -30, -10), 22)}
+            "low": ((0, -74, 5), (0, -8, -18), 20), "detail": ((15, -24, 7), (0, 2, -15), 20)}  # render low/detail with sun elev 55
 
 def jaali(M):
     """Room behind a stone jaali wall: sun comes through the holes as a pattern of light."""

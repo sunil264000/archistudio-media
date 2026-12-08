@@ -52,8 +52,8 @@ q22,Archi Quiz,22,Plumbing & Services,"Traps, slopes, shafts",rendered,no,,,http
 q23,Archi Quiz,23,Landscape Basics,"Tree selection, grading",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q23.mp4,,"rendered 2026-12-09, not queued"
 q24,Archi Quiz,24,Indian Masters,"Doshi, Correa, Baker, Rewal",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q24.mp4,,"rendered 2026-12-09, not queued"
 q25,Archi Quiz,25,Urban Design,"Density, FAR, street sections",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q25.mp4,,"rendered 2026-12-09, not queued"
-q26,Archi Quiz,26,Interior Basics,"Ergonomics, clearances",idea,no,,,,,
-q27,Archi Quiz,27,Estimation,"Brick count, cement bags",idea,no,,,,,
+q26,Archi Quiz,26,Interior Basics,"Ergonomics, clearances",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q26.mp4,,"rendered 2026-12-09, not queued"
+q27,Archi Quiz,27,Estimation,"Brick count, cement bags",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q27.mp4,,"rendered 2026-12-09, not queued"
 ae10,Architecture Explained,10,Rani ki Vav: ulta mandir,"Patan, Gujarat; UNESCO; temperature drop down the steps",audio_ready,yes,,,,whc.unesco.org/en/list/922; RBI Rs100 note (2018),"Starter batch3 audio, flow XIFO2SQSEX9I79uRPf3i gen 5xgVsXS3bfLTk6N0ZDG3. Script in scripts.py. Waiting for download path."
 ae11,Architecture Explained,11,Jaali ka jaadu,"Fatehpur Sikri, Venturi effect, glare control",audio_ready,yes,,,,,"Starter batch3 audio, flow XIFO2SQSEX9I79uRPf3i gen OhYBSEd8OIAjD2x4mCGb. Script in scripts.py. Waiting for download path."
 ae12,Architecture Explained,12,Konark: patthar ka sun-dial,"Sun temple wheels as sundials, orientation",idea,yes,,,,,
@@ -123,3 +123,5 @@ cd57,Chandigarh Decoded,57,Capitol Complex ka 'Governor Palace' jo bana hi nahi,
 cd58,Chandigarh Decoded,58,"Chandigarh ka 'head, heart, lungs' recap",,idea,yes,,,,,planned 2026-12-08; research facts before script
 cd59,Chandigarh Decoded,59,Phase 2 sectors kaise alag hain,,idea,yes,,,,,planned 2026-12-08; research facts before script
 cd60,Chandigarh Decoded,60,Chandigarh ka future: Metro aur heritage,,idea,yes,,,,,planned 2026-12-08; research facts before script
+q28,Archi Quiz,28,Doors & Windows,,rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q28.mp4,,"rendered 2026-12-09, not queued"
+q29,Archi Quiz,29,Concrete Basics,,rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q29.mp4,,"rendered 2026-12-09, not queued"
