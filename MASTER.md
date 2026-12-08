@@ -357,3 +357,15 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 - Overlays built: db01-db05, ae10, ae11 (`v/<id>_ov.webm` + `_edl.json`). cd11-cd20 overlays already existed.
 - Quizzes q23-q30 rendered into `v/` (status `rendered`, not queued).
 - NOT done (needs the ElevenLabs connector): check sandbox run sbx_da7851b0c78044f5bd0696834a108ffd, attach the new r3d plates, compose cd11-cd20, db01-db05, ae10, ae11 (`tools/v3/sbx.py`; `sbx_multi.py` was never pushed to the repo), then Metricool hosting copies. ae08/ae09 hosting drafts dated 2027-03-01 stay untouched (never publish, never delete).
+
+## Status 2026-12-09 late (chat session with all connectors)
+- **Scheduler of record = Metricool (blogId 8653064)**, IG Reel + YT Short in one post. Buffer is full (10/10) and only holds q09-q17 odd + cd08, ae06, cd09, ae07, cd10 up to Dec 25.
+- **Voiced reels need no hosting draft any more:** `createScheduledPost` with the fresh ElevenLabs `full_res_url` copies the file to `static.metricool.com` itself. Build the info with `python3 tools/v3/mcinfo.py <id> <media_url> <YYYY-MM-DDTHH:MM:SS> <dur>` (captions from `state/captions_v3.json`, built by `tools/v3/captions3.py`).
+- **Quizzes:** `python3 tools/qcap.py <ep> <raw github mp4 url> <datetime>`; push the mp4 + `_cover.jpg` first. Quiz bank now goes to q50 (`pipeline/q3/bank.json`).
+- **Compose:** use `tools/v3/sbx2.py <id> --short` (plates come as one `<id>_pack` node, cropped in the sandbox). One reel per sandbox run (180 s limit), size large. Local QA before compose: `tools/v3/preview.py <id>`.
+- **Plate rule (screen layout):** the overlay headline sits above orig y≈840 and subtitles in orig y≈1076-1330. Plate graphics only in y 860-1060 and 1345-1500; NO words on plates except tiny labels inside those bands.
+- **Slots:** cd 09:00 · db 17:00 · q 14:00 · ae 20:00 (IST).
+- **Queue end (Metricool):** db → Dec 18 (db05) · ae → Dec 30 (ae11) · cd → Jan 4 (cd20, chain cd11-cd20 complete) · q → Jan 13 (q37). q38-q50 render next; schedule from Jan 14.
+- Post ids for everything scheduled are in `state/schedule_ids.json`.
+- Daily cloud task "ArchiStudio daily autopilot" (06:41 IST) continues from here.
+- ae08/ae09 hosting drafts dated 2027-03-01 stay untouched (never publish, never delete).
