@@ -28,7 +28,12 @@ def prep(key):
         bed = bed.crop(((bed.width - int(W * 1.15)) // 2, (bed.height - int(H * 1.15)) // 2, (bed.width + int(W * 1.15)) // 2, (bed.height + int(H * 1.15)) // 2))
         bed = bed.filter(ImageFilter.GaussianBlur(38)); bed = Image.eval(bed, lambda v: int(v * 0.55))
         cw = 1000; card = src.resize((int(cw * 1.12), int(cw * 1.12 * h / w)), Image.LANCZOS)
-        CACHE[key] = ("card", (bed, card))
+        chh = int(cw * card.height / card.width)
+        sh = Image.new("RGBA", (cw + 80, chh + 80), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([40, 50, cw + 40, chh + 50], 36, fill=(0, 0, 0, 170))
+        sh = sh.filter(ImageFilter.GaussianBlur(24))
+        m = Image.new("L", (cw, chh), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, cw - 1, chh - 1], 32, fill=255)
+        bedc = bed.copy().convert("RGBA")
+        CACHE[key] = ("card", (bedc, card, sh, m))
     return CACHE[key]
 def ease(x): x = min(1, max(0, x)); return 0.5 - 0.5 * math.cos(math.pi * x)
 def motion(move, u):
@@ -48,7 +53,7 @@ def plate_frame(pl, t):
         cx = big.width / 2 + dx * mx * 0.9; cy = big.height / 2 + dy * my * 0.9
         box = (int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))
         return big.crop(box).resize((W, H), Image.BILINEAR)
-    bed, card = data
+    bed, card, sh, m = data
     off = int(20 * math.sin(t * 0.5))
     fr = bed.crop((int(W * 0.075) + off, int(H * 0.075), int(W * 0.075) + off + W, int(H * 0.075) + H))
     cw = 1000; chh = int(cw * card.height / card.width)
@@ -57,9 +62,7 @@ def plate_frame(pl, t):
     cx = card.width / 2 + dx * (card.width - vw) / 2; cy = card.height / 2 + dy * (card.height - vh) / 2
     view = card.crop((int(cx - vw / 2), int(cy - vh / 2), int(cx + vw / 2), int(cy + vh / 2))).resize((cw, chh), Image.BILINEAR)
     y0 = 900 - chh // 2
-    sh = Image.new("RGBA", (cw + 80, chh + 80), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle([40, 50, cw + 40, chh + 50], 36, fill=(0, 0, 0, 170))
-    sh = sh.filter(ImageFilter.GaussianBlur(24)); fr = fr.convert("RGBA"); fr.alpha_composite(sh, ((W - cw) // 2 - 40, y0 - 40))
-    m = Image.new("L", (cw, chh), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, cw - 1, chh - 1], 32, fill=255)
+    fr.alpha_composite(sh, ((W - cw) // 2 - 40, y0 - 40))
     fr.paste(view, ((W - cw) // 2, y0), m)
     return fr.convert("RGB")
 def frame(t):
@@ -80,7 +83,7 @@ af = ("[2:a]aresample=44100,highpass=f=85,equalizer=f=220:t=q:w=1.2:g=-2,equaliz
       "[duck][v2]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,apad=pad_dur=0.4[a]")
 cmd = ["ffmpeg", "-y", "-v", "warning", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
        "-c:v", "libvpx-vp9", "-i", os.environ["OV"], "-i", os.environ["VOICE"],
-       "-filter_complex", vf + ";" + af, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+       "-filter_complex", vf + ";" + af, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-threads", "0",
        "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
        os.path.join(os.environ["OUT"], "reel.mp4")]
 p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
