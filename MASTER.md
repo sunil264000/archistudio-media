@@ -191,7 +191,7 @@ Milestones use a fixed ladder: 100, 250, 500, 1K, 2.5K, 5K, 10K, 25K, 50K, 100K,
    - If a voiced series has no ready reel, leave its slot empty that day. Don't push it back.
    - Quizzes never need credits, so the 14:00 slot should always be filled.
 4. **Make content for the slots you can fill.** Work through the tracker in this order:
-   - rows with status `audio_ready`: render them
+   - rows with status `audio_ready`: render them (Chandigarh Decoded from cd11 on = v3 with own 3D, section 4h)
    - rows with status `scripted`: generate the voice, then render
    - rows with status `idea`: research, script, voice, render
    - if there are fewer than 10 ideas left, **research new topics** and add them as `idea` rows. Look for B.Arch syllabus topics, Chandigarh planning history, and common site/construction mistakes. Don't repeat an existing topic.
@@ -333,3 +333,18 @@ The cloud proxy blocks elevenlabsusercontent.com, so audio never comes into the 
 - Compose in ElevenLabs: `creative_execute_sandbox` (size large) with inputs photos + ov.webm + voice, command = base64 of `tools/v3/compose.sh` + EDL, env P<n>_<NAME>=in/... -> reel.mp4 (~100 s). Then a "Publish copy" sandbox node (cp) gives a generation id with a URL; check with a "contact sheet" node (image output, preview visible).
 - Prototype: cd08 in flow NbwkUsp8HAxab2tA8ZUw (final gen DrlBD8MsamUzBt7mzkAO), scheduled Dec 17 17:30.
 - Strategy: content/strategy_v3.md
+
+## 4h. Own 3D renders + infographics for v3 (since 2026-12-08). No ElevenLabs image credits, ever.
+- **3D:** `pip install --break-system-packages bpy` (Blender 5.3, Cycles CPU). `python3 tools/r3d/scenes.py <scene> r3d/<scene>_<view>.jpg <view> 28` (about 2-4 min each on 2 CPUs). Scenes: palace, highcourt, secretariat, openhand, shadows, monuments, rosegarden, sector. Views: hero, low, aerial, detail. Batch: loop over scenes/views, skip files that exist.
+- **Accuracy rule:** before using a new or changed model, compare it with real photos (image search) and check the signature features:
+  - Palace of Assembly: square block, brise-soleil on 3 sides; portico = long "gutter" roof curving UP toward its front edge, on 8 thin blade walls; hyperboloid tower with sliced top + pyramid on roof; enamel door; pool in front.
+  - High Court: separate parasol roof (row of arches) held above the block; entrance gap off-centre with 3 full-height thin pylons green/yellow/red; deep court-room grid; pools in front.
+  - Secretariat: 254 m x 42 m, 8 floors; office grid both sides, bigger loggias in the middle (ministers' block); 2 sculptural ramp towers projecting from the facade; roof terrace forms.
+  - Open Hand: metal hand 14 m (broad palm, spread fingers, thumb) on a mast, total 26 m; trench of consideration nearby.
+  - Tower of Shadows: open, see-through frame; sun-breakers on E, S, W; north open.
+  The on-screen credit says "3D illustration (simplified): The Arch Studio".
+- **Infographics:** `python3 tools/v3/infog.py` -> `r3d/ig_*.jpg` (scale, sections, timelines, plans). Headline text comes from the overlay, not the plate.
+- **Specs:** `python3 tools/v3/mkspec.py <id>` builds `tools/v3/eps/<id>.json` from `PLANS` + `state/voice_times.json`.
+- **Compose:** production flow `Olj3bTSnUzhivNfzvIKX`; asset node ids in `state/el_assets.json`. Attach new files with raw URLs pinned to a commit sha (`.../archistudio-media/<sha>/r3d/...`; `main` URLs can 404 for a minute after a push). `python3 tools/v3/sbx.py <id> --short` prints inputs + command; reuse sandbox session `sbs_f3e7abdaacd64cbaba72aec3051d9a35` (compose.sh already there; without the session drop `--short`). Then duplicate the "Publish copy" node (`d63Cp9LzPwv4G571Zm9L`) and "Reel contact sheet" node (`oQ4hkbC9ePZl3zH4YcXU`), wire them to the new reel node, run with generations_count 1, check the sheet, store `final_gen` + `flow` in `state/el_media.json`.
+- **Autopilot:** each daily run makes at most 2 v3 reels from rows with voice + spec (cd11 onward) after scheduling, and schedules them into free Buffer slots at 17:30 IST (the refresh task renews their links on the day).
+- **Status 2026-12-08 night:** palace, highcourt, secretariat, openhand and shadows models were corrected after a review against real photos; their old renders were removed. Next run: render all 4 views of these 5 scenes (28 samples), attach them, then recompose cd12, cd13, cd14 (they still have old models and the old handle) and make cd11, cd15-cd20 (overlays in `v/` already carry @the.arch_studio_). Schedule into free Buffer slots from Dec 26.

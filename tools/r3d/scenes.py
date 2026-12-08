@@ -22,28 +22,26 @@ def fins(x0, y0, z0, length, height, axis="x", pitch=2.2, depth=1.6, thick=0.25,
 
 def palace(M):
     ground(M)
-    plane(140, 60, M["water"], z=0.05, x=0, y=-95)          # reflecting pool
-    plane(200, 30, M["paving"], z=0.04, x=0, y=-55)
+    plane(600, 500, M["paving"], z=0.03, x=0, y=-120)      # Capitol esplanade (concrete)
+    plane(120, 50, M["water"], z=0.05, x=0, y=-100)         # reflecting pool in front of the portico
     C, D = M["concrete"], M["concrete_dark"]
     box(0, 0, 0, 84, 84, 17, C, "block")                     # main block
     box(0, 0, 0, 78, 78, 16.6, M["glass"])
     fins(-42, -42, 0, 84, 17, "x", m=D); fins(-42, -42, 0, 84, 17, "y", m=D)
     fins(-42, 42 + 1.6, 0, 84, 17, "x", m=D); fins(42 + 1.6, -42, 0, 84, 17, "y", m=D)
-    # portico: upturned canopy (gutter) on blade columns
+    # portico: long concrete "gutter" roof, curved up front-to-back (trough section), straight along its length
     import bmesh
-    me = bpy.data.meshes.new("canopy"); bm = bmesh.new(); W2, Dp = 42, 14; segs = 24; rows = []
-    for j in range(2):
-        yy = -42 - 16 + j * 16
-        row = []
-        for k in range(segs + 1):
-            x = -W2 + 2 * W2 * k / segs; z = 22 + 5.5 * (abs(x) / W2) ** 1.8 + 3.5 * (1 - j)   # upturned ends, scoop
-            row.append(bm.verts.new((x, yy, z)))
-        rows.append(row)
-    for k in range(segs): bm.faces.new((rows[0][k], rows[0][k + 1], rows[1][k + 1], rows[1][k]))
+    me = bpy.data.meshes.new("canopy"); bm = bmesh.new(); W2 = 46; segs = 20; rows = []
+    for j in range(segs + 1):
+        t = j / segs; yy = -42 - 18 * t                       # from facade (t=0) out to front edge (t=1)
+        z = 21 + 9.0 * t ** 2.2                                 # sweeps upward toward the front edge
+        rows.append((bm.verts.new((-W2, yy, z)), bm.verts.new((W2, yy, z))))
+    for j in range(segs): bm.faces.new((rows[j][0], rows[j][1], rows[j + 1][1], rows[j + 1][0]))
     bm.to_mesh(me); bm.free(); o = bpy.data.objects.new("canopy", me); bpy.context.collection.objects.link(o)
-    o.modifiers.new("s", "SOLIDIFY").thickness = 1.2; add(o, C)
+    o.modifiers.new("s", "SOLIDIFY").thickness = 1.4; add(o, C)
+    for side in (-1, 1): box(side * 46, -51, 21, 1.2, 18, 9, C)   # end walls of the gutter
     for k in range(8):
-        x = -36 + k * 10.3; box(x, -50, 0, 0.9, 9, 22, C)       # blade columns
+        x = -38 + k * 10.85; box(x, -52, 0, 1.0, 14, 21 + 2 * ((k % 2)), C)   # 8 thin blade walls carrying the gutter
     box(0, -42.2, 0, 8, 0.6, 8, M["yellow"]); box(0, -42.25, 0, 4, 0.6, 8, M["red"])   # enamel door hint
     hyperboloid(-8, 6, 17, 17, 13, 15, 22, C, slant=0.0)       # assembly chamber tower
     cut = box(-8, 6, 38.5, 40, 40, 3, M["concrete"]); cut.rotation_euler = (0, math.radians(-14), 0)
@@ -52,37 +50,57 @@ def palace(M):
     bpy.ops.mesh.primitive_cone_add(vertices=4, radius1=11, radius2=0, depth=11, location=(20, 18, 17 + 5.5))
     p = bpy.context.active_object; p.rotation_euler[2] = math.radians(45); add(p, C)
     for i in range(14): tree(-120 + i * 18, 70 + (i % 2) * 8, 10, 4, M["tree"], D)
-    return {"hero": ((78, -128, 34), (-4, 0, 20), 34), "low": ((30, -120, 2.5), (0, -30, 22), 20),
+    hills(M, y=1800)
+    return {"hero": ((120, -210, 34), (-4, -10, 22), 34), "low": ((30, -120, 2.5), (0, -30, 22), 20),
             "aerial": ((180, -200, 140), (0, 0, 10), 35), "detail": ((-30, -95, 8), (-8, 6, 30), 40)}
 
 def highcourt(M):
-    ground(M); plane(220, 50, M["water"], z=0.05, y=-80)
+    ground(M); plane(600, 400, M["paving"], z=0.03, y=-100)
+    plane(200, 44, M["water"], z=0.05, y=-82)                  # reflecting pools in front
     C, D = M["concrete"], M["concrete_dark"]
-    box(0, 0, 0, 160, 40, 18, D); box(0, -0.5, 0, 156, 39, 17.5, M["glass"])
-    fins(-80, -20, 0, 160, 18, "x", pitch=3.0, depth=2.4, m=C)
-    # parasol roof: row of shallow vaults
-    for i in range(11):
-        x = -75 + i * 15; bpy.ops.mesh.primitive_cylinder_add(radius=8, depth=46, vertices=32, location=(x, 0, 24), rotation=(math.radians(90), 0, 0))
-        v = bpy.context.active_object; v.scale = (1, 0.35, 1); add(v, C)
-    box(0, 0, 21, 166, 46, 1.2, C)
-    for x, m in ((-6, M["green"]), (0, M["yellow"]), (6, M["red"])):   # three coloured pylons
-        box(x, -22, 0, 3.2, 3.2, 24, m)
+    # office / court-room block: left part (8 court rooms) and right part, gap = full-height entrance
+    box(-48, 0, 0, 104, 36, 17, D); box(48 + 14, 0, 0, 72, 36, 17, D)
+    box(-48, -0.5, 0, 102, 35, 16.5, M["glass"]); box(62, -0.5, 0, 70, 35, 16.5, M["glass"])
+    fins(-100, -18, 0, 104, 17, "x", pitch=4.2, depth=2.8, thick=0.35, m=C, levels=[0, 5.6, 11.2, 16.8])   # deep court-room grid
+    fins(26, -18, 0, 72, 17, "x", pitch=2.4, depth=1.6, m=C)                                                   # finer office grid
+    # parasol: a separate roof held above the building, edge seen as a row of arches
+    box(0, 0, 25.6, 176, 46, 1.0, C)
+    for i in range(12):
+        x = -82.5 + i * 15
+        bpy.ops.mesh.primitive_cylinder_add(radius=7.5, depth=46, vertices=48, location=(x, 0, 22.5), rotation=(math.radians(90), 0, 0))
+        v = bpy.context.active_object; v.scale = (1, 1, 0.42); add(v, C)
+        box(x - 7.4, 0, 17, 0.8, 44, 6, C)                      # cross walls between arches lifting the parasol
+    box(0, 0, 17, 176, 46, 0.6, C)
+    # entrance: three full-height coloured pylons (thin deep walls), green - yellow - red
+    for x, m in ((6, M["green"]), (12, M["yellow"]), (18, M["red"])):
+        box(x, -6, 0, 1.4, 30, 25.6, m)
+    box(12, 8, 0, 14, 2, 17, C)                                 # ramp wall behind the pylons
     for i in range(10): tree(-110 + i * 24, 60, 10, 4.5, M["tree"], D)
     hills(M, y=1800)
-    return {"hero": ((52, -112, 9), (0, 0, 15), 34), "low": ((8, -60, 2), (0, -20, 22), 18),
+    return {"hero": ((70, -120, 8), (4, 0, 15), 30), "low": ((26, -46, 2), (12, -6, 22), 20),
             "aerial": ((150, -220, 130), (0, 0, 8), 32), "detail": ((-14, -50, 4), (0, -22, 18), 35)}
 
 def secretariat(M):
-    ground(M, 1400); C, D = M["concrete"], M["concrete_dark"]
-    L = 254; box(0, 0, 0, L, 20, 32, D); box(0, -0.4, 0, L - 2, 19.5, 31.5, M["glass"])
-    fins(-L / 2, -10, 0, L, 32, "x", pitch=3.6, depth=1.8, m=C)
-    for zr in (8, 16, 24):
-        box(-L / 2 - 6, -5, zr - 4, 10, 10, 4, C)            # ramp tower hint
-    box(-L / 2 - 6, -5, 0, 12, 12, 32, C)
-    for i in range(16): tree(-200 + i * 26, -60 - (i % 2) * 10, 11, 5, M["tree"], D)
+    ground(M); C, D = M["concrete"], M["concrete_dark"]
+    plane(500, 300, M["paving"], z=0.03, y=-90)
+    L, Hh = 254, 42
+    box(0, 0, 0, L, 22, Hh, D); box(0, -0.4, 0, L - 2, 21.5, Hh - 0.5, M["glass"])
+    lv = [k * 5.0 for k in range(9)]
+    fins(-L / 2, -11, 0, 96, Hh, "x", pitch=3.0, depth=1.8, m=C, levels=lv)              # office grid (left)
+    fins(L / 2 - 96, -11, 0, 96, Hh, "x", pitch=3.0, depth=1.8, m=C, levels=lv)          # office grid (right)
+    # ministers' block: big double-height loggias in the middle
+    fins(-31, -11, 0, 62, Hh, "x", pitch=7.75, depth=3.2, thick=0.6, m=C, levels=[0, 10, 20, 30, 40])
+    box(0, -12.8, 20, 62, 0.6, 1.4, C)
+    # two sculptural ramp towers projecting from the facade
+    for xr in (-62, 58):
+        box(xr, -19, 0, 14, 12, Hh + 2, C)
+        for k in range(8): box(xr + (-4 if k % 2 else 4), -25.1, 3 + k * 5, 2.2, 0.4, 0.9, D)   # small ramp windows
+    # roof terrace forms
+    box(-40, 4, Hh, 18, 10, 4, C); cyl(30, 2, Hh, 6, 3.5, C); box(80, 0, Hh, 10, 14, 2.5, C)
+    for i in range(16): tree(-200 + i * 26, -75 - (i % 2) * 10, 11, 5, M["tree"], D)
     hills(M, y=1800)
-    return {"hero": ((-45, -105, 5), (35, 0, 16), 22), "low": ((-150, -80, 3), (60, 0, 20), 18),
-            "aerial": ((-50, -190, 85), (30, 0, 6), 22), "detail": ((-110, -40, 12), (-80, 0, 18), 35)}
+    return {"hero": ((-150, -140, 10), (10, 0, 20), 26), "low": ((-80, -60, 2), (-60, -19, 26), 18),
+            "aerial": ((-160, -240, 110), (0, 0, 10), 28), "detail": ((-30, -60, 18), (-10, -11, 22), 32)}
 
 def hills(M, y=1800, n=14, seed=5):
     import random; random.seed(seed)
@@ -102,12 +120,14 @@ def openhand(M):
     box(0, 10, 0, 6, 6, 1.2, D)
     cyl(0, 10, 1.2, 0.45, 12.6, steel)
     import bmesh
-    pts = [(-6, 0), (-6.5, 4), (-8.5, 9.5), (-7.2, 10.2), (-5.2, 7), (-4.4, 12.5), (-2.8, 12.6), (-2.2, 7.8), (-1, 13.4), (0.8, 13.3), (0.8, 7.8),
-           (2.2, 12.6), (3.8, 12.2), (3.2, 7), (5.6, 9.8), (7, 8.6), (5.4, 3.2), (4.2, 0)]
+    # stylised like the real one: wide flat palm, short broad fused fingers with narrow slits, thumb swept far out to the side
+    pts = [(-1.2, 0), (-2.4, 1.8), (-4.0, 3.6), (-7.2, 4.6), (-9.4, 6.8), (-8.6, 7.8), (-5.6, 7.0), (-5.0, 11.2), (-3.6, 12.0), (-3.0, 9.2),
+           (-2.6, 12.6), (-1.0, 13.0), (-0.9, 9.4), (-0.6, 13.2), (1.0, 13.0), (0.8, 9.4), (1.4, 12.6), (2.9, 12.2), (2.6, 9.2), (3.4, 11.4),
+           (4.8, 10.8), (5.0, 6.4), (4.4, 3.4), (2.4, 1.6), (1.2, 0)]
     me = bpy.data.meshes.new("hand"); bm = bmesh.new()
     vs = [bm.verts.new((x * 0.95, 0, y)) for x, y in pts]; bm.faces.new(vs); bm.to_mesh(me); bm.free()
     o = bpy.data.objects.new("hand", me); bpy.context.collection.objects.link(o); o.location = (0, 10, 13.6)
-    o.modifiers.new("s", "SOLIDIFY").thickness = 0.45; bv = o.modifiers.new("b", "BEVEL"); bv.width = 0.12; bv.segments = 2
+    o.modifiers.new("s", "SOLIDIFY").thickness = 0.9; bv = o.modifiers.new("b", "BEVEL"); bv.width = 0.12; bv.segments = 2
     o.rotation_euler = (math.radians(6), 0, math.radians(-25)); add(o, steel)
     for i in range(14): tree(-110 + i * 16, 80, 11, 4.5, M["tree"], D)
     hills(M, y=1800)
@@ -118,7 +138,8 @@ def shadows(M):
     ground(M); C, D = M["concrete"], M["concrete_dark"]
     plane(70, 70, M["paving"], z=0.04)
     box(0, 0, 0, 20, 20, 0.8, C)                                   # plinth
-    box(0, 0, 0.8, 16, 16, 14, D)                                  # dark inner volume (shade)
+    for cx, cy in ((-9.6, -9.6), (9.6, -9.6), (-9.6, 9.6), (9.6, 9.6)): box(cx, cy, 0.8, 0.8, 0.8, 14.4, C)   # open frame, see-through
+    box(0, 0, 0.8, 18, 18, 0.3, D)                                 # shaded floor
     box(0, 0, 15.2, 21, 21, 0.7, C)                                # roof slab
     lv = [0.8 + k * 1.8 for k in range(8)]
     fins(-10, -10, 0.8, 20, 14.4, "x", pitch=1.8, depth=2.2, thick=0.22, m=C, levels=lv)   # south: dense grid

@@ -68,7 +68,7 @@ def materials():
         "concrete_dark": mat("concrete_dark", (0.40, 0.39, 0.37), 0.9, noise=0.3, scale=14),
         "glass": mat("glass", (0.05, 0.08, 0.10), 0.08, metal=0.2),
         "grass": mat("grass", (0.10, 0.20, 0.06), 0.95, noise=0.4, scale=40),
-        "paving": mat("paving", (0.55, 0.50, 0.44), 0.9, noise=0.25, scale=60),
+        "paving": mat("paving", (0.30, 0.29, 0.27), 0.9, noise=0.25, scale=60),
         "water": mat("water", (0.05, 0.12, 0.15), 0.03, metal=0.1),
         "red": mat("red", (0.70, 0.10, 0.07), 0.6), "yellow": mat("yellow", (0.85, 0.62, 0.08), 0.6),
         "green": mat("green", (0.10, 0.42, 0.22), 0.6), "blue": mat("blue", (0.10, 0.22, 0.55), 0.6),
