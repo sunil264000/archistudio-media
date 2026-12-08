@@ -70,9 +70,23 @@ The session also needs **network: All domains** (Settings → Capabilities). Wit
   - The 10 is a limit on how far ahead the queue can reach, not on how much gets posted. With a daily top-up, 3 posts a day is fine: the queue then covers about 3 days ahead.
   - So **don't fill Buffer far into the future.** Schedule only the next 3 days of slots, in date order.
   - Until Dec 25, 2026, the queue is held by Quiz Ep 09–18. Until then only one slot frees per day, so fill the earliest empty slot each day.
-- **ElevenLabs free:** a limited number of characters per month. One voiced reel uses about 500 characters. Check `account_get_usage` before generating. When credits run out, make quizzes only (no voice needed) until the reset date.
+- **ElevenLabs free:** 10,000 characters per month. Credits reset on the **23rd of every month around 07:44 IST** (next reset: 2026-12-23). One voiced reel uses about 500 characters. Check `account_get_usage` before generating. When credits run out, make quizzes only (no voice needed) until the reset date.
 - **ElevenLabs licence:** free plan requires attribution. Voiced captions must keep the line `Voiceover: ElevenLabs (elevenlabs.io)`.
 - **Repo size:** GitHub soft limit is about 5 GB. If `v/` gets close, delete videos posted more than 14 days ago (rows with status `posted`).
+
+## 4b. Posting calendar (decided by `tools/plan.py`, never by guesswork)
+
+Run `python3 tools/plan.py 10` to list the next free slots, earliest first, and fill them in that order.
+
+- **14:00 every day: Archi Quiz.** Quizzes need no voice, so there is no limit on them.
+- **From 2026-12-16, a repeating 3-day pattern:** 09:00 Chandigarh Decoded → next day 20:00 Architecture Explained → next day 20:00 extra Archi Quiz. That comes to about **20 voiced reels per 30 days**, which matches one month of ElevenLabs credits. Voiced reels keep posting steadily all month, and new credits arrive on the 23rd before the stock runs out.
+- **Credits are spent right after the reset.** The cycle after the 23rd should script and voice enough reels for the whole next month, about 18–19 reels at roughly 500 characters each. Keep about 200 characters spare.
+- **Ready voiced reels are released one pattern slot at a time.** Never put two voiced reels on one day. Before the 23rd, if voiced stock is about to run out, the cd/ae slot that day becomes an extra quiz rather than staying empty.
+
+**Which scheduler:**
+1. **Metricool first.** On the 1st of each month there are 20 new posts. Fill the earliest slots from `plan.py` until all 20 for that month are used. One Metricool post covers both IG and YT.
+2. **Then Buffer.** Each day, fill as many slots as Buffer has free (10 per channel). Every post going out frees one slot. Keep going in date order so the calendar continues without gaps.
+3. **If both are full,** the reel stays `rendered` in the tracker and the next day's cycle schedules it. Nothing is lost.
 
 ## 5. Disclosure rules (do not change)
 
@@ -92,7 +106,7 @@ The session also needs **network: All domains** (Settings → Capabilities). Wit
    - Metricool `getScheduledPosts` (blogId 8653064): posts this calendar month, out of 20.
    - Buffer `list_posts`: scheduled posts per channel, out of 10.
    - The 20-per-month Metricool limit applies to the month a post is *created* (Metricool counts it at scheduling time). Prefer Metricool when there is room, then Buffer.
-3. **Find the next empty dates.** Read `content/tracker.csv` to find the latest scheduled `post_date_ist` for each series slot (09:00 cd, 14:00 q, 20:00 ae). Each series moves forward one day at a time.
+3. **Find the next empty dates** by running `python3 tools/plan.py 10` (section 4b); it supersedes the older guidance in the rest of this step. Read `content/tracker.csv` to find the latest scheduled `post_date_ist` for each series slot (09:00 cd, 14:00 q, 20:00 ae). Each series moves forward one day at a time.
    - If a voiced series has no ready reel, leave its slot empty that day. Don't push it back.
    - Quizzes never need credits, so the 14:00 slot should always be filled.
 4. **Make content for the slots you can fill.** Work through the tracker in this order:
@@ -205,6 +219,7 @@ Roz nayi quiz. Follow @strugglingarchistudent
   - ae09 `WghYtVwtKhU1kNM44DO0`
   - trailer `Md9iUdbfA1cxU5a5mFBB`
 
-  Fetch them, render them, then schedule cd from 2026-12-16 09:00 and ae from 2026-12-13 20:00, one per day.
+  Fetch them, render them, then schedule them into the `plan.py` slots: cd08 Dec 16, ae06 Dec 17, cd09 Dec 19, ae07 Dec 20, cd10 Dec 22, ae08 Dec 23, ae09 Dec 26. Fill the 20:00 slots on Dec 13–15 with new quizzes (q20 onward).
+- After the 2026-12-23 reset, script and voice the next month of cd/ae episodes from the tracker ideas.
 - The trailer has no renderer yet. Build a 15 s montage from existing reels with the trailer audio, then pin it.
 - Quiz Ep 19 (Dec 26 14:00) gets added to Buffer by a one-time task on Dec 16.
