@@ -1,0 +1,208 @@
+import json
+# each line: (roman subtitle, devanagari/hinglish for TTS, highlight words)
+S = {}
+S["cd02"] = dict(series="CHANDIGARH DECODED", ep=2, title="Pehla plan kiska tha?", lines=[
+ ("Chandigarh ka pehla plan, Le Corbusier ne nahi banaya tha.", "चंडीगढ़ का पहला plan, Le Corbusier ने नहीं बनाया था।", ["nahi"]),
+ ("1950 mein ye kaam mila American planner Albert Mayer ko.", "उन्नीस सौ पचास में ये काम मिला American planner, Albert Mayer को।", ["Albert", "Mayer"]),
+ ("Saath the Polish architect, Matthew Nowicki.", "साथ थे Polish architect, Matthew Nowicki।", ["Matthew", "Nowicki."]),
+ ("Unka plan tha fan-shaped... patte jaisa phaila hua,", "उनका plan था fan-shaped... पत्ते जैसा फैला हुआ,", ["fan-shaped..."]),
+ ("curved sadkein aur superblocks, do nadiyon ke beech.", "curved सड़कें, और superblocks, दो नदियों के बीच।", ["superblocks,"]),
+ ("Par 1950 mein Nowicki ek plane crash mein chal base.", "पर उन्नीस सौ पचास में, Nowicki एक plane crash में चल बसे।", ["plane", "crash"]),
+ ("Mayer ne project chhod diya.", "Mayer ने project छोड़ दिया।", []),
+ ("1951 mein aaye Le Corbusier.", "उन्नीस सौ इक्यावन में आए Le Corbusier।", ["Le", "Corbusier."]),
+ ("Unhone Capitol aur City Centre jaise bade hisse rakhe,", "उन्होंने Capitol, और City Centre जैसे बड़े हिस्से रखे,", ["Capitol"]),
+ ("par curves ko seedha kar diya... grid.", "पर curves को सीधा कर दिया... grid।", ["grid."]),
+ ("Aaj ke sectors isi badlaav ka nateeja hain.", "आज के sectors, इसी बदलाव का नतीजा हैं।", ["sectors"]),
+ ("Agle episode mein: Chandigarh ek insaan ka shareer kyun hai? Follow karo.", "अगले episode में... चंडीगढ़ एक इंसान का शरीर क्यों है? Follow करो।", ["shareer", "Follow"]),
+])
+S["cd03"] = dict(series="CHANDIGARH DECODED", ep=3, title="Sheher = insaan ka shareer", lines=[
+ ("Chandigarh ka naksha dhyaan se dekho... ye ek insaan hai.", "चंडीगढ़ का नक्शा ध्यान से देखो... ये एक इंसान है।", ["insaan"]),
+ ("Le Corbusier ne sheher ko ek shareer ki tarah socha.", "Le Corbusier ने शहर को एक शरीर की तरह सोचा।", ["shareer"]),
+ ("Sabse upar, Capitol Complex... ye hai sir.", "सबसे ऊपर, Capitol Complex... ये है सिर।", ["sir."]),
+ ("Beech mein Sector 17, City Centre... ye hai dil.", "बीच में Sector सत्रह, City Centre... ये है दिल।", ["dil."]),
+ ("Leisure Valley aur saare greens... ye hain phephde.", "Leisure Valley, और सारे greens... ये हैं फेफड़े।", ["phephde."]),
+ ("University aur cultural institutions... dimaag.", "University, और cultural institutions... दिमाग।", ["dimaag."]),
+ ("Industrial Area... pet.", "Industrial Area... पेट।", ["pet."]),
+ ("Aur 7 tarah ki sadkein, 7Vs... ye hain nasein, jo poore shareer mein khoon pahunchati hain.", "और सात तरह की सड़कें, यानी seven Vs... ये हैं नसें, जो पूरे शरीर में खून पहुँचाती हैं।", ["nasein,"]),
+ ("Isiliye yahan har cheez apni jagah pe hai.", "इसीलिए यहाँ हर चीज़ अपनी जगह पे है।", []),
+ ("Tum shareer ke kis hisse mein rehte ho? Comment karo, aur follow karo.", "तुम शरीर के किस हिस्से में रहते हो? Comment करो, और follow करो।", ["Comment", "follow"]),
+])
+S["cd04"] = dict(series="CHANDIGARH DECODED", ep=4, title="Ek sector, ek chhota sheher", lines=[
+ ("Chandigarh ka har sector, apne aap mein ek chhota sheher hai.", "चंडीगढ़ का हर sector, अपने आप में एक छोटा शहर है।", ["chhota", "sheher"]),
+ ("Size: lagbhag 800 meter by 1200 meter.", "Size... लगभग आठ सौ meter, बाय बारह सौ meter।", ["800", "1200"]),
+ ("Kyun? Taaki school, market aur park, das minute ki paidal doori pe hon.", "क्यों? ताकि school, market और park, दस minute की पैदल दूरी पे हों।", ["das", "minute"]),
+ ("Sector introvert hai: koi ghar bahar ki tez sadak pe nahi khulta.", "Sector introvert है... कोई घर बाहर की तेज़ सड़क पे नहीं खुलता।", ["introvert"]),
+ ("Gaadi andar sirf chaar jagah se aa sakti hai.", "गाड़ी अंदर सिर्फ़ चार जगह से आ सकती है।", ["chaar"]),
+ ("Beech se shopping street guzarti hai, aur green belt sector ko cheerti hai.", "बीच से shopping street गुज़रती है, और green belt sector को चीरती है।", ["green", "belt"]),
+ ("Population plan thi: 3,000 se 20,000 tak.", "Population plan थी... तीन हज़ार से बीस हज़ार तक।", ["3,000", "20,000"]),
+ ("Isi ek module ko copy karke poora sheher bana.", "इसी एक module को copy करके, पूरा शहर बना।", ["module"]),
+ ("Next: Sector 13 kahan gaya? Follow karo.", "Next... Sector तेरह कहाँ गया? Follow करो।", ["13", "Follow"]),
+])
+S["cd05"] = dict(series="CHANDIGARH DECODED", ep=5, title="Sector 13 kahan gaya?", lines=[
+ ("Chandigarh mein Sector 12 hai, 14 hai... par 13?", "चंडीगढ़ में Sector बारह है, चौदह है... पर तेरह?", ["13?"]),
+ ("Dashkon tak, Sector 13 tha hi nahi.", "दशकों तक, Sector तेरह था ही नहीं।", ["nahi."]),
+ ("Sabse famous kahani: 13 ko unlucky maana gaya, isliye chhod diya.", "सबसे famous कहानी... तेरह को unlucky माना गया, इसलिए छोड़ दिया।", ["unlucky"]),
+ ("Par kuch reports kehti hain, 13 ke liye sahi jagah hi nahi bachi thi.", "पर कुछ reports कहती हैं, तेरह के लिए सही जगह ही नहीं बची थी।", ["jagah"]),
+ ("Aur ek mazedaar pattern: aamne-saamne ke sectors ka total 13 ya uska multiple. Jaise 2 aur 11.", "और एक मज़ेदार pattern... आमने-सामने के sectors का total, तेरह या उसका multiple। जैसे दो और ग्यारह।", ["13", "2", "11."]),
+ ("Phir aaya saal 2020.", "फिर आया साल दो हज़ार बीस।", ["2020."]),
+ ("Mani Majra ko officially naam mila: Sector 13.", "मनी माजरा को officially नाम मिला... Sector तेरह।", ["Sector", "13."]),
+ ("Yaani Sector 13 ab hai... bas grid ke bahar.", "यानी Sector तेरह अब है... बस grid के बाहर।", ["grid"]),
+ ("Tumhe kaunsi kahani sach lagti hai? Comment karo.", "तुम्हें कौन सी कहानी सच लगती है? Comment करो।", ["Comment"]),
+])
+S["cd06"] = dict(series="CHANDIGARH DECODED", ep=6, title="V1 se V7: sadkon ki rank", lines=[
+ ("Chandigarh mein sadkon ki bhi rank hoti hai.", "चंडीगढ़ में सड़कों की भी rank होती है।", ["rank"]),
+ ("Le Corbusier ne banaye 7 Vs: saat tarah ki sadkein.", "Le Corbusier ने बनाए seven Vs... सात तरह की सड़कें।", ["7", "Vs:"]),
+ ("V1: doosre shehron se jodne wali fast sadkein.", "V one... दूसरे शहरों से जोड़ने वाली fast सड़कें।", ["V1:"]),
+ ("V2: badi avenues, jaise Madhya Marg.", "V two... बड़ी avenues, जैसे मध्य मार्ग।", ["V2:"]),
+ ("V3: sectors ke chaaron taraf fast traffic. Inpe koi ghar nahi khulta.", "V three... sectors के चारों तरफ़ fast traffic। इनपे कोई घर नहीं खुलता।", ["V3:"]),
+ ("V4: sector ke beech se shopping street.", "V four... sector के बीच से shopping street।", ["V4:"]),
+ ("V5: sector ke andar ghoomti sadak.", "V five... sector के अंदर घूमती सड़क।", ["V5:"]),
+ ("V6: seedha ghar ke darwaze tak.", "V six... सीधा घर के दरवाज़े तक।", ["V6:"]),
+ ("Aur V7: green belt mein paidal aur cycle ke raaste.", "और V seven... green belt में पैदल और cycle के रास्ते।", ["V7:"]),
+ ("Baad mein cycle track ke liye V8 bhi juda.", "बाद में cycle track के लिए, V eight भी जुड़ा।", ["V8"]),
+ ("Aaj tum kaunsi V pe chale? Comment karo.", "आज तुम कौन सी V पे चले? Comment करो।", ["Comment"]),
+])
+S["cd07"] = dict(series="CHANDIGARH DECODED", ep=7, title="Sukhna insaan ne banayi", lines=[
+ ("Chandigarh ki sabse famous jheel... natural nahi hai.", "चंडीगढ़ की सबसे famous झील... natural नहीं है।", ["natural", "nahi"]),
+ ("1958 mein Shivalik se aane wali barsaati nadi, Sukhna Choe, ko dam kiya gaya.", "उन्नीस सौ अट्ठावन में, शिवालिक से आने वाली बरसाती नदी, सुखना चो, को dam किया गया।", ["1958", "dam"]),
+ ("Plan kiya Le Corbusier aur Chief Engineer P L Varma ne.", "Plan किया Le Corbusier, और Chief Engineer P L वर्मा ने।", ["Le", "Corbusier"]),
+ ("Size: lagbhag 3 square kilometre.", "Size... लगभग तीन square kilometre।", ["3"]),
+ ("Corbusier ki shart: motorboat nahi, dam ke upar gaadi nahi. Sirf sukoon.", "Corbusier की शर्त... motorboat नहीं, dam के ऊपर गाड़ी नहीं। सिर्फ़ सुकून।", ["sukoon."]),
+ ("Par dikkat aayi: silt. Pahadon se mitti lake mein bharne lagi.", "पर दिक्कत आई... silt। पहाड़ों से मिट्टी lake में भरने लगी।", ["silt."]),
+ ("1974 mein choe ka raasta mod diya gaya.", "उन्नीस सौ चौहत्तर में, चो का रास्ता मोड़ दिया गया।", ["1974"]),
+ ("Phir bhi 2016 tak, paani wala hissa lagbhag 1.3 square km reh gaya.", "फिर भी दो हज़ार सोलह तक, पानी वाला हिस्सा लगभग एक दशमलव तीन square kilometre रह गया।", ["1.3"]),
+ ("Sukhna ko bachane ke liye tum kya karoge? Comment karo.", "सुखना को बचाने के लिए तुम क्या करोगे? Comment करो।", ["Comment"]),
+])
+S["ae01"] = dict(series="ARCHITECTURE EXPLAINED", ep=1, title="Load path", lines=[
+ ("Building khadi kaise rehti hai? Load ka raasta follow karo.", "Building खड़ी कैसे रहती है? Load का रास्ता follow करो।", ["Load"]),
+ ("Tum, furniture, sab ka wazan pehle slab pe aata hai.", "तुम, furniture, सब का वज़न, पहले slab पे आता है।", ["slab"]),
+ ("Slab ye load beams ko deta hai.", "Slab ये load, beams को देता है।", ["beams"]),
+ ("Beams load columns ko dete hain.", "Beams, load columns को देते हैं।", ["columns"]),
+ ("Columns use neeche footing tak le jaate hain.", "Columns उसे नीचे footing तक ले जाते हैं।", ["footing"]),
+ ("Aur footing load ko mitti mein phaila deti hai.", "और footing, load को मिट्टी में फैला देती है।", ["mitti"]),
+ ("Isko kehte hain: load path.", "इसको कहते हैं... load path।", ["load", "path."]),
+ ("Ek bhi kadi kamzor, to poori building khatre mein.", "एक भी कड़ी कमज़ोर, तो पूरी building ख़तरे में।", ["khatre"]),
+ ("Isiliye bina engineer ke column hatana, sabse badi galti hai.", "इसीलिए बिना engineer के column हटाना, सबसे बड़ी गलती है।", ["galti"]),
+ ("Next: beam gehre kyun hote hain? Follow karo.", "Next... beam गहरे क्यों होते हैं? Follow करो।", ["Follow"]),
+])
+S["ae02"] = dict(series="ARCHITECTURE EXPLAINED", ep=2, title="Beam gehra kyun?", lines=[
+ ("Beam hamesha gehra kyun hota hai, chauda kyun nahi?", "Beam हमेशा गहरा क्यों होता है, चौड़ा क्यों नहीं?", ["gehra"]),
+ ("Raaz hai ek formula: I = b d³ / 12.", "राज़ है एक formula... I बराबर b, d cube, by बारह।", ["I", "="]),
+ ("b hai chaudai, d hai gehrai.", "b है चौड़ाई, d है गहराई।", ["b", "d"]),
+ ("Chaudai double karo: stiffness sirf double.", "चौड़ाई double करो... stiffness सिर्फ़ double।", ["double."]),
+ ("Gehrai double karo: stiffness aath guna!", "गहराई double करो... stiffness आठ गुना!", ["aath", "guna!"]),
+ ("Isiliye utne hi concrete mein, gehra beam kam jhukta hai.", "इसीलिए उतने ही concrete में, गहरा beam कम झुकता है।", ["kam"]),
+ ("Ek scale ko flat rakh ke dabao, jhuk jaayega. Khada karke dabao, nahi jhukega.", "एक scale को flat रख के दबाओ, झुक जाएगा। खड़ा करके दबाओ, नहीं झुकेगा।", ["Khada"]),
+ ("Try karo aur comment mein batao!", "Try करो, और comment में बताओ!", ["comment"]),
+])
+S["ae03"] = dict(series="ARCHITECTURE EXPLAINED", ep=3, title="Cantilever ka steel", lines=[
+ ("Balcony mein steel neeche daala... aur crack aa gaya. Kyun?", "Balcony में steel नीचे डाला... और crack आ गया। क्यों?", ["crack"]),
+ ("Normal beam neeche ki taraf jhukta hai, tension neeche hoti hai.", "Normal beam नीचे की तरफ़ झुकता है, tension नीचे होती है।", ["neeche"]),
+ ("Par cantilever ek taraf se bandha hai, aur upar se khinchta hai.", "पर cantilever एक तरफ़ से बँधा है, और ऊपर से खिंचता है।", ["upar"]),
+ ("Isliye cantilever mein main steel upar, top mein lagta hai.", "इसलिए cantilever में main steel ऊपर, top में लगता है।", ["top"]),
+ ("Aur use support ke andar tak achhe se anchor karna padta hai.", "और उसे support के अंदर तक, अच्छे से anchor करना पड़ता है।", ["anchor"]),
+ ("Site pe ye galti hoti hai, isliye architect ko pata hona chahiye.", "Site पे ये गलती होती है, इसलिए architect को पता होना चाहिए।", ["architect"]),
+ ("Next: seedhi ka formula. Follow karo.", "Next... सीढ़ी का formula। Follow करो।", ["Follow"]),
+])
+S["ae04"] = dict(series="ARCHITECTURE EXPLAINED", ep=4, title="Seedhi ka formula", lines=[
+ ("Kuch seedhiyan chadhte hi thaka deti hain. Galti design ki hai.", "कुछ सीढ़ियाँ चढ़ते ही थका देती हैं। गलती design की है।", ["design"]),
+ ("Formula: 2 riser + 1 tread, lagbhag 600 se 630 mm.", "Formula... दो riser, plus एक tread, लगभग छह सौ से छह सौ तीस mm।", ["600", "630"]),
+ ("Ye hamare ek normal kadam ke barabar hai.", "ये हमारे एक normal क़दम के बराबर है।", ["kadam"]),
+ ("Riser 150, tread 300: 2 × 150 + 300 = 600. Perfect.", "Riser डेढ़ सौ, tread तीन सौ... दो गुना डेढ़ सौ, plus तीन सौ, छह सौ। Perfect।", ["Perfect."]),
+ ("Riser 200, tread 200? 600 to aaya, par seedhi bahut steep.", "Riser दो सौ, tread दो सौ? छह सौ तो आया, पर सीढ़ी बहुत steep।", ["steep."]),
+ ("Isiliye NBC residential mein riser max 190 mm, tread min 250 mm.", "इसीलिए NBC, residential में riser maximum एक सौ नब्बे mm, और tread कम से कम दो सौ पचास mm देता है।", ["190", "250"]),
+ ("Apne ghar ki seedhi naapo aur comment karo!", "अपने घर की सीढ़ी नापो, और comment करो!", ["comment"]),
+])
+S["ae05"] = dict(series="ARCHITECTURE EXPLAINED", ep=5, title="Brick bonds", lines=[
+ ("Diwar mein eentein random nahi lagti. Pattern hota hai: bond.", "दीवार में ईंटें random नहीं लगतीं। Pattern होता है... bond।", ["bond."]),
+ ("English bond: ek course headers, agla course stretchers.", "English bond... एक course headers, अगला course stretchers।", ["English"]),
+ ("Load bearing walls ke liye sabse strong maana jaata hai.", "Load bearing walls के लिए, सबसे strong माना जाता है।", ["strong"]),
+ ("Flemish bond: har course mein header aur stretcher baari baari.", "Flemish bond... हर course में header और stretcher, बारी बारी।", ["Flemish"]),
+ ("Bahar se zyada sundar dikhta hai.", "बाहर से ज़्यादा सुंदर दिखता है।", ["sundar"]),
+ ("Stretcher bond: sirf lambi side. Half brick partition ke liye.", "Stretcher bond... सिर्फ़ लंबी side। Half brick partition के लिए।", ["Stretcher"]),
+ ("Aur Laurie Baker ka rat-trap bond: kam eent, andar cavity, behtar insulation.", "और Laurie Baker का rat-trap bond... कम ईंट, अंदर cavity, बेहतर insulation।", ["rat-trap"]),
+ ("Tumhare ghar mein kaunsa bond hai? Comment karo.", "तुम्हारे घर में कौन सा bond है? Comment करो।", ["Comment"]),
+])
+
+S["cd08"] = dict(series="CHANDIGARH DECODED", ep=8, title="Rock Garden ki kahani", lines=[
+ ("Chandigarh ka ek garden, poora kachre se bana hai.", "चंडीगढ़ का एक garden... पूरा कचरे से बना है।", ["kachre"]),
+ ("1957 mein road inspector Nek Chand ne chupke se kaam shuru kiya.", "उन्नीस सौ सत्तावन में, road inspector नेक चंद ने चुपके से काम शुरू किया।", ["Nek", "Chand"]),
+ ("Toote tiles, choodiyan, sink, plug... sab shehar ka kachra.", "टूटे tiles, चूड़ियाँ, sink, plug... सब शहर का कचरा।", ["kachra."]),
+ ("Jagah thi forest buffer, jahan kuch bhi banana mana tha.", "जगह थी forest buffer... जहाँ कुछ भी बनाना मना था।", ["mana"]),
+ ("Aur 18 saal tak kisi ko pata nahi chala.", "और अठारह साल तक, किसी को पता नहीं चला।", ["18", "saal"]),
+ ("1975 mein pakda gaya, tab tak ye 12 acre ka ho chuka tha.", "उन्नीस सौ पचहत्तर में पकड़ा गया... तब तक ये बारह acre का हो चुका था।", ["12", "acre"]),
+ ("Todne ki baat hui, par logon ne saath diya. 1976 mein public ke liye khula.", "तोड़ने की बात हुई, पर लोगों ने साथ दिया। उन्नीस सौ छिहत्तर में public के लिए खुला।", ["1976"]),
+ ("Aaj ye lagbhag 40 acre mein hai, hazaaron sculptures ke saath.", "आज ये लगभग चालीस acre में है, हज़ारों sculptures के साथ।", ["40", "acre"]),
+ ("Kachra bhi material hai, agar designer ki nazar ho.", "कचरा भी material है... अगर designer की नज़र हो।", ["material"]),
+])
+S["cd09"] = dict(series="CHANDIGARH DECODED", ep=9, title="Capitol Complex UNESCO", lines=[
+ ("Chandigarh ki ek jagah, duniya ki heritage list mein hai.", "चंडीगढ़ की एक जगह, दुनिया की heritage list में है।", ["heritage"]),
+ ("Sector 1, Capitol Complex. Sheher ka sir, Shivalik ke saamne.", "Sector एक... Capitol Complex। शहर का सिर, शिवालिक के सामने।", ["sir,"]),
+ ("Teen buildings: High Court, Secretariat aur Vidhan Sabha.", "तीन buildings... High Court, Secretariat, और विधान सभा।", ["Teen"]),
+ ("Saath mein Open Hand, Tower of Shadows aur Geometric Hill.", "साथ में Open Hand, Tower of Shadows, और Geometric Hill।", ["Open", "Hand,"]),
+ ("Open Hand ka sandesh: dene ke liye khula, lene ke liye khula.", "Open Hand का संदेश... देने के लिए खुला, लेने के लिए खुला।", ["khula,"]),
+ ("Upar ka dhaatu ka haath hawa ke saath ghoomta hai.", "ऊपर का धातु का हाथ, हवा के साथ घूमता है।", ["ghoomta"]),
+ ("Raw concrete, bade sunshades, aur dhoop se bachne wala design.", "Raw concrete, बड़े sunshades, और धूप से बचने वाला design।", ["Raw", "concrete,"]),
+ ("2016 mein UNESCO ne ise World Heritage Site banaya.", "दो हज़ार सोलह में, UNESCO ने इसे World Heritage Site बनाया।", ["UNESCO", "2016"]),
+ ("Next: Sector 17, sheher ka dil. Follow karo.", "Next... Sector सत्रह, शहर का दिल। Follow करो।", ["17,", "Follow"]),
+])
+S["cd10"] = dict(series="CHANDIGARH DECODED", ep=10, title="Sector 17 pedestrian paradise", lines=[
+ ("Chandigarh ke beech ek jagah, jahan gaadi allowed nahi.", "चंडीगढ़ के बीच एक जगह... जहाँ गाड़ी allowed नहीं।", ["gaadi", "nahi."]),
+ ("Sector 17, City Centre. Plan mein ye sheher ka dil hai.", "Sector सत्रह, City Centre। Plan में ये शहर का दिल है।", ["dil"]),
+ ("Le Corbusier ne ise kaha: pedestrians ka paradise.", "Le Corbusier ने इसे कहा... pedestrians का paradise।", ["paradise."]),
+ ("Badi sadkein iske bahar ghoomti hain, andar sirf paidal.", "बड़ी सड़कें इसके बाहर घूमती हैं... अंदर सिर्फ़ पैदल।", ["paidal."]),
+ ("Chaaron taraf concrete blocks, beech mein khula plaza.", "चारों तरफ़ concrete blocks... बीच में खुला plaza।", ["plaza."]),
+ ("Corridors ki chhaya dhoop rokti hai, hawa chalti rehti hai.", "Corridors की छाया धूप रोकती है, हवा चलती रहती है।", ["chhaya"]),
+ ("Gaadiyan bahar parking mein, plaza sirf logon ke liye.", "गाड़ियाँ बाहर parking में... plaza सिर्फ़ लोगों के लिए।", ["logon"]),
+ ("Shopping, offices, cinema aur bus stand, sab paas paas.", "Shopping, offices, cinema और bus stand... सब पास पास।", ["paas"]),
+ ("Sector 17 mein tumhari favourite jagah? Comment karo.", "Sector सत्रह में तुम्हारी favourite जगह? Comment करो।", ["Comment"]),
+])
+S["ae06"] = dict(series="ARCHITECTURE EXPLAINED", ep=6, title="Lintel ka kaam", lines=[
+ ("Har darwaze aur khidki ke upar, ek chhupa hua beam hota hai.", "हर दरवाज़े और खिड़की के ऊपर, एक छुपा हुआ beam होता है।", ["beam"]),
+ ("Naam hai lintel.", "नाम है... lintel।", ["lintel."]),
+ ("Opening ke upar ki eentein khud hawa mein nahi ruk sakti.", "Opening के ऊपर की ईंटें, खुद हवा में नहीं रुक सकतीं।", ["hawa"]),
+ ("Lintel ye load uthata hai, aur dono taraf ki diwar pe daal deta hai.", "Lintel ये load उठाता है, और दोनों तरफ़ की दीवार पे डाल देता है।", ["dono", "taraf"]),
+ ("Bearing: har side kam se kam 150 mm, ya lintel ki depth, jo zyada ho.", "Bearing... हर side कम से कम डेढ़ सौ mm, या lintel की depth, जो ज़्यादा हो।", ["150", "mm,"]),
+ ("Ab twist: diwar ka load 60 degree ke triangle mein aata hai.", "अब twist... दीवार का load, साठ degree के triangle में आता है।", ["60", "triangle"]),
+ ("Baaki load arching action se bagal ki diwar le leti hai.", "बाकी load, arching action से बगल की दीवार ले लेती है।", ["arching"]),
+ ("Isliye lintel sirf triangle ka weight design karta hai.", "इसलिए lintel सिर्फ़ triangle का weight design करता है।", ["triangle"]),
+ ("Next: chhajja kitna bahar nikle? Follow karo.", "Next... छज्जा कितना बाहर निकले? Follow करो।", ["chhajja", "Follow"]),
+])
+S["ae07"] = dict(series="ARCHITECTURE EXPLAINED", ep=7, title="Chhajja ka formula", lines=[
+ ("Chhajja kitna bahar nikle, ye guess nahi, geometry hai.", "छज्जा कितना बाहर निकले... ये guess नहीं, geometry है।", ["geometry"]),
+ ("Garmi mein sooraj upar hota hai, sardi mein neeche.", "गर्मी में सूरज ऊपर होता है, सर्दी में नीचे।", ["upar", "neeche."]),
+ ("Sahi chhajja garmi ki dhoop rokta hai, sardi ki dhoop andar aane deta hai.", "सही छज्जा गर्मी की धूप रोकता है... सर्दी की धूप अंदर आने देता है।", ["rokta", "andar"]),
+ ("Formula: projection = khidki ki height, divide by tan of sun angle.", "Formula... projection बराबर, खिड़की की height, divide by tan of sun angle।", ["tan"]),
+ ("1.5 meter khidki, sun angle 60 degree.", "डेढ़ meter खिड़की... sun angle साठ degree।", ["1.5", "60"]),
+ ("1.5 divide by 1.73: lagbhag 0.87 meter ka chhajja.", "डेढ़ divide by एक दशमलव सात तीन... लगभग शून्य दशमलव आठ सात meter का छज्जा।", ["0.87"]),
+ ("South facade pe ye sabse achha kaam karta hai.", "South facade पे ये सबसे अच्छा काम करता है।", ["South"]),
+ ("East aur west pe sooraj neecha aata hai, wahan vertical fins lagao.", "East और west पे सूरज नीचा आता है... वहाँ vertical fins लगाओ।", ["vertical", "fins"]),
+ ("Next: diwar mein seelan kyun? Follow karo.", "Next... दीवार में सीलन क्यों? Follow करो।", ["seelan", "Follow"]),
+])
+S["ae08"] = dict(series="ARCHITECTURE EXPLAINED", ep=8, title="DPC aur seelan", lines=[
+ ("Neeche wali diwar pe seelan aur paint ukhad raha hai? Wajah zameen hai.", "नीचे वाली दीवार पे सीलन, और paint उखड़ रहा है? वजह ज़मीन है।", ["seelan", "zameen"]),
+ ("Mitti ka paani capillary action se eenton mein upar chadhta hai.", "मिट्टी का पानी, capillary action से ईंटों में ऊपर चढ़ता है।", ["capillary"]),
+ ("Isse rokne ke liye: DPC, damp proof course.", "इसे रोकने के लिए... DPC, damp proof course।", ["DPC,"]),
+ ("Plinth level pe, poori diwar ke across ek waterproof layer.", "Plinth level पे, पूरी दीवार के across, एक waterproof layer।", ["Plinth"]),
+ ("Aksar 40 mm concrete, waterproofing compound ke saath, upar bitumen.", "अक्सर चालीस mm concrete, waterproofing compound के साथ... ऊपर bitumen।", ["40", "mm"]),
+ ("Ye layer continuous honi chahiye, kahin se tooti nahi.", "ये layer continuous होनी चाहिए... कहीं से टूटी नहीं।", ["continuous"]),
+ ("Ek gap, aur paani wahin se upar aa jayega.", "एक gap, और पानी वहीं से ऊपर आ जाएगा।", ["gap,"]),
+ ("Aur plaster DPC ke upar se neeche tak na jaaye, warna paani bypass kar lega.", "और plaster, DPC के ऊपर से नीचे तक न जाए... वरना पानी bypass कर लेगा।", ["bypass"]),
+ ("Next: building mein gap kyun chhodte hain? Follow karo.", "Next... building में gap क्यों छोड़ते हैं? Follow करो।", ["gap", "Follow"]),
+])
+S["ae09"] = dict(series="ARCHITECTURE EXPLAINED", ep=9, title="Expansion joint", lines=[
+ ("Lambi building ke beech, jaan boojh ke ek gap chhoda jaata hai.", "लंबी building के बीच, जान बूझ के एक gap छोड़ा जाता है।", ["gap"]),
+ ("Kyunki concrete garmi mein phailta hai, sardi mein sikudta hai.", "क्योंकि concrete गर्मी में फैलता है, सर्दी में सिकुड़ता है।", ["phailta", "sikudta"]),
+ ("Roko, to wo crack bana ke apni jagah khud bana lega.", "रोको, तो वो crack बना के, अपनी जगह खुद बना लेगा।", ["crack"]),
+ ("IS 456: aam taur pe 45 meter se lambi building mein expansion joint.", "IS चार सौ छप्पन... आम तौर पे पैंतालीस meter से लंबी building में expansion joint।", ["45", "meter"]),
+ ("Joint superstructure ko poori height mein do hisson mein kaat deta hai.", "Joint, superstructure को पूरी height में दो हिस्सों में काट देता है।", ["poori", "height"]),
+ ("Gap mein filler, upar sealant, taaki paani andar na aaye.", "Gap में filler, ऊपर sealant... ताकि पानी अंदर न आए।", ["sealant,"]),
+ ("Ab dono hisse aaram se phail aur sikud sakte hain.", "अब दोनों हिस्से, आराम से फैल और सिकुड़ सकते हैं।", ["aaram"]),
+ ("Crack ab problem nahi, design ka hissa hai.", "Crack अब problem नहीं... design का हिस्सा है।", ["design"]),
+ ("Tumne kabhi building mein ye joint dekha? Comment karo.", "तुमने कभी building में ये joint देखा? Comment करो।", ["Comment"]),
+])
+
+json.dump(S, open("/home/claude/story/scripts.json", "w"), ensure_ascii=False, indent=1)
+for k, v in S.items():
+    txt = "\n\n".join(l[1] for l in v["lines"]); print(k, len(txt))
+print(sum(len("\n\n".join(l[1] for l in v["lines"])) for v in S.values()))

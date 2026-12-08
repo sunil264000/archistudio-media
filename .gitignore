@@ -1,0 +1,7 @@
+pipeline/story/out/
+pipeline/story/out2/
+pipeline/q3/out/
+pipeline/q3/out2/
+__pycache__/
+*.pyc
+*.tmp.mp4

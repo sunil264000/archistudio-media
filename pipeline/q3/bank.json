@@ -1,0 +1,1769 @@
+[
+ {
+  "ep": 1,
+  "short": "BASICS",
+  "title": [
+   "ARCHITECT",
+   "JAISA SOCHO"
+  ],
+  "hook": "GK nahi, dimaag ka test. 6 sawaal.",
+  "ask": "Kaunsa sawaal sabse tricky laga?",
+  "next": "Next: Structure Sense quiz",
+  "intro_dg": "plot",
+  "intro_dp": {
+   "plot": "",
+   "bldg": ""
+  },
+  "qs": [
+   {
+    "q": "India mein badi khidki North side pe kyun achhi maani jaati hai?",
+    "o": [
+     "Seedhi dhoop zyada aati hai",
+     "Diffused light, kam garmi",
+     "Hawa sirf North se aati hai"
+    ],
+    "a": 1,
+    "e": "India northern hemisphere mein hai, North se direct sun kam aata hai: steady, soft light",
+    "dg": "compass",
+    "dp": {
+     "hl": "N"
+    }
+   },
+   {
+    "q": "900 mm ka corridor. Do log aamne-saamne aa gaye. Kya hoga?",
+    "o": [
+     "Aaram se nikal jayenge",
+     "Ek ko side hona padega",
+     "Wheelchair bhi saath nikal jayegi"
+    ],
+    "a": 1,
+    "e": "Do logon ko lagbhag 1200 mm chahiye. 900 mm sirf ek ke liye comfortable hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Plot 9 m wide, dono side 1.5 m setback. Building ki max width?",
+    "o": [
+     "9 m",
+     "7.5 m",
+     "6 m"
+    ],
+    "a": 2,
+    "e": "9 − 1.5 − 1.5 = 6 m. Setback dono taraf se ghatao",
+    "dg": "plot",
+    "dp": {
+     "plot": "Plot 9 m wide",
+     "bldg": "? m"
+    }
+   },
+   {
+    "q": "Garam-sookhe climate (Rajasthan) mein courtyard house kyun kaam karta hai?",
+    "o": [
+     "Sirf sundar dikhta hai",
+     "Raat ki thandi hawa jama, din mein chhaya",
+     "Zyada kamre bante hain"
+    ],
+    "a": 1,
+    "e": "Courtyard raat mein thandi hawa pakadta hai aur din mein uski diwaron se chhaya milti hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kitchen work triangle (sink, stove, fridge) ka total perimeter ideal kitna?",
+    "o": [
+     "1 se 2 m",
+     "4 se 8 m",
+     "10 se 12 m"
+    ],
+    "a": 1,
+    "e": "Bahut chhota = bheed, bahut bada = zyada chalna. Lagbhag 4 se 8 m sabse efficient",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1:100 drawing pe kamra 4.5 cm lamba hai. Asli length?",
+    "o": [
+     "45 cm",
+     "4.5 m",
+     "45 m"
+    ],
+    "a": 1,
+    "e": "1 cm = 100 cm = 1 m. To 4.5 cm = 4.5 m",
+    "dg": "scale",
+    "dp": {
+     "label": "1:100",
+     "cm": 4.5,
+     "dl": "? m"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 2,
+  "short": "STRUCTURE",
+  "title": [
+   "STRUCTURE",
+   "SENSE"
+  ],
+  "hook": "Beam aur load ko feel kar sakte ho?",
+  "ask": "Kaunsa sawaal sabse tricky laga?",
+  "next": "Next: Stair logic quiz",
+  "qs": [
+   {
+    "q": "Is simply supported beam pe uniform load hai. Maximum bending moment kahan aayega?",
+    "o": [
+     "Supports pe",
+     "Beech mein (midspan)",
+     "Quarter span pe"
+    ],
+    "a": 1,
+    "e": "UDL wale simply supported beam mein max moment midspan pe: wL²/8",
+    "dg": "beam_udl",
+    "dp": {
+     "label": "w kN/m",
+     "span": "L"
+    }
+   },
+   {
+    "q": "RCC simply supported beam mein main tension steel kahan rakhte hain?",
+    "o": [
+     "Upar (top)",
+     "Neeche (bottom)",
+     "Beech mein"
+    ],
+    "a": 1,
+    "e": "Neeche tension aata hai (beam neeche ki taraf jhukta hai), isliye main bars bottom mein",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Balcony jaisa cantilever: main steel kahan chahiye?",
+    "o": [
+     "Top mein",
+     "Bottom mein",
+     "Dono same"
+    ],
+    "a": 0,
+    "e": "Cantilever upar se khinchta hai (hogging), tension top mein hoti hai",
+    "dg": "cantilever",
+    "dp": {
+     "label": "P",
+     "span": "L",
+     "ask": true
+    }
+   },
+   {
+    "q": "Same UDL, span double kar diya. Max bending moment kitna ho jayega?",
+    "o": [
+     "2 guna",
+     "4 guna",
+     "8 guna"
+    ],
+    "a": 1,
+    "e": "M = wL²/8, L do guna to L² chaar guna",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Beam ki depth double karo (width same). Stiffness (I) kitni badhegi?",
+    "o": [
+     "2 guna",
+     "4 guna",
+     "8 guna"
+    ],
+    "a": 2,
+    "e": "I = bd³/12. Depth ka cube: 2³ = 8 guna. Isliye beams gehri hoti hain",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Is truss pe upar se load hai. Top chord mein kya force hogi?",
+    "o": [
+     "Tension",
+     "Compression",
+     "Zero"
+    ],
+    "a": 1,
+    "e": "Gravity load mein top chord compression, bottom chord tension",
+    "dg": "truss",
+    "dp": {
+     "hl": "top"
+    }
+   }
+  ],
+  "intro_dg": "beam_udl",
+  "intro_dp": {
+   "label": "",
+   "span": ""
+  }
+ },
+ {
+  "ep": 3,
+  "short": "STAIRS",
+  "title": [
+   "STAIR",
+   "LOGIC"
+  ],
+  "hook": "Seedhi banana itna easy nahi",
+  "ask": "Tumhare ghar ki seedhi comfortable hai?",
+  "next": "Next: Drawing & scale quiz",
+  "qs": [
+   {
+    "q": "Comfortable stair ke liye kaunsa rule use hota hai?",
+    "o": [
+     "R + T = 300 mm",
+     "2R + T ≈ 600-630 mm",
+     "R × T = 1000"
+    ],
+    "a": 1,
+    "e": "Blondel rule: 2 riser + 1 tread ≈ ek normal kadam",
+    "dg": "stair",
+    "dp": {
+     "r": "R",
+     "tr": "T"
+    }
+   },
+   {
+    "q": "Floor-to-floor 3000 mm, riser 150 mm. Kitne risers lagenge?",
+    "o": [
+     "18",
+     "20",
+     "22"
+    ],
+    "a": 1,
+    "e": "3000 / 150 = 20 risers",
+    "dg": "stair",
+    "dp": {
+     "r": "150",
+     "tr": "T",
+     "height": "3000"
+    }
+   },
+   {
+    "q": "Usi seedhi ki ek straight flight mein treads kitne honge?",
+    "o": [
+     "19",
+     "20",
+     "21"
+    ],
+    "a": 0,
+    "e": "Treads = risers - 1. Aakhri step floor khud hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "NBC ke hisaab se residential stair mein riser maximum kitna?",
+    "o": [
+     "150 mm",
+     "190 mm",
+     "230 mm"
+    ],
+    "a": 1,
+    "e": "NBC 2016: residential mein riser max 190 mm, tread min 250 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Usi residential stair mein tread minimum kitna?",
+    "o": [
+     "200 mm",
+     "250 mm",
+     "350 mm"
+    ],
+    "a": 1,
+    "e": "Residential: tread kam se kam 250 mm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Comfortable stair ka pitch (angle) roughly kitna hota hai?",
+    "o": [
+     "15-20°",
+     "30-35°",
+     "50-55°"
+    ],
+    "a": 1,
+    "e": "~30-35° comfortable. Zyada steep = ladder jaisa",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "stair",
+  "intro_dp": {
+   "r": "",
+   "tr": ""
+  }
+ },
+ {
+  "ep": 4,
+  "short": "DRAWING",
+  "title": [
+   "DRAWING",
+   "& SCALE"
+  ],
+  "hook": "Drawing padhna aata hai?",
+  "ask": "Tumhe kaunsa scale sabse zyada use karna padta hai?",
+  "next": "Next: Sun & climate quiz",
+  "qs": [
+   {
+    "q": "1:50 scale pe 6 cm ki line asli mein kitni hai?",
+    "o": [
+     "30 cm",
+     "3 m",
+     "30 m"
+    ],
+    "a": 1,
+    "e": "6 cm × 50 = 300 cm = 3 m",
+    "dg": "scale",
+    "dp": {
+     "label": "1:50",
+     "cm": 6,
+     "dl": "? m"
+    }
+   },
+   {
+    "q": "30 m lamba plot A3 sheet (420 mm) pe. Sabse bada scale jo fit hoga?",
+    "o": [
+     "1:50",
+     "1:100",
+     "1:200"
+    ],
+    "a": 1,
+    "e": "1:100 pe 30 m = 300 mm (fit). 1:50 pe 600 mm (fit nahi)",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Section drawing mein jo element CUT ho raha hai woh kaise dikhaate hain?",
+    "o": [
+     "Halki line",
+     "Sabse moti line / poché",
+     "Dotted line"
+    ],
+    "a": 1,
+    "e": "Cut elements sabse heavy line weight ya fill (poché) mein",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Hidden edge (jo dikh nahi raha) ka convention?",
+    "o": [
+     "Dashed line",
+     "Chain line",
+     "Thick line"
+    ],
+    "a": 0,
+    "e": "Hidden = dashed. Centre line = chain (dash-dot)",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1:100 drawing pe room 4 cm × 3 cm. Asli area?",
+    "o": [
+     "1.2 m²",
+     "12 m²",
+     "120 m²"
+    ],
+    "a": 1,
+    "e": "4 m × 3 m = 12 m²",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1:200 pe drawing ko 1:100 pe print karo. Size kya hoga?",
+    "o": [
+     "Aadha",
+     "Double",
+     "Same"
+    ],
+    "a": 1,
+    "e": "1:100 bada scale hai, har line double lambi dikhegi",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "scale",
+  "intro_dp": {
+   "label": "1:100",
+   "cm": 6,
+   "dl": ""
+  }
+ },
+ {
+  "ep": 5,
+  "short": "CLIMATE",
+  "title": [
+   "SUN &",
+   "CLIMATE"
+  ],
+  "hook": "Building ko garmi se kaise bachaoge?",
+  "ask": "Tumhara room kis direction mein hai?",
+  "next": "Next: Brick & masonry quiz",
+  "qs": [
+   {
+    "q": "India mein garmiyon ki shaam sabse zyada heat kis facade pe?",
+    "o": [
+     "North",
+     "East",
+     "West"
+    ],
+    "a": 2,
+    "e": "Dopahar baad ka low sun + garam hawa: west facade sabse garam",
+    "dg": "compass",
+    "dp": {
+     "hl": "W"
+    }
+   },
+   {
+    "q": "Horizontal overhang (chajja) sabse effective kis facade pe?",
+    "o": [
+     "South",
+     "East",
+     "West"
+    ],
+    "a": 0,
+    "e": "South pe sun ooncha hota hai, chhota overhang hi chhaya de deta hai",
+    "dg": "sun",
+    "dp": {
+     "alt": 70,
+     "oh": 150,
+     "label": "High sun"
+    }
+   },
+   {
+    "q": "East/West facade pe low sun ke liye better shading?",
+    "o": [
+     "Horizontal chajja",
+     "Vertical fins / jaali",
+     "Kuch nahi"
+    ],
+    "a": 1,
+    "e": "Low angle sun horizontal chajja ke neeche se aa jata hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Jaisalmer (hot-dry) mein mote walls aur courtyard kyun?",
+    "o": [
+     "Sasta hai",
+     "Thermal mass + time lag",
+     "Sundar lagta hai"
+    ],
+    "a": 1,
+    "e": "Moti wall din ki garmi der se andar bhejti hai, raat tak",
+    "dg": "wall",
+    "dp": {}
+   },
+   {
+    "q": "Kerala (warm-humid) mein design ki sabse badi priority?",
+    "o": [
+     "Thick walls",
+     "Cross ventilation",
+     "Chhoti windows"
+    ],
+    "a": 1,
+    "e": "Humidity mein hawa ka bahav hi comfort deta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Chandigarh ki buildings pe brise-soleil kis liye?",
+    "o": [
+     "Decoration",
+     "Sun aur glare control",
+     "Earthquake"
+    ],
+    "a": 1,
+    "e": "Corbusier ne deep concrete fins se dhoop aur glare control kiya",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "sun",
+  "intro_dp": {
+   "alt": 60,
+   "oh": 120,
+   "label": ""
+  }
+ },
+ {
+  "ep": 6,
+  "short": "MASONRY",
+  "title": [
+   "BRICK &",
+   "MASONRY"
+  ],
+  "hook": "Diwar dekho aur bond pehchaano",
+  "ask": "Tumne site pe kaunsa bond sabse zyada dekha?",
+  "next": "Next: Structural forms quiz",
+  "qs": [
+   {
+    "q": "Is diwar mein ek course headers, ek course stretchers. Kaunsa bond?",
+    "o": [
+     "Flemish",
+     "English",
+     "Stretcher"
+    ],
+    "a": 1,
+    "e": "English bond: alternate courses of headers aur stretchers",
+    "dg": "bond",
+    "dp": {
+     "kind": "english"
+    }
+   },
+   {
+    "q": "Har course mein header-stretcher alternate. Kaunsa bond?",
+    "o": [
+     "English",
+     "Flemish",
+     "Rat-trap"
+    ],
+    "a": 1,
+    "e": "Flemish bond: har course mein H-S-H-S",
+    "dg": "bond",
+    "dp": {
+     "kind": "flemish"
+    }
+   },
+   {
+    "q": "Sirf stretchers, half overlap. Ye kis wall ke liye?",
+    "o": [
+     "Half brick (partition)",
+     "1 brick load bearing",
+     "Foundation"
+    ],
+    "a": 0,
+    "e": "Stretcher bond se sirf half-brick thick wall banti hai",
+    "dg": "bond",
+    "dp": {
+     "kind": "stretcher"
+    }
+   },
+   {
+    "q": "Queen closer kya hota hai?",
+    "o": [
+     "Lambai mein aadhi kati eent",
+     "Chaudai mein aadhi kati eent",
+     "Kona kata hua"
+    ],
+    "a": 1,
+    "e": "Queen closer: brick ko width mein aadha (lambai ke along) kaatna",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Modular brick + mortar ka nominal size?",
+    "o": [
+     "190×90×90",
+     "200×100×100",
+     "230×115×75"
+    ],
+    "a": 1,
+    "e": "190×90×90 brick + 10 mm joint = 200×100×100 module",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Laurie Baker ka rat-trap bond kya bachata hai?",
+    "o": [
+     "Cement nahi lagta",
+     "Kam eent + andar cavity",
+     "Plaster ka time"
+    ],
+    "a": 1,
+    "e": "Bricks on edge: ~20-25% kam eent aur cavity se insulation",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "bond",
+  "intro_dp": {
+   "kind": "english"
+  }
+ },
+ {
+  "ep": 7,
+  "short": "FORMS",
+  "title": [
+   "STRUCTURAL",
+   "FORMS"
+  ],
+  "hook": "Shape hi structure hai",
+  "ask": "Tumhara favourite structural form kaunsa hai?",
+  "next": "Next: Masters of architecture",
+  "qs": [
+   {
+    "q": "Arch load ko mainly kis force mein carry karta hai?",
+    "o": [
+     "Tension",
+     "Compression",
+     "Torsion"
+    ],
+    "a": 1,
+    "e": "Arch ka har hissa dabaav (compression) mein, isliye stone se ban jata hai",
+    "dg": "arch",
+    "dp": {
+     "kind": "semi"
+    }
+   },
+   {
+    "q": "Suspension bridge ke cables kis force mein?",
+    "o": [
+     "Tension",
+     "Compression",
+     "Bending"
+    ],
+    "a": 0,
+    "e": "Cable sirf kheench (tension) le sakta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Dome ka neeche wala hissa bahar phailna chahta hai. Kaun rokta hai?",
+    "o": [
+     "Tension ring",
+     "Column",
+     "Window"
+    ],
+    "a": 0,
+    "e": "Base pe tension ring outward thrust ko pakadti hai",
+    "dg": "dome",
+    "dp": {}
+   },
+   {
+    "q": "Semicircular vs pointed arch: kiska horizontal thrust kam?",
+    "o": [
+     "Semicircular",
+     "Pointed",
+     "Dono same"
+    ],
+    "a": 1,
+    "e": "Pointed arch load ko zyada vertical bhejta hai: Gothic ka secret",
+    "dg": "arch",
+    "dp": {
+     "kind": "pointed"
+    }
+   },
+   {
+    "q": "Beamless flat slab mein column ke paas sabse bada khatra?",
+    "o": [
+     "Punching shear",
+     "Rusting",
+     "Sound"
+    ],
+    "a": 0,
+    "e": "Column slab ko 'punch' kar sakta hai: isliye drops/capitals",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Patla shell roof itna strong kaise?",
+    "o": [
+     "Mota steel",
+     "Curvature (form)",
+     "Paint"
+    ],
+    "a": 1,
+    "e": "Curve load ko surface ke andar membrane forces mein baant deta hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "dome",
+  "intro_dp": {}
+ },
+ {
+  "ep": 8,
+  "short": "MASTERS",
+  "title": [
+   "THINK LIKE",
+   "THE MASTERS"
+  ],
+  "hook": "Quote se architect pehchano",
+  "ask": "Kaunse architect ki philosophy tumhe sabse sahi lagti hai?",
+  "next": "Next: Byelaws math quiz",
+  "qs": [
+   {
+    "q": "'Form follows function' kisne kaha?",
+    "o": [
+     "Le Corbusier",
+     "Louis Sullivan",
+     "Frank Gehry"
+    ],
+    "a": 1,
+    "e": "Louis Sullivan, Chicago school, 1896",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "'Less is more' kiska motto tha?",
+    "o": [
+     "Mies van der Rohe",
+     "Zaha Hadid",
+     "Gaudi"
+    ],
+    "a": 0,
+    "e": "Mies van der Rohe: minimal, glass aur steel",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Corbusier ke 5 points mein kaunsa NAHI hai?",
+    "o": [
+     "Pilotis",
+     "Roof garden",
+     "Ornamented facade",
+     "Free plan"
+    ],
+    "a": 2,
+    "e": "5 points: pilotis, free plan, free facade, ribbon window, roof garden",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "'A house is a machine for living in' kisne likha?",
+    "o": [
+     "Le Corbusier",
+     "Laurie Baker",
+     "Louis Kahn"
+    ],
+    "a": 0,
+    "e": "Le Corbusier, Vers une architecture (1923)",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "B.V. Doshi ke Sangath ki vaulted roofs pe kya laga hai?",
+    "o": [
+     "Glass",
+     "Toote china tiles ka mosaic",
+     "Steel sheet"
+    ],
+    "a": 1,
+    "e": "White china mosaic: heat reflect karta hai, waste reuse",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Louis Kahn ne IIM Ahmedabad mein mainly kaunsa material use kiya?",
+    "o": [
+     "Exposed brick",
+     "Glass curtain",
+     "Timber"
+    ],
+    "a": 0,
+    "e": "Exposed brick + concrete ties: Kahn ka iconic campus",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "arch",
+  "intro_dp": {
+   "kind": "semi"
+  }
+ },
+ {
+  "ep": 9,
+  "short": "BYELAWS",
+  "title": [
+   "BYELAWS",
+   "MATH"
+  ],
+  "hook": "Plot pe kitna bana sakte ho?",
+  "ask": "Tumhare sheher mein FAR kitna hai, pata hai?",
+  "next": "Next: Materials quiz",
+  "qs": [
+   {
+    "q": "Plot 200 m², FAR 1.5. Maximum total built-up area?",
+    "o": [
+     "150 m²",
+     "300 m²",
+     "400 m²"
+    ],
+    "a": 1,
+    "e": "Built-up = Plot × FAR = 200 × 1.5 = 300 m²",
+    "dg": "plot",
+    "dp": {
+     "plot": "Plot 200 m²",
+     "bldg": "FAR 1.5"
+    }
+   },
+   {
+    "q": "Usi plot pe ground coverage 60%. Max footprint?",
+    "o": [
+     "60 m²",
+     "120 m²",
+     "160 m²"
+    ],
+    "a": 1,
+    "e": "200 × 0.6 = 120 m²",
+    "dg": "plot",
+    "dp": {
+     "plot": "Plot 200 m²",
+     "bldg": "60%"
+    }
+   },
+   {
+    "q": "FAR 1.5 aur coverage 50%. Puri FAR use karne ke liye kitne floors?",
+    "o": [
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 1,
+    "e": "Floors = FAR / coverage = 1.5 / 0.5 = 3",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Setback ka asli purpose?",
+    "o": [
+     "Parking",
+     "Light, hawa aur fire safety",
+     "Sundar facade"
+    ],
+    "a": 1,
+    "e": "Buildings ke beech gap = daylight, ventilation, fire access",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Plot 500 m², FAR 2, coverage 40%. Kitne floors?",
+    "o": [
+     "4",
+     "5",
+     "6"
+    ],
+    "a": 1,
+    "e": "Built-up 1000 m², footprint 200 m² → 5 floors",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Density ko planning mein kaise naapte hain?",
+    "o": [
+     "Floors per building",
+     "Dwelling units / hectare",
+     "Roads per km"
+    ],
+    "a": 1,
+    "e": "DU/ha ya persons/ha: sheher kitna 'bhara' hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "plot",
+  "intro_dp": {
+   "plot": "",
+   "bldg": ""
+  }
+ },
+ {
+  "ep": 10,
+  "short": "MATERIALS",
+  "title": [
+   "MATERIAL",
+   "SCIENCE"
+  ],
+  "hook": "Concrete aur steel ki dosti samjho",
+  "ask": "Tumhara favourite material kaunsa hai aur kyun?",
+  "next": "Next: Human scale quiz",
+  "qs": [
+   {
+    "q": "Concrete kis mein strong hai?",
+    "o": [
+     "Compression",
+     "Tension",
+     "Dono equal"
+    ],
+    "a": 0,
+    "e": "Concrete dabaav sahta hai, kheench mein ~10% hi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "RCC mein steel kyun daalte hain?",
+    "o": [
+     "Weight badhane",
+     "Tension lene ke liye",
+     "Rang ke liye"
+    ],
+    "a": 1,
+    "e": "Steel tension leta hai, concrete compression: perfect team",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "M20 concrete ka matlab?",
+    "o": [
+     "20 kg cement",
+     "28 din pe 20 N/mm² strength",
+     "20% water"
+    ],
+    "a": 1,
+    "e": "Characteristic compressive strength 20 MPa at 28 days",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Curing kyun zaroori hai?",
+    "o": [
+     "Colour ke liye",
+     "Hydration chalti rahe",
+     "Sukhane ke liye"
+    ],
+    "a": 1,
+    "e": "Paani se cement ki hydration poori hoti hai → strength",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kiska thermal mass sabse zyada?",
+    "o": [
+     "Glass",
+     "Timber",
+     "Concrete"
+    ],
+    "a": 2,
+    "e": "Heavy, dense materials garmi store karte hain",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Steel aur concrete saath kaam kyun kar paate hain?",
+    "o": [
+     "Same colour",
+     "Almost same thermal expansion",
+     "Same weight"
+    ],
+    "a": 1,
+    "e": "Dono ka expansion coefficient lagbhag barabar: crack nahi hote",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "footing",
+  "intro_dp": {
+   "load": "",
+   "soil": ""
+  }
+ },
+ {
+  "ep": 11,
+  "short": "HUMAN SCALE",
+  "title": [
+   "HUMAN",
+   "SCALE"
+  ],
+  "hook": "Insaan ke hisaab se design",
+  "ask": "Tumhare ghar ka kaunsa cheez galat size ka hai?",
+  "next": "Next: Indian architecture quiz",
+  "qs": [
+   {
+    "q": "India mein standard door height?",
+    "o": [
+     "1800 mm",
+     "2100 mm",
+     "2600 mm"
+    ],
+    "a": 1,
+    "e": "2100 mm: aadmi + clearance",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kitchen counter ki comfortable height?",
+    "o": [
+     "650 mm",
+     "850 mm",
+     "1100 mm"
+    ],
+    "a": 1,
+    "e": "~800-900 mm, kohni se thoda neeche",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Dining table ki height?",
+    "o": [
+     "600 mm",
+     "750 mm",
+     "950 mm"
+    ],
+    "a": 1,
+    "e": "~750 mm standard",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Wheelchair ko 180° ghoomne ke liye clear circle?",
+    "o": [
+     "900 mm",
+     "1200 mm",
+     "1500 mm"
+    ],
+    "a": 2,
+    "e": "1500 mm diameter turning space",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Accessible ramp ki maximum slope?",
+    "o": [
+     "1:5",
+     "1:12",
+     "1:30"
+    ],
+    "a": 1,
+    "e": "1:12: har 12 m mein 1 m upar",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Sofa ki seat height roughly?",
+    "o": [
+     "300 mm",
+     "420 mm",
+     "600 mm"
+    ],
+    "a": 1,
+    "e": "~400-450 mm, ghutne ke level",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "stair",
+  "intro_dp": {
+   "r": "",
+   "tr": ""
+  }
+ },
+ {
+  "ep": 12,
+  "short": "INDIAN ARCH",
+  "title": [
+   "INDIAN",
+   "ARCHITECTURE"
+  ],
+  "hook": "Hamari virasat ka science",
+  "ask": "Kaunsi Indian building tumhe sabse inspire karti hai?",
+  "next": "Next: Light & acoustics quiz",
+  "qs": [
+   {
+    "q": "Stepwell (baoli) ka main kaam?",
+    "o": [
+     "Sirf decoration",
+     "Paani store + thanda microclimate",
+     "Fort ka entry"
+    ],
+    "a": 1,
+    "e": "Gehri seedhiyan paani tak, neeche temperature kam",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Jaali kya-kya karti hai?",
+    "o": [
+     "Sirf privacy",
+     "Hawa, diffused light aur privacy",
+     "Sirf sundar"
+    ],
+    "a": 1,
+    "e": "Chhote holes hawa tez karte hain aur glare kam",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Nagara style temple ka tower kya kehlata hai?",
+    "o": [
+     "Gopuram",
+     "Shikhara",
+     "Mandapa"
+    ],
+    "a": 1,
+    "e": "North Indian Nagara = curvilinear shikhara",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Dravida temples mein garbhagriha ke upar wala tower?",
+    "o": [
+     "Vimana",
+     "Shikhara",
+     "Stupa"
+    ],
+    "a": 0,
+    "e": "South Indian: vimana; gateway = gopuram",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Mughal charbagh kya hai?",
+    "o": [
+     "4 gates wala fort",
+     "Paani ki nehron se 4 hisson mein garden",
+     "4 floor mahal"
+    ],
+    "a": 1,
+    "e": "Persian paradise garden, Taj Mahal mein bhi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Hawa Mahal ke itne jharokhe kyun?",
+    "o": [
+     "Light ke liye bas",
+     "Shahi auratein bina dikhe dekh sakein + hawa",
+     "Defense"
+    ],
+    "a": 1,
+    "e": "Purdah + cross ventilation: naam hi 'Hawa' Mahal",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "dome",
+  "intro_dp": {}
+ },
+ {
+  "ep": 13,
+  "short": "LIGHT & SOUND",
+  "title": [
+   "LIGHT &",
+   "SOUND"
+  ],
+  "hook": "Daylight aur acoustics ka dimaag",
+  "ask": "Tumhara studio ka light kaisa hai?",
+  "next": "Next: Foundations quiz",
+  "qs": [
+   {
+    "q": "Art studios mein north light kyun pasand ki jaati hai?",
+    "o": [
+     "Sasti",
+     "Diffused, din bhar consistent",
+     "Garam"
+    ],
+    "a": 1,
+    "e": "India mein north se direct sun nahi aata: soft light",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Light source se doori double. Intensity kitni?",
+    "o": [
+     "Aadhi",
+     "Ek-chauthai",
+     "Same"
+    ],
+    "a": 1,
+    "e": "Inverse square law: 1/d²",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Hall mein echo (reverberation) kya badhata hai?",
+    "o": [
+     "Carpet",
+     "Hard reflective surfaces",
+     "Curtains"
+    ],
+    "a": 1,
+    "e": "Hard surfaces sound reflect karte hain, absorb nahi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Auditorium mein concave rear wall ka problem?",
+    "o": [
+     "Sound focus / echo",
+     "Zyada light",
+     "Kuch nahi"
+    ],
+    "a": 0,
+    "e": "Concave surface sound ko ek point pe focus karti hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Light shelf ka kaam?",
+    "o": [
+     "Books rakhna",
+     "Daylight andar gehri bhejna + shade",
+     "Decoration"
+    ],
+    "a": 1,
+    "e": "Upar ki surface light ko ceiling pe bounce karti hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Daylight factor kis sky condition pe naapa jaata hai?",
+    "o": [
+     "Clear sunny",
+     "Overcast",
+     "Raat"
+    ],
+    "a": 1,
+    "e": "Overcast sky standard: direction se independent ratio",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "sun",
+  "intro_dp": {
+   "alt": 40,
+   "oh": 0,
+   "label": ""
+  }
+ },
+ {
+  "ep": 14,
+  "short": "FOUNDATION",
+  "title": [
+   "FOUNDATION",
+   "FIRST"
+  ],
+  "hook": "Jo dikhta nahi, wahi sabse zaroori",
+  "ask": "Tumne kabhi site pe foundation banti dekhi hai?",
+  "next": "Next: Roofs & water quiz",
+  "qs": [
+   {
+    "q": "300 kN column load, soil SBC 150 kN/m². Footing area kitna?",
+    "o": [
+     "1 m²",
+     "2 m²",
+     "4.5 m²"
+    ],
+    "a": 1,
+    "e": "Area = Load / SBC = 300 / 150 = 2 m²",
+    "dg": "footing",
+    "dp": {
+     "load": "300 kN",
+     "soil": "SBC 150 kN/m²"
+    }
+   },
+   {
+    "q": "Black cotton soil ki problem?",
+    "o": [
+     "Bahut hard",
+     "Swelling aur shrinkage",
+     "Bahut ret"
+    ],
+    "a": 1,
+    "e": "Geela hone pe phoolti, sookhne pe sikudti: cracks",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Black cotton soil ke liye common Indian solution?",
+    "o": [
+     "Under-reamed piles",
+     "Kuch nahi",
+     "Sirf PCC"
+    ],
+    "a": 0,
+    "e": "Bulb wale piles active zone ke neeche anchor karte hain",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Raft foundation kab use hoti hai?",
+    "o": [
+     "Hard rock pe",
+     "Weak soil / footings overlap",
+     "Sirf garden mein"
+    ],
+    "a": 1,
+    "e": "Jab alag footings bahut badi ho jaayein, ek slab hi behtar",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "DPC (damp proof course) kahan aur kyun?",
+    "o": [
+     "Roof pe, rain ke liye",
+     "Plinth pe, rising damp rokne",
+     "Window pe"
+    ],
+    "a": 1,
+    "e": "Zameen ki nami ko diwar mein upar chadhne se rokta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "PCC bed footing ke neeche kyun?",
+    "o": [
+     "Strength ke liye",
+     "Level base + soil-steel contact se bachao",
+     "Colour"
+    ],
+    "a": 1,
+    "e": "Saaf, level surface; steel ko mitti se door",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "footing",
+  "intro_dp": {
+   "load": "P",
+   "soil": "SBC"
+  }
+ },
+ {
+  "ep": 15,
+  "short": "ROOFS",
+  "title": [
+   "ROOFS &",
+   "RAIN"
+  ],
+  "hook": "Chhat ka engineering",
+  "ask": "Tumhare sheher mein kaunsa roof type common hai?",
+  "next": "Next: Architecture styles quiz",
+  "qs": [
+   {
+    "q": "Ye roof type pehchano:",
+    "o": [
+     "Gable",
+     "Hip",
+     "Shed"
+    ],
+    "a": 1,
+    "e": "Hip: chaaron taraf slope",
+    "dg": "roof",
+    "dp": {
+     "kind": "hip"
+    }
+   },
+   {
+    "q": "Ye roof type pehchano:",
+    "o": [
+     "Mansard",
+     "Gable",
+     "Flat"
+    ],
+    "a": 0,
+    "e": "Mansard: double slope, attic space milta hai",
+    "dg": "roof",
+    "dp": {
+     "kind": "mansard"
+    }
+   },
+   {
+    "q": "Tez hawa (cyclone area) mein kaunsa roof behtar?",
+    "o": [
+     "Gable",
+     "Hip",
+     "Dono same"
+    ],
+    "a": 1,
+    "e": "Hip roof ke sab sides braced + aerodynamic",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Roof 100 m², rainfall 1000 mm, runoff coeff 0.8. Kitna paani?",
+    "o": [
+     "8,000 L",
+     "80,000 L",
+     "8,00,000 L"
+    ],
+    "a": 1,
+    "e": "100 × 1 × 0.8 = 80 m³ = 80,000 litres",
+    "dg": "rain",
+    "dp": {
+     "label": "Roof 100 m²"
+    }
+   },
+   {
+    "q": "Chajje ke neeche drip mould / throating ka kaam?",
+    "o": [
+     "Sundar edge",
+     "Paani ko diwar se door girana",
+     "Light"
+    ],
+    "a": 1,
+    "e": "Groove paani ko diwar pe behne se rokta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Green roof ke do bade fayde?",
+    "o": [
+     "Sasta + halka",
+     "Kam heat gain + kam runoff",
+     "Zyada light"
+    ],
+    "a": 1,
+    "e": "Insulation + paani hold karta hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "roof",
+  "intro_dp": {
+   "kind": "gable"
+  }
+ },
+ {
+  "ep": 16,
+  "short": "STYLES",
+  "title": [
+   "STYLE",
+   "DETECTIVE"
+  ],
+  "hook": "Feature dekho, era pehchano",
+  "ask": "Kaunsa architectural style tumhara favourite hai?",
+  "next": "Next: Chandigarh planning quiz",
+  "qs": [
+   {
+    "q": "Raw exposed concrete kis movement ki pehchaan?",
+    "o": [
+     "Baroque",
+     "Brutalism",
+     "Art Nouveau"
+    ],
+    "a": 1,
+    "e": "Béton brut = raw concrete → Brutalism",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Gothic cathedrals ki structural innovation?",
+    "o": [
+     "Flying buttress",
+     "Steel frame",
+     "Dome"
+    ],
+    "a": 0,
+    "e": "Bahar se diwar ko support: badi stained glass windows possible",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kis classical order ke capital pe scroll (volute) hota hai?",
+    "o": [
+     "Doric",
+     "Ionic",
+     "Corinthian"
+    ],
+    "a": 1,
+    "e": "Ionic = scrolls; Corinthian = acanthus leaves",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Bauhaus school kahan shuru hua?",
+    "o": [
+     "Paris",
+     "Weimar, Germany",
+     "London"
+    ],
+    "a": 1,
+    "e": "1919, Walter Gropius, Weimar",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Deconstructivism se jude architect?",
+    "o": [
+     "Frank Gehry, Zaha Hadid",
+     "Palladio",
+     "Gaudi"
+    ],
+    "a": 0,
+    "e": "Fragmented, non-rectilinear forms",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Art Deco ki pehchaan?",
+    "o": [
+     "Geometric patterns, zigzag",
+     "Raw concrete",
+     "Flying buttress"
+    ],
+    "a": 0,
+    "e": "Mumbai ka Marine Drive Art Deco ke liye famous",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "arch",
+  "intro_dp": {
+   "kind": "pointed"
+  }
+ },
+ {
+  "ep": 17,
+  "short": "CHANDIGARH",
+  "title": [
+   "CHANDIGARH",
+   "PLANNING"
+  ],
+  "hook": "Planner ki nazar se sheher",
+  "ask": "Tumhare hisaab se Chandigarh ka plan kitna successful hai?",
+  "next": "Next: Construction logic quiz",
+  "qs": [
+   {
+    "q": "Chandigarh mein V7 roads kis ke liye hain?",
+    "o": [
+     "Heavy traffic",
+     "Pedestrians aur cycles",
+     "Highway"
+    ],
+    "a": 1,
+    "e": "V7: green belts mein paidal aur cycle tracks",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Sector ka shopping street kaunsi V hai?",
+    "o": [
+     "V2",
+     "V4",
+     "V6"
+    ],
+    "a": 1,
+    "e": "V4: sector ke andar market street",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Capitol Complex sheher ke kis hisse mein?",
+    "o": [
+     "South",
+     "North (head)",
+     "Centre"
+    ],
+    "a": 1,
+    "e": "City as body: Capitol = sir, uttar mein Shivalik ke paas",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Ek Chandigarh sector roughly kitna bada?",
+    "o": [
+     "400 × 600 m",
+     "800 × 1200 m",
+     "2 × 3 km"
+    ],
+    "a": 1,
+    "e": "~800 m × 1200 m self-contained unit",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Leisure Valley kis natural feature ke saath banaya gaya?",
+    "o": [
+     "Seasonal stream / nala",
+     "Railway",
+     "Highway"
+    ],
+    "a": 0,
+    "e": "Natural drainage line ko green spine bana diya",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Periphery Control Act ka purpose?",
+    "o": [
+     "Tax",
+     "Sheher ke aas-paas unplanned growth rokna",
+     "Traffic"
+    ],
+    "a": 1,
+    "e": "Green belt bachaane ke liye, 1952",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "plot",
+  "intro_dp": {
+   "plot": "",
+   "bldg": ""
+  }
+ },
+ {
+  "ep": 18,
+  "short": "CONSTRUCTION",
+  "title": [
+   "SITE",
+   "LOGIC"
+  ],
+  "hook": "Site pe kya, kyun, kab",
+  "ask": "Site visit pe tumne kya seekha?",
+  "next": "Next: Green building quiz",
+  "qs": [
+   {
+    "q": "Reinforcement pe concrete cover kyun?",
+    "o": [
+     "Weight",
+     "Corrosion + fire protection",
+     "Shape"
+    ],
+    "a": 1,
+    "e": "Steel ko nami aur aag se bachata hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Normal slab (span ≤ 4.5 m) ke props kitne din baad hatate hain?",
+    "o": [
+     "1 din",
+     "7 din",
+     "28 din"
+    ],
+    "a": 1,
+    "e": "IS 456 guideline: 7 din (OPC)",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Expansion joint kyun dete hain?",
+    "o": [
+     "Decoration",
+     "Thermal movement ke cracks se bachne",
+     "Paani ke liye"
+    ],
+    "a": 1,
+    "e": "Lambi buildings garmi-sardi mein phailti-sikudti hain",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Concrete mein honeycombing ka main kaaran?",
+    "o": [
+     "Zyada cement",
+     "Poor compaction",
+     "Zyada curing"
+    ],
+    "a": 1,
+    "e": "Vibrator na chalana → hawa ke pockets",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Lap length kya hai?",
+    "o": [
+     "Bar ki total length",
+     "Do bars ka overlap jo force transfer kare",
+     "Slab ki moti"
+    ],
+    "a": 1,
+    "e": "Overlap se force ek bar se doosre mein jaata hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Plinth beam ka kaam?",
+    "o": [
+     "Sirf sundar",
+     "Columns ko baandhna + differential settlement rokna",
+     "Paani"
+    ],
+    "a": 1,
+    "e": "Ground level pe frame ko tie karta hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "beam_udl",
+  "intro_dp": {
+   "label": "",
+   "span": ""
+  }
+ },
+ {
+  "ep": 19,
+  "short": "GREEN",
+  "title": [
+   "GREEN",
+   "BUILDING"
+  ],
+  "hook": "Bina AC thanda ghar?",
+  "ask": "Tum apne ghar mein kaunsa green idea lagaoge?",
+  "next": "Next: Naya season jald hi",
+  "qs": [
+   {
+    "q": "Long axis kis direction mein rakhein (India)?",
+    "o": [
+     "North-South",
+     "East-West",
+     "Farak nahi"
+    ],
+    "a": 1,
+    "e": "Lambe facades north-south face karein: kam west sun",
+    "dg": "compass",
+    "dp": {
+     "hl": "NS"
+    }
+   },
+   {
+    "q": "Wind tower (badgir) kaise kaam karta hai?",
+    "o": [
+     "Fan se",
+     "Upar ki hawa pakad ke andar + stack effect",
+     "Paani se"
+    ],
+    "a": 1,
+    "e": "Traditional passive cooling: Iran se Rajasthan tak",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Trombe wall kis climate ke liye?",
+    "o": [
+     "Thanda (sun se heat store)",
+     "Garam humid",
+     "Kahi nahi"
+    ],
+    "a": 0,
+    "e": "Glass ke peeche mass wall din mein heat store, raat ko deti hai",
+    "dg": "wall",
+    "dp": {}
+   },
+   {
+    "q": "Earth-air tunnel kis cheez pe chalta hai?",
+    "o": [
+     "Zameen ke neeche stable temperature",
+     "Solar panel",
+     "Barf"
+    ],
+    "a": 0,
+    "e": "Kuch meter neeche saal bhar lagbhag same temperature",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Low-E glass kya karta hai?",
+    "o": [
+     "Dark karta hai",
+     "Light aane deta hai, heat (IR) reflect",
+     "Toot ta nahi"
+    ],
+    "a": 1,
+    "e": "Visible light pass, infrared heat control",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "GRIHA rating kis desh ka system hai?",
+    "o": [
+     "USA",
+     "India",
+     "UK"
+    ],
+    "a": 1,
+    "e": "TERI + MNRE ka Indian green rating",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "intro_dg": "sun",
+  "intro_dp": {
+   "alt": 55,
+   "oh": 120,
+   "label": ""
+  }
+ }
+]

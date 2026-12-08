@@ -1,0 +1,210 @@
+# ArchiStudio Reels Autopilot: Master File
+
+This file has everything needed to keep the reel pipeline running from any Claude account or chat. A new Claude session should read this file first. It should not need to ask the owner anything except for logins.
+
+Owner: Sunill (B.Arch student). Instagram **@strugglingarchistudent**, YouTube **The Arch Studio**. Language: Hinglish (Roman Hindi + English). Voiceover scripts are in Devanagari with English technical words.
+
+---
+
+## 1. What gets made
+
+| Series | id prefix | Voice | Visual engine | Post slot (IST) |
+|---|---|---|---|---|
+| Chandigarh Decoded | `cdNN` | ElevenLabs | satellite map (`story2.py`, mode `map`) | 09:00 |
+| Archi Quiz | `qNN` | none (music + SFX) | quiz board (`q3/quiz2.py`) | 14:00 |
+| Architecture Explained | `aeNN` | ElevenLabs | blueprint board with diagram (`story2.py`, mode `board`) | 20:00 |
+
+- Output is 1080x1920 at 30 fps, H.264, loudnorm -14 LUFS, about 35–70 s long.
+- Style rules:
+  - Keep text inside the safe zone, x 70..930 and y 200..1560.
+  - Keep subtitles in the band y 1110–1440.
+  - Text must never overlap.
+  - Use the teal/gold grade.
+  - Use kinetic word-pop subtitles with a gold highlight.
+  - Every episode ends with an end card: NEXT teaser, follow button and comment prompt.
+- Quizzes must test reasoning, not GK trivia. Each quiz has 6 questions, 5 s per question, and an explanation after each answer.
+
+## 2. Where things live
+
+- **Repo:** `github.com/sunil264000/archistudio-media` (public)
+  - `v/<id>.mp4`: final videos. Posting tools download these from `https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/<id>.mp4`
+  - `pipeline/`: all render code and assets
+    - `fx/fx.py`: motion and audio FX library
+    - `story/scripts.py`: voiced episode scripts. Running it writes `scripts.json`.
+    - `story/story.py`: episode SPECs (camera, pins, big text, diagrams) plus diagram functions `D_*`
+    - `story/story2.py`: v2 renderer. `python3 story2.py <id>` writes to `story/out2/`.
+    - `story/audio/<id>.mp3`: voiceovers
+    - `q3/bank.json`: quiz questions. `q3/engine.py` holds the diagrams (`DIAG` dict).
+    - `q3/quiz2.py`: `python3 quiz2.py bank.json <ep,ep>` writes to `q3/out2/epNN/`
+    - `ep01/`: map renderer helpers (`render.py`) and map imagery (`src/`)
+    - `captions/cap.py` and `cap2.py`: caption generator, writes `meta.json`
+    - `fonts/`: Anton, Inter Display, DejaVu Mono
+    - `state/`: older posting records
+  - `content/tracker.csv`: **source of truth**, one row per reel. `python3 tools/tracker.py` rebuilds `content/tracker.xlsx` from it.
+  - `tools/fetch_audio.py`: downloads ElevenLabs audio into `pipeline/story/audio/`
+  - `setup.sh`: one-time setup in a fresh session. It links the pipeline folders into `/home/claude/` and installs fonts.
+
+## 3. Accounts and connectors the session needs
+
+Connect these in claude.ai settings. The owner does all logins himself, and Claude never types passwords.
+
+| Connector | Used for | Key ids |
+|---|---|---|
+| GitHub (Claude GitHub App on `sunil264000/archistudio-media`) | clone + push videos | use `add_repo` with access `push` |
+| ElevenLabs | voiceovers | voice_id `xoIa9hP75TiOUbNcYvrL`, model `eleven_v4`, output mp3_44100_128 |
+| Metricool | scheduling, first 20 posts per month | blogId `8653064`, timezone Asia/Calcutta |
+| Buffer | scheduling after that | org `6b16df94c793a300e9915d3b`; Instagram channel `6b1798e45ead0a865d538370`; YouTube channel `6b1799105ead0a865d5384ad` |
+
+The session also needs **network: All domains** (Settings → Capabilities). Without it, audio downloads from elevenlabsusercontent.com fail.
+
+**If you switch to another account:**
+1. Connect the four connectors above, logging in to the same Instagram, YouTube, Metricool, Buffer and ElevenLabs accounts.
+2. Install the Claude GitHub App on the repo.
+3. Upload the `archistudio-autopilot` skill.
+4. Recreate the daily scheduled task from section 7.
+
+## 4. Free-plan limits (the autopilot works inside these)
+
+- **Metricool:** 20 scheduled posts per calendar month. One post covers both IG and YT. Use these first each month.
+- **Buffer:** at most 10 scheduled posts per channel at any time. When a post goes out, a slot frees up. Never delete posts to make room.
+  - The 10 is a limit on how far ahead the queue can reach, not on how much gets posted. With a daily top-up, 3 posts a day is fine: the queue then covers about 3 days ahead.
+  - So **don't fill Buffer far into the future.** Schedule only the next 3 days of slots, in date order.
+  - Until Dec 25, 2026, the queue is held by Quiz Ep 09–18. Until then only one slot frees per day, so fill the earliest empty slot each day.
+- **ElevenLabs free:** a limited number of characters per month. One voiced reel uses about 500 characters. Check `account_get_usage` before generating. When credits run out, make quizzes only (no voice needed) until the reset date.
+- **ElevenLabs licence:** free plan requires attribution. Voiced captions must keep the line `Voiceover: ElevenLabs (elevenlabs.io)`.
+- **Repo size:** GitHub soft limit is about 5 GB. If `v/` gets close, delete videos posted more than 14 days ago (rows with status `posted`).
+
+## 5. Disclosure rules (do not change)
+
+- Voiced reels:
+  - Instagram `isAiGenerated: true`
+  - Caption keeps `(AI voiceover. Facts checked from published sources.)` and the ElevenLabs credit line
+- Quiz reels: no voice, so `isAiGenerated: false`.
+- Do not use photos of real people. Use text cards instead.
+- Map frames carry the credit `Imagery: Esri, Maxar, Earthstar Geographics`, and Chandigarh captions repeat it.
+- Every new fact must come from a source found by web search. Put the URLs in the tracker `sources` column. Write numbers the way the source states them, rounded with "lagbhag" if needed.
+
+## 6. One autopilot cycle (what the daily task does)
+
+1. **Setup.** `add_repo` sunil264000/archistudio-media with push access. Clone it with a partial clone so old videos aren't downloaded:
+   `git clone --filter=blob:none https://github.com/sunil264000/archistudio-media && cd archistudio-media && bash setup.sh`
+2. **Count free slots.**
+   - Metricool `getScheduledPosts` (blogId 8653064): posts this calendar month, out of 20.
+   - Buffer `list_posts`: scheduled posts per channel, out of 10.
+   - The 20-per-month Metricool limit applies to the month a post is *created* (Metricool counts it at scheduling time). Prefer Metricool when there is room, then Buffer.
+3. **Find the next empty dates.** Read `content/tracker.csv` to find the latest scheduled `post_date_ist` for each series slot (09:00 cd, 14:00 q, 20:00 ae). Each series moves forward one day at a time.
+   - If a voiced series has no ready reel, leave its slot empty that day. Don't push it back.
+   - Quizzes never need credits, so the 14:00 slot should always be filled.
+4. **Make content for the slots you can fill.** Work through the tracker in this order:
+   - rows with status `audio_ready`: render them
+   - rows with status `scripted`: generate the voice, then render
+   - rows with status `idea`: research, script, voice, render
+   - if there are fewer than 10 ideas left, **research new topics** and add them as `idea` rows. Look for B.Arch syllabus topics, Chandigarh planning history, and common site/construction mistakes. Don't repeat an existing topic.
+
+   **Research and script, voiced episodes.**
+   - Use WebSearch/WebFetch to check every fact.
+   - Add `S["<id>"] = dict(series=..., ep=..., title=..., lines=[(roman, devanagari, [highlight words]), ...])` to `pipeline/story/scripts.py`.
+     - Use 8–9 lines and keep the whole thing under 600 Devanagari characters.
+     - Line 1 is a hook.
+     - The last line is a "Next: …" teaser or "Comment karo".
+   - Run `python3 scripts.py`.
+   - Add a SPEC entry and an NX entry in `story.py`, following the existing ones.
+     - **Map mode (Chandigarh):** `cams={line_index: (lat, lon, zoom_km, angle)}`, `pins`, and `big` text. Add new pin codes to the `P` coordinates dict if needed.
+     - **Board mode (Explained):** reuse a diagram, or write a new `D_<name>(p)` function next to `D_lintel` and its siblings, then register it.
+   - Render stills first (`python3 story2.py <id> 1.0 8.0 20.0`). Read the stills and check for text overlaps before the full render.
+
+   **Research and script, quizzes.** Append one object to `q3/bank.json` with the same keys as existing entries:
+   - ep, short, title, hook, ask, next, intro_dg, intro_dp
+   - qs: 6 items of `{q, o[3], a, e, dg, dp}`
+
+   Questions should need thinking: calculations, "why" questions, choices between options. Use diagrams from `engine.DIAG`. Render with `cd q3 && python3 quiz2.py bank.json <ep>`.
+
+   **Voice.**
+   - ElevenLabs `creative_generate_speech` with voice `xoIa9hP75TiOUbNcYvrL`, model `eleven_v4`, and text = the Devanagari lines joined by blank lines. Do one take and never retry a paid call.
+   - When it finishes, get the URL with `creative_get_flow_node` (generations), then `creative_get_generations`.
+   - Run `python3 tools/fetch_audio.py <id> "<url>"`.
+5. **Publish the video.**
+   - Copy the final mp4 to `v/<id>.mp4`. Update `pipeline/` and `content/tracker.csv` (status `rendered`) and rebuild the xlsx.
+   - `git add` + commit + `git -c push.negotiate=true push`.
+   - Check that the raw URL answers HTTP 200.
+6. **Write captions.** Follow the templates in section 8. Voiced reels get the AI line and the ElevenLabs credit; quizzes don't.
+7. **Schedule.**
+   - Metricool `createScheduledPost`: IG reel + YT short. Set YT title, privacy public, category Education, madeForKids false. Set the IG AI flag as in section 5.
+   - Otherwise Buffer `create_post`:
+     - schedulingType `automatic`, mode `customScheduled`, dueAt like `2026-12-27T09:00:00+05:30`
+     - asset `{video:{url: raw URL}}`
+     - IG metadata `{instagram:{type:"reel",shouldShareToFeed:true,isAiGenerated:<voiced>}}`
+     - YT metadata `{youtube:{type:"short",title:"…",categoryId:"27",madeForKids:false,privacy:"public"}}`
+8. **Log it.** Set the row's status to `scheduled` with `post_date_ist` and `scheduler`. Set rows whose date has passed to `posted`. Rebuild `tracker.xlsx`, commit and push.
+9. **Report** in Hinglish, 5 lines max: what got scheduled, slots left, credits left, any blockers.
+
+Never stop the whole cycle because one item fails. Mark that row `blocked` with the reason in `notes` and continue with the rest.
+
+## 7. The scheduled task
+
+Daily at 06:41 IST, in the cloud, no PC needed. Prompt:
+
+> Run one ArchiStudio autopilot cycle. Use the archistudio-autopilot skill if it is installed; otherwise clone github.com/sunil264000/archistudio-media and follow MASTER.md section 6 exactly. Do not ask questions; decide and report.
+
+## 8. Caption templates
+
+**Chandigarh Decoded:**
+```
+<hook line>
+
+Chandigarh Decoded • Ep NN: <title>
+
+💬 <comment question>
+⏪ Pichla episode: Ep NN-1.
+📌 Shuru se samajhna hai? Chandigarh Decoded Ep 01 (Chandigarh kyun bana) dekho, profile pe pinned.
+Next episode kal. Follow @strugglingarchistudent
+Imagery: Esri, Maxar, Earthstar Geographics.
+
+#chandigarh #chandigarhcity #lecorbusier #citybeautiful #urbanplanning #architecture #tricity #chandigarhdiaries #mohali #panchkula
+
+(AI voiceover. Facts checked from published sources.)
+Voiceover: ElevenLabs (elevenlabs.io)
+```
+YT title: `<title> | Chandigarh Decoded Ep NN #shorts`
+
+**Architecture Explained:** same shape. Ep 01 is "Load path".
+- Hashtags: `#architecture #architecturestudent #barch #civilengineering #structure #construction #buildingconstruction #designstudent #hinglish #learnarchitecture`
+- YT title: `<title> | Architecture Explained Ep NN #shorts`
+
+**Archi Quiz (IG):**
+```
+<hook>
+
+Archi Quiz Ep NN: <Title>
+6 sawaal • har sawaal pe 5 second • explanation saath mein.
+
+Apna score comment karo: 0-2 / 3-4 / 5-6 🎯
+Jo dost 6/6 laa sakta hai, usse tag karo.
+
+📌 Pehli quiz miss ki? Ep 01 se shuru karo, profile pe pinned hai.
+Roz nayi quiz. Follow @strugglingarchistudent
+
+#architecture #architecturestudent #barch #archiquiz #architecturequiz #civilengineering #designstudent #nata #jeepaper2 #hinglish
+```
+- YT version: replace the tag line and follow line with `📌 Pehli quiz miss ki? Ep 01 se shuru karo.` / `Roz nayi quiz. Subscribe karo!`, and use only the first 5 hashtags.
+- YT title: `<Title>? Quiz | Archi Quiz Ep NN #shorts`
+
+## 9. Status values in the tracker
+
+`idea` → `scripted` → `audio_ready` → `rendered` → `scheduled` → `posted`, plus `blocked` (reason goes in notes).
+
+## 10. Open items (Dec 8, 2026)
+
+- cd08–cd10 and ae06–ae09 have audio done in ElevenLabs flow `rNOCJy9tFaqZLCYVOgiV`. Generation ids:
+  - cd08 `WLm6HgT4PtCWVBaIDcCl`
+  - cd09 `dlaX9pzpzDgRw5o5OeMk`
+  - cd10 `czc6PdoGjmY7id95Vpjm`
+  - ae06 `C9IGVAbwIv0MTYDW7yy8`
+  - ae07 `NP8V1Z1rwkcVuENO4xbk`
+  - ae08 `wxLdSOfcc7HajDludu59`
+  - ae09 `WghYtVwtKhU1kNM44DO0`
+  - trailer `Md9iUdbfA1cxU5a5mFBB`
+
+  Fetch them, render them, then schedule cd from 2026-12-16 09:00 and ae from 2026-12-13 20:00, one per day.
+- The trailer has no renderer yet. Build a 15 s montage from existing reels with the trailer audio, then pin it.
+- Quiz Ep 19 (Dec 26 14:00) gets added to Buffer by a one-time task on Dec 16.
