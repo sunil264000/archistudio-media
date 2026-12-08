@@ -1,6 +1,6 @@
-{"fetched_at": "2026-12-08T15:38+05:30",
- "ig_daily": [[null,"0.0","0.0",null,null,null,"20261202"],[null,"0.0","3.0",null,null,null,"20261203"],[null,"0.0","2.0",null,null,null,"20261205"],[null,"1.0","0.0",null,null,null,"20261204"],["2051.0","4.0","0.0",null,null,null,"20261206"],[null,null,null,"0.0","0.0","0.0","20261208"]],
+{"fetched_at": "2026-12-08T22:40+05:30",
+ "ig_daily": [[null,"0.0","0.0",null,null,null,"20261202"],[null,"0.0","3.0",null,null,null,"20261203"],[null,"1.0","0.0",null,null,null,"20261204"],[null,"0.0","2.0",null,null,null,"20261205"],["2051.0","4.0","0.0",null,null,null,"20261206"],[null,null,null,"0.0","0.0","0.0","20261208"]],
  "ig_reels": [],
  "yt_daily": [[null,"134.0","1.0","0.0","20261201"],[null,"27.0","0.0","0.0","20261202"],[null,"259.0","0.0","0.0","20261203"],[null,"23.0","1.0","0.0","20261204"],[null,"37.0","0.0","0.0","20261205"],["56.0",null,null,null,"20261208"]],
  "yt_videos": [],
- "buffer_queue": 20, "elevenlabs_chars_left": 28}
+ "buffer_queue": 20, "elevenlabs_chars_left": 21545}

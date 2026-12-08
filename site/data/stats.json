@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:38+05:30",
- "fetched": "2026-12-08T15:38+05:30",
+ "updated": "2026-12-08T22:39+05:30",
+ "fetched": "2026-12-08T22:40+05:30",
  "kpis": {
   "ig_followers": 2051.0,
   "ig_net": 0.0,
@@ -9,10 +9,10 @@
   "yt_views": 480.0,
   "posted": 0,
   "scheduled": 31,
-  "ready": 11,
-  "ideas": 40,
+  "ready": 21,
+  "ideas": 65,
   "buffer_queue": 20,
-  "el_credits_left": 28
+  "el_credits_left": 21545
  },
  "ig_daily": [
   {
@@ -119,7 +119,7 @@
  "signals": [
   "Too few posted reels to compare yet. Insights start after the first 3 reels have 48 hours of data."
  ],
- "insights_md": "# Content insights (updated 2026-12-08 15:38 IST)\n\nToo few posted reels to compare yet (Metricool returns 0 per-reel rows for IG and YT), so no ranking and no tracker reordering this run.\nAccount level: Instagram 2,051 followers (last reading Dec 6; +5 gained, -5 lost since Dec 1). YouTube 56 subscribers, 480 views Dec 1–5 with the peak on Dec 3 (259).\nBuffer holds 20 scheduled posts (Quiz Ep 09–18, Dec 16–25). ElevenLabs has 28 characters left until the Dec 23 reset, so only quizzes until then.\nThe first real analysis runs once 3 reels have 48 hours of data.\n",
+ "insights_md": "# Content insights (updated 2026-12-08 22:40 IST)\n\nToo few posted reels to compare yet (Metricool still returns 0 per-reel rows for IG and YT), so no ranking and no tracker reordering this run.\nAccount level: Instagram 2,051 followers (last reading Dec 6; +5 gained, -5 lost since Dec 1). YouTube 56 subscribers, 480 views Dec 1–5 with the peak on Dec 3 (259).\nBuffer holds 20 scheduled posts (Dec 16–25): Archi Quiz Ep 09–17, Architecture Explained Ep 06–07, Chandigarh Decoded Ep 08–10.\nElevenLabs is now on Starter with 21,545 characters left this cycle, so voiced series (Decoded, Explained) can keep going alongside quizzes.\nThe first real analysis runs once 3 reels have 48 hours of data.\n",
  "milestones": [
   [
    "ig_followers:100",
@@ -139,13 +139,6 @@
   ]
  ],
  "upcoming": [
-  {
-   "id": "ae01",
-   "series": "Architecture Explained",
-   "title": "Load path",
-   "when": "2026-12-08 20:00",
-   "scheduler": "Metricool"
-  },
   {
    "id": "cd02",
    "series": "Chandigarh Decoded",
@@ -222,57 +215,16 @@
    "title": "Sun & Climate",
    "when": "2026-12-12 14:00",
    "scheduler": "Metricool"
+  },
+  {
+   "id": "ae05",
+   "series": "Architecture Explained",
+   "title": "Brick bonds",
+   "when": "2026-12-12 20:00",
+   "scheduler": "Metricool"
   }
  ],
  "ideas": [
-  {
-   "id": "cd11",
-   "series": "Chandigarh Decoded",
-   "title": "Leisure Valley: sheher ke phephde",
-   "notes": "8 km green spine along a seasonal choe; parks chain"
-  },
-  {
-   "id": "cd12",
-   "series": "Chandigarh Decoded",
-   "title": "Pierre Jeanneret ka Panjab University",
-   "notes": "Campus planning, Gandhi Bhawan"
-  },
-  {
-   "id": "cd13",
-   "series": "Chandigarh Decoded",
-   "title": "Jan Marg aur Madhya Marg",
-   "notes": "V2 roads, ceremonial axes"
-  },
-  {
-   "id": "cd14",
-   "series": "Chandigarh Decoded",
-   "title": "Chandigarh ka furniture jo duniya le gayi",
-   "notes": "Jeanneret chairs, heritage auctions"
-  },
-  {
-   "id": "cd15",
-   "series": "Chandigarh Decoded",
-   "title": "Tower of Shadows",
-   "notes": "Sun study in concrete, Capitol"
-  },
-  {
-   "id": "cd16",
-   "series": "Chandigarh Decoded",
-   "title": "Sarkari housing ke 13 type",
-   "notes": "Govt housing categories by income"
-  },
-  {
-   "id": "cd17",
-   "series": "Chandigarh Decoded",
-   "title": "Periphery Act: hare ghere ka kanoon",
-   "notes": "1952 act, 16 km belt"
-  },
-  {
-   "id": "cd18",
-   "series": "Chandigarh Decoded",
-   "title": "Rose Garden: Asia ka sabse bada",
-   "notes": "Zakir Hussain Rose Garden, Sector 16"
-  },
   {
    "id": "q23",
    "series": "Archi Quiz",
@@ -296,9 +248,58 @@
    "series": "Archi Quiz",
    "title": "Interior Basics",
    "notes": "Ergonomics, clearances"
+  },
+  {
+   "id": "q27",
+   "series": "Archi Quiz",
+   "title": "Estimation",
+   "notes": "Brick count, cement bags"
+  },
+  {
+   "id": "ae12",
+   "series": "Architecture Explained",
+   "title": "Konark: patthar ka sun-dial",
+   "notes": "Sun temple wheels as sundials, orientation"
+  },
+  {
+   "id": "ae13",
+   "series": "Architecture Explained",
+   "title": "Laurie Baker: kam kharch, zyada design",
+   "notes": "Rat-trap bond, filler slab, Kerala"
+  },
+  {
+   "id": "ae14",
+   "series": "Architecture Explained",
+   "title": "Courtyard house: aangan ka climate logic",
+   "notes": "Stack effect, haveli, Jaisalmer"
+  },
+  {
+   "id": "ae15",
+   "series": "Architecture Explained",
+   "title": "IIM Ahmedabad: Kahn ki eent",
+   "notes": "Brick arches, light, Louis Kahn"
+  },
+  {
+   "id": "ae16",
+   "series": "Architecture Explained",
+   "title": "Lotus Temple: 27 petals ka structure",
+   "notes": "Concrete shells, Delhi"
+  },
+  {
+   "id": "ae17",
+   "series": "Architecture Explained",
+   "title": "B.V. Doshi: Aranya low-cost housing",
+   "notes": "Indore, incremental housing, Pritzker"
+  },
+  {
+   "id": "ae18",
+   "series": "Architecture Explained",
+   "title": "Hawa Mahal: 953 jharokhe kyun",
+   "notes": "Jaipur, ventilation, purdah"
   }
  ],
  "runlog": [
+  "2026-12-08 15:38 IST · analytics task · analytics 15:38: IG 2051, YT 56 subs, 0 reels with data, no milestone",
   "2026-12-08 12:19 IST · cloud scheduled run 2026-12-08 manual · q20-q22 rendered+pushed; nothing scheduled (Metricool 20/20, Buffer 10/10); EL 28 chars; audio fetch still 403",
   "2026-12-08 11:48 IST · cloud scheduled run 2026-12-08 · audio fetch blocked: proxy 403 elevenlabsusercontent.com; nothing rendered/scheduled; Buffer 10/10, EL 28 chars left",
   "2026-12-08 11:39 IST · setup-test · system setup: lock, START_HERE, planner"
