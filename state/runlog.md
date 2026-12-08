@@ -2,3 +2,4 @@
 - 2026-12-08 11:48 IST · cloud scheduled run 2026-12-08 · audio fetch blocked: proxy 403 elevenlabsusercontent.com; nothing rendered/scheduled; Buffer 10/10, EL 28 chars left
 - 2026-12-08 12:19 IST · cloud scheduled run 2026-12-08 manual · q20-q22 rendered+pushed; nothing scheduled (Metricool 20/20, Buffer 10/10); EL 28 chars; audio fetch still 403
 - 2026-12-08 15:38 IST · analytics task · analytics 15:38: IG 2051, YT 56 subs, 0 reels with data, no milestone
+- 2026-12-08 22:39 IST · analytics task · analytics 22:40 IST: IG 2,051, YT 56, 0 reel rows yet, Buffer 20 queued, EL 21,545 chars
