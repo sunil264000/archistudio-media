@@ -316,3 +316,11 @@ Roz nayi quiz. Follow @strugglingarchistudent
 | ae10 | 5xgVsXS3bfLTk6N0ZDG3 | 679 |
 | ae11 | OhYBSEd8OIAjD2x4mCGb | 508 |
 Fetch: `creative_get_generations(flow_id, [ids])` -> full_res_url -> `tools/fetch_audio.py <id> "<url>"`. Scripts are in pipeline/story/scripts.py. db episodes need SPEC entries (mode board) with new D_* drawing diagrams before render.
+
+## 4f. Voice without downloading (since 2026-12-08)
+The cloud proxy blocks elevenlabsusercontent.com, so audio never comes into the container:
+1. ElevenLabs sandbox (`creative_execute_sandbox`, inputs = voice generation ids) measures duration + line starts (silencedetect, same algorithm as story.line_times) -> `state/voice_times.json`.
+2. `python3 tools/render_remote.py <id>` renders video + music bed with those times (no voice). `python3 tools/finish_silent.py <id>` adds the designed cover as the last 0.2 s -> `v/<id>_silent.mp4` (push to GitHub).
+3. In flow XIFO2SQSEX9I79uRPf3i: `creative_attach_reference_file(url=raw github silent mp4)`, `creative_add_flow_asset_node(generation_id=voice)`, add a sandbox node "<id> final reel" (copy the script from "cd08 final reel": voice EQ/compress, sidechain-duck the bed, loudnorm -14), connect clip+voice, run with generations_count 1 (costs ~0 credits).
+4. `creative_get_generations` -> full_res_url = the final mp4. Record it in `state/el_media.json`.
+5. The URL expires daily ~18:30 IST. Schedule voiced posts for 17:30 IST and refresh the post's video URL the same morning (daily autopilot step).
