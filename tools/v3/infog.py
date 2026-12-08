@@ -120,46 +120,51 @@ def ig_assembly_section():
     save(im, "ig_assembly_section")
 
 def ig_periphery():
-    im, d = base(); cx, cy = W / 2, 1000
-    for r, col, t in ((420, (60, 160, 90), "periphery belt"), (190, GOLD, "Chandigarh")):
-        d.ellipse([cx - r, cy - r * 1.2, cx + r, cy + r * 1.2], outline=col, width=8 if r < 300 else 5)
-    for k in range(0, 360, 12):
-        a = math.radians(k); d.line([(cx + 230 * math.cos(a), cy + 276 * math.sin(a)), (cx + 400 * math.cos(a), cy + 480 * math.sin(a))], fill=(40, 110, 60), width=3)
-    label(d, (cx, cy - 20), "CHANDIGARH", GOLD, 60, ANTON, "ma"); label(d, (cx, cy - 600), "controlled belt · 1952", (120, 220, 140), 44, IB, "ma")
-    label(d, (cx - 470, cy + 560), "Mohali", WH, 44); label(d, (cx + 300, cy - 560), "Panchkula", WH, 44)
-    label(d, (W / 2, 230), "INVISIBLE DEEWAR", WH, 104, ANTON, "ma")
+    # city core + green belt, kept compact in the middle; no words (overlay carries them)
+    im, d = base(); cx, cy = W / 2, 1010
+    for k in range(0, 360, 10):
+        a = math.radians(k); d.line([(cx + 120 * math.cos(a), cy + 140 * math.sin(a)), (cx + 250 * math.cos(a), cy + 290 * math.sin(a))], fill=(40, 120, 60), width=4)
+    d.ellipse([cx - 260, cy - 300, cx + 260, cy + 300], outline=(60, 170, 90), width=6)
+    d.ellipse([cx - 110, cy - 130, cx + 110, cy + 130], fill=(40, 46, 70), outline=GOLD, width=8)
+    for gx in range(-80, 90, 32):
+        for gy in range(-100, 110, 32): d.rectangle([cx + gx, cy + gy, cx + gx + 22, cy + gy + 22], outline=(120, 100, 50), width=2)
     save(im, "ig_periphery")
 
 def ig_edict():
-    im, d = base(); cx = W / 2
-    d.rounded_rectangle([150, 560, 930, 1360], 30, outline=GOLD, width=6)
-    label(d, (cx, 610), "EDICT OF CHANDIGARH", GOLD, 64, ANTON, "ma")
-    for i, s in enumerate(["personal statues ka zamana gaya", "parks mein koi statue nahi", "yaad = bronze plaque", "sheher khud monument"]):
-        label(d, (180, 768 + i * 130), "OK" if i >= 2 else "NO", RED if i < 2 else CY, 44, IK)
-        label(d, (300, 768 + i * 130), s, WH, 44)
-    label(d, (W / 2, 230), "RULE BOOK", WH, 120, ANTON, "ma")
+    # text-free: crossed-out statue on a pedestal + a bronze plaque (overlay carries the words)
+    im, d = base(); y = 1000
+    x = 330; d.rectangle([x - 70, y + 20, x + 70, y + 60], fill=(150, 160, 180))
+    d.ellipse([x - 28, y - 150, x + 28, y - 94], fill=(150, 160, 180)); d.rounded_rectangle([x - 45, y - 94, x + 45, y + 20], 12, fill=(150, 160, 180))
+    d.line([(x - 110, y - 170), (x + 110, y + 80)], fill=RED, width=14); d.line([(x + 110, y - 170), (x - 110, y + 80)], fill=RED, width=14)
+    x = 760; d.rounded_rectangle([x - 150, y - 110, x + 150, y + 50], 16, fill=(176, 120, 60), outline=(230, 180, 110), width=6)
+    for k in range(3): d.line([(x - 100, y - 60 + k * 40), (x + 100, y - 60 + k * 40)], fill=(120, 80, 40), width=8)
+    d.line([(x - 60, y + 110), (x - 15, y + 150), (x + 70, y + 70)], fill=CY, width=12)
     save(im, "ig_edict")
 
 def ig_rose():
-    im, d = base(); cx = W / 2
-    for i, (n, t) in enumerate((("1967", "shuru hua"), ("30 ACRE", "phailav"), ("50,000+", "gulab ke paudhe"))):
-        y = 620 + i * 330; d.rounded_rectangle([140, y, 940, y + 260], 30, outline=(255, 120, 150), width=5)
-        label(d, (cx, y + 30), n, (255, 150, 170), 120, ANTON, "ma"); label(d, (cx, y + 180), t, WH, 44, IB, "ma")
-    label(d, (W / 2, 230), "ROSE GARDEN", WH, 120, ANTON, "ma"); label(d, (W / 2, 370), "Sector 16 · Asia ka sabse bada", GOLD, 44, IB, "ma")
+    # text-free rose graphic in the middle band + small roses in the lower band
+    im, d = base()
+    def rose(cx, cy, r, col=(240, 90, 120)):
+        for k in range(5, 0, -1):
+            rr = r * k / 5; c = tuple(int(v * (0.55 + 0.09 * k)) for v in col)
+            for a in range(0, 360, 72):
+                ox, oy = rr * 0.35 * math.cos(math.radians(a + k * 25)), rr * 0.35 * math.sin(math.radians(a + k * 25))
+                d.ellipse([cx + ox - rr * 0.6, cy + oy - rr * 0.6, cx + ox + rr * 0.6, cy + oy + rr * 0.6], fill=c)
+    d.line([(540, 1080), (540, 1340)], fill=(60, 150, 80), width=10); d.ellipse([560, 1180, 660, 1230], fill=(60, 150, 80))
+    rose(540, 960, 150)
+    for x in (240, 400, 680, 840): d.line([(x, 1450), (x, 1520)], fill=(60, 150, 80), width=5); rose(x, 1420, 50)
     save(im, "ig_rose")
 
 def ig_chair_auction():
-    im, d = base(); cx = W / 2
-    # simple generic chair line drawing (V-legs + cane seat) - not a copy of any specific artwork
-    x, y = cx, 1050
-    d.line([(x - 220, y + 260), (x + 40, y - 60)], fill=GOLD, width=16); d.line([(x + 220, y + 260), (x - 40, y - 60)], fill=GOLD, width=16)
-    d.rounded_rectangle([x - 240, y - 40, x + 240, y + 30], 14, outline=WH, width=8)
-    for k in range(-220, 230, 24): d.line([(x + k, y - 36), (x + k, y + 26)], fill=(200, 180, 140), width=2)
-    d.rounded_rectangle([x - 200, y - 330, x + 200, y - 150], 14, outline=WH, width=8)
-    for k in range(-180, 190, 24): d.line([(x + k, y - 326), (x + k, y - 154)], fill=(200, 180, 140), width=2)
-    d.line([(x - 200, y - 150), (x - 220, y - 40)], fill=GOLD, width=10); d.line([(x + 200, y - 150), (x + 220, y - 40)], fill=GOLD, width=10)
-    label(d, (cx, 560), "₹1.14 CRORE", (120, 230, 140), 120, ANTON, "ma"); label(d, (cx, 700), "ek jodi kursi · Chicago auction", WH, 42, IB, "ma")
-    label(d, (W / 2, 230), "KABAAD → HERITAGE", WH, 92, ANTON, "ma")
+    # text-free; drawing sits in the lower band (on screen below the subtitles), headline stays clear
+    im, d = base(); x, y, k = W / 2, 1400, 0.62
+    P = lambda a, b: (x + a * k, y + b * k)
+    d.line([P(-220, 260), P(40, -60)], fill=GOLD, width=12); d.line([P(220, 260), P(-40, -60)], fill=GOLD, width=12)
+    d.rounded_rectangle([P(-240, -40), P(240, 30)], 10, outline=WH, width=6)
+    for i in range(-220, 230, 24): d.line([P(i, -36), P(i, 26)], fill=(200, 180, 140), width=2)
+    d.rounded_rectangle([P(-200, -330), P(200, -150)], 10, outline=WH, width=6)
+    for i in range(-180, 190, 24): d.line([P(i, -326), P(i, -154)], fill=(200, 180, 140), width=2)
+    d.line([P(-200, -150), P(-220, -40)], fill=GOLD, width=8); d.line([P(200, -150), P(220, -40)], fill=GOLD, width=8)
     save(im, "ig_chair_auction")
 
 def ig_daynight():
@@ -176,12 +181,12 @@ def ig_daynight():
     save(im, "ig_daynight")
 
 def ig_chair_timeline():
-    im, d = base(); x = 200
-    rows = (("1950s", "sarkari daftar ke liye bani", WH), ("80s-90s", "kabaad mein nikali", RED), ("2000s", "auction houses tak", CY), ("2011", "bechne pe rok", GOLD), ("AAJ", "crore mein bikti", (120, 230, 140)))
-    d.line([(x, 560), (x, 1560)], fill=DIM, width=6)
-    for i, (y0, t, c) in enumerate(rows):
-        y = 580 + i * 230; d.ellipse([x - 22, y - 22, x + 22, y + 22], fill=c)
-        label(d, (x + 60, y - 50), y0, c, 76, ANTON); label(d, (x + 60, y + 40), t, WH, 40, IB)
+    # horizontal timeline in the lower band (below subtitles on screen); headline area stays empty
+    im, d = base(); y = 1400; xs = [250, 395, 540, 685, 830]
+    rows = (("1950s", WH), ("80s-90s", RED), ("2000s", CY), ("2011", GOLD), ("AAJ", (120, 230, 140)))
+    d.line([(xs[0], y), (xs[-1], y)], fill=DIM, width=6)
+    for x, (t, c) in zip(xs, rows):
+        d.ellipse([x - 16, y - 16, x + 16, y + 16], fill=c); label(d, (x, y + 34), t, c, 40, ANTON, "ma")
     save(im, "ig_chair_timeline")
 
 # ---------------- Drawing Basics plates (paper-drawing look) ----------------
@@ -204,20 +209,21 @@ def house_plan(d, ox, oy, s, thick=14):
     d.arc([ox + 2.6 * s - 1.0 * s, oy + 5 * s - 1.0 * s, ox + 2.6 * s + 1.0 * s, oy + 5 * s + 1.0 * s], 0, 90, fill=INKC, width=2)   # door swing
     d.rectangle([ox + 7 * s, oy + 5.4 * s, ox + 9.4 * s, oy + 7.6 * s], outline=INKC, width=2)            # bed
     d.rectangle([ox + 0.4 * s, oy + 0.4 * s, ox + 0.9 * s, oy + 3 * s], outline=INKC, width=2)            # kitchen counter
-    for name, x, y in (("LIVING", 3, 2.4), ("BED", 8, 2.2), ("KITCHEN", 1.5, 6.5), ("TOILET", 4.5, 6.6)):
+    for name, x, y in (("LIVING", 3, 1.2), ("BED", 8, 1.2), ("KITCHEN", 1.5, 7.5), ("TOILET", 4.5, 7.5)):
         plab(d, (ox + x * s, oy + y * s), name, 30, INKC, "mm")
 def ig_db_plan():
-    im, d = paper(); house_plan(d, 140, 640, 80)
-    plab(d, (W / 2, 1360), "GROUND FLOOR PLAN   1:100", 40, INKC, "ma", ANTON)
-    plab(d, (W / 2, 1430), "cut at 1.2 m, seen from above", 34, (90, 90, 90), "ma")
+    im, d = paper(); house_plan(d, 140, 780, 80)
+    plab(d, (W / 2, 1440), "GROUND FLOOR PLAN   1:100", 34, INKC, "ma", ANTON)
     save(im, "ig_db_plan")
+
 def ig_db_cutline():
-    im, d = paper(); house_plan(d, 140, 640, 80)
-    y = 640 + 2.8 * 80; d.line([(80, y), (W - 80, y)], fill=RED2, width=5)
-    for x in (80, W - 80):
-        d.polygon([(x, y), (x - 18, y - 60), (x + 18, y - 60)], fill=RED2); plab(d, (x, y - 130), "A", 56, RED2, "ma", ANTON)
-    plab(d, (W / 2, 1360), "SECTION LINE  A - A", 44, RED2, "ma", ANTON)
+    im, d = paper(); house_plan(d, 140, 780, 80)
+    y = 780 + 2.8 * 80; d.line([(80, y), (W - 80, y)], fill=RED2, width=5)
+    for x in (110, W - 110):
+        d.polygon([(x, y), (x - 18, y - 60), (x + 18, y - 60)], fill=RED2); plab(d, (x, y - 120), "A", 52, RED2, "ma", ANTON)
+    plab(d, (W / 2, 1440), "SECTION LINE  A - A", 36, RED2, "ma", ANTON)
     save(im, "ig_db_cutline")
+
 def ig_db_section():
     im, d = paper(); ox, oy, s = 140, 1250, 80
     d.rectangle([ox - 40, oy, ox + 10 * s + 40, oy + 20], fill=INKC)                         # ground
@@ -233,37 +239,37 @@ def ig_db_section():
     plab(d, (W / 2, oy + 160), "moti line = kata hua · patli = peeche", 32, (90, 90, 90), "ma")
     save(im, "ig_db_section")
 def ig_db_elevation():
-    im, d = paper(); ox, oy, s = 140, 1200, 80
+    im, d = paper(); ox, oy, s = 140, 1250, 80
     d.line([(ox - 60, oy), (ox + 10 * s + 60, oy)], fill=INKC, width=6)
     d.rectangle([ox, oy - 3.2 * s, ox + 10 * s, oy], outline=INKC, width=4)
     d.polygon([(ox - 30, oy - 3.2 * s), (ox + 5 * s, oy - 5.0 * s), (ox + 10 * s + 30, oy - 3.2 * s)], outline=INKC, width=4)
     for x0 in (1.2, 6.6): d.rectangle([ox + x0 * s, oy - 2.3 * s, ox + (x0 + 1.8) * s, oy - 1.0 * s], outline=INKC, width=3)
     d.rectangle([ox + 4.2 * s, oy - 2.2 * s, ox + 5.4 * s, oy], outline=INKC, width=3)
-    plab(d, (W / 2, oy + 70), "FRONT ELEVATION   1:100", 44, INKC, "ma", ANTON)
-    for i, t in enumerate(("FRONT", "REAR", "LEFT", "RIGHT")):
-        x = 150 + i * 200; d.rounded_rectangle([x, 520, x + 170, 600], 12, outline=INKC, width=3); plab(d, (x + 85, 540), t, 30, INKC, "ma")
+    plab(d, (W / 2, oy + 160), "FRONT ELEVATION   1:100", 38, INKC, "ma", ANTON)
     save(im, "ig_db_elevation")
+
 def ig_db_lines():
-    im, d = paper(); x0, x1 = 150, 930
-    for i, (w, dash, name, note) in enumerate(((14, 0, "SABSE MOTI", "jo cut hua: diwar, slab"), (7, 0, "MEDIUM", "cut ke peeche dikhta"),
-                                                (2, 0, "PATLI", "dimension, hatching"), (4, 1, "DASHED", "chhupa / upar: beam, loft"))):
-        y = 560 + i * 260
+    # four line samples in the middle band; names come from the overlay
+    im, d = paper(); x0, x1 = 200, 880
+    for i, (w, dash) in enumerate(((16, 0), (8, 0), (3, 0), (6, 1))):
+        y = 880 + i * 60
         if dash:
             for k in range(x0, x1, 50): d.line([(k, y), (k + 28, y)], fill=INKC, width=w)
         else: d.line([(x0, y), (x1, y)], fill=INKC, width=w)
-        plab(d, (x0, y + 30), name, 44, INKC, "la", ANTON); plab(d, (x0 + 330, y + 40), note, 34, (80, 80, 80))
+    for i, (w, dash) in enumerate(((16, 0), (3, 0))):   # repeat a pair in the lower band
+        d.line([(x0, 1400 + i * 70), (x1, 1400 + i * 70)], fill=INKC, width=w)
     save(im, "ig_db_lines")
+
 def ig_db_scale():
-    im, d = paper(); cx = W / 2
-    d.line([(140, 800), (940, 800)], fill=INKC, width=8)
-    for k in range(9): d.line([(140 + k * 100, 780), (140 + k * 100, 820)], fill=INKC, width=3)
-    plab(d, (cx, 700), "1 cm  =  1 m", 90, RED2, "ma", ANTON); plab(d, (cx, 850), "paper pe 8 cm  →  asli 8 m", 38, INKC, "ma")
-    for i, (sc, use) in enumerate((("1:100", "plan"), ("1:50", "plan / section"), ("1:10", "detail"), ("1:5", "detail"))):
-        y = 1040 + i * 130; d.rounded_rectangle([200, y, 880, y + 100], 16, outline=INKC, width=3)
-        plab(d, (250, y + 22), sc, 52, INKC, "la", ANTON); plab(d, (520, y + 32), use, 38)
+    # ruler in the middle band with small numbers; scale words come from the overlay
+    im, d = paper(); x0 = 180
+    d.line([(x0, 960), (x0 + 720, 960)], fill=INKC, width=8)
+    for k in range(9):
+        d.line([(x0 + k * 90, 935), (x0 + k * 90, 985)], fill=INKC, width=3); plab(d, (x0 + k * 90, 1000), str(k), 30, INKC, "ma")
+    d.rectangle([x0, 900, x0 + 90, 925], fill=RED2)
+    for k in range(5): d.line([(x0 + 120, 1400 + k * 30), (x0 + 600, 1400 + k * 30)], fill=(200, 196, 186), width=2)
     save(im, "ig_db_scale")
 
-# ---------------- India: Rani ki Vav + Jaali ----------------
 def ig_vav_section():
     im, d = base(); x0, y0 = 90, 640
     for k in range(7):                                                       # 7 stepped levels going down
@@ -273,14 +279,18 @@ def ig_vav_section():
         for c in range(2): d.rectangle([x + 20 + c * 40, y - 100, x + 26 + c * 40, y], fill=(200, 170, 110))   # pillared pavilion
     d.rectangle([x0 + 7 * 120, y0 + 7 * 120 - 300, x0 + 7 * 120 + 80, y0 + 7 * 120 + 140], outline=CY, width=6)   # well shaft
     d.rectangle([x0 + 7 * 120 + 6, y0 + 7 * 120 + 40, x0 + 7 * 120 + 74, y0 + 7 * 120 + 134], fill=(40, 120, 200))
-    label(d, (W / 2, 1640), "7 levels · neeche paani", GOLD, 46, IB, "ma"); label(d, (900, y0 + 7 * 120 - 360), "kuan", CY, 38, IB, "ma")
+    label(d, (W / 2, 1640), "7 levels · neeche paani", GOLD, 46, IB, "ma"); 
     save(im, "ig_vav_section")
 def ig_vav_numbers():
-    im, d = base(); cx = W / 2
-    for i, (n, t) in enumerate((("11vi sadi", "Patan, Gujarat"), ("500+", "badi murtiyan"), ("2014", "UNESCO World Heritage"), ("₹100", "naye note pe"))):
-        y = 520 + i * 300; d.rounded_rectangle([140, y, 940, y + 240], 28, outline=GOLD, width=5)
-        label(d, (cx, y + 26), n, GOLD, 100, ANTON, "ma"); label(d, (cx, y + 160), t, WH, 42, IB, "ma")
+    # text-free: row of carved pillared niches (stepwell wall), middle band + lower band
+    im, d = base()
+    for row, (y0, hgt) in enumerate(((880, 180), (1360, 140))):
+        for i in range(7):
+            x = 110 + i * 125; d.rectangle([x, y0, x + 110, y0 + hgt], outline=GOLD, width=4)
+            d.arc([x + 15, y0 + 10, x + 95, y0 + 90], 180, 360, fill=GOLD, width=4)
+            d.ellipse([x + 42, y0 + 60, x + 68, y0 + 86], fill=(200, 170, 110)); d.rounded_rectangle([x + 38, y0 + 86, x + 72, y0 + hgt - 14], 8, fill=(200, 170, 110))
     save(im, "ig_vav_numbers")
+
 def ig_jaali_light():
     im, d = base(); wx = 300
     d.rectangle([wx, 420, wx + 60, 1500], fill=(190, 150, 100))
@@ -288,7 +298,7 @@ def ig_jaali_light():
         y = 470 + k * 74; d.ellipse([wx + 8, y, wx + 52, y + 44], fill=(20, 26, 40))
         d.polygon([(wx + 60, y + 10), (wx + 60, y + 34), (W - 60, y + 34 + 60), (W - 60, y + 10 - 60)], fill=(255, 220, 140, 60))
     for k in range(6): arrow(d, (80, 520 + k * 170), (wx - 20, 520 + k * 170), (255, 190, 70), 6, 22)
-    label(d, (150, 420), "TEZ DHOOP", (255, 190, 70), 40, IB, "ma"); label(d, (760, 1560), "naram roshni + hawa", CY, 44, IB, "ma")
+    label(d, (760, 1440), "naram roshni + hawa", CY, 40, IB, "ma")
     save(im, "ig_jaali_light")
 def ig_jaali_pattern():
     im, d = base(); cx, cy = W / 2, 1000

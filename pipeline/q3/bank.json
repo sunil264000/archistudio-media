@@ -2746,5 +2746,1813 @@
     "dp": {}
    }
   ]
+ },
+ {
+  "ep": 31,
+  "short": "LOAD MATH",
+  "title": [
+   "LOAD",
+   "MATH"
+  ],
+  "hook": "Beam ki depth double = strength kitni? Socho.",
+  "ask": "Tumhara score kitna? 0-2 / 3-4 / 5-6",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "beam_udl",
+  "intro_dp": {
+   "label": "w kN/m",
+   "span": "L"
+  },
+  "qs": [
+   {
+    "q": "Simply supported beam, beech mein point load P. Max moment?",
+    "o": [
+     "PL/2",
+     "PL/8",
+     "PL/4"
+    ],
+    "a": 2,
+    "e": "Beech mein: (P/2) x (L/2)",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Same beam pe UDL w. Max moment?",
+    "o": [
+     "wL/4",
+     "wL²/2",
+     "wL²/8"
+    ],
+    "a": 2,
+    "e": "Simply supported UDL ka standard result",
+    "dg": "beam_udl",
+    "dp": {
+     "label": "w kN/m",
+     "span": "L"
+    }
+   },
+   {
+    "q": "Cantilever ke end pe load P. Max moment kahan?",
+    "o": [
+     "Free end pe",
+     "Beech mein",
+     "Fixed support pe"
+    ],
+    "a": 2,
+    "e": "Support pe moment = P x L",
+    "dg": "cantilever",
+    "dp": {
+     "label": "P",
+     "span": "L"
+    }
+   },
+   {
+    "q": "UDL same, span double. Moment kitna guna?",
+    "o": [
+     "2 guna",
+     "8 guna",
+     "4 guna"
+    ],
+    "a": 2,
+    "e": "Moment L² ke saath badhta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Beam ki depth double (width same). Bending strength?",
+    "o": [
+     "2 guna",
+     "4 guna",
+     "8 guna"
+    ],
+    "a": 1,
+    "e": "Section modulus bd²/6: d² se",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Depth double. Stiffness (I) kitni?",
+    "o": [
+     "4 guna",
+     "8 guna",
+     "2 guna"
+    ],
+    "a": 1,
+    "e": "I = bd³/12: d³ se. Isliye beam gehri banti hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 32,
+  "short": "SHADOW MATH",
+  "title": [
+   "SHADOW",
+   "MATH"
+  ],
+  "hook": "Chajja kitna bahar? Guess nahi, tan se.",
+  "ask": "Kaunsa sawaal tricky laga?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "sun",
+  "intro_dp": {
+   "alt": 45,
+   "oh": 120,
+   "label": "45°"
+  },
+  "qs": [
+   {
+    "q": "Sun altitude 45°. 3 m pole ki shadow?",
+    "o": [
+     "1.5 m",
+     "6 m",
+     "3 m"
+    ],
+    "a": 2,
+    "e": "tan 45° = 1, shadow = height",
+    "dg": "sun",
+    "dp": {
+     "alt": 45,
+     "oh": 0,
+     "label": "45°"
+    }
+   },
+   {
+    "q": "1.2 m oonchi khidki, sun saamne 45° pe. Pura shade: chajja depth?",
+    "o": [
+     "0.6 m",
+     "1.2 m",
+     "2.4 m"
+    ],
+    "a": 1,
+    "e": "Depth = height / tan(alt) = 1.2 / 1",
+    "dg": "sun",
+    "dp": {
+     "alt": 45,
+     "oh": 120,
+     "label": "45°"
+    }
+   },
+   {
+    "q": "Shadow height se double lambi. Sun altitude lagbhag?",
+    "o": [
+     "45°",
+     "~63°",
+     "~27°"
+    ],
+    "a": 2,
+    "e": "tan θ = 1/2, θ ≈ 26.6°",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "India mein garmi ki dopahar ka sun, sardi se?",
+    "o": [
+     "Zyada upar",
+     "Zyada neeche",
+     "Same"
+    ],
+    "a": 0,
+    "e": "Garmi mein altitude zyada, isliye chajja garmi rokta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "West facade pe horizontal chajja kam kyun chalta?",
+    "o": [
+     "Shaam ka sun neecha hota",
+     "West pe sun aata hi nahi",
+     "Chajja mehenga"
+    ],
+    "a": 0,
+    "e": "Neeche sun ke liye vertical fins / louvers",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "North India mein sardi ka sun zyada kis taraf se?",
+    "o": [
+     "North",
+     "East",
+     "South"
+    ],
+    "a": 2,
+    "e": "Sun south sky mein chalta hai: south khidki sardi mein garam",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 33,
+  "short": "SCALE MATH",
+  "title": [
+   "SCALE",
+   "MATH"
+  ],
+  "hook": "1:50 pe 2 cm = kitna? Jaldi bolo.",
+  "ask": "Scale mein kabhi galti hui?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "scale",
+  "intro_dp": {
+   "label": "1:50",
+   "cm": 2,
+   "dl": "? m"
+  },
+  "qs": [
+   {
+    "q": "1:50 drawing pe 2 cm = asli mein?",
+    "o": [
+     "0.5 m",
+     "2 m",
+     "1 m"
+    ],
+    "a": 2,
+    "e": "2 cm x 50 = 100 cm",
+    "dg": "scale",
+    "dp": {
+     "label": "1:50",
+     "cm": 2,
+     "dl": "? m"
+    }
+   },
+   {
+    "q": "30 m building, 1:200 pe drawing mein?",
+    "o": [
+     "15 cm",
+     "60 cm",
+     "6 cm"
+    ],
+    "a": 0,
+    "e": "3000 cm / 200 = 15 cm",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "A3 ki 1:100 drawing A4 pe fit karke print. Naya scale?",
+    "o": [
+     "1:50",
+     "1:200",
+     "~1:141"
+    ],
+    "a": 2,
+    "e": "A3 se A4: lambai √2 guna chhoti",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Zyada detail kis scale pe dikhegi?",
+    "o": [
+     "1:5",
+     "Dono same",
+     "1:500"
+    ],
+    "a": 0,
+    "e": "Chhota number = badi drawing",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "4 m x 3 m kamra, 1:100 pe drawing ka area?",
+    "o": [
+     "1200 cm²",
+     "12 cm²",
+     "0.12 cm²"
+    ],
+    "a": 1,
+    "e": "4 cm x 3 cm = 12 cm²",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "A1 sheet ka size?",
+    "o": [
+     "594 x 420 mm",
+     "1189 x 841 mm",
+     "841 x 594 mm"
+    ],
+    "a": 2,
+    "e": "A0 ka aadha = A1",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 34,
+  "short": "STAIR CALC",
+  "title": [
+   "STAIR",
+   "CALC"
+  ],
+  "hook": "3 m floor, kitni seedhiyan? Calculate karo.",
+  "ask": "Tumhare ghar ki seedhi comfortable hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "stair",
+  "intro_dp": {
+   "r": "R",
+   "tr": "T"
+  },
+  "qs": [
+   {
+    "q": "Floor height 3.0 m, riser 150 mm. Kitne risers?",
+    "o": [
+     "30",
+     "20",
+     "15"
+    ],
+    "a": 1,
+    "e": "3000 / 150 = 20",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Comfort rule: 2R + T lagbhag?",
+    "o": [
+     "450 mm",
+     "900 mm",
+     "600-640 mm"
+    ],
+    "a": 2,
+    "e": "Insaan ka ek kadam",
+    "dg": "stair",
+    "dp": {
+     "r": "R",
+     "tr": "T"
+    }
+   },
+   {
+    "q": "R = 150 mm, 2R + T = 600. Tread?",
+    "o": [
+     "450 mm",
+     "300 mm",
+     "250 mm"
+    ],
+    "a": 1,
+    "e": "600 - 300 = 300",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "20 risers, tread 300, ek flight. Horizontal lambai?",
+    "o": [
+     "6.0 m",
+     "3.0 m",
+     "5.7 m"
+    ],
+    "a": 2,
+    "e": "Treads = risers - 1 = 19 x 0.3",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Riser bada kiya, tread wahi. Seedhi?",
+    "o": [
+     "Same",
+     "Zyada steep",
+     "Kam steep"
+    ],
+    "a": 1,
+    "e": "Slope = R / T",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Dog-legged stair mein landing kyun?",
+    "o": [
+     "Sasta padta",
+     "Sirf decoration",
+     "Aaram + direction change"
+    ],
+    "a": 2,
+    "e": "Lambi flight thakaati hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 35,
+  "short": "VENTILATION",
+  "title": [
+   "HAWA KA",
+   "RAASTA"
+  ],
+  "hook": "Khidki hai par hawa nahi? Galti yahan hai.",
+  "ask": "Tumhare kamre mein cross ventilation hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "compass",
+  "intro_dp": {
+   "hl": "N"
+  },
+  "qs": [
+   {
+    "q": "Cross ventilation ke liye openings kahan?",
+    "o": [
+     "Ek hi deewar pe",
+     "Aamne-saamne deewaron pe",
+     "Sirf chhat pe"
+    ],
+    "a": 1,
+    "e": "Hawa ko andar aur bahar dono raasta chahiye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Inlet chhota, outlet bada. Andar hawa ki speed?",
+    "o": [
+     "Same",
+     "Ghatti hai",
+     "Badhti hai"
+    ],
+    "a": 2,
+    "e": "Chhote inlet se hawa tez ghusti hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Garam hawa upar kyun jaati hai?",
+    "o": [
+     "Halki hoti hai (kam density)",
+     "Bhaari hoti hai",
+     "Pankhe ki wajah se"
+    ],
+    "a": 0,
+    "e": "Yahi stack effect hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Stack effect: garam hawa ka outlet kahan?",
+    "o": [
+     "Beech mein",
+     "Floor ke paas",
+     "Upar, chhat ke paas"
+    ],
+    "a": 2,
+    "e": "Neeche se thandi aaye, upar se garam jaaye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Courtyard house raat mein thanda kyun?",
+    "o": [
+     "Paani ki wajah se",
+     "Thandi hawa aangan mein baithti",
+     "AC ki wajah se"
+    ],
+    "a": 1,
+    "e": "Raat ki thandi bhaari hawa neeche aati hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kitchen exhaust kahan lagao?",
+    "o": [
+     "Darwaze pe",
+     "Upar, chulhe ke paas",
+     "Floor ke paas"
+    ],
+    "a": 1,
+    "e": "Garam dhuan upar uthta hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 36,
+  "short": "ACOUSTICS",
+  "title": [
+   "SOUND",
+   "LOGIC"
+  ],
+  "hook": "Hall mein awaaz goonj rahi hai? Kyun?",
+  "ask": "Kaunsi jagah sabse zyada goonjti hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "none",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Hall mein echo kam karne ke liye?",
+    "o": [
+     "Absorbent panels",
+     "Glass walls",
+     "Hard plaster"
+    ],
+    "a": 0,
+    "e": "Naram surface awaaz sokhti hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Awaaz sabse tez kis mein chalti hai?",
+    "o": [
+     "Steel",
+     "Paani",
+     "Hawa"
+    ],
+    "a": 0,
+    "e": "Solid mein sabse tez",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Do kamron ke beech awaaz rokni hai. Best?",
+    "o": [
+     "Bhaari, dense deewar",
+     "Halki partition",
+     "Parda"
+    ],
+    "a": 0,
+    "e": "Mass law: zyada vazan, kam awaaz",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Point source se doori double. Intensity?",
+    "o": [
+     "1/4",
+     "Same",
+     "1/2"
+    ],
+    "a": 0,
+    "e": "Inverse square law",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Concave (dome jaisi) deewar ki problem?",
+    "o": [
+     "Awaaz gayab",
+     "Koi problem nahi",
+     "Awaaz ek jagah focus"
+    ],
+    "a": 2,
+    "e": "Whispering gallery isi se banti hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Reverberation time sabse zyada kahan?",
+    "o": [
+     "Khula maidan",
+     "Bada hall, hard surfaces",
+     "Chhota carpet wala kamra"
+    ],
+    "a": 1,
+    "e": "Bada volume + kam absorption",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 37,
+  "short": "BRICK MATH",
+  "title": [
+   "EENT",
+   "GINO"
+  ],
+  "hook": "1 m³ deewar mein kitni eent? Guess karo.",
+  "ask": "Site pe eent kabhi gini hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "bond",
+  "intro_dp": {
+   "kind": "english"
+  },
+  "qs": [
+   {
+    "q": "Modular eent 190x90x90 + 10 mm mortar. Nominal size?",
+    "o": [
+     "200x100x100",
+     "190x90x90",
+     "210x110x110"
+    ],
+    "a": 0,
+    "e": "Har taraf joint jodo",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1 m³ brickwork mein lagbhag kitni nominal eent?",
+    "o": [
+     "250",
+     "1000",
+     "500"
+    ],
+    "a": 2,
+    "e": "1 / (0.2 x 0.1 x 0.1) = 500",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Stretcher bond kahan use hota?",
+    "o": [
+     "Mota load-bearing wall",
+     "Foundation",
+     "Half-brick partition"
+    ],
+    "a": 2,
+    "e": "Sirf lambai wali eent: patli deewar",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Vertical joints ek line mein kyun nahi?",
+    "o": [
+     "Strength: load phailta hai",
+     "Sirf sundar dikhe",
+     "Sasta padta"
+    ],
+    "a": 0,
+    "e": "Seedha joint = kamzor line",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Mortar 1:6 ka matlab?",
+    "o": [
+     "1 sand : 6 cement",
+     "1 cement : 6 sand",
+     "1 paani : 6 cement"
+    ],
+    "a": 1,
+    "e": "Volume ka ratio",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Ek course header, ek stretcher. Bond?",
+    "o": [
+     "English bond",
+     "Flemish bond",
+     "Stretcher bond"
+    ],
+    "a": 0,
+    "e": "Flemish mein ek hi course mein dono",
+    "dg": "bond",
+    "dp": {
+     "kind": "english"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 38,
+  "short": "SITE LOGIC",
+  "title": [
+   "SITE KO",
+   "PADHO"
+  ],
+  "hook": "Site dekhi, plan bana diya? Ruko.",
+  "ask": "Pehla site visit kaisa tha?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "compass",
+  "intro_dp": {
+   "hl": "N"
+  },
+  "qs": [
+   {
+    "q": "Garam jagah: building ka lamba axis?",
+    "o": [
+     "East-West",
+     "Koi farak nahi",
+     "North-South"
+    ],
+    "a": 0,
+    "e": "Lambi deewarein North-South face karein, kam dhoop",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Slope wali site pe building?",
+    "o": [
+     "Contours ke perpendicular",
+     "Contours ke parallel",
+     "Valley ke beech"
+    ],
+    "a": 1,
+    "e": "Kam cut-fill",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Contour lines bahut paas-paas matlab?",
+    "o": [
+     "Paani",
+     "Flat zameen",
+     "Steep slope"
+    ],
+    "a": 2,
+    "e": "Kam doori mein zyada height",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Baarish ka paani kis direction behta?",
+    "o": [
+     "Upar ki taraf",
+     "Contours ke parallel",
+     "Contours ke perpendicular, neeche"
+    ],
+    "a": 2,
+    "e": "Sabse steep raasta",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Sardi ki thandi hawa North se. Ped/buffer kahan?",
+    "o": [
+     "North side",
+     "East side",
+     "South side"
+    ],
+    "a": 0,
+    "e": "South khula rakho sardi ki dhoop ke liye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Site ke saamne shor wali sadak. Bedroom kahan?",
+    "o": [
+     "Sadak ke paas",
+     "Terrace pe",
+     "Peeche, shaant side"
+    ],
+    "a": 2,
+    "e": "Shor wali side pe service areas",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 39,
+  "short": "PARKING",
+  "title": [
+   "PARKING",
+   "MATH"
+  ],
+  "hook": "20 cars ke liye kitni jagah? Calculate.",
+  "ask": "Tumhare college mein parking theek hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "none",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Standard car parking bay lagbhag?",
+    "o": [
+     "5 x 10 m",
+     "2.5 x 5 m",
+     "1 x 2 m"
+    ],
+    "a": 1,
+    "e": "Car + darwaza kholne ki jagah",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Same kerb length: zyada cars kis mein?",
+    "o": [
+     "Parallel parking",
+     "90° parking",
+     "Same"
+    ],
+    "a": 1,
+    "e": "Parallel mein har car ki lambai lagti",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "90° parking ke liye two-way aisle lagbhag?",
+    "o": [
+     "3 m",
+     "12 m",
+     "6 m"
+    ],
+    "a": 2,
+    "e": "Gaadi ghoom ke andar-bahar ho sake",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Ramp 1:8 aur 1:12. Steep kaun?",
+    "o": [
+     "Same",
+     "1:8",
+     "1:12"
+    ],
+    "a": 1,
+    "e": "8 m mein 1 m upar = zyada steep",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "20 cars, 2.5 m wide bays, ek row 90°. Lambai?",
+    "o": [
+     "25 m",
+     "50 m",
+     "100 m"
+    ],
+    "a": 1,
+    "e": "20 x 2.5",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "ECS ka full form?",
+    "o": [
+     "Entry Control System",
+     "Equivalent Car Space",
+     "Extra Car Slot"
+    ],
+    "a": 1,
+    "e": "Byelaws mein parking isi mein ginte",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 40,
+  "short": "LIGHTING",
+  "title": [
+   "ROSHNI",
+   "MATH"
+  ],
+  "hook": "Lamp door kiya, roshni aadhi? Nahi!",
+  "ask": "Tumhari study table pe light kahan se aati hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "none",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "1 lux = ?",
+    "o": [
+     "1 lumen / m²",
+     "1 candela",
+     "1 watt / m"
+    ],
+    "a": 0,
+    "e": "Surface pe padne wali roshni",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Lamp ki doori double. Table pe roshni?",
+    "o": [
+     "1/4",
+     "Same",
+     "1/2"
+    ],
+    "a": 0,
+    "e": "Inverse square law",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Right-handed ke liye drawing table pe light?",
+    "o": [
+     "Right se",
+     "Left se",
+     "Peeche se"
+    ],
+    "a": 1,
+    "e": "Haath ki parchhai paper pe nahi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Same roshni, kam bijli?",
+    "o": [
+     "Dono same",
+     "Incandescent bulb",
+     "LED"
+    ],
+    "a": 2,
+    "e": "LED efficiency kai guna",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Glare kam karne ke liye?",
+    "o": [
+     "Shiny table top",
+     "Aankh ke level pe bare bulb",
+     "Diffuser / indirect light"
+    ],
+    "a": 2,
+    "e": "Seedhi chamak aankh mein nahi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Art studio mein north light kyun?",
+    "o": [
+     "Sasta",
+     "Zyada garmi",
+     "Din bhar steady, diffused roshni"
+    ],
+    "a": 2,
+    "e": "Seedhi dhoop nahi, colour sahi dikhe",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 41,
+  "short": "WATER MATH",
+  "title": [
+   "TANK",
+   "MATH"
+  ],
+  "hook": "5 logon ke liye kitna bada tank?",
+  "ask": "Ghar ka tank kitne litre ka hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "none",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "5 log x 135 L/din. Roz ki zaroorat?",
+    "o": [
+     "675 L",
+     "1350 L",
+     "135 L"
+    ],
+    "a": 0,
+    "e": "5 x 135",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1 m³ = ? litre",
+    "o": [
+     "10000",
+     "1000",
+     "100"
+    ],
+    "a": 1,
+    "e": "1 m x 1 m x 1 m",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Tank 2 x 1.5 x 1 m. Capacity?",
+    "o": [
+     "300 L",
+     "30000 L",
+     "3000 L"
+    ],
+    "a": 2,
+    "e": "3 m³ x 1000",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Overhead tank se pressure kahan se aata?",
+    "o": [
+     "Height (gravity)",
+     "Tank ka material",
+     "Pipe ka colour"
+    ],
+    "a": 0,
+    "e": "Jitna upar, utna pressure",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Tank nal se 10 m upar. Pressure lagbhag?",
+    "o": [
+     "~0.1 bar",
+     "~1 bar",
+     "~10 bar"
+    ],
+    "a": 1,
+    "e": "10 m paani ≈ 1 bar",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Drain pipe 6 m lambi, slope 1:60. Kitna drop?",
+    "o": [
+     "10 mm",
+     "600 mm",
+     "100 mm"
+    ],
+    "a": 2,
+    "e": "6000 / 60",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 42,
+  "short": "RAIN MATH",
+  "title": [
+   "BAARISH KA",
+   "HISAAB"
+  ],
+  "hook": "Chhat se kitna paani bachega? Calculate.",
+  "ask": "Ghar pe rainwater harvesting hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "rain",
+  "intro_dp": {
+   "label": "Roof 200 m²"
+  },
+  "qs": [
+   {
+    "q": "Roof 200 m², baarish 50 mm. Kitna paani?",
+    "o": [
+     "1,000 L",
+     "1,00,000 L",
+     "10,000 L"
+    ],
+    "a": 2,
+    "e": "200 x 0.05 = 10 m³",
+    "dg": "rain",
+    "dp": {
+     "label": "Roof 200 m²"
+    }
+   },
+   {
+    "q": "Flat roof pe bhi halka slope kyun?",
+    "o": [
+     "Sirf design",
+     "Paani ruke nahi",
+     "Sasta"
+    ],
+    "a": 1,
+    "e": "Ruka paani = leakage",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Steep pitched roof kahan zaroori?",
+    "o": [
+     "Har jagah same",
+     "Registan",
+     "Bhaari baarish / barf wale area"
+    ],
+    "a": 2,
+    "e": "Paani aur barf jaldi utare",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Rain pipes kam pad gaye to?",
+    "o": [
+     "Kuch nahi",
+     "Overflow aur leakage",
+     "Roof strong hoga"
+    ],
+    "a": 1,
+    "e": "Paani raasta dhoondh lega",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Runoff zyada kahan se?",
+    "o": [
+     "Concrete roof",
+     "Lawn",
+     "Same"
+    ],
+    "a": 0,
+    "e": "Lawn paani sokhta hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Recharge pit ka kaam?",
+    "o": [
+     "Paani zameen mein bhejna",
+     "Paani garam karna",
+     "Drain band karna"
+    ],
+    "a": 0,
+    "e": "Groundwater wapas bharta",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 43,
+  "short": "HERITAGE",
+  "title": [
+   "HERITAGE",
+   "LOGIC"
+  ],
+  "hook": "Purane architects AC ke bina kaise jeete the?",
+  "ask": "Kaunsi heritage building dekhi hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "wall",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Gujarat-Rajasthan mein stepwell kyun bane?",
+    "o": [
+     "Sirf decoration",
+     "Fauj ke liye",
+     "Paani gehra + neeche thandak"
+    ],
+    "a": 2,
+    "e": "Seedhiyan paani tak, saath mein chhaya",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Jaali kya karti hai?",
+    "o": [
+     "Roshni, hawa aur privacy",
+     "Sirf sajawat",
+     "Chhat ka load uthati"
+    ],
+    "a": 0,
+    "e": "Andar se bahar dikhe, bahar se andar nahi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Haveli ka courtyard kis liye?",
+    "o": [
+     "Roshni, hawa, privacy",
+     "Godown",
+     "Parking"
+    ],
+    "a": 0,
+    "e": "Ghar ka khula dil",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Jaisalmer jaise sheheron ki galiyan patli kyun?",
+    "o": [
+     "Gaadiyon ke liye",
+     "Ek doosre ko chhaya",
+     "Sasti zameen"
+    ],
+    "a": 1,
+    "e": "Mutual shading",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Dravidian mandir ka ooncha gateway?",
+    "o": [
+     "Stupa",
+     "Gopuram",
+     "Shikhara"
+    ],
+    "a": 1,
+    "e": "Shikhara north Indian style ka tower",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Buddhist half-dome jaisa structure?",
+    "o": [
+     "Stupa",
+     "Gopuram",
+     "Minar"
+    ],
+    "a": 0,
+    "e": "Jaise Sanchi",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 44,
+  "short": "MATERIALS 2",
+  "title": [
+   "MATERIAL",
+   "LOGIC"
+  ],
+  "hook": "Concrete mein steel kyun? Ek line mein bolo.",
+  "ask": "Tumhara favourite material?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "beam_udl",
+  "intro_dp": {
+   "label": "w kN/m",
+   "span": "L"
+  },
+  "qs": [
+   {
+    "q": "Concrete compression mein strong. Tension mein?",
+    "o": [
+     "Strong",
+     "Kamzor",
+     "Same"
+    ],
+    "a": 1,
+    "e": "Isliye steel bars",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Simply supported beam mein main steel kahan?",
+    "o": [
+     "Neeche (tension side)",
+     "Beech mein",
+     "Upar"
+    ],
+    "a": 0,
+    "e": "Load se neeche khinchav",
+    "dg": "beam_udl",
+    "dp": {
+     "label": "w kN/m",
+     "span": "L"
+    }
+   },
+   {
+    "q": "Steel garam hone pe?",
+    "o": [
+     "Sikudta hai",
+     "Phailta hai",
+     "Same rehta"
+    ],
+    "a": 1,
+    "e": "Isliye expansion joints",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Concrete cover kyun?",
+    "o": [
+     "Vazan badhane",
+     "Colour ke liye",
+     "Jung aur aag se bachaav"
+    ],
+    "a": 2,
+    "e": "Steel ko dhakna zaroori",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Lakdi kis direction mein strong?",
+    "o": [
+     "Grain ke along",
+     "Grain ke across",
+     "Same"
+    ],
+    "a": 0,
+    "e": "Fibres ki lambai mein",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Glass ka U-value kam matlab?",
+    "o": [
+     "Zyada heat transfer",
+     "Zyada roshni",
+     "Kam heat transfer"
+    ],
+    "a": 2,
+    "e": "Better insulation",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 45,
+  "short": "DAYLIGHT",
+  "title": [
+   "DIN KI",
+   "ROSHNI"
+  ],
+  "hook": "Badi khidki, phir bhi kamra andhera?",
+  "ask": "Tumhara kamra din mein kitna roshan?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "sun",
+  "intro_dp": {
+   "alt": 60,
+   "oh": 80,
+   "label": "Light"
+  },
+  "qs": [
+   {
+    "q": "Kaunsi khidki roshni zyada gehri le jaati?",
+    "o": [
+     "Same",
+     "Neechi khidki",
+     "Oonchi khidki"
+    ],
+    "a": 2,
+    "e": "Head height zyada, roshni door tak",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Rule of thumb: daylight depth ≈ ?",
+    "o": [
+     "0.5 x",
+     "2-2.5 x window head height",
+     "10 x"
+    ],
+    "a": 1,
+    "e": "Usse aage kamra andhera",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Light shelf kya karta?",
+    "o": [
+     "Roshni ko chhat se bounce karke andar",
+     "Paani rokta",
+     "Garmi badhata"
+    ],
+    "a": 0,
+    "e": "Paas glare kam, door roshni zyada",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Garam desh mein bada skylight?",
+    "o": [
+     "Thand",
+     "Garmi aur glare",
+     "Koi problem nahi"
+    ],
+    "a": 1,
+    "e": "Upar se seedhi dhoop",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Light colour deewar ka fayda?",
+    "o": [
+     "Same",
+     "Zyada roshni reflect",
+     "Kam reflect"
+    ],
+    "a": 1,
+    "e": "Roshni kamre mein ghoomti",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Clerestory window kahan hoti?",
+    "o": [
+     "Darwaze mein",
+     "Floor pe",
+     "Upar, chhat ke paas"
+    ],
+    "a": 2,
+    "e": "Upar se roshni, privacy bhi",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 46,
+  "short": "STREETS",
+  "title": [
+   "STREET",
+   "LOGIC"
+  ],
+  "hook": "Sadak sirf gaadi ke liye? Galat.",
+  "ask": "Tumhare sheher ki best street?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "none",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Footpath pe ped ka fayda?",
+    "o": [
+     "Chhaya + traffic se buffer",
+     "Traffic badhta",
+     "Kuch nahi"
+    ],
+    "a": 0,
+    "e": "Paidal chalne wale safe aur thande",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Building height / street width ratio zyada matlab?",
+    "o": [
+     "Same",
+     "Zyada enclosed, zyada chhaya",
+     "Zyada khula"
+    ],
+    "a": 1,
+    "e": "Patli gali, oonchi deewarein",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Zebra crossing pe speed table kyun?",
+    "o": [
+     "Gaadi slow ho",
+     "Paani nikle",
+     "Sundar dikhe"
+    ],
+    "a": 0,
+    "e": "Paidal ko priority",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Mixed-use area ka fayda?",
+    "o": [
+     "Kuch nahi",
+     "Traffic double",
+     "Kam travel, active street"
+    ],
+    "a": 2,
+    "e": "Ghar, dukaan, kaam paas-paas",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Cul-de-sac kya hai?",
+    "o": [
+     "Flyover",
+     "Highway",
+     "Band gali (dead end)"
+    ],
+    "a": 2,
+    "e": "Andar traffic kam, shaant",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Chandigarh mein V7 road kis liye?",
+    "o": [
+     "Bus depot",
+     "Paidal aur cycle",
+     "Highway traffic"
+    ],
+    "a": 1,
+    "e": "V1 se V7: speed ke hisaab se",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 47,
+  "short": "SEQUENCE",
+  "title": [
+   "PEHLE",
+   "KYA?"
+  ],
+  "hook": "Site pe galat order = paisa barbaad.",
+  "ask": "Kaunsa step sabse zaroori laga?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "footing",
+  "intro_dp": {
+   "load": "",
+   "soil": ""
+  },
+  "qs": [
+   {
+    "q": "Sabse pehle?",
+    "o": [
+     "Plaster",
+     "Flooring",
+     "Excavation"
+    ],
+    "a": 2,
+    "e": "Neev se shuru",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "DPC kab?",
+    "o": [
+     "Plinth level pe",
+     "Plaster ke baad",
+     "Roof ke baad"
+    ],
+    "a": 0,
+    "e": "Zameen ki nami rokne ke liye",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "RCC slab ki shuttering kab hatao?",
+    "o": [
+     "Curing aur strength ke baad",
+     "Kabhi nahi",
+     "Turant"
+    ],
+    "a": 0,
+    "e": "Concrete ko taakat aane do",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Curing kyun?",
+    "o": [
+     "Colour ke liye",
+     "Vazan ke liye",
+     "Hydration ke liye nami"
+    ],
+    "a": 2,
+    "e": "Sookha concrete crack karta",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Electrical conduit slab mein kab?",
+    "o": [
+     "Baad mein tod ke",
+     "Plaster ke baad",
+     "Concrete daalne se pehle"
+    ],
+    "a": 2,
+    "e": "Todna = kamzor slab",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Plaster pehle ya flooring?",
+    "o": [
+     "Plaster pehle",
+     "Flooring pehle",
+     "Ek saath"
+    ],
+    "a": 0,
+    "e": "Upar ka kaam pehle, floor kharab na ho",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 48,
+  "short": "ENERGY",
+  "title": [
+   "ENERGY",
+   "SMART"
+  ],
+  "hook": "Bijli ka bill design se aadha ho sakta hai.",
+  "ask": "Ghar ka bill kitna aata hai?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "sun",
+  "intro_dp": {
+   "alt": 70,
+   "oh": 150,
+   "label": "Roof"
+  },
+  "qs": [
+   {
+    "q": "India mein roof insulation sabse zaroori kyun?",
+    "o": [
+     "Sabse zyada dhoop roof pe",
+     "Vazan ke liye",
+     "Sundar dikhe"
+    ],
+    "a": 0,
+    "e": "Dopahar ka sun seedha upar",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Double glazing ka fayda?",
+    "o": [
+     "Kam heat transfer",
+     "Zyada roshni",
+     "Sasta"
+    ],
+    "a": 0,
+    "e": "Beech mein hawa ki parat",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "India mein solar panel kis taraf tilt?",
+    "o": [
+     "North",
+     "South",
+     "East"
+    ],
+    "a": 1,
+    "e": "Sun south sky mein",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "White / cool roof kyun?",
+    "o": [
+     "Sirf design",
+     "Dhoop reflect",
+     "Dhoop absorb"
+    ],
+    "a": 1,
+    "e": "Roof thanda, kamra thanda",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Thermal mass sabse kaam ka kahan?",
+    "o": [
+     "Har jagah same",
+     "Warm-humid",
+     "Hot-dry (din-raat ka farak zyada)"
+    ],
+    "a": 2,
+    "e": "Din ki garmi raat ko nikle",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "100 W bulb, 10 ghante. Kitne units?",
+    "o": [
+     "10 kWh",
+     "0.1 kWh",
+     "1 kWh"
+    ],
+    "a": 2,
+    "e": "100 x 10 = 1000 Wh",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 49,
+  "short": "AREA MATH",
+  "title": [
+   "AREA",
+   "MATH"
+  ],
+  "hook": "Kamre mein kitni tiles? Calculator band.",
+  "ask": "Kitne sahi kiye?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "none",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Carpet area aur built-up area. Bada kaun?",
+    "o": [
+     "Same",
+     "Built-up",
+     "Carpet"
+    ],
+    "a": 1,
+    "e": "Built-up mein deewarein bhi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kamra 3.6 x 3 m. Area?",
+    "o": [
+     "13.2 m²",
+     "6.6 m²",
+     "10.8 m²"
+    ],
+    "a": 2,
+    "e": "3.6 x 3",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Deewar 4 x 3 m, darwaza 1 x 2.1 m. Paint area?",
+    "o": [
+     "9.9 m²",
+     "14.1 m²",
+     "12 m²"
+    ],
+    "a": 0,
+    "e": "12 - 2.1",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kamra 4 x 5 m. Skirting ki lambai (darwaza ignore)?",
+    "o": [
+     "18 m",
+     "9 m",
+     "20 m"
+    ],
+    "a": 0,
+    "e": "2 x (4 + 5)",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kamra 4 x 5 m, tile 0.5 x 0.5 m. Kitni tiles?",
+    "o": [
+     "160",
+     "40",
+     "80"
+    ],
+    "a": 2,
+    "e": "20 / 0.25",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1 m² lagbhag kitne sq ft?",
+    "o": [
+     "100",
+     "10.76",
+     "3.28"
+    ],
+    "a": 1,
+    "e": "3.28 x 3.28",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 50,
+  "short": "SYSTEMS",
+  "title": [
+   "KAUNSA",
+   "SYSTEM?"
+  ],
+  "hook": "Building khadi kaise rehti hai? 6 sawaal.",
+  "ask": "Kaunsa system samajh aaya?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "truss",
+  "intro_dp": {
+   "hl": "top"
+  },
+  "qs": [
+   {
+    "q": "Bada span wala factory roof?",
+    "o": [
+     "Load-bearing eent",
+     "2 m lakdi ka beam",
+     "Steel truss"
+    ],
+    "a": 2,
+    "e": "Halka aur lamba span",
+    "dg": "truss",
+    "dp": {
+     "hl": "top"
+    }
+   },
+   {
+    "q": "Load-bearing building mein upar ki deewar?",
+    "o": [
+     "Neeche ki deewar ke upar",
+     "Kahin bhi",
+     "Random"
+    ],
+    "a": 0,
+    "e": "Load seedha zameen tak",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Frame structure mein load kaun leta?",
+    "o": [
+     "Partition walls",
+     "Glass",
+     "Beam aur column"
+    ],
+    "a": 2,
+    "e": "Deewarein sirf partition",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Flat slab mein beams?",
+    "o": [
+     "Sirf steel ke",
+     "Zyada hote",
+     "Nahi hote"
+    ],
+    "a": 2,
+    "e": "Slab seedha column pe",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Shear wall ka kaam?",
+    "o": [
+     "Hawa / bhookamp ka side load",
+     "Sirf partition",
+     "Decoration"
+    ],
+    "a": 0,
+    "e": "Building ko hilne se rokti",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Dome load ko kis force mein le jaata?",
+    "o": [
+     "Compression",
+     "Torsion",
+     "Tension"
+    ],
+    "a": 0,
+    "e": "Arch ki tarah dabav",
+    "dg": "dome",
+    "dp": {}
+   }
+  ]
  }
 ]

@@ -1,0 +1,41 @@
+"""Captions for v3 voiced reels -> state/captions_v3.json. python3 tools/v3/captions3.py"""
+import json, os, csv, importlib.util
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+spec = importlib.util.spec_from_file_location("s", f"{ROOT}/pipeline/story/scripts.py"); m = importlib.util.module_from_spec(spec)
+cwd = os.getcwd(); os.chdir(f"{ROOT}/pipeline/story"); spec.loader.exec_module(m); os.chdir(cwd); S = m.S
+AI = "(AI voiceover. Facts checked from published sources.)"
+MAPC = "Imagery: Esri, Maxar, Earthstar Geographics."
+SER = {"cd": ("Chandigarh Decoded", "#chandigarh #chandigarhcity #lecorbusier #citybeautiful #urbanplanning #architecture #tricity #chandigarhdiaries",
+              "Chandigarh Decoded Ep 01 (Chandigarh kyun bana)", ["chandigarh", "le corbusier", "chandigarh history", "urban planning", "architecture hinglish", "archi studio"]),
+       "ae": ("Architecture Explained", "#architecture #architecturestudent #barch #indianarchitecture #heritage #designstudent #hinglish #learnarchitecture",
+              "Architecture Explained Ep 01 (Load path)", ["architecture explained", "indian architecture", "architecture student", "b arch", "architecture hinglish", "archi studio"]),
+       "db": ("Drawing Basics", "#architecture #architecturestudent #barch #architecturedrawing #technicaldrawing #floorplan #designstudent #hinglish",
+              None, ["architecture drawing", "drawing basics", "floor plan", "b arch first year", "architecture hinglish", "archi studio"])}
+EXTRA = {"cd11": "#openhand #capitolcomplex", "cd12": "#vidhansabha #capitolcomplex", "cd13": "#highcourt #capitolcomplex", "cd14": "#secretariat #capitolcomplex",
+         "cd15": "#towerofshadows #brisesoleil", "cd16": "#capitolcomplex #geometrichill", "cd17": "#chandigarhchair #pierrejeanneret", "cd18": "#edictofchandigarh #publicspace",
+         "cd19": "#peripherycontrolact #tricity", "cd20": "#rosegarden #zakirhussainrosegarden", "ae10": "#ranikivav #stepwell", "ae11": "#jaali #jaaliwork",
+         "db01": "#floorplan", "db02": "#section", "db03": "#elevation", "db04": "#lineweight", "db05": "#scale", "ae08": "#dampproofing #construction", "ae09": "#expansionjoint #structure"}
+MAP = {"cd11", "cd20"}
+def dd(t):
+    seen = []
+    [seen.append(w) for w in t.split() if w not in seen]
+    return " ".join(seen)
+out = {}
+EXT_END = {"ae08": {"ask": "Ghar mein seelan ki problem hai?", "next_sub": "Expansion joint"}, "ae09": {"ask": "Kahin expansion joint dekha hai?", "next_sub": "Rani ki Vav: ulta mandir"}}
+for k in "ae08 ae09 cd11 cd12 cd13 cd14 cd15 cd16 cd17 cd18 cd19 cd20 db01 db02 db03 db04 db05 ae10 ae11".split():
+    s = S[k]; end = EXT_END[k] if k in EXT_END else json.load(open(f"{ROOT}/tools/v3/eps/{k}.json")).get("end", {})
+    pre = k[:2]; name, tags, pin, yt_tags = SER[pre]; ep = int(k[2:])
+    if k in EXT_END: yt_tags = ["architecture explained", "building construction", "architecture student", "b arch", "architecture hinglish", "archi studio"]; tags = "#architecture #architecturestudent #barch #civilengineering #construction #buildingconstruction #designstudent #hinglish"
+    hook = s["lines"][0][0]; title = s["title"]
+    prev = f"⏪ Pichla episode: Ep {ep-1:02d}." if ep > 1 else "📌 Series ka pehla episode. Save karo, roz naya episode aayega!"
+    nxt = f"Next: {end.get('next_sub')}" if end.get("next_sub") and "Jald" not in end.get("next_sub", "") and "jald" not in end.get("next_sub", "") else "Next episode jald."
+    pinl = f"\n📌 Shuru se samajhna hai? {pin} dekho, profile pe pinned." if pin and ep > 1 else ""
+    mapl = f"\n{MAPC}" if k in MAP else ""
+    ig = (f"{hook}\n\n{name} • Ep {ep:02d}: {title}\n\n💬 {end.get('ask','Comment karo!')}\n{prev}{pinl}\n{nxt}\nFollow @the.arch_studio_{mapl}\n\n"
+          f"{dd(tags + ' ' + EXTRA.get(k,''))}\n\n{AI}")
+    yt = (f"{hook}\n\n{name} • Ep {ep:02d}: {title}\n\n💬 {end.get('ask','Comment karo!')}\n{prev}\nSubscribe karo, poori series aa rahi hai!{mapl}\n\n"
+          f"{' '.join(tags.split()[:4])} {EXTRA.get(k,'')}\n\n{AI}")
+    ytt = f"{title} | {name} Ep {ep:02d} #shorts"
+    out[k] = dict(ig=ig, yt=yt, yt_title=ytt[:100], yt_tags=yt_tags, first_comment="Kal ka topic tum chuno: comment mein likho kaunsi building ya concept samjhaun.")
+json.dump(out, open(f"{ROOT}/state/captions_v3.json", "w"), ensure_ascii=False, indent=1)
+print(out["db01"]["ig"]); print("----"); print(out["cd11"]["yt"]); print(out["cd11"]["yt_title"])

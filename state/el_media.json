@@ -72,16 +72,24 @@
  "cd11": {
   "voice_gen": "YntmDqKvxQZLwbIUuO1M",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
-  "style": "v3"
+  "style": "v3",
+  "reel_node": "fJcXIXjF7rAWeinBLRil",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "dur": 36.03
  },
  "cd12": {
   "voice_gen": "Y3m1PD7omgJpvSujTnsc",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
   "style": "v3",
   "flow": "Olj3bTSnUzhivNfzvIKX",
-  "final_gen": "GGVYKb7fsRX2ZUYq6BIM",
-  "reel_node": "nS91w1AoyGwxbxblS6i1",
-  "needs_recompose": "3D models fixed 2026-12-08 (accuracy review) + new handle: re-render r3d views, re-attach, recompose"
+  "final_gen": "sNbUspKJ5Ga5aNzQEcrr",
+  "reel_node": "y0SRvlGIXQZb3r10FQBD",
+  "needs_recompose": "3D models fixed 2026-12-08 (accuracy review) + new handle: re-render r3d views, re-attach, recompose",
+  "composed": "2026-12-09",
+  "dur": 49.63,
+  "ig_thumb_ms": 49550,
+  "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-11652602934561761603.mp4",
+  "hosting_post": 459901409
  },
  "cd13": {
   "voice_gen": "S8f2Vufl3T346fqyb9sw",
@@ -89,8 +97,9 @@
   "style": "v3",
   "flow": "Olj3bTSnUzhivNfzvIKX",
   "final_gen": "nWl0gTScNteEgI4QQMDD",
-  "reel_node": "YXkV2iWtIo8RO58lhEak",
-  "needs_recompose": "3D models fixed 2026-12-08 (accuracy review) + new handle: re-render r3d views, re-attach, recompose"
+  "reel_node": "0sH8i4mz6gvRjDwSIGew",
+  "needs_recompose": "3D models fixed 2026-12-08 (accuracy review) + new handle: re-render r3d views, re-attach, recompose",
+  "dur": 42.6
  },
  "cd14": {
   "voice_gen": "Dro5Dy72mNNtWHAdAWzN",
@@ -98,18 +107,25 @@
   "style": "v3",
   "flow": "Olj3bTSnUzhivNfzvIKX",
   "final_gen": "9PAIzKFABnzEmewxw7Bd",
-  "reel_node": "yElyr0BWKddU528z2Api",
-  "needs_recompose": "3D models fixed 2026-12-08 (accuracy review) + new handle: re-render r3d views, re-attach, recompose"
+  "reel_node": "oO9nBnLFJrQjcFhtVx3Q",
+  "needs_recompose": "3D models fixed 2026-12-08 (accuracy review) + new handle: re-render r3d views, re-attach, recompose",
+  "dur": 33.93
  },
  "cd15": {
   "voice_gen": "qNSOQtRAB4dpXAJPbo6Z",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
-  "style": "v3"
+  "style": "v3",
+  "reel_node": "bqaFFD3fIYTPowI69ztp",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "dur": 23.1
  },
  "cd16": {
   "voice_gen": "JnbwZ67rbRD9hEplTo0z",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
-  "style": "v3"
+  "style": "v3",
+  "reel_node": "G6a1ijZp8hWcclOiDZKU",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "dur": 36.7
  },
  "cd17": {
   "voice_gen": "Htw4h4djadbdSMiJA3Md",
@@ -129,6 +145,41 @@
  "cd20": {
   "voice_gen": "AvA8q7hQ5Uiv1jRf106y",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
+  "style": "v3"
+ },
+ "db01": {
+  "voice_gen": "p3xIpbPlN3YMoSLi1pQI",
+  "voice_flow": "XIFO2SQSEX9I79uRPf3i",
+  "style": "v3"
+ },
+ "db02": {
+  "voice_gen": "Ktm9kblCMSTcFejYqY4r",
+  "voice_flow": "XIFO2SQSEX9I79uRPf3i",
+  "style": "v3"
+ },
+ "db03": {
+  "voice_gen": "CPiJ9LlNVn6DEFpL0eQ7",
+  "voice_flow": "XIFO2SQSEX9I79uRPf3i",
+  "style": "v3"
+ },
+ "db04": {
+  "voice_gen": "yAUwzehpYTVMH7gdbo3Z",
+  "voice_flow": "XIFO2SQSEX9I79uRPf3i",
+  "style": "v3"
+ },
+ "db05": {
+  "voice_gen": "tq1Z78aybDFwi98Hpacb",
+  "voice_flow": "XIFO2SQSEX9I79uRPf3i",
+  "style": "v3"
+ },
+ "ae10": {
+  "voice_gen": "5xgVsXS3bfLTk6N0ZDG3",
+  "voice_flow": "XIFO2SQSEX9I79uRPf3i",
+  "style": "v3"
+ },
+ "ae11": {
+  "voice_gen": "OhYBSEd8OIAjD2x4mCGb",
+  "voice_flow": "XIFO2SQSEX9I79uRPf3i",
   "style": "v3"
  }
 }
