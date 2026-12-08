@@ -37,5 +37,22 @@
   "buffer_yt": "6b1799e4ee2d0d488214a787",
   "ig_thumb_ms": 40040
  },
- "_replaced_quizzes": "q10 q12 q14 q16 q18 were swapped out of Buffer for voiced reels (user approved 2026-12-08). Re-schedule them in later free slots."
+ "_replaced_quizzes": "q10 q12 q14 q16 q18 were swapped out of Buffer for voiced reels (user approved 2026-12-08). Re-schedule them in later free slots.",
+ "ae08": {
+  "final_gen": "8NB5mQiBcOMeUMTBlVYR",
+  "voice_gen": "wxLdSOfcc7HajDludu59",
+  "dur": 42.29,
+  "ig_thumb_ms": 42210
+ },
+ "ae09": {
+  "final_gen": "ULsXZz2QQV7ZgiDb9LMA",
+  "voice_gen": "WghYtVwtKhU1kNM44DO0",
+  "dur": 41.16,
+  "ig_thumb_ms": 41080
+ },
+ "ae07": {
+  "voice_gen": "NP8V1Z1rwkcVuENO4xbk",
+  "mix_node": "CtWU30JwFH2hbiDqc4SU",
+  "note": "re-rendered (theta glyph fix); attach v/ae07_silent.mp4 to the clip port and run the mix node"
+ }
 }
