@@ -106,6 +106,13 @@ Metricool's YouTube upload can fail with "Quota exceeded … Video Uploads per d
 - Until then the row's notes say `YT pending`.
 - Never delete or draft other posts to make room.
 
+## 4b-3. Covers (thumbnails), every reel
+
+`python3 tools/cover.py <id>` makes `v/<id>_cover.jpg`: the brand look with the title inside the 3:4 grid crop. Push it with the video.
+- **Metricool:** set `videoThumbnailUrl` to the raw URL of the cover.
+- **Buffer Instagram:** Buffer can only pick a frame. So post `v/<id>c.mp4`, the video with the cover appended as its last 0.2 s (ffmpeg concat, see git history for q09c), and set the asset's `metadata.thumbnailOffset` to the duration of the original in ms + 100.
+- **YouTube via Buffer:** it picks its own frame. Leave it.
+
 ## 4c. Daily stories (Instagram only)
 
 The look comes from the Brand Kit canvas (owner's Claude artifact "The Arch Studio: Brand Kit"). Render with `tools/stories.py` into `s/<date>-<kind>.png|mp4`, push, then schedule with Buffer on the Instagram channel:
