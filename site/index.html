@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0C12">
+<meta name="robots" content="noindex">
+<title>The Arch Studio · Control Room</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E1420'/%3E%3Cpath d='M52 176V112Q52 62 100 26Q148 62 148 112V176' fill='none' stroke='%23FFC436' stroke-width='18'/%3E%3Cline x1='66' y1='128' x2='134' y2='128' stroke='white' stroke-width='8'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0A0C12;--blue:#0E1420;--panel:#121A28;--line:#223049;--gold:#FFC436;--cyan:#5AD2FF;--white:#FFFFFF;--soft:#B8C4D6;--muted:#8FA3BF;--good:#3CE68C;--bad:#FF5454}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:22px}
+header{display:flex;align-items:center;gap:12px}
+header h1{margin:0;font-family:Anton,sans-serif;font-weight:400;font-size:26px;letter-spacing:1px}
+header p{margin:2px 0 0;font-size:12px;color:var(--muted);font-family:'JetBrains Mono',monospace}
+.hero{background:var(--blue);background-image:linear-gradient(rgba(90,210,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(90,210,255,.06) 1px,transparent 1px);background-size:28px 28px;border:1px solid var(--line);border-radius:18px;padding:18px}
+.hero .say{font-size:18px;line-height:1.45;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.k{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.k .l{font-size:12px;color:var(--muted)}
+.k .v{font-family:Anton,sans-serif;font-size:32px;line-height:1.15;margin-top:4px}
+.k .s{font-size:12px;color:var(--soft)}
+.k.gold .v{color:var(--gold)}
+h2{font-size:15px;font-weight:800;letter-spacing:.5px;margin:0 0 10px;text-transform:uppercase;color:var(--gold)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.chart{width:100%;height:200px;position:relative}
+.chart svg{display:block;width:100%;height:100%}
+.empty{color:var(--muted);font-size:14px;padding:10px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th{text-align:left;color:var(--muted);font-weight:600;font-size:11px;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right}
+.tbox{overflow-x:auto}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:800}
+.p-cd{background:rgba(90,210,255,.15);color:var(--cyan)}.p-q{background:rgba(255,196,54,.15);color:var(--gold)}.p-ae{background:rgba(60,230,140,.15);color:var(--good)}
+ul.sig{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.45}
+.ins{font-size:15px;line-height:1.55;color:var(--soft);white-space:pre-wrap}
+.log{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--soft);display:flex;flex-direction:column;gap:6px}
+.cele{display:none;background:linear-gradient(90deg,#FFC436,#FFDE85);color:var(--ink);border-radius:16px;padding:16px;font-weight:800;font-size:17px}
+.cele.on{display:block}
+footer{font-size:12px;color:var(--muted);text-align:center}
+a{color:var(--cyan)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:9}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="wrap">
+  <header>
+    <svg width="44" height="44" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#0E1420"/><path d="M52 176V112Q52 62 100 26Q148 62 148 112V176" fill="none" stroke="#FFC436" stroke-width="16"/><line x1="66" y1="128" x2="134" y2="128" stroke="#fff" stroke-width="6"/><line x1="28" y1="184" x2="172" y2="184" stroke="#FFC436" stroke-width="7"/></svg>
+    <div><h1>THE ARCH STUDIO · CONTROL ROOM</h1><p id="updated">loading…</p></div>
+  </header>
+
+  <div class="cele" id="cele"></div>
+
+  <section class="hero"><p class="say" id="say">Loading the latest numbers…</p></section>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="grid2">
+    <div class="card"><h2>Instagram followers</h2><div class="chart" id="c-ig"></div></div>
+    <div class="card"><h2>Reel views per day</h2><div class="chart" id="c-views"></div></div>
+  </section>
+
+  <section class="card"><h2>AI analysis: what's working and why</h2><ul class="sig" id="signals"></ul><div class="ins" id="insights" style="margin-top:12px"></div></section>
+
+  <section class="card"><h2>Series scoreboard</h2><div class="tbox"><table><thead><tr><th>Series</th><th class="n">Videos</th><th class="n">Avg views</th><th class="n">Saves / 100 views</th><th class="n">Avg watch (s)</th></tr></thead><tbody id="series"></tbody></table></div></section>
+
+  <section class="card"><h2>Every video, ranked</h2><div class="tbox"><table><thead><tr><th>Video</th><th>Where</th><th class="n">Views</th><th class="n">Likes</th><th class="n">Saves</th><th class="n">Shares</th><th class="n">Comments</th><th class="n">Watch (s)</th><th class="n">Skip %</th></tr></thead><tbody id="videos"></tbody></table></div></section>
+
+  <section class="grid2">
+    <div class="card"><h2>Coming up</h2><div class="tbox"><table><thead><tr><th>When (IST)</th><th>Reel</th><th>Via</th></tr></thead><tbody id="upcoming"></tbody></table></div></div>
+    <div class="card"><h2>Next topics in the queue</h2><div class="tbox"><table><thead><tr><th>Series</th><th>Topic</th></tr></thead><tbody id="ideas"></tbody></table></div></div>
+  </section>
+
+  <section class="grid2">
+    <div class="card"><h2>Milestones</h2><div class="log" id="miles"></div></div>
+    <div class="card"><h2>Autopilot log</h2><div class="log" id="runlog"></div></div>
+  </section>
+
+  <footer>Updates itself after every autopilot run · data from Metricool and Buffer · <span id="foot"></span></footer>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (v) => v == null ? '—' : (Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + 'M' : Math.abs(v) >= 1e4 ? (v / 1e3).toFixed(1) + 'K' : Math.round(v).toLocaleString('en-IN'));
+const el = (tag, txt, cls) => { const e = document.createElement(tag); if (txt != null) e.textContent = txt; if (cls) e.className = cls; return e; };
+const pill = (series) => { const k = series.startsWith('Chandigarh') ? 'cd' : series.startsWith('Archi') ? 'q' : series.startsWith('Architecture') ? 'ae' : ''; const s = el('span', series.replace('Architecture ', 'Arch. '), 'pill p-' + k); return s; };
+
+function line(box, pts, color) {
+  box.replaceChildren();
+  if (pts.length < 2) { box.appendChild(el('p', pts.length ? `Only one day so far: ${fmt(pts[0].v)}. The line starts tomorrow.` : 'No data yet. It fills in once posts go out.', 'empty')); return; }
+  const W = box.clientWidth || 320, H = 200, m = {t: 10, r: 10, b: 22, l: 44};
+  const xs = pts.map((p, i) => i), ys = pts.map((p) => p.v);
+  const lo = Math.min(...ys), hi = Math.max(...ys), pad = (hi - lo) * .1 || 1;
+  const X = (i) => m.l + i / (pts.length - 1) * (W - m.l - m.r), Y = (v) => H - m.b - (v - lo + pad) / (hi - lo + 2 * pad) * (H - m.t - m.b);
+  const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('role', 'img');
+  const add = (t, a) => { const n = document.createElementNS(ns, t); for (const k in a) n.setAttribute(k, a[k]); svg.appendChild(n); return n; };
+  [lo, (lo + hi) / 2, hi].forEach((v) => { add('line', {x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: '#223049'}); const t = add('text', {x: m.l - 6, y: Y(v) + 4, 'text-anchor': 'end', fill: '#8FA3BF', 'font-size': 10}); t.textContent = fmt(v); });
+  [0, pts.length - 1].forEach((i) => { const t = add('text', {x: X(i), y: H - 6, 'text-anchor': i ? 'end' : 'start', fill: '#8FA3BF', 'font-size': 10}); t.textContent = pts[i].d.slice(5); });
+  add('path', {d: pts.map((p, i) => (i ? 'L' : 'M') + X(i) + ' ' + Y(p.v)).join(''), fill: 'none', stroke: color, 'stroke-width': 2.5});
+  pts.forEach((p, i) => { const c = add('circle', {cx: X(i), cy: Y(p.v), r: 3.5, fill: color}); const tt = document.createElementNS(ns, 'title'); tt.textContent = `${p.d}: ${fmt(p.v)}`; c.appendChild(tt); });
+  box.appendChild(svg);
+}
+
+function confetti() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = $('confetti'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const P = Array.from({length: 160}, () => ({x: Math.random() * c.width, y: -20 - Math.random() * c.height, r: 3 + Math.random() * 5, v: 2 + Math.random() * 4, h: ['#FFC436', '#5AD2FF', '#FFFFFF', '#3CE68C'][Math.floor(Math.random() * 4)], s: Math.random() * 6}));
+  let t = 0; (function f() { x.clearRect(0, 0, c.width, c.height); P.forEach((p) => { p.y += p.v; p.x += Math.sin((t + p.s) / 12); x.fillStyle = p.h; x.fillRect(p.x, p.y, p.r, p.r * 1.6); }); if (++t < 260) requestAnimationFrame(f); else x.clearRect(0, 0, c.width, c.height); })();
+}
+
+async function load() {
+  const S = await (await fetch('data/stats.json?t=' + Date.now())).json();
+  const k = S.kpis, upd = new Date(S.updated);
+  $('updated').textContent = 'Updated ' + upd.toLocaleString('en-IN', {dateStyle: 'medium', timeStyle: 'short'});
+  $('say').textContent = `${fmt(k.ig_followers)} Instagram followers${k.ig_net ? ` (${k.ig_net > 0 ? '+' : ''}${fmt(k.ig_net)} this month)` : ''}. ${k.scheduled} reels are scheduled, ${k.ready} more are ready to render, and ${k.ideas} topics wait in the idea queue.`;
+  const K = [['Instagram followers', k.ig_followers, 'Latest count', 'gold'], ['New followers', k.ig_net, 'Since 1 Dec'], ['Reel views', k.ig_reel_views, 'Instagram, since 1 Dec'],
+    ['YouTube subscribers', k.yt_subs, 'The Arch Studio'], ['YouTube views', k.yt_views, 'Since 1 Dec'], ['Scheduled', k.scheduled, 'Reels waiting to post'],
+    ['Buffer queue', k.buffer_queue, 'posts waiting (max 20: 10 IG + 10 YT)'], ['Voice credits left', k.el_credits_left, 'ElevenLabs characters']];
+  $('kpis').replaceChildren(...K.map(([l, v, s, c]) => { const d = el('div', null, 'k' + (c ? ' ' + c : '')); d.append(el('div', l, 'l'), el('div', fmt(v), 'v'), el('div', s, 's')); return d; }));
+  line($('c-ig'), S.ig_daily.filter((r) => r.followers).map((r) => ({d: r.date, v: r.followers})), '#FFC436');
+  line($('c-views'), S.ig_daily.filter((r) => r.reel_views != null).map((r) => ({d: r.date, v: r.reel_views})), '#5AD2FF');
+  $('signals').replaceChildren(...S.signals.map((s) => el('li', s)));
+  $('insights').textContent = S.insights_md || '';
+  const st = $('series'); st.replaceChildren();
+  if (!S.series.length) { const tr = el('tr'); const td = el('td', 'Fills in after the first reels post.', 'empty'); td.colSpan = 5; tr.append(td); st.append(tr); }
+  S.series.forEach((r) => { const tr = el('tr'); const a = el('td'); a.append(pill(r.series)); tr.append(a, el('td', r.videos, 'n'), el('td', fmt(r.avg_views), 'n'), el('td', r.save_rate ?? '—', 'n'), el('td', r.avg_watch ?? '—', 'n')); st.append(tr); });
+  const vt = $('videos'); vt.replaceChildren();
+  if (!S.videos.length) { const tr = el('tr'); const td = el('td', 'No posted videos yet. First reel goes out today at 2 PM.', 'empty'); td.colSpan = 9; tr.append(td); vt.append(tr); }
+  S.videos.forEach((v) => { const tr = el('tr'); const a = el('td'); if (/^https?:\/\//.test(v.url)) { const l = el('a', v.caption || 'video'); l.href = v.url; l.target = '_blank'; l.rel = 'noopener'; a.append(l); } else a.textContent = v.caption; tr.append(a, el('td', v.platform), ...['views', 'likes', 'saves', 'shares', 'comments'].map((f) => el('td', fmt(v[f]), 'n')), el('td', v.avg_watch ?? '—', 'n'), el('td', v.skip_rate != null ? Math.round(v.skip_rate) : '—', 'n')); vt.append(tr); });
+  $('upcoming').replaceChildren(...S.upcoming.map((u) => { const tr = el('tr'); const t = el('td'); t.append(pill(u.series), document.createTextNode(' ' + u.title)); tr.append(el('td', u.when), t, el('td', u.scheduler)); return tr; }));
+  $('ideas').replaceChildren(...S.ideas.map((u) => { const tr = el('tr'); const s = el('td'); s.append(pill(u.series)); tr.append(s, el('td', u.title)); return tr; }));
+  $('miles').replaceChildren(...(S.milestones.length ? S.milestones.map(([k2, when]) => el('div', `${when.slice(0, 10)} · ${k2.replace('ig_followers', 'IG followers').replace('yt_subs', 'YT subs').replace(':', ' ≥ ')}`)) : [el('div', 'First milestone coming soon.')]));
+  $('runlog').replaceChildren(...S.runlog.map((r) => el('div', r)));
+  $('foot').textContent = 'data fetched ' + (S.fetched || '—');
+  const fresh = (S.new_milestones || []);
+  if (fresh.length && !window._celebrated) { window._celebrated = true; $('cele').textContent = '🎉 ' + fresh.join(' · '); $('cele').classList.add('on'); confetti(); }
+}
+load().catch((e) => { $('say').textContent = 'Could not load data: ' + e.message; });
+setInterval(() => load().catch(() => {}), 5 * 60 * 1000);
+</script>
+</body>
+</html>

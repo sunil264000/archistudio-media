@@ -1,0 +1,271 @@
+{
+ "updated": "2026-12-08T11:59+05:30",
+ "fetched": "2026-12-08T12:00+05:30",
+ "kpis": {
+  "ig_followers": 2051.0,
+  "ig_net": 5.0,
+  "ig_reel_views": 0,
+  "yt_subs": null,
+  "yt_views": 0,
+  "posted": 0,
+  "scheduled": 31,
+  "ready": 8,
+  "ideas": 26,
+  "buffer_queue": 20,
+  "el_credits_left": 28
+ },
+ "ig_daily": [
+  {
+   "date": "2026-12-02",
+   "followers": null,
+   "gained": 0.0,
+   "lost": null,
+   "reel_views": null,
+   "reel_reach": null,
+   "reel_interactions": null
+  },
+  {
+   "date": "2026-12-03",
+   "followers": null,
+   "gained": 0.0,
+   "lost": null,
+   "reel_views": null,
+   "reel_reach": null,
+   "reel_interactions": null
+  },
+  {
+   "date": "2026-12-04",
+   "followers": null,
+   "gained": 1.0,
+   "lost": null,
+   "reel_views": null,
+   "reel_reach": null,
+   "reel_interactions": null
+  },
+  {
+   "date": "2026-12-05",
+   "followers": null,
+   "gained": 0.0,
+   "lost": null,
+   "reel_views": null,
+   "reel_reach": null,
+   "reel_interactions": null
+  },
+  {
+   "date": "2026-12-06",
+   "followers": 2051.0,
+   "gained": 4.0,
+   "lost": null,
+   "reel_views": null,
+   "reel_reach": null,
+   "reel_interactions": null
+  },
+  {
+   "date": "2026-12-08",
+   "followers": null,
+   "gained": null,
+   "lost": 0.0,
+   "reel_views": 0.0,
+   "reel_reach": 0.0,
+   "reel_interactions": null
+  }
+ ],
+ "yt_daily": [
+  {
+   "date": "2026-12-08",
+   "subscribers": 0.0,
+   "views": 0.0,
+   "gained": 0.0,
+   "lost": 0.0
+  }
+ ],
+ "videos": [],
+ "series": [],
+ "signals": [
+  "Too few posted reels to compare yet. Insights start after the first 3 reels have 48 hours of data."
+ ],
+ "insights_md": "# Content insights\n\nToo few posted reels to compare yet. The first analysis runs after 3 reels have 48 hours of data.\n",
+ "milestones": [
+  [
+   "ig_followers:100",
+   "2026-12-08T11:58+05:30"
+  ],
+  [
+   "ig_followers:250",
+   "2026-12-08T11:58+05:30"
+  ],
+  [
+   "ig_followers:500",
+   "2026-12-08T11:58+05:30"
+  ],
+  [
+   "ig_followers:1000",
+   "2026-12-08T11:58+05:30"
+  ]
+ ],
+ "upcoming": [
+  {
+   "id": "q01",
+   "series": "Archi Quiz",
+   "title": "Architect Jaisa Socho",
+   "when": "2026-12-08 14:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "ae01",
+   "series": "Architecture Explained",
+   "title": "Load path",
+   "when": "2026-12-08 20:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "cd01",
+   "series": "Chandigarh Decoded",
+   "title": "Chandigarh kyun bana",
+   "when": "2026-12-09 09:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "q02",
+   "series": "Archi Quiz",
+   "title": "Structure Sense",
+   "when": "2026-12-09 14:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "ae02",
+   "series": "Architecture Explained",
+   "title": "Beam gehra kyun?",
+   "when": "2026-12-09 20:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "cd02",
+   "series": "Chandigarh Decoded",
+   "title": "Pehla plan kiska tha?",
+   "when": "2026-12-10 09:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "q03",
+   "series": "Archi Quiz",
+   "title": "Stair Logic",
+   "when": "2026-12-10 14:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "ae03",
+   "series": "Architecture Explained",
+   "title": "Cantilever ka steel",
+   "when": "2026-12-10 20:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "cd03",
+   "series": "Chandigarh Decoded",
+   "title": "Sheher = insaan ka shareer",
+   "when": "2026-12-11 09:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "q04",
+   "series": "Archi Quiz",
+   "title": "Drawing & Scale",
+   "when": "2026-12-11 14:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "ae04",
+   "series": "Architecture Explained",
+   "title": "Seedhi ka formula",
+   "when": "2026-12-11 20:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "cd04",
+   "series": "Chandigarh Decoded",
+   "title": "Ek sector, ek chhota sheher",
+   "when": "2026-12-12 09:00",
+   "scheduler": "Metricool"
+  }
+ ],
+ "ideas": [
+  {
+   "id": "cd11",
+   "series": "Chandigarh Decoded",
+   "title": "Leisure Valley: sheher ke phephde",
+   "notes": "8 km green spine along a seasonal choe; parks chain"
+  },
+  {
+   "id": "cd12",
+   "series": "Chandigarh Decoded",
+   "title": "Pierre Jeanneret ka Panjab University",
+   "notes": "Campus planning, Gandhi Bhawan"
+  },
+  {
+   "id": "cd13",
+   "series": "Chandigarh Decoded",
+   "title": "Jan Marg aur Madhya Marg",
+   "notes": "V2 roads, ceremonial axes"
+  },
+  {
+   "id": "cd14",
+   "series": "Chandigarh Decoded",
+   "title": "Chandigarh ka furniture jo duniya le gayi",
+   "notes": "Jeanneret chairs, heritage auctions"
+  },
+  {
+   "id": "cd15",
+   "series": "Chandigarh Decoded",
+   "title": "Tower of Shadows",
+   "notes": "Sun study in concrete, Capitol"
+  },
+  {
+   "id": "cd16",
+   "series": "Chandigarh Decoded",
+   "title": "Sarkari housing ke 13 type",
+   "notes": "Govt housing categories by income"
+  },
+  {
+   "id": "cd17",
+   "series": "Chandigarh Decoded",
+   "title": "Periphery Act: hare ghere ka kanoon",
+   "notes": "1952 act, 16 km belt"
+  },
+  {
+   "id": "cd18",
+   "series": "Chandigarh Decoded",
+   "title": "Rose Garden: Asia ka sabse bada",
+   "notes": "Zakir Hussain Rose Garden, Sector 16"
+  },
+  {
+   "id": "ae10",
+   "series": "Architecture Explained",
+   "title": "Plinth kyun uthate hain",
+   "notes": "Plinth height, protection, byelaws"
+  },
+  {
+   "id": "ae11",
+   "series": "Architecture Explained",
+   "title": "Drip course: paani ka jugaad",
+   "notes": "Sill/chhajja drip groove"
+  },
+  {
+   "id": "ae12",
+   "series": "Architecture Explained",
+   "title": "Shear wall",
+   "notes": "Lateral loads, earthquake"
+  },
+  {
+   "id": "ae13",
+   "series": "Architecture Explained",
+   "title": "Truss: triangle ki taakat",
+   "notes": "Members in tension/compression"
+  }
+ ],
+ "runlog": [
+  "2026-12-08 11:48 IST · cloud scheduled run 2026-12-08 · audio fetch blocked: proxy 403 elevenlabsusercontent.com; nothing rendered/scheduled; Buffer 10/10, EL 28 chars left",
+  "2026-12-08 11:39 IST · setup-test · system setup: lock, START_HERE, planner"
+ ],
+ "new_milestones": []
+}

@@ -113,6 +113,37 @@ Before the 25 Dec 2026 queue frees up, skip stories rather than delay reels. Ree
 - **Topic picks:** when the owner pastes comments into a chat, turn the topic requests into `idea` rows tagged `notes: viewer request`. These rows jump the idea queue.
 - **Analytics:** each run reads Metricool reels metrics (views, likes, saves, shares, average watch time, skip rate) for reels older than 48 h. It writes them into the tracker `notes` column as `v=… l=… s=… sh=… wt=…s`. Every Monday it lifts the next topics toward the series and hooks with the best saves-per-view.
 
+## 4e. Analytics, AI analysis, milestones, website (the "analytics" task, 3 times a day)
+
+**Website.** The control room is the static site in `site/`, which reads `site/data/stats.json`. Vercel or Netlify deploys it on every push (project root directory `site`). Nothing else needs to run.
+
+**One analytics refresh:**
+
+1. **Fetch.** Use Metricool `getAnalyticsDataByMetrics` with brandId 8653064, from 2026-12-01T00:00:00+05:30 to now (IST). Make 4 calls, keeping each answer's `rows` as-is:
+   - `ig_daily`: metrics ["IGEV01","IGEV43","IGEV44","IGEV23","IGEV26","IGEV25"]
+   - `ig_reels`: metrics ["IGRE02","IGRE03","IGRE06","IGRE23","IGRE10","IGRE07","IGRE12","IGRE21","IGRE11","IGRE24","IGRE30"]
+   - `yt_daily`: metrics ["YTEV01","YTEV02","YTEV05","YTEV06"]
+   - `yt_videos`: metrics ["YTVV02","YTVV17","YTVV05","YTVV06","YTVV08","YTVV09","YTVV11","YTVV12"]
+
+   Also record:
+   - `buffer_queue`: the count from Buffer `list_posts` with status scheduled
+   - `elevenlabs_chars_left`: from `account_get_usage`, character_limit − character_count
+
+   Write all of this to `state/analytics.json` with `fetched_at` (IST ISO).
+2. **Run `python3 tools/analyze.py`.** It builds `site/data/stats.json`, the series scoreboard, the ranking and milestone detection. Each line it prints as `MILESTONE|...` is a new milestone.
+3. **AI analysis.** Rewrite `content/insights.md` in plain Hinglish-English, 8–12 lines. Use only the numbers in stats.json:
+   - Why the top 3 videos grew. Compare hook type (question, number, myth), series, length, average watch time, skip rate, and saves and shares per view against the account average.
+   - Why the bottom 2 lagged.
+   - Exactly what to make next and why. Then reorder the `idea` rows in `content/tracker.csv`: topics, series and hook styles that resemble the winners move up, and each moved row gets `notes: moved up by analysis <date>`.
+   - With fewer than 3 posted videos, say so in one line and skip the reordering.
+4. Run `tools/analyze.py` again so the insights land in stats.json. Then commit and push. The website updates by itself.
+5. **Notify.** The run's final message is the phone notification.
+   - If there is a MILESTONE line, the message starts with "🎉" and names it. Example: "🎉 Instagram 2,500 followers! Sector 13 reel crossed 10K views."
+   - Otherwise it is one line: followers today, best video, and one action for the owner.
+   - Keep it short and never a wall of text.
+
+Milestones use a fixed ladder: 100, 250, 500, 1K, 2.5K, 5K, 10K, 25K, 50K, 100K, and so on. They count IG followers, YT subscribers and each video's views. `state/milestones.json` records what has been celebrated, so nothing is announced twice. The site shows confetti for 48 hours after a new one.
+
 ## 5. Disclosure rules (do not change)
 
 - Voiced reels:
