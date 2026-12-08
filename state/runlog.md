@@ -1,1 +1,2 @@
 - 2026-12-08 11:39 IST · setup-test · system setup: lock, START_HERE, planner
+- 2026-12-08 11:48 IST · cloud scheduled run 2026-12-08 · audio fetch blocked: proxy 403 elevenlabsusercontent.com; nothing rendered/scheduled; Buffer 10/10, EL 28 chars left
