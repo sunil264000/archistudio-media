@@ -186,8 +186,8 @@ def monuments(M):
     box(43, 13, 0, 1.2, 26, 3, D)
     for i in range(12): tree(-100 + i * 18, 70, 10, 4.5, M["tree"], D)
     hills(M, y=1800)
-    return {"hero": ((-5, -75, 9), (-10, 15, 6), 26), "low": ((-40, -14, 1.6), (-40, 6, 4), 22),
-            "aerial": ((20, -110, 70), (0, 15, 0), 28), "detail": ((34, -22, 3), (36, 13, 4), 26)}
+    return {"hero": ((-5, -75, 9), (-10, 15, 6), 26), "low": ((-66, -18, 3.5), (-40, 8, 6), 24),
+            "aerial": ((20, -110, 70), (0, 15, 0), 28), "detail": ((8, -24, 16), (34, 14, 1), 24)}
 
 def rosegarden(M):
     """Rose garden: lawns, curved paths, flower beds, fountain (generic, simplified)"""

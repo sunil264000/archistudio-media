@@ -50,8 +50,8 @@ q20,Archi Quiz,20,Barrier-Free Design,"Ramps 1:12, door widths, NBC",rendered,no
 q21,Archi Quiz,21,Fire Safety,"Exits, travel distance, NBC Part 4",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q21.mp4,https://www.studiomatrx.org/students/building-codes/fire-and-life-safety ; https://nmcnagpur.gov.in/assets/300/2025/03/mediafiles/NBC2016-Part-IV.pdf,2026-12-08 run: rendered for 20:00 Dec 13-15 quiz slots; not scheduled: Metricool 20/20 Dec used + Buffer 10/10 per channel
 q22,Archi Quiz,22,Plumbing & Services,"Traps, slopes, shafts",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q22.mp4,https://www.slideshare.net/slideshow/building-drainage-system/84839051,2026-12-08 run: rendered for 20:00 Dec 13-15 quiz slots; not scheduled: Metricool 20/20 Dec used + Buffer 10/10 per channel
 q23,Archi Quiz,23,Landscape Basics,"Tree selection, grading",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q23.mp4,,"rendered 2026-12-09, not queued"
-q24,Archi Quiz,24,Indian Masters,"Doshi, Correa, Baker, Rewal",idea,no,,,,,
-q25,Archi Quiz,25,Urban Design,"Density, FAR, street sections",idea,no,,,,,
+q24,Archi Quiz,24,Indian Masters,"Doshi, Correa, Baker, Rewal",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q24.mp4,,"rendered 2026-12-09, not queued"
+q25,Archi Quiz,25,Urban Design,"Density, FAR, street sections",rendered,no,,,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q25.mp4,,"rendered 2026-12-09, not queued"
 q26,Archi Quiz,26,Interior Basics,"Ergonomics, clearances",idea,no,,,,,
 q27,Archi Quiz,27,Estimation,"Brick count, cement bags",idea,no,,,,,
 ae10,Architecture Explained,10,Rani ki Vav: ulta mandir,"Patan, Gujarat; UNESCO; temperature drop down the steps",audio_ready,yes,,,,whc.unesco.org/en/list/922; RBI Rs100 note (2018),"Starter batch3 audio, flow XIFO2SQSEX9I79uRPf3i gen 5xgVsXS3bfLTk6N0ZDG3. Script in scripts.py. Waiting for download path."
