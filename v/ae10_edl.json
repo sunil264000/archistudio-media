@@ -1,0 +1,86 @@
+{
+ "dur": 50.080999999999996,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 46.681,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.343,
+   "img": "r3_stepwell_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.343,
+   "t1": 8.012,
+   "img": "r3_stepwell_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.012,
+   "t1": 12.137,
+   "img": "ig_vav_numbers",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.137,
+   "t1": 16.874,
+   "img": "r3_stepwell_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 16.874,
+   "t1": 21.796,
+   "img": "ig_vav_section",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 21.796,
+   "t1": 25.507,
+   "img": "ig_vav_numbers",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 25.507,
+   "t1": 29.134,
+   "img": "r3_stepwell_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 29.134,
+   "t1": 34.126,
+   "img": "r3_stepwell_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 34.126,
+   "t1": 40.08,
+   "img": "ig_vav_numbers",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 40.08,
+   "t1": 43.136,
+   "img": "ig_vav_numbers",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 43.136,
+   "t1": 50.080999999999996,
+   "img": "r3_stepwell_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": null
+}
