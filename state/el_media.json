@@ -53,6 +53,11 @@
  "ae07": {
   "voice_gen": "NP8V1Z1rwkcVuENO4xbk",
   "mix_node": "CtWU30JwFH2hbiDqc4SU",
-  "note": "re-rendered (theta glyph fix); attach v/ae07_silent.mp4 to the clip port and run the mix node"
+  "final_gen": "TxUttEotWFssmt9jSmd7",
+  "dur": 43.07,
+  "ig_thumb_ms": 42990,
+  "due": "2026-12-23T17:30:00+05:30",
+  "buffer_ig": "6b1799e0a28b87b0a41a898e",
+  "buffer_yt": "6b1799e094f7f1d40f732a5b"
  }
 }
