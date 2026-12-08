@@ -90,6 +90,29 @@ Run `python3 tools/plan.py 10` to list the next free slots, earliest first, and 
 2. **Then Buffer.** Each day, fill as many slots as Buffer has free (10 per channel). Every post going out frees one slot. Keep going in date order so the calendar continues without gaps.
 3. **If both are full,** the reel stays `rendered` in the tracker and the next day's cycle schedules it. Nothing is lost.
 
+## 4c. Daily stories (Instagram only)
+
+The look comes from the Brand Kit canvas (owner's Claude artifact "The Arch Studio: Brand Kit"). Render with `tools/stories.py` into `s/<date>-<kind>.png|mp4`, push, then schedule with Buffer on the Instagram channel:
+- type `story`, `shouldShareToFeed:false`
+- asset: the raw URL of the image or video
+- `isAiGenerated` false (true for a teaser cut from a voiced reel)
+
+Post **one story a day** and rotate the three kinds. Stories use Buffer queue slots too, so schedule only the next day's story.
+- **fact:** one checked fact from that day's reel topic, pointing to the reel
+- **poll:** the hardest question from that day's quiz. The card leaves room for the poll sticker. Instagram's poll sticker can't be added by API, so the art carries the options, and the caption says "Answer reel mein".
+- **teaser:** `python3 tools/stories.py teaser <date>-teaser <reel id> "<Series · Ep NN>" "<hook>"`. Use it on days with a voiced reel, posted 30 minutes after the reel.
+
+Before the 25 Dec 2026 queue frees up, skip stories rather than delay reels. Reels always come first.
+
+## 4d. Engagement (every run)
+
+- **Pinned first comment:** set `metadata.instagram.firstComment` on every reel post. Use one of these, adapted to the reel:
+  - quiz: "Score kitna aaya? 0-2 / 3-4 / 5-6 👇"
+  - voiced: "Kal ka topic tum chuno: comment mein likho kaunsi building ya concept samjhaun."
+- **Comment replies:** the connectors can read comment *counts* only, not comment text. The owner replies by hand, using the reply bank in the marketing strategy doc.
+- **Topic picks:** when the owner pastes comments into a chat, turn the topic requests into `idea` rows tagged `notes: viewer request`. These rows jump the idea queue.
+- **Analytics:** each run reads Metricool reels metrics (views, likes, saves, shares, average watch time, skip rate) for reels older than 48 h. It writes them into the tracker `notes` column as `v=… l=… s=… sh=… wt=…s`. Every Monday it lifts the next topics toward the series and hooks with the best saves-per-view.
+
 ## 5. Disclosure rules (do not change)
 
 - Voiced reels:
