@@ -4,7 +4,7 @@ Using a new or different Claude account? Read **START_HERE.md** first.
 
 This file has everything needed to keep the reel pipeline running from any Claude account or chat. A new Claude session should read this file first. It should not need to ask the owner anything except for logins.
 
-Owner: Sunill (B.Arch student). Instagram **@strugglingarchistudent**, YouTube **The Arch Studio**. Language: Hinglish (Roman Hindi + English). Voiceover scripts are in Devanagari with English technical words.
+Owner: Sunill (B.Arch student). Instagram **@the.arch_studio_**, YouTube **The Arch Studio**. Language: Hinglish (Roman Hindi + English). Voiceover scripts are in Devanagari with English technical words.
 
 ---
 
@@ -253,7 +253,7 @@ Chandigarh Decoded • Ep NN: <title>
 💬 <comment question>
 ⏪ Pichla episode: Ep NN-1.
 📌 Shuru se samajhna hai? Chandigarh Decoded Ep 01 (Chandigarh kyun bana) dekho, profile pe pinned.
-Next episode kal. Follow @strugglingarchistudent
+Next episode kal. Follow @the.arch_studio_
 Imagery: Esri, Maxar, Earthstar Geographics.
 
 #chandigarh #chandigarhcity #lecorbusier #citybeautiful #urbanplanning #architecture #tricity #chandigarhdiaries #mohali #panchkula
@@ -277,7 +277,7 @@ Apna score comment karo: 0-2 / 3-4 / 5-6 🎯
 Jo dost 6/6 laa sakta hai, usse tag karo.
 
 📌 Pehli quiz miss ki? Ep 01 se shuru karo, profile pe pinned hai.
-Roz nayi quiz. Follow @strugglingarchistudent
+Roz nayi quiz. Follow @the.arch_studio_
 
 #architecture #architecturestudent #barch #archiquiz #architecturequiz #civilengineering #designstudent #nata #jeepaper2 #hinglish
 ```

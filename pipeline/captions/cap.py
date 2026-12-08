@@ -17,7 +17,7 @@ Apna score comment karo: 0-2 / 3-4 / 5-6 🎯
 Jo dost 6/6 laa sakta hai, usse tag karo.
 
 📌 Pehli quiz miss ki? Ep 01 se shuru karo, profile pe pinned hai.
-Roz nayi quiz. Follow @strugglingarchistudent
+Roz nayi quiz. Follow @the.arch_studio_
 
 {TAGS_Q}"""
 S = json.load(open('/home/claude/story/scripts.json'))
@@ -37,7 +37,7 @@ for k, v in S.items():
 
 💬 {(cdq|aeq)[k]}{prev}
 📌 Shuru se samajhna hai? {first} dekho, profile pe pinned.
-Next episode kal. Follow @strugglingarchistudent{cred}
+Next episode kal. Follow @the.arch_studio_{cred}
 
 {TAGS_C if k.startswith('cd') else TAGS_A}{NOTE}"""
 json.dump(out, open('captions.json','w'), ensure_ascii=False, indent=1)

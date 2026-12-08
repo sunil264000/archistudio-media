@@ -94,7 +94,7 @@ def endcard(fr, key, a, nxt, ask):
     lay = layer(); d = ImageDraw.Draw(lay)
     tc(d, W / 2, 430 + (1 - a) * 30, nxt[0], F(ANTON, 140), WHITE + (int(255 * a),), 6)
     tc(d, W / 2, 610 + (1 - a) * 30, nxt[1], F(IK, 60), GOLD + (int(255 * a),), 5)
-    s = "FOLLOW  @strugglingarchistudent"; fw = F(IK, 50); tw = d.textlength(s, font=fw)
+    s = "FOLLOW  @the.arch_studio_"; fw = F(IK, 50); tw = d.textlength(s, font=fw)
     d.rounded_rectangle([W / 2 - tw / 2 - 40, 760, W / 2 + tw / 2 + 40, 856], 48, fill=(255, 255, 255, int(255 * a))); tc(d, W / 2, 780, s, fw, INK + (int(255 * a),))
     tc(d, W / 2, 900, "Comment karo:", F(IB, 44), (225, 225, 225, int(255 * a)), 4)
     tc(d, W / 2, 958, ask, F(IK, 54), GOLD + (int(255 * a),), 5)

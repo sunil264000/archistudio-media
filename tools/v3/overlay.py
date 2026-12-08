@@ -198,7 +198,7 @@ def end_card(fr, t):
     fb = F(ANTON, 150); text_c(d, e["next_head"], 590 + (1 - p1) * 80, fb, WHITE + (int(255 * clamp(u / 0.3)),))
     fm = F(IB, 52); text_c(d, e["next_sub"], 770 + (1 - p2) * 60, fm, ACC + (int(255 * clamp((u - 0.25) / 0.3)),))
     if u > 0.5:
-        fF = F(IK, 50); s = "FOLLOW @strugglingarchistudent"; w = d.textlength(s, font=fF) + 70
+        fF = F(IK, 50); s = "FOLLOW @the.arch_studio_"; w = d.textlength(s, font=fF) + 70
         x0 = (W - w) / 2; y0 = 930 + (1 - p3) * 50
         d.rounded_rectangle([x0, y0, x0 + w, y0 + 100], 50, fill=ACC + (255,)); d.text((x0 + 35, y0 + 20), s, font=fF, fill=INK)
     if u > 0.8:

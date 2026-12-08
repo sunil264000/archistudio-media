@@ -95,7 +95,7 @@ def endcard2(fr, key, a, nxt, ask):
     b = back((te - 0.75) / 0.4); ba = ease((te - 0.75) / 0.25)
     if ba > 0:
         pulse = 1 + 0.04 * math.sin(max(0, te - 1.2) * 7)
-        s2 = "FOLLOW  @strugglingarchistudent"; f2 = F(IK, 46); w2 = d.textlength(s2, font=f2)
+        s2 = "FOLLOW  @the.arch_studio_"; f2 = F(IK, 46); w2 = d.textlength(s2, font=f2)
         bw, bh = (w2 + 90) * pulse * min(1.05, b), 104 * pulse * min(1.05, b); cy = 820
         d.rounded_rectangle([W / 2 - bw / 2, cy - bh / 2, W / 2 + bw / 2, cy + bh / 2], int(bh / 2), fill=GOLD + (int(255 * ba),))
         if b > 0.8: d.text((W / 2 - w2 / 2, cy - 28), s2, font=f2, fill=INK + (int(255 * ba),))

@@ -368,7 +368,7 @@ def frame(t):
         text_center(d, W / 2, 760 + (1 - a) * 30, "kisne banaya tha?", F(IK, 64), GOLD + (int(255 * a),), 4, (0, 0, 0, 255))
         b = ease((t - 59.3) / 0.4)
         if b > 0:
-            fw = F(IK, 54); s = "FOLLOW  @strugglingarchistudent"; tw = d.textlength(s, font=fw)
+            fw = F(IK, 54); s = "FOLLOW  @the.arch_studio_"; tw = d.textlength(s, font=fw)
             d.rounded_rectangle([W / 2 - tw / 2 - 40, 930, W / 2 + tw / 2 + 40, 1030], 50, fill=(255, 255, 255, int(255 * b)))
             text_center(d, W / 2, 950, s, fw, INK + (int(255 * b),))
         cq = ease((t - 60.0) / 0.4)
