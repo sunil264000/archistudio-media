@@ -1,0 +1,109 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 15,
+ "voice_dur": 19.49,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.13,
+   "t1": 5.02,
+   "roman": "Chandigarh mein ek tower hai... jisme direct dhoop andar nahi aati."
+  },
+  {
+   "t0": 5.06,
+   "t1": 8.5,
+   "roman": "Naam: Tower of Shadows. Teen taraf sun-breakers."
+  },
+  {
+   "t0": 8.54,
+   "t1": 12.200000000000001,
+   "roman": "Uttar wali side khuli hai, kyunki wahan se suraj aata hi nahi."
+  },
+  {
+   "t0": 12.24,
+   "t1": 15.690000000000001,
+   "roman": "Yahi formula Le Corbusier ne poore Capitol mein lagaya."
+  },
+  {
+   "t0": 15.73,
+   "t1": 19.45,
+   "roman": "Save karo. Sun-shading ka sabse simple lesson."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.15,
+   "t1": 5.01,
+   "head": "DHOOP|BAN!",
+   "size": 180,
+   "y": 300
+  },
+  {
+   "t0": 5.079999999999999,
+   "t1": 8.489999999999998,
+   "head": "TOWER OF|SHADOWS",
+   "size": 140
+  },
+  {
+   "t0": 8.559999999999999,
+   "t1": 12.19,
+   "head": "NORTH|KHULA",
+   "size": 160
+  },
+  {
+   "t0": 12.26,
+   "t1": 15.68,
+   "head": "POORE CAPITOL|MEIN",
+   "size": 120
+  },
+  {
+   "t0": 15.75,
+   "t1": 19.439999999999998,
+   "head": "SAVE|KARO",
+   "size": 180
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.06,
+   "img": "r3_shadows_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.06,
+   "t1": 8.54,
+   "img": "r3_shadows_detail",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.54,
+   "t1": 12.24,
+   "img": "ig_shadows_plan",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.24,
+   "t1": 15.73,
+   "img": "r3_shadows_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 15.73,
+   "t1": 22.889999999999997,
+   "img": "r3_shadows_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 16",
+  "next_sub": "Nakli pahadi aur adhoora memorial",
+  "ask": "Sun-breaker ghar pe hai?"
+ }
+}

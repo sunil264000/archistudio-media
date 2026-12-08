@@ -1,0 +1,167 @@
+"""Full-frame infographic plates (1080x1920) for v3 reels: blueprint style, used as photo plates.
+python3 tools/v3/infog.py  -> writes r3d/ig_*.jpg"""
+import os, sys, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, f"{ROOT}/pipeline/fx")
+from fx import F, ANTON, IK, IB, IS
+W, H = 1080, 1920
+GOLD = (255, 196, 54); CY = (90, 210, 255); RED = (255, 90, 80); WH = (240, 244, 250); DIM = (120, 140, 170)
+
+def base(seed=0):
+    yy, xx = np.mgrid[0:H, 0:W]
+    g = np.zeros((H, W, 3), np.float32)
+    g[..., 0] = 10 + 14 * (1 - yy / H); g[..., 1] = 18 + 22 * (1 - yy / H); g[..., 2] = 34 + 40 * (1 - yy / H)
+    im = Image.fromarray(g.astype(np.uint8)); d = ImageDraw.Draw(im)
+    for x in range(0, W, 54): d.line([(x, 0), (x, H)], fill=(30, 46, 72), width=1)
+    for y in range(0, H, 54): d.line([(0, y), (W, y)], fill=(30, 46, 72), width=1)
+    return im, d
+
+def arrow(d, a, b, col, w=6, head=22):
+    d.line([a, b], fill=col, width=w); ang = math.atan2(b[1] - a[1], b[0] - a[0])
+    p1 = (b[0] - head * math.cos(ang - 0.45), b[1] - head * math.sin(ang - 0.45)); p2 = (b[0] - head * math.cos(ang + 0.45), b[1] - head * math.sin(ang + 0.45))
+    d.polygon([b, p1, p2], fill=col)
+
+def label(d, xy, s, col=WH, size=40, font=IB, anchor="la"):
+    if abs(xy[0] - W / 2) < 1 and xy[1] in (230, 340, 360, 370): return   # headline comes from the overlay
+    d.text(xy, s, font=F(font, size), fill=col, anchor=anchor, stroke_width=3, stroke_fill=(8, 14, 26))
+
+def human(d, x, ground, h, col=WH):
+    head = h * 0.13; d.ellipse([x - head / 2, ground - h, x + head / 2, ground - h + head], outline=col, width=3)
+    d.line([(x, ground - h + head), (x, ground - h * 0.45)], fill=col, width=3)
+    d.line([(x, ground - h * 0.45), (x - h * 0.12, ground)], fill=col, width=3); d.line([(x, ground - h * 0.45), (x + h * 0.12, ground)], fill=col, width=3)
+    d.line([(x - h * 0.15, ground - h * 0.7), (x + h * 0.15, ground - h * 0.7)], fill=col, width=3)
+
+def save(im, name):
+    im = im.filter(ImageFilter.SMOOTH); im.save(f"{ROOT}/r3d/{name}.jpg", quality=92); print("IG", name)
+
+def ig_openhand_scale():
+    im, d = base(); ground = 1500; px = 1100 / 28   # px per metre
+    d.line([(60, ground), (W - 60, ground)], fill=DIM, width=3)
+    x = 640; top = ground - 26 * px
+    d.rectangle([x - 8, ground - 12 * px, x + 8, ground], fill=(150, 160, 175))
+    hand = [(-6, 0), (-6.5, 4), (-8.5, 9.5), (-7.2, 10.2), (-5.2, 7), (-4.4, 12.5), (-2.8, 12.6), (-2.2, 7.8), (-1, 13.4), (0.8, 13.3), (0.8, 7.8), (2.2, 12.6), (3.8, 12.2), (3.2, 7), (5.6, 9.8), (7, 8.6), (5.4, 3.2), (4.2, 0)]
+    s = px * 14 / 13.4; pts = [(x + hx * s * 0.9, ground - 12 * px - hy * s) for hx, hy in hand]
+    d.polygon(pts, fill=(255, 196, 54), outline=(255, 230, 150))
+    for yy, t in ((ground, "0"), (ground - 12 * px, "12 m"), (top, "26 m")):
+        d.line([(170, yy), (230, yy)], fill=GOLD, width=4); label(d, (240, yy - 24), t, GOLD, 40)
+    d.line([(200, ground), (200, top)], fill=GOLD, width=3)
+    human(d, 900, ground, 1.7 * px, CY); label(d, (860, ground + 20), "insaan 1.7 m", CY, 34)
+    label(d, (W / 2, 230), "OPEN HAND", WH, 96, ANTON, "ma"); label(d, (W / 2, 340), "haath 14 m · ~50 ton · hawa se ghoomta", GOLD, 40, IB, "ma")
+    save(im, "ig_openhand_scale")
+
+def ig_highcourt_section():
+    im, d = base(); y0 = 1250
+    d.line([(60, y0), (W - 60, y0)], fill=DIM, width=3)
+    d.rectangle([140, y0 - 420, 940, y0], outline=WH, width=5)            # office block
+    for i in range(5): d.line([(140, y0 - 84 * (i + 1)), (940, y0 - 84 * (i + 1))], fill=(70, 90, 120), width=2)
+    d.rectangle([140, y0 - 430, 940, y0 - 420], fill=WH)                  # lower roof
+    # parasol roof: row of shallow arches
+    for i in range(5):
+        x0 = 100 + i * 176; d.arc([x0, y0 - 640, x0 + 176, y0 - 520], 180, 360, fill=GOLD, width=6)
+    d.rectangle([90, y0 - 585, 990, y0 - 570], fill=GOLD)
+    for x in (150, 540, 930): d.line([(x, y0 - 570), (x, y0 - 430)], fill=GOLD, width=6)
+    for k in range(3): arrow(d, (60, y0 - 500 + k * 22), (1010, y0 - 500 + k * 22), CY, 4, 18)
+    for k in range(4): arrow(d, (260 + k * 150, 520), (200 + k * 150, y0 - 650), (255, 170, 60), 5, 20)
+    label(d, (W / 2, 230), "DO CHHATEIN", WH, 110, ANTON, "ma")
+    label(d, (W / 2, 360), "upar chhatri dhoop rokti hai", GOLD, 42, IB, "ma")
+    label(d, (W / 2, y0 - 500 - 70), "hawa ka raasta", CY, 38, IB, "ma"); label(d, (W / 2, y0 + 40), "neeche: court rooms + offices", WH, 38, IB, "ma")
+    save(im, "ig_highcourt_section")
+
+def ig_shadows_plan():
+    im, d = base(); cx, cy = W / 2, 1000; s = 300
+    d.rectangle([cx - s, cy - s, cx + s, cy + s], outline=WH, width=4)
+    for side in ("E", "S", "W"):
+        for k in range(9):
+            o = -s + k * (2 * s / 8)
+            if side == "S": d.line([(cx + o, cy + s), (cx + o, cy + s + 60)], fill=GOLD, width=8)
+            if side == "E": d.line([(cx + s, cy + o), (cx + s + 60, cy + o)], fill=GOLD, width=8)
+            if side == "W": d.line([(cx - s, cy + o), (cx - s - 60, cy + o)], fill=GOLD, width=8)
+    d.arc([cx - 470, cy - 120, cx + 470, cy + 820], 200, 340, fill=(255, 170, 60), width=0)
+    d.arc([cx - 470, cy + 0, cx + 470, cy + 900], 0, 180, fill=(255, 170, 60), width=6)
+    d.ellipse([cx - 30, cy + 870, cx + 30, cy + 930], fill=(255, 190, 70))
+    label(d, (cx, cy - s - 90), "N  · khula", CY, 46, IB, "ma"); arrow(d, (cx, cy - s - 30), (cx, cy - s - 150), CY, 5)
+    label(d, (cx, cy + s + 90), "S", GOLD, 46, IB, "ma"); label(d, (cx + s + 90, cy - 20), "E", GOLD, 46); label(d, (cx - s - 130, cy - 20), "W", GOLD, 46)
+    label(d, (cx, cy + 960), "suraj ka raasta: E → S → W", (255, 190, 90), 38, IB, "ma")
+    label(d, (W / 2, 230), "TOWER OF SHADOWS", WH, 92, ANTON, "ma"); label(d, (W / 2, 340), "plan: teen taraf sun-breakers", GOLD, 42, IB, "ma")
+    save(im, "ig_shadows_plan")
+
+def ig_secretariat_blocks():
+    im, d = base(); y = 980; x0, x1 = 60, 1020
+    for i in range(6):
+        a = x0 + i * (x1 - x0) / 6 + 4; b = x0 + (i + 1) * (x1 - x0) / 6 - 4
+        d.rectangle([a, y - 260, b, y], fill=(170, 175, 185), outline=WH, width=3)
+        for f in range(8): d.line([(a, y - 32 * (f + 1)), (b, y - 32 * (f + 1))], fill=(90, 100, 120), width=2)
+    for i in range(1, 6):
+        xj = x0 + i * (x1 - x0) / 6; d.line([(xj, y - 300), (xj, y + 20)], fill=RED, width=4)
+    label(d, (W / 2, y - 360), "6 blocks · 5 expansion joints", RED, 42, IB, "ma")
+    arrow(d, (W / 2, y + 90), (x1, y + 90), GOLD, 5); arrow(d, (W / 2, y + 90), (x0, y + 90), GOLD, 5)
+    label(d, (W / 2, y + 120), "254 m", GOLD, 110, ANTON, "ma")
+    human(d, 1000, y, 260 / 42 * 1.7, CY)
+    label(d, (W / 2, 230), "SECRETARIAT", WH, 110, ANTON, "ma"); label(d, (W / 2, 360), "42 m ooncha · 8 manzil", GOLD, 44, IB, "ma")
+    save(im, "ig_secretariat_blocks")
+
+def ig_assembly_section():
+    im, d = base(); y0 = 1350; cx = W / 2
+    d.rectangle([90, y0 - 330, 990, y0], outline=WH, width=4)
+    for i in range(10): d.line([(130 + i * 85, y0 - 330), (130 + i * 85, y0)], fill=(80, 100, 130), width=3)   # hypostyle columns
+    # hyperbolic chamber
+    pts_l, pts_r = [], []
+    for k in range(41):
+        t = k / 40; yy = y0 - t * 820; r = 230 - 120 * math.sin(math.pi * min(1, t * 1.15)) ** 1.2 + 40 * t
+        pts_l.append((cx - r, yy)); pts_r.append((cx + r, yy))
+    d.line(pts_l, fill=GOLD, width=7); d.line(pts_r, fill=GOLD, width=7)
+    d.line([pts_l[-1], (pts_r[-1][0], pts_r[-1][1] - 60)], fill=GOLD, width=7)
+    for k in range(5): arrow(d, (cx - 120 + k * 60, y0 - 900), (cx - 140 + k * 60, y0 - 360), (255, 220, 120), 3, 16)
+    d.arc([cx - 230, y0 - 120, cx + 230, y0 + 40], 180, 360, fill=CY, width=5)
+    label(d, (cx, y0 - 180), "assembly chamber", CY, 36, IB, "ma"); label(d, (cx + 260, y0 - 760), "skylight", (255, 220, 120), 36)
+    label(d, (W / 2, 230), "HYPERBOLIC TOWER", WH, 92, ANTON, "ma"); label(d, (W / 2, 340), "section: roshni upar se andar", GOLD, 42, IB, "ma")
+    save(im, "ig_assembly_section")
+
+def ig_periphery():
+    im, d = base(); cx, cy = W / 2, 1000
+    for r, col, t in ((420, (60, 160, 90), "periphery belt"), (190, GOLD, "Chandigarh")):
+        d.ellipse([cx - r, cy - r * 1.2, cx + r, cy + r * 1.2], outline=col, width=8 if r < 300 else 5)
+    for k in range(0, 360, 12):
+        a = math.radians(k); d.line([(cx + 230 * math.cos(a), cy + 276 * math.sin(a)), (cx + 400 * math.cos(a), cy + 480 * math.sin(a))], fill=(40, 110, 60), width=3)
+    label(d, (cx, cy - 20), "CHANDIGARH", GOLD, 60, ANTON, "ma"); label(d, (cx, cy - 600), "controlled belt · 1952", (120, 220, 140), 44, IB, "ma")
+    label(d, (cx - 470, cy + 560), "Mohali", WH, 44); label(d, (cx + 300, cy - 560), "Panchkula", WH, 44)
+    label(d, (W / 2, 230), "INVISIBLE DEEWAR", WH, 104, ANTON, "ma")
+    save(im, "ig_periphery")
+
+def ig_edict():
+    im, d = base(); cx = W / 2
+    d.rounded_rectangle([150, 560, 930, 1360], 30, outline=GOLD, width=6)
+    label(d, (cx, 610), "EDICT OF CHANDIGARH", GOLD, 64, ANTON, "ma")
+    for i, s in enumerate(["personal statues ka zamana gaya", "parks mein koi statue nahi", "yaad = bronze plaque", "sheher khud monument"]):
+        label(d, (180, 768 + i * 130), "OK" if i >= 2 else "NO", RED if i < 2 else CY, 44, IK)
+        label(d, (300, 768 + i * 130), s, WH, 44)
+    label(d, (W / 2, 230), "RULE BOOK", WH, 120, ANTON, "ma")
+    save(im, "ig_edict")
+
+def ig_rose():
+    im, d = base(); cx = W / 2
+    for i, (n, t) in enumerate((("1967", "shuru hua"), ("30 ACRE", "phailav"), ("50,000+", "gulab ke paudhe"))):
+        y = 620 + i * 330; d.rounded_rectangle([140, y, 940, y + 260], 30, outline=(255, 120, 150), width=5)
+        label(d, (cx, y + 30), n, (255, 150, 170), 120, ANTON, "ma"); label(d, (cx, y + 180), t, WH, 44, IB, "ma")
+    label(d, (W / 2, 230), "ROSE GARDEN", WH, 120, ANTON, "ma"); label(d, (W / 2, 370), "Sector 16 · Asia ka sabse bada", GOLD, 44, IB, "ma")
+    save(im, "ig_rose")
+
+def ig_chair_auction():
+    im, d = base(); cx = W / 2
+    # simple generic chair line drawing (V-legs + cane seat) - not a copy of any specific artwork
+    x, y = cx, 1050
+    d.line([(x - 220, y + 260), (x + 40, y - 60)], fill=GOLD, width=16); d.line([(x + 220, y + 260), (x - 40, y - 60)], fill=GOLD, width=16)
+    d.rounded_rectangle([x - 240, y - 40, x + 240, y + 30], 14, outline=WH, width=8)
+    for k in range(-220, 230, 24): d.line([(x + k, y - 36), (x + k, y + 26)], fill=(200, 180, 140), width=2)
+    d.rounded_rectangle([x - 200, y - 330, x + 200, y - 150], 14, outline=WH, width=8)
+    for k in range(-180, 190, 24): d.line([(x + k, y - 326), (x + k, y - 154)], fill=(200, 180, 140), width=2)
+    d.line([(x - 200, y - 150), (x - 220, y - 40)], fill=GOLD, width=10); d.line([(x + 200, y - 150), (x + 220, y - 40)], fill=GOLD, width=10)
+    label(d, (cx, 560), "₹1.14 CRORE", (120, 230, 140), 120, ANTON, "ma"); label(d, (cx, 700), "ek jodi kursi · Chicago auction", WH, 42, IB, "ma")
+    label(d, (W / 2, 230), "KABAAD → HERITAGE", WH, 92, ANTON, "ma")
+    save(im, "ig_chair_auction")
+
+if __name__ == "__main__":
+    os.makedirs(f"{ROOT}/r3d", exist_ok=True)
+    for fn in (ig_openhand_scale, ig_highcourt_section, ig_shadows_plan, ig_secretariat_blocks, ig_assembly_section, ig_periphery, ig_edict, ig_rose, ig_chair_auction): fn()

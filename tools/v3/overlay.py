@@ -131,7 +131,7 @@ def credit(fr, t):
     for pl in EP["plates"]:
         if pl["t0"] <= t < pl["t1"] and pl.get("credit"):
             d = ImageDraw.Draw(fr); f = F(IS, 24)
-            d.text((72, 1535), "Photo: " + pl["credit"], font=f, fill=(255, 255, 255, 190), stroke_width=2, stroke_fill=(0, 0, 0, 160))
+            d.text((72, 1535), (pl["credit"] if pl["credit"].startswith("3D") else "Photo: " + pl["credit"]), font=f, fill=(255, 255, 255, 190), stroke_width=2, stroke_fill=(0, 0, 0, 160))
 
 def cut_fx(fr, t):
     for pl in EP["plates"][1:]:

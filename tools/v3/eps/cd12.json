@@ -1,0 +1,202 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 12,
+ "voice_dur": 46.03,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.31,
+   "roman": "Chandigarh ki Vidhan Sabha ki chhat pe... cooling tower jaisa kya hai?"
+  },
+  {
+   "t0": 5.35,
+   "t1": 10.260000000000002,
+   "roman": "Ye hai Palace of Assembly. Le Corbusier ka design, 1962 mein poora hua."
+  },
+  {
+   "t0": 10.3,
+   "t1": 14.850000000000001,
+   "roman": "Andar hai gol assembly chamber... aur uske upar ye hyperbolic tower."
+  },
+  {
+   "t0": 14.89,
+   "t1": 19.61,
+   "roman": "Iski shape power plants ke cooling towers se inspired maani jaati hai."
+  },
+  {
+   "t0": 19.65,
+   "t1": 23.45,
+   "roman": "Upar skylight hai, aur roshni seedha chamber mein utarti hai."
+  },
+  {
+   "t0": 23.49,
+   "t1": 27.59,
+   "roman": "Saamne bada portico, jiski chhat kinaron pe upar mudi hai."
+  },
+  {
+   "t0": 27.63,
+   "t1": 32.75,
+   "roman": "Aur entrance pe enamel ka ek darwaza... lagbhag 25 feet ka, Paris se aaya."
+  },
+  {
+   "t0": 32.79,
+   "t1": 37.4,
+   "roman": "Nehru ne kaha: symbols aap khud banaiye. To us pe hain nadi, ped, bail aur kachhue."
+  },
+  {
+   "t0": 37.44,
+   "t1": 42.45,
+   "roman": "2016 mein ye UNESCO World Heritage ka hissa bana."
+  },
+  {
+   "t0": 42.49,
+   "t1": 45.99,
+   "roman": "Comment karo: is darwaze pe tum kaunsa symbol banate?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.3,
+   "head": "COOLING|TOWER?",
+   "size": 160,
+   "y": 300
+  },
+  {
+   "t0": 5.369999999999999,
+   "t1": 10.25,
+   "head": "1962",
+   "sub": "Palace of Assembly",
+   "size": 220
+  },
+  {
+   "t0": 10.32,
+   "t1": 14.84,
+   "head": "HYPERBOLIC|TOWER",
+   "size": 130
+  },
+  {
+   "t0": 14.91,
+   "t1": 19.599999999999998,
+   "head": "POWER PLANT|INSPIRED",
+   "size": 120
+  },
+  {
+   "t0": 19.669999999999998,
+   "t1": 23.439999999999998,
+   "head": "SKYLIGHT",
+   "size": 170
+  },
+  {
+   "t0": 23.509999999999998,
+   "t1": 27.58,
+   "head": "PORTICO",
+   "sub": "upar mudi chhat",
+   "size": 170
+  },
+  {
+   "t0": 27.65,
+   "t1": 32.74,
+   "head": "25 FEET|DARWAZA",
+   "sub": "Paris se aaya",
+   "size": 140
+  },
+  {
+   "t0": 32.81,
+   "t1": 37.39,
+   "head": "NADI · PED|BAIL · KACHHUA",
+   "size": 105
+  },
+  {
+   "t0": 37.46,
+   "t1": 42.440000000000005,
+   "head": "UNESCO|2016",
+   "size": 160
+  },
+  {
+   "t0": 42.510000000000005,
+   "t1": 45.980000000000004,
+   "head": "TUMHARA|SYMBOL?",
+   "size": 150
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.35,
+   "img": "r3_palace_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.35,
+   "t1": 10.3,
+   "img": "r3_palace_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 10.3,
+   "t1": 14.89,
+   "img": "ig_assembly_section",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 14.89,
+   "t1": 19.65,
+   "img": "r3_palace_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 19.65,
+   "t1": 23.49,
+   "img": "ig_assembly_section",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 23.49,
+   "t1": 27.63,
+   "img": "r3_palace_low",
+   "move": "left",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 27.63,
+   "t1": 32.79,
+   "img": "r3_palace_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 32.79,
+   "t1": 37.44,
+   "img": "r3_palace_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 37.44,
+   "t1": 42.49,
+   "img": "r3_palace_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 42.49,
+   "t1": 49.43,
+   "img": "r3_palace_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 13",
+  "next_sub": "High Court: do chhaton ka raaz",
+  "ask": "Tum kaunsa symbol banate?"
+ }
+}

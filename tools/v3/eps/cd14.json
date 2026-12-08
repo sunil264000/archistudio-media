@@ -1,0 +1,169 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 14,
+ "voice_dur": 30.35,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.91,
+   "roman": "Chandigarh ki ek building... 254 meter lambi hai."
+  },
+  {
+   "t0": 3.95,
+   "t1": 7.31,
+   "roman": "Ye hai Secretariat. 1953 mein bani."
+  },
+  {
+   "t0": 7.35,
+   "t1": 10.030000000000001,
+   "roman": "42 meter oonchi, aath manzilein."
+  },
+  {
+   "t0": 10.07,
+   "t1": 14.020000000000001,
+   "roman": "Asal mein ye chhe blocks hain, jo expansion joints se jude hain."
+  },
+  {
+   "t0": 14.06,
+   "t1": 18.73,
+   "roman": "Facade pe brise-soleil: concrete ke sun-breakers jo dhoop rokte hain."
+  },
+  {
+   "t0": 18.77,
+   "t1": 21.01,
+   "roman": "Aur bahar ek bada ramp, jo upar tak le jaata hai."
+  },
+  {
+   "t0": 21.05,
+   "t1": 26.77,
+   "roman": "Punjab aur Haryana, dono ke Chief Secretary isi building mein baithte hain."
+  },
+  {
+   "t0": 26.81,
+   "t1": 30.310000000000002,
+   "roman": "Comment karo: itni lambi building aur kahan dekhi hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 3.9000000000000004,
+   "head": "# METER",
+   "count": [
+    0,
+    254
+   ],
+   "size": 190,
+   "y": 300
+  },
+  {
+   "t0": 3.97,
+   "t1": 7.3,
+   "head": "1953",
+   "sub": "Secretariat",
+   "size": 220
+  },
+  {
+   "t0": 7.369999999999999,
+   "t1": 10.02,
+   "head": "42 M|8 MANZIL",
+   "size": 150
+  },
+  {
+   "t0": 10.09,
+   "t1": 14.01,
+   "head": "6 BLOCKS",
+   "sub": "expansion joints",
+   "size": 180
+  },
+  {
+   "t0": 14.08,
+   "t1": 18.72,
+   "head": "BRISE-|SOLEIL",
+   "size": 160
+  },
+  {
+   "t0": 18.79,
+   "t1": 21.0,
+   "head": "RAMP",
+   "size": 200
+  },
+  {
+   "t0": 21.07,
+   "t1": 26.759999999999998,
+   "head": "PUNJAB +|HARYANA",
+   "size": 150
+  },
+  {
+   "t0": 26.83,
+   "t1": 30.3,
+   "head": "KAHAN|DEKHI?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 3.95,
+   "img": "r3_secretariat_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 3.95,
+   "t1": 7.35,
+   "img": "r3_secretariat_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 7.35,
+   "t1": 10.07,
+   "img": "ig_secretariat_blocks",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 10.07,
+   "t1": 14.06,
+   "img": "ig_secretariat_blocks",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 14.06,
+   "t1": 18.77,
+   "img": "r3_secretariat_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 18.77,
+   "t1": 21.05,
+   "img": "r3_secretariat_low",
+   "move": "left",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 21.05,
+   "t1": 26.81,
+   "img": "r3_secretariat_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 26.81,
+   "t1": 33.75,
+   "img": "r3_secretariat_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 15",
+  "next_sub": "Tower of Shadows",
+  "ask": "Itni lambi building dekhi hai?"
+ }
+}
