@@ -72,18 +72,26 @@
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
   "style": "v3",
   "flow": "Olj3bTSnUzhivNfzvIKX",
-  "final_gen": "AaRYKBnVspWBCSeR3wU9",
-  "reel_node": "bovXmSIKhuz9A49ejC5w"
+  "final_gen": "GGVYKb7fsRX2ZUYq6BIM",
+  "reel_node": "nS91w1AoyGwxbxblS6i1"
  },
  "cd13": {
   "voice_gen": "S8f2Vufl3T346fqyb9sw",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
-  "style": "v3"
+  "style": "v3",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "final_gen": "nWl0gTScNteEgI4QQMDD",
+  "reel_node": "YXkV2iWtIo8RO58lhEak",
+  "needs_recompose": "old handle on end card"
  },
  "cd14": {
   "voice_gen": "Dro5Dy72mNNtWHAdAWzN",
   "voice_flow": "L3RPpnYqt4AgviEfr9IY",
-  "style": "v3"
+  "style": "v3",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "final_gen": "9PAIzKFABnzEmewxw7Bd",
+  "reel_node": "yElyr0BWKddU528z2Api",
+  "needs_recompose": "old handle on end card"
  },
  "cd15": {
   "voice_gen": "qNSOQtRAB4dpXAJPbo6Z",
