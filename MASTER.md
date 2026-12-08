@@ -351,3 +351,9 @@ The cloud proxy blocks elevenlabsusercontent.com, so audio never comes into the 
 
 ## 4i. Permanent video links (since 2026-12-08) - no more expiring ElevenLabs links
 ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `createScheduledPost` with `draft: true`, `autoPublish: false`, date 2027-03-01, provider instagram only, text "HOSTING COPY - do not publish (<id>)", media = the fresh ElevenLabs full_res_url. Metricool copies the file to `static.metricool.com/...mp4` (returned in `media`). Use that permanent URL in Buffer posts and store it as `hosted_url` in `state/el_media.json`. Never publish or delete these hosting drafts. Entries with `hosted_url` need no daily refresh.
+
+## Status 2026-12-09 (chat session, no ElevenLabs/Metricool/Buffer connectors)
+- All 3D plates needed by every spec in `tools/v3/eps/` now exist in `r3d/` (openhand, shadows, monuments, rosegarden, sector_aerial, house, stepwell, jaali). Monuments low/detail and stepwell low/detail cameras were fixed (stepwell low/detail rendered with sun elev 55: `scenes.py stepwell r3d/stepwell_low.jpg low 28 55`).
+- Overlays built: db01-db05, ae10, ae11 (`v/<id>_ov.webm` + `_edl.json`). cd11-cd20 overlays already existed.
+- Quizzes q23-q30 rendered into `v/` (status `rendered`, not queued).
+- NOT done (needs the ElevenLabs connector): check sandbox run sbx_da7851b0c78044f5bd0696834a108ffd, attach the new r3d plates, compose cd11-cd20, db01-db05, ae10, ae11 (`tools/v3/sbx.py`; `sbx_multi.py` was never pushed to the repo), then Metricool hosting copies. ae08/ae09 hosting drafts dated 2027-03-01 stay untouched (never publish, never delete).
