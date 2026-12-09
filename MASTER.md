@@ -442,3 +442,12 @@ Starter Bundle landing page: https://the-arch-studio.vercel.app (Vercel project 
 
 ## Live feed (2026-12-09)
 Reels website auto-updates: every worker run ends with a feed sync (Metricool IG/YT metrics -> /tmp/live.json -> python3 tools/feed/live_update.py /tmp/live.json --build). The page polls feed.json every 60 s, updates status / views / likes / shares in place and shows a "new reels" pill. Status logic: past post time = "Posted" until Metricool confirms the live link. Detail Decoded (dd) series now shown.
+
+## Parallel lanes (2026-12-09, Sunil: "parallel mein banao, sab max")
+Two cloud workers run at the same time, each with its own lock and its own series, so they never clash:
+| Lane | Task | Lock | Series it makes + schedules | Slots |
+|---|---|---|---|---|
+| main (voice) | "ArchiStudio reel worker", every 2 h | `tools/lock.py acquire worker` | Chandigarh Decoded, Drawing Basics, Architecture Explained (voiced), re-edits, quiz trials, feed sync | 09:00, 17:00, 20:00, trials 18:30 |
+| visual | "ArchiStudio visual lane", every hour | `tools/lock.py acquire visual --lane visual` | Detail Decoded, music-only formats (QUALITY.md 7), YouTube long-form compilations, feed sync | 12:00, 18:00, YouTube 19:00 |
+Archi Quiz is frozen by tools/pace.py; neither lane makes new quizzes while frozen.
+Git: always `git pull --rebase` before push. If content/tracker.csv or a state/*.json conflicts, keep BOTH sides' rows/keys (union), never drop the other lane's work.

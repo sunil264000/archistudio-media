@@ -9,13 +9,17 @@ and that run backs off. A lock older than 4 hours is treated as dead.
 import json, os, subprocess, sys, datetime as dt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LOCK = f"{ROOT}/state/run.lock"
+# Parallel lanes (2026-12-09): --lane <name> gives each lane its own lock file, e.g. state/run.visual.lock.
+# Lanes never touch the same series / Metricool slots (see MASTER.md "Parallel lanes"). Default lane = main.
+LANE = sys.argv[sys.argv.index("--lane") + 1] if "--lane" in sys.argv else "main"
+if "--lane" in sys.argv: i = sys.argv.index("--lane"); del sys.argv[i:i + 2]
+LOCK = f"{ROOT}/state/run.lock" if LANE == "main" else f"{ROOT}/state/run.{LANE}.lock"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 def git(*a, check=True): return subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True, check=check)
 now = dt.datetime.now(IST)
 
 if sys.argv[1] == "acquire":
-    who = sys.argv[2] if len(sys.argv) > 2 else "unknown"
+    who = (sys.argv[2] if len(sys.argv) > 2 else "unknown") + ("" if LANE == "main" else f" [{LANE}]")
     git("pull", "--rebase", "--autostash", "-q")
     if os.path.exists(LOCK):
         cur = json.load(open(LOCK))
