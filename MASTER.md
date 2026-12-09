@@ -513,3 +513,9 @@ Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lan
 - Feed: captions without "<series> Ep NN" are matched by prefix in state/feed_hooks.json (add each new vs/promo caption + YT title prefix). Feed series vs (#ffb000) / promo (#1f4e79) added.
 - YouTube long-form lf-cd-01: postponed. Only cd01-cd07 have voiced mp4s in v/ (~5 min, < 8 min) and later eps are unaired; make it after cd01-cd12 are posted (~Dec 26), pulling final mp4s from state/feed_media.json if the proxy allows static.metricool.com.
 - Comment replies: no comment connector in session (searched); skipped.
+
+## Status 2026-12-10 worker run (~02:30 IST, main/voice lane)
+- Made + scheduled (Metricool): db08 Staircase plan (Dec 21 17:00), db09 Site plan vs floor plan (Dec 22 17:00), cd22 Sector 800x1200 (Jan 6 09:00). Plates in tools/v3/infog2.py (sector, stair, site functions).
+- overlay.py: beat flag `ink=True` draws the non-last headline lines in dark ink (use on paper/db plates; white on cream was unreadable). Anton has no "≠" glyph (renders as "="): never use it in headlines.
+- Sandbox: a compose + sheet can pass 180 s; if it times out after printing the duration, the reel is in /workspace/out/<run_id>/<id>_reel.mp4 in the same session: copy it to $OUT in a short follow-up run.
+- Queue end: cd -> Jan 6 (cd23 Sector 22 next, Jan 7 09:00, promised) · db -> Dec 22 (db10 Detailing next, Dec 23 17:00, promised) · ae -> Jan 1 (ae14 Courtyard, Jan 2 20:00).
