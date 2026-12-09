@@ -475,3 +475,12 @@ Music-only (no ElevenLabs), Blender **Workbench** renders (~2-3 s/frame at 0.75 
 - New plate tool `tools/v3/infog2.py` (Modulor figure/ratio/relief, dimensioning, door/window plates); call `python3 tools/v3/infog2.py <name>`; graphics stay in bands y 860-1060 / 1345-1500.
 - captions3.py now has per-id `FC` (first comment) and `SRC` (sources line) dicts; add new ids there and to the id list.
 - Queue end: cd → Jan 5 (cd22 Sector 800x1200 next, Jan 6 09:00, promised on cd21 end card) · db → Dec 20 (db08 Staircase plan next, Dec 21 17:00, promised) · ae → Jan 1 (ae14 Courtyard next, Jan 2 20:00).
+
+## Myth vs Fact (mf) - tool since 2026-12-09 (visual lane)
+Music-only (no voice credits), 2D blueprint diagrams that draw themselves (quiz engine primitives), ~27.6 s, slot 18:00 IST daily, Instagram reel + YouTube Short.
+- Spec `tools/mf/specs/mfNN.json`, built by `tools/mf/gen/mfNN.py`: ep, hook [2 lines], title, myths x3 {short (hook chip), myth, fact, src, myth_d, fact_d}, end, ask, next, comment, sources, yt_title, tags, optional hue. Diagrams = engine primitives (900x600 box: line/rect/text/arrow/hatch/circle/arc) or {"diag": name, "dp": {...}} from pipeline/q3/engine.py.
+- Timeline: hook 0-2.4 s (frame 1 = full hook + 3 numbered myth chips, no fade), each myth 7.2 s (myth + myth diagram, GALAT stamp + buzz at 2.8, FACT box + fact diagram 3.2, source chip 4.2), end card (comment 1/2/3 + Next).
+- Render: `MF_STILLS=0,6,13 python3 tools/mf/mf_compose.py <spec> /tmp/mfNN` (stills), then `python3 tools/mf/mf_compose.py <spec> v/mfNN.mp4` (~50 s on 2 CPUs) + `LIM=0.7 python3 tools/loud.py v/mfNN.mp4` (-14.9 LUFS / -2 dBTP) + `cp v/mfNN_cover.jpg v/mfNN.jpg`.
+- Caption: `python3 tools/mf/mfcap.py mfNN <raw media url pinned to sha> <YYYY-MM-DDT18:00:00> <cover url>` (caption_v2 series "mf", engineer note, sources, firstCommentText from spec).
+- Research `pipeline/research/mfNN.md` (2 sources per fact, code clause numbers), brief `pipeline/briefs/mfNN.md`. Only myths with a code / govt / published source; drop any number where sources disagree.
+- Done: mf01 Concrete (Dec 10), mf02 Eent aur deewar (Dec 11). **mf02 end card promises "Next: Sariya ke 3 myths" = mf03.** Ideas mf03-mf17 in tracker (status idea, source hints in `sources`, verify each).
