@@ -416,3 +416,12 @@ S["db06"] = dict(series="DRAWING BASICS", ep=6, title="Dimensioning ke 5 rules",
  ("Paanchva: andar kamron ki chain, bahar overall. Jodo, to total milna chahiye.", "पाँचवाँ: अंदर कमरों की chain, बाहर overall। जोड़ो, तो total मिलना चाहिए।", ["chain,", "overall."]),
  ("Save karo... agli sheet pe kaam aayega.", "[warm] Save करो... अगली sheet पे काम आएगा।", ["Save"]),
 ])
+S["db07"] = dict(series="DRAWING BASICS", ep=7, title="Door aur window plan mein kaise", lines=[
+ ("Plan mein darwaza... ek line aur ek arc. Arc bhool gaye, to darwaza almari se takrayega!", "[intrigued] Plan में दरवाज़ा... एक line और एक arc। Arc भूल गए, तो दरवाज़ा अलमारी से टकराएगा!", ["arc.", "almari"]),
+ ("Line hai darwaze ka palla. Aur kabza wahan, jahan line deewar se milti hai.", "Line है दरवाज़े का पल्ला। और कब्ज़ा वहाँ, जहाँ line दीवार से मिलती है।", ["palla.", "kabza"]),
+ ("Arc batata hai darwaza kidhar khulega... aur kitni jagah gherega. Wahan furniture mat rakho.", "Arc बताता है दरवाज़ा किधर खुलेगा... और कितनी जगह घेरेगा। वहाँ furniture मत रखो।", ["kidhar", "furniture"]),
+ ("Sliding door: koi arc nahi. Do lines, ek doosre ke saath, aur ek arrow.", "Sliding door: कोई arc नहीं। दो lines, एक दूसरे के साथ, और एक arrow।", ["Sliding", "arrow."]),
+ ("Window: deewar mein patli lines. Plan khidki ki height pe kata hai, isliye glass aur sill dikhte hain.", "Window: दीवार में पतली lines। Plan खिड़की की height पे कटा है, इसलिए glass और sill दिखते हैं।", ["Window:", "sill"]),
+ ("Har opening pe tag: D1, W1. Size aur detail... schedule mein.", "हर opening पे tag: D1, W1। Size और detail... schedule में।", ["tag:", "schedule"]),
+ ("Comment karo: tumhare kamre ka darwaza andar khulta hai ya bahar?", "[warm] Comment करो: तुम्हारे कमरे का दरवाज़ा अंदर खुलता है या बाहर?", ["andar", "bahar?"]),
+])

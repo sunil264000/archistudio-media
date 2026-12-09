@@ -1,0 +1,58 @@
+{
+ "dur": 43.32,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 39.92,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 7.12,
+   "img": "ig_db_door_arc",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 7.12,
+   "t1": 12.32,
+   "img": "ig_db_door_parts",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.32,
+   "t1": 18.4,
+   "img": "ig_db_door_arc",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 18.4,
+   "t1": 23.6,
+   "img": "ig_db_sliding",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 23.6,
+   "t1": 30.28,
+   "img": "ig_db_window",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 30.28,
+   "t1": 36.02,
+   "img": "ig_db_tags",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 36.02,
+   "t1": 43.32,
+   "img": "ig_db_door_parts",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": null
+}

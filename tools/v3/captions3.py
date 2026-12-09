@@ -14,18 +14,19 @@ SER = {"cd": ("Chandigarh Decoded", "#chandigarh #chandigarhcity #lecorbusier #c
 EXTRA = {"cd11": "#openhand #capitolcomplex", "cd12": "#vidhansabha #capitolcomplex", "cd13": "#highcourt #capitolcomplex", "cd14": "#secretariat #capitolcomplex",
          "cd15": "#towerofshadows #brisesoleil", "cd16": "#capitolcomplex #geometrichill", "cd17": "#chandigarhchair #pierrejeanneret", "cd18": "#edictofchandigarh #publicspace",
          "cd19": "#peripherycontrolact #tricity", "cd20": "#rosegarden #zakirhussainrosegarden", "ae10": "#ranikivav #stepwell", "ae11": "#jaali #jaaliwork", "ae12": "#konark #suntemple #odisha", "ae13": "#lauriebaker #rattrapbond #sustainablearchitecture",
-         "db01": "#floorplan", "db02": "#section", "db03": "#elevation", "db04": "#lineweight", "db05": "#scale", "cd21": "#modulor #capitolcomplex", "db06": "#dimensioning #autocad", "ae08": "#dampproofing #construction", "ae09": "#expansionjoint #structure"}
+         "db01": "#floorplan", "db02": "#section", "db03": "#elevation", "db04": "#lineweight", "db05": "#scale", "cd21": "#modulor #capitolcomplex", "db06": "#dimensioning #autocad", "db07": "#floorplan #doorsandwindows", "ae08": "#dampproofing #construction", "ae09": "#expansionjoint #structure"}
 MAP = {"cd11", "cd20"}
 def dd(t):
     seen = []
     [seen.append(w) for w in t.split() if w not in seen]
     return " ".join(seen)
 out = {}
-FC = {"cd21": "Apni height likho cm mein 👇 kaun 183 ke sabse paas hai?", "db06": "Tum kya lagate ho: tick ya arrow? 👇"}
+FC = {"cd21": "Apni height likho cm mein 👇 kaun 183 ke sabse paas hai?", "db06": "Tum kya lagate ho: tick ya arrow? 👇", "db07": "Tumhare kamre ka darwaza: andar ya bahar? 👇"}
 SRC = {"cd21": "Sources: Le Corbusier, Le Modulor (1948); en.wikipedia.org/wiki/Modulor; highcourtchd.gov.in (Building & Architecture); cca.qc.ca (Modulor bas-relief, Chandigarh); iconeye.com",
+       "db07": "Sources: nobledesktop.com (doors and windows in floor plans: leaf, hinge, swing arc, tags + schedule); roomsketcher.com (floor plan symbols: sliding door lines)",
        "db06": "Source: IS 962:1989 (BIS, architectural & building drawings), clause 10.2 Dimensioning"}
 EXT_END = {"ae08": {"ask": "Ghar mein seelan ki problem hai?", "next_sub": "Expansion joint"}, "ae09": {"ask": "Kahin expansion joint dekha hai?", "next_sub": "Rani ki Vav: ulta mandir"}}
-for k in "ae08 ae09 cd11 cd12 cd13 cd14 cd15 cd16 cd17 cd18 cd19 cd20 db01 db02 db03 db04 db05 ae10 ae11 ae12 ae13 cd21 db06".split():
+for k in "ae08 ae09 cd11 cd12 cd13 cd14 cd15 cd16 cd17 cd18 cd19 cd20 db01 db02 db03 db04 db05 ae10 ae11 ae12 ae13 cd21 db06 db07".split():
     s = S[k]; end = EXT_END[k] if k in EXT_END else json.load(open(f"{ROOT}/tools/v3/eps/{k}.json")).get("end", {})
     pre = k[:2]; name, tags, pin, yt_tags = SER[pre]; ep = int(k[2:])
     if k in EXT_END: yt_tags = ["architecture explained", "building construction", "architecture student", "b arch", "architecture hinglish", "archi studio"]; tags = "#architecture #architecturestudent #barch #civilengineering #construction #buildingconstruction #designstudent #hinglish"

@@ -1,0 +1,150 @@
+{
+ "series": "Drawing Basics",
+ "ep": 7,
+ "voice_dur": 39.92,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 7.08,
+   "roman": "Plan mein darwaza... ek line aur ek arc. Arc bhool gaye, to darwaza almari se takrayega!"
+  },
+  {
+   "t0": 7.12,
+   "t1": 12.280000000000001,
+   "roman": "Line hai darwaze ka palla. Aur kabza wahan, jahan line deewar se milti hai."
+  },
+  {
+   "t0": 12.32,
+   "t1": 18.36,
+   "roman": "Arc batata hai darwaza kidhar khulega... aur kitni jagah gherega. Wahan furniture mat rakho."
+  },
+  {
+   "t0": 18.4,
+   "t1": 23.560000000000002,
+   "roman": "Sliding door: koi arc nahi. Do lines, ek doosre ke saath, aur ek arrow."
+  },
+  {
+   "t0": 23.6,
+   "t1": 30.240000000000002,
+   "roman": "Window: deewar mein patli lines. Plan khidki ki height pe kata hai, isliye glass aur sill dikhte hain."
+  },
+  {
+   "t0": 30.28,
+   "t1": 35.980000000000004,
+   "roman": "Har opening pe tag: D1, W1. Size aur detail... schedule mein."
+  },
+  {
+   "t0": 36.02,
+   "t1": 39.88,
+   "roman": "Comment karo: tumhare kamre ka darwaza andar khulta hai ya bahar?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 7.07,
+   "head": "ARC BHOOLE =|DARWAZA TAKRAYA",
+   "size": 115,
+   "y": 300
+  },
+  {
+   "t0": 7.14,
+   "t1": 12.27,
+   "head": "LINE = PALLA",
+   "sub": "kabza = hinge point",
+   "size": 160
+  },
+  {
+   "t0": 12.34,
+   "t1": 18.349999999999998,
+   "head": "ARC = JAGAH",
+   "sub": "wahan furniture nahi",
+   "size": 170
+  },
+  {
+   "t0": 18.419999999999998,
+   "t1": 23.55,
+   "head": "SLIDING",
+   "sub": "arc nahi · 2 lines + arrow",
+   "size": 190
+  },
+  {
+   "t0": 23.62,
+   "t1": 30.23,
+   "head": "WINDOW",
+   "sub": "glass + sill dikhte hain",
+   "size": 200
+  },
+  {
+   "t0": 30.3,
+   "t1": 35.970000000000006,
+   "head": "D1 · W1",
+   "sub": "size schedule mein",
+   "size": 200
+  },
+  {
+   "t0": 36.040000000000006,
+   "t1": 39.870000000000005,
+   "head": "ANDAR YA|BAHAR?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 7.12,
+   "img": "ig_db_door_arc",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 7.12,
+   "t1": 12.32,
+   "img": "ig_db_door_parts",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.32,
+   "t1": 18.4,
+   "img": "ig_db_door_arc",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 18.4,
+   "t1": 23.6,
+   "img": "ig_db_sliding",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 23.6,
+   "t1": 30.28,
+   "img": "ig_db_window",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 30.28,
+   "t1": 36.02,
+   "img": "ig_db_tags",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 36.02,
+   "t1": 43.32,
+   "img": "ig_db_door_parts",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 08",
+  "next_sub": "Staircase plan mein kaise",
+  "ask": "Darwaza andar khulta hai ya bahar?"
+ }
+}

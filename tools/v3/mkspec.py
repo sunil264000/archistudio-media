@@ -243,6 +243,15 @@ PLANS = {
    ("ig_db_dim_chain", "in_slow", "RULE 5: CHAIN|+ OVERALL", C(sub="total milna chahiye", size=130)),
    ("ig_db_dim_chain", "in", "SAVE KARO", C(size=190))],
    end=dict(next_head="DB 07", next_sub="Door aur window plan mein kaise", ask="Tum tick lagate ho ya arrow?")),
+ "db07": dict(plan=[
+   ("ig_db_door_arc", "in_fast", "ARC BHOOLE =|DARWAZA TAKRAYA", C(size=115, y=300)),
+   ("ig_db_door_parts", "in", "LINE = PALLA", C(sub="kabza = hinge point", size=160)),
+   ("ig_db_door_arc", "in_slow", "ARC = JAGAH", C(sub="wahan furniture nahi", size=170)),
+   ("ig_db_sliding", "in", "SLIDING", C(sub="arc nahi · 2 lines + arrow", size=190)),
+   ("ig_db_window", "in_slow", "WINDOW", C(sub="glass + sill dikhte hain", size=200)),
+   ("ig_db_tags", "in", "D1 · W1", C(sub="size schedule mein", size=200)),
+   ("ig_db_door_parts", "in", "ANDAR YA|BAHAR?", C(size=160))],
+   end=dict(next_head="DB 08", next_sub="Staircase plan mein kaise", ask="Darwaza andar khulta hai ya bahar?")),
 }
 
 if __name__ == "__main__":

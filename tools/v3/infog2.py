@@ -137,7 +137,73 @@ def ig_db_dim_mm():
     plab(d, (540, 1425), "ALL DIMENSIONS IN mm", 40, INKC, "mm", ANTON)
     save(im, "ig_db_dim_mm")
 
-ALL = [ig_modulor_man, ig_modulor_height, ig_modulor_relief, ig_modulor_ratio, ig_db_dim_ext, ig_db_dim_tick, ig_db_dim_text, ig_db_dim_chain, ig_db_dim_mm]
+# ---------- Drawing Basics 07: doors + windows in plan ----------
+def wallseg(d, x0, x1, y, t=40, gaps=()):
+    xs = [x0] + [v for g in gaps for v in g] + [x1]
+    for a, b in zip(xs[::2], xs[1::2]): d.rectangle([a, y, b, y + t], fill=INKC)
+
+def door(d, hx, y, w, col=INKC, up=True, t=40):
+    yy = y if up else y + t
+    ex = yy - w if up else yy + w
+    d.line([(hx, yy), (hx, ex)], fill=col, width=6)
+    box = [hx - w, yy - w, hx + w, yy + w]
+    d.arc(box, 270, 360, fill=col, width=3) if up else d.arc(box, 0, 90, fill=col, width=3)
+    d.ellipse([hx - 8, yy - 8, hx + 8, yy + 8], outline=RED2, width=3)
+
+def ig_db_door_arc():
+    im, d = paper(); y = 1020
+    wallseg(d, 120, 960, y, gaps=((300, 500),))
+    door(d, 300, y, 200)
+    d.rectangle([440, 880, 640, 1015], outline=RED2, width=4); plab(d, (560, 948), "almari", 26, RED2, "mm")
+    d.line([(440, 880), (640, 1015)], fill=RED2, width=2)
+    wallseg(d, 120, 960, 1440, gaps=((420, 620),)); door(d, 420, 1440, 200, up=False)
+    save(im, "ig_db_door_arc")
+
+def ig_db_door_parts():
+    im, d = paper(); y = 1030
+    wallseg(d, 120, 960, y, gaps=((380, 600),)); door(d, 380, y, 220)
+    plab(d, (360, y + 50), "kabza", 28, RED2, "ra"); plab(d, (395, y - 230), "palla", 28, INKC)
+    plab(d, (560, 880), "swing", 28, (110, 110, 110))
+    for k in range(3): d.rectangle([250 + k * 200, 1380, 330 + k * 200, 1460], outline=INKC, width=3)   # furniture blocks lower band
+    save(im, "ig_db_door_parts")
+
+def ig_db_sliding():
+    im, d = paper(); y = 980
+    wallseg(d, 120, 960, y, gaps=((300, 780),))
+    d.rectangle([300, y + 4, 560, y + 16], fill=INKC); d.rectangle([520, y + 24, 780, y + 36], fill=INKC)
+    arrow(d, (620, 900), (430, 900), RED2, 5, 20)
+    wallseg(d, 120, 960, 1420, gaps=((380, 700),))
+    for k in (0, 14, 28): d.line([(380, 1424 + k), (700, 1424 + k)], fill=INKC, width=3)
+    save(im, "ig_db_sliding")
+
+def ig_db_window():
+    im, d = paper(); y = 960; t = 60
+    wallseg(d, 120, 960, y, t=t, gaps=((360, 720),))
+    d.line([(360, y), (720, y)], fill=INKC, width=3); d.line([(360, y + t), (720, y + t)], fill=INKC, width=3)
+    d.line([(360, y + t / 2), (720, y + t / 2)], fill=(60, 140, 220), width=4)
+    d.line([(340, y + t + 18), (740, y + t + 18)], fill=INKC, width=2)
+    plab(d, (740, y + t / 2 - 16), "glass", 26, (60, 140, 220)); plab(d, (750, y + t + 6), "sill", 26, INKC)
+    # lower band: elevation strip with cut line at window height
+    d.rectangle([300, 1360, 780, 1500], outline=INKC, width=3); d.rectangle([420, 1380, 660, 1450], outline=(60, 140, 220), width=3)
+    for x in range(200, 880, 40): d.line([(x, 1415), (x + 22, 1415)], fill=RED2, width=4)
+    plab(d, (190, 1400), "cut", 26, RED2, "ra")
+    save(im, "ig_db_window")
+
+def ig_db_tags():
+    im, d = paper(); y = 980
+    wallseg(d, 120, 960, y, gaps=((220, 400), (600, 860)))
+    door(d, 220, y, 180)
+    for x0, x1 in ((600, 860),):
+        for k in (0, 20, 40): d.line([(x0, y + k), (x1, y + k)], fill=INKC, width=2)
+    for cx, cy, t in ((310, 880, "D1"), (730, 900, "W1")):
+        d.ellipse([cx - 40, cy - 40, cx + 40, cy + 40], outline=RED2, width=4); plab(d, (cx, cy), t, 32, RED2, "mm", ANTON)
+    # lower band: mini schedule
+    d.rectangle([200, 1360, 880, 1490], outline=INKC, width=3)
+    d.line([(200, 1405), (880, 1405)], fill=INKC, width=2); d.line([(200, 1448), (880, 1448)], fill=INKC, width=2); d.line([(340, 1360), (340, 1490)], fill=INKC, width=2)
+    for yy, a, b in ((1382, "TAG", "SIZE (mm)"), (1426, "D1", "900 x 2100"), (1469, "W1", "1500 x 1200")): plab(d, (270, yy), a, 26, INKC, "mm"); plab(d, (610, yy), b, 26, INKC, "mm")
+    save(im, "ig_db_tags")
+
+ALL = [ig_db_door_arc, ig_db_door_parts, ig_db_sliding, ig_db_window, ig_db_tags, ig_modulor_man, ig_modulor_height, ig_modulor_relief, ig_modulor_ratio, ig_db_dim_ext, ig_db_dim_tick, ig_db_dim_text, ig_db_dim_chain, ig_db_dim_mm]
 if __name__ == "__main__":
     names = sys.argv[1:]
     for fn in ALL:
