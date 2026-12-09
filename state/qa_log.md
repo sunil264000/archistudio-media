@@ -7,3 +7,15 @@
 - 2026-12-09 20:20 IST · cd04 boost v1 done (by hand in chat); video not re-checked
 - 2026-12-09 20:20 IST · q04 boost v1 done (by hand in chat); video not re-checked
 - 2026-12-09 20:20 IST · ae04 boost v1 done (by hand in chat); video not re-checked
+- 2026-12-09 21:28 IST · b3001 boost v1 done (new id 461069136); video pass (hook f1, handle ok, -14.7 LUFS); brief exists
+- 2026-12-09 21:28 IST · p3d01 boost v1 done (new id 461069406); video pass (hook f1, handle ok, -14.5 LUFS); brief exists
+- 2026-12-09 21:28 IST · mf01 boost v1 done (new id 461069707); video pass (hook f1, handle ok, -14.9 LUFS); brief exists
+- 2026-12-09 21:28 IST · q05b boost v1 done (new id 461069909); trial; video pass (hook f1, -15.1 LUFS); brief written
+- 2026-12-09 21:28 IST · mf02 boost v1 done (new id 461070232); video pass (hook f1, handle ok, -14.9 LUFS); brief exists
+- 2026-12-09 21:28 IST · q06b boost v1 done (new id 461070400); trial; video pass (hook f1, -14.3 LUFS); brief written
+- 2026-12-09 21:28 IST · cd05 boost v1 done (new id 461070719); video FIXED: white flash at 0.0 s replaced by hook frame, end card handle @strugglingarchistudent -> @the.arch_studio_ (-14.7 LUFS); brief written
+- 2026-12-09 21:28 IST · cd06 boost v1 done (new id 461071038); video FIXED: white flash at 0.0 s replaced by hook frame, end card handle -> @the.arch_studio_ (-14.6 LUFS); brief written
+- 2026-12-09 21:28 IST · ae05 boost v1 done (new id 461071372); video FIXED: white flash at 0.0 s replaced by hook frame, end card handle -> @the.arch_studio_ (-14.7 LUFS); brief written
+- 2026-12-09 21:28 IST · q05 boost v1 done (new id 461071599); video pass (hook f1, quiz v2.1, -14.3 LUFS); brief written
+- 2026-12-09 21:28 IST · db02 boost v1 done (new id 461072029); video BLOCKED (partial): final mp4 only on Metricool (not reachable from cloud); overlay v/db02_ov.webm checked: handle ok, but frame 0.0 s has no hook text (headline lands ~0.2-0.5 s) -> needs overlay hold + sandbox recompose; brief written
+- 2026-12-09 21:28 IST · dd02 boost v1 done (new id 461073037); video FIXED: loudness -15.6 -> -14.3 LUFS (-1.8 dBTP); hook f1 ok; minor: last 1-2 labels sit under the end card in the final 1.5 s (old col_y1 layout, needs dd re-render, not done); brief written
