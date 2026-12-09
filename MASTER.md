@@ -486,6 +486,6 @@ Music-only (no voice credits), 2D blueprint diagrams that draw themselves (quiz 
 - Done: mf01 Concrete (Dec 10), mf02 Eent aur deewar (Dec 11). **mf02 end card promises "Next: Sariya ke 3 myths" = mf03.** Ideas mf03-mf17 in tracker (status idea, source hints in `sources`, verify each).
 
 ### Store hosting (2026-12-09)
-- https://the-arch-studio.vercel.app now PROXIES gh-pages /store/ (vercel.json rewrites). Edit repo store/index.html -> run tools/feed/build.py -> live on Vercel in ~5 min. No Vercel redeploy needed.
+- Main URL https://thearchstudio-store.vercel.app (also the-arch-studio.vercel.app, archstudio-shop.vercel.app) PROXIES gh-pages /store/ (vercel.json rewrites). Edit repo store/index.html -> run tools/feed/build.py -> live on Vercel in ~5 min. No Vercel redeploy needed.
 - Prices + payment links live in the CONFIG block at the bottom of store/index.html (bundle + 6 individual items). Empty link = copies an order message and opens Instagram DM @the.arch_studio_ (user wants ALL enquiries on Instagram, no WhatsApp on the site).
 - Services section ("Hire us"): per-project fixed quote, 30% advance, Instagram DM quote form. Never offer free work/samples to service clients.
