@@ -4554,5 +4554,796 @@
     "dp": {}
    }
   ]
+ },
+ {
+  "ep": 51,
+  "short": "RAMP MATH",
+  "title": [
+   "RAMP KITNA",
+   "LAMBA?"
+  ],
+  "hook": "Wheelchair ke liye ramp kitna lamba? 6 sawaal.",
+  "ask": "Kitne sahi hue?",
+  "next": "Next: Floor height ka hisaab",
+  "intro_dg": "ramp",
+  "intro_dp": {
+   "label": "1:12"
+  },
+  "qs": [
+   {
+    "q": "1:12 ramp, rise 0.6 m. Lambai?",
+    "o": [
+     "7.2 m",
+     "0.6 m",
+     "12 m"
+    ],
+    "a": 0,
+    "e": "0.6 × 12 = 7.2 m",
+    "dg": "ramp",
+    "dp": {
+     "rise": "0.6 m",
+     "label": "1:12"
+    }
+   },
+   {
+    "q": "1:12 slope kitne % hai?",
+    "o": [
+     "12%",
+     "1.2%",
+     "8.3%"
+    ],
+    "a": 2,
+    "e": "1 ÷ 12 = 0.083 = 8.3%",
+    "dg": "ramp",
+    "dp": {
+     "label": "1:12 = ?%"
+    }
+   },
+   {
+    "q": "Rise 0.9 m, slope 1:12. Ramp kitna lamba?",
+    "o": [
+     "9 m",
+     "10.8 m",
+     "7.5 m"
+    ],
+    "a": 1,
+    "e": "0.9 × 12 = 10.8 m",
+    "dg": "ramp",
+    "dp": {
+     "rise": "0.9 m",
+     "label": "1:12"
+    }
+   },
+   {
+    "q": "Lambe ramp ke beech mein kya chahiye?",
+    "o": [
+     "Ek step",
+     "Landing",
+     "Kuch nahi"
+    ],
+    "a": 1,
+    "e": "Rukne aur mudne ki flat jagah",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Same rise: 1:8 vs 1:12, chhota ramp kaunsa?",
+    "o": [
+     "1:12",
+     "Dono same",
+     "1:8"
+    ],
+    "a": 2,
+    "e": "1:8 chhota, par chadhna bhaari",
+    "dg": "ramp",
+    "dp": {
+     "label": "1:8 vs 1:12"
+    }
+   },
+   {
+    "q": "Ramp ki clear width kitni sahi?",
+    "o": [
+     "0.6 m",
+     "1.2 m",
+     "3 m"
+    ],
+    "a": 1,
+    "e": "Wheelchair ~0.9 m + haath ki jagah",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 52,
+  "short": "FLOOR HEIGHT",
+  "title": [
+   "FLOOR",
+   "HEIGHT MATH"
+  ],
+  "hook": "Chhat kitni oonchi? Calculate karo.",
+  "ask": "Score batao",
+  "next": "Next: Column grid",
+  "intro_dg": "fsection",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "F-to-F 3.0 m, slab 0.15 m. Clear height?",
+    "o": [
+     "3.15 m",
+     "2.85 m",
+     "3.0 m"
+    ],
+    "a": 1,
+    "e": "3.0 − 0.15 = 2.85 m",
+    "dg": "fsection",
+    "dp": {
+     "ftf": "3.0 m",
+     "label": "clear = ?"
+    }
+   },
+   {
+    "q": "Plinth 0.45 m + 4 floors × 3 m. Roof level?",
+    "o": [
+     "12.45 m",
+     "12 m",
+     "13.8 m"
+    ],
+    "a": 0,
+    "e": "0.45 + 12 = 12.45 m",
+    "dg": "fsection",
+    "dp": {
+     "ftf": "3 m × 4",
+     "plinth": "plinth 0.45 m"
+    }
+   },
+   {
+    "q": "NBC: habitable room ki min height?",
+    "o": [
+     "2.1 m",
+     "4.0 m",
+     "2.75 m"
+    ],
+    "a": 2,
+    "e": "NBC 2016: 2.75 m",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Plinth zameen se upar kyun?",
+    "o": [
+     "Sirf design",
+     "Paani, seelan, keede door",
+     "Sasta"
+    ],
+    "a": 1,
+    "e": "Barish ka paani andar na aaye",
+    "dg": "fsection",
+    "dp": {
+     "plinth": "plinth = ?"
+    }
+   },
+   {
+    "q": "F-to-F 3.3 m, riser 150 mm. Kitne risers?",
+    "o": [
+     "22",
+     "20",
+     "33"
+    ],
+    "a": 0,
+    "e": "3300 ÷ 150 = 22",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Garam jagah pe oonchi chhat kyun?",
+    "o": [
+     "Garam hawa upar rukti",
+     "Light kam",
+     "Paint bachta"
+    ],
+    "a": 0,
+    "e": "Sar ke paas thanda rehta",
+    "dg": "fsection",
+    "dp": {
+     "label": "garam hawa upar"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 53,
+  "short": "COLUMN GRID",
+  "title": [
+   "COLUMN",
+   "GRID LOGIC"
+  ],
+  "hook": "Kitne column lagenge? Socho.",
+  "ask": "Kitne sahi?",
+  "next": "Next: Khidki ka logic",
+  "intro_dg": "grid",
+  "intro_dp": {
+   "span": "6 m"
+  },
+  "qs": [
+   {
+    "q": "4 bay × 3 bay grid. Kitne columns?",
+    "o": [
+     "12",
+     "20",
+     "16"
+    ],
+    "a": 1,
+    "e": "(4+1) × (3+1) = 20",
+    "dg": "grid",
+    "dp": {
+     "span": "bay"
+    }
+   },
+   {
+    "q": "Slab 6 m × 4 m. Kaunsa slab?",
+    "o": [
+     "Two-way",
+     "One-way",
+     "Flat"
+    ],
+    "a": 0,
+    "e": "6 ÷ 4 = 1.5, 2 se kam",
+    "dg": "slab",
+    "dp": {
+     "kind": "two",
+     "label": "6 ÷ 4 = ?"
+    }
+   },
+   {
+    "q": "Slab 8 m × 3 m. Kaunsa slab?",
+    "o": [
+     "Two-way",
+     "Dome",
+     "One-way"
+    ],
+    "a": 2,
+    "e": "8 ÷ 3 = 2.7, 2 se zyada",
+    "dg": "slab",
+    "dp": {
+     "kind": "one",
+     "label": "8 ÷ 3 = ?"
+    }
+   },
+   {
+    "q": "Grid 6 m se 9 m kiya. Beam depth?",
+    "o": [
+     "Kam hogi",
+     "Badhegi",
+     "Same"
+    ],
+    "a": 1,
+    "e": "Lamba span = gehra beam",
+    "dg": "grid",
+    "dp": {
+     "span": "6 → 9 m"
+    }
+   },
+   {
+    "q": "Grid 5 m × 5 m. Beech wala column kitna area uthata?",
+    "o": [
+     "25 m²",
+     "10 m²",
+     "5 m²"
+    ],
+    "a": 0,
+    "e": "5 × 5 = 25 m²",
+    "dg": "grid",
+    "dp": {
+     "span": "5 m",
+     "hl": 1
+    }
+   },
+   {
+    "q": "25 m² × 10 kN/m² × 4 floors. Column load?",
+    "o": [
+     "100 kN",
+     "250 kN",
+     "1000 kN"
+    ],
+    "a": 2,
+    "e": "25 × 10 × 4 = 1000 kN",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 54,
+  "short": "WINDOW LOGIC",
+  "title": [
+   "KHIDKI",
+   "KA LOGIC"
+  ],
+  "hook": "Khidki hai par hawa nahi? Kyun?",
+  "ask": "Comment mein score",
+  "next": "Next: Lintel ka kaam",
+  "intro_dg": "window",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Room 12 m². Khidki kam se kam? (1/10 rule)",
+    "o": [
+     "1.2 m²",
+     "0.12 m²",
+     "6 m²"
+    ],
+    "a": 0,
+    "e": "12 ÷ 10 = 1.2 m²",
+    "dg": "plan",
+    "dp": {
+     "hl": "window",
+     "dim": "12 m²"
+    }
+   },
+   {
+    "q": "Cross ventilation ke liye khidkiyan?",
+    "o": [
+     "Ek hi deewar pe",
+     "Aamne-saamne",
+     "Sirf chhat pe"
+    ],
+    "a": 1,
+    "e": "Hawa ko andar-bahar raasta",
+    "dg": "wind",
+    "dp": {
+     "label": "inlet → outlet"
+    }
+   },
+   {
+    "q": "Andar hawa tez chahiye. Outlet kaisa?",
+    "o": [
+     "Inlet se bada",
+     "Inlet se chhota",
+     "Band"
+    ],
+    "a": 0,
+    "e": "Bada outlet, hawa kheenchta",
+    "dg": "wind",
+    "dp": {
+     "label": "outlet bada = ?",
+     "big": 1
+    }
+   },
+   {
+    "q": "Lintel level aksar kitna?",
+    "o": [
+     "1.2 m",
+     "2.1 m",
+     "3.5 m"
+    ],
+    "a": 1,
+    "e": "Door height ke barabar",
+    "dg": "window",
+    "dp": {
+     "top": "lintel = ?"
+    }
+   },
+   {
+    "q": "South khidki pe chajja kyun?",
+    "o": [
+     "Garmi ki oonchi dhoop rokne",
+     "Sirf sundar",
+     "Chor se"
+    ],
+    "a": 0,
+    "e": "Summer sun upar se aati",
+    "dg": "window",
+    "dp": {
+     "chajja": "chajja?"
+    }
+   },
+   {
+    "q": "Window sill aksar kitni oonchi?",
+    "o": [
+     "0.2 m",
+     "2.1 m",
+     "0.9 m"
+    ],
+    "a": 2,
+    "e": "Baith ke bahar dikhe",
+    "dg": "window",
+    "dp": {
+     "sill": "sill ?"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 55,
+  "short": "LINTEL",
+  "title": [
+   "LINTEL",
+   "KA KAAM"
+  ],
+  "hook": "Darwaze ke upar ki patti kyun?",
+  "ask": "Kitne sahi?",
+  "next": "Next: Tank ka hisaab",
+  "intro_dg": "lintel",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Lintel ki bearing (har side) kam se kam?",
+    "o": [
+     "20 mm",
+     "1 m",
+     "150 mm"
+    ],
+    "a": 2,
+    "e": "Deewar pe tikne ki jagah",
+    "dg": "lintel",
+    "dp": {
+     "bear": "?"
+    }
+   },
+   {
+    "q": "Opening 1.2 m, bearing 150 mm dono taraf. Lintel?",
+    "o": [
+     "1.35 m",
+     "1.5 m",
+     "1.2 m"
+    ],
+    "a": 1,
+    "e": "1.2 + 0.15 + 0.15 = 1.5 m",
+    "dg": "lintel",
+    "dp": {
+     "bear": "150",
+     "open": "1.2 m"
+    }
+   },
+   {
+    "q": "Lintel pe deewar ka load kis shape mein?",
+    "o": [
+     "Triangle",
+     "Poori deewar",
+     "Kuch nahi"
+    ],
+    "a": 0,
+    "e": "Eent arching karti, 60° triangle",
+    "dg": "lintel",
+    "dp": {
+     "bear": "150"
+    }
+   },
+   {
+    "q": "RCC lintel mein main steel kahan?",
+    "o": [
+     "Upar",
+     "Neeche",
+     "Beech"
+    ],
+    "a": 1,
+    "e": "Neeche tension aata",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Arch ko lintel kyun nahi chahiye?",
+    "o": [
+     "Compression mein kaam",
+     "Halka hai",
+     "Steel hai"
+    ],
+    "a": 0,
+    "e": "Arch load ko side dhakelta",
+    "dg": "arch",
+    "dp": {}
+   },
+   {
+    "q": "Lintel na ho to kya hoga?",
+    "o": [
+     "Kuch nahi",
+     "Paint udega",
+     "Opening ke upar crack"
+    ],
+    "a": 2,
+    "e": "Upar ki eent ka sahara gaya",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 56,
+  "short": "TANK MATH 2",
+  "title": [
+   "TANK",
+   "KA HISAAB"
+  ],
+  "hook": "Tank mein kitna paani? Calculate.",
+  "ask": "Score batao",
+  "next": "Next: Chhat ka slope",
+  "intro_dg": "tank",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Tank 2 m × 1.5 m × 1 m. Kitne litre?",
+    "o": [
+     "3000 L",
+     "300 L",
+     "4500 L"
+    ],
+    "a": 0,
+    "e": "3 m³ = 3000 L",
+    "dg": "tank",
+    "dp": {
+     "l": "2 m",
+     "b": "1.5 m",
+     "h": "1 m"
+    }
+   },
+   {
+    "q": "5 log × 135 L/din. Roz kitna?",
+    "o": [
+     "135 L",
+     "675 L",
+     "1350 L"
+    ],
+    "a": 1,
+    "e": "5 × 135 = 675 L",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1 m³ paani ka wajan?",
+    "o": [
+     "100 kg",
+     "10 kg",
+     "1000 kg"
+    ],
+    "a": 2,
+    "e": "1 litre = 1 kg",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1000 L tank, 10 L/min nal. Kitna time?",
+    "o": [
+     "100 min",
+     "10 min",
+     "1000 min"
+    ],
+    "a": 0,
+    "e": "1000 ÷ 10 = 100 min",
+    "dg": "tank",
+    "dp": {
+     "h": "10 L/min"
+    }
+   },
+   {
+    "q": "Bhara tank chhat pe kahan rakho?",
+    "o": [
+     "Slab ke beech",
+     "Column/beam ke upar",
+     "Kahin bhi"
+    ],
+    "a": 1,
+    "e": "Bhaari load seedha column pe",
+    "dg": "grid",
+    "dp": {
+     "hl": 1
+    }
+   },
+   {
+    "q": "Chhat 50 m², baarish 1 m/saal, 80% mile. Paani?",
+    "o": [
+     "50,000 L",
+     "40,000 L",
+     "80,000 L"
+    ],
+    "a": 1,
+    "e": "50 × 1 × 0.8 = 40 m³",
+    "dg": "rain",
+    "dp": {
+     "label": "Roof 50 m²"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 57,
+  "short": "ROOF SLOPE",
+  "title": [
+   "CHHAT KA",
+   "SLOPE"
+  ],
+  "hook": "Flat chhat bhi flat nahi hoti. Kyun?",
+  "ask": "Kitne sahi?",
+  "next": "Next: Plan padhna",
+  "intro_dg": "pitch",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Rise 1 m, run 2 m. Angle kitna?",
+    "o": [
+     "45°",
+     "60°",
+     "26.6°"
+    ],
+    "a": 2,
+    "e": "tan⁻¹(0.5) = 26.6°",
+    "dg": "pitch",
+    "dp": {
+     "rise": "1 m",
+     "run": "2 m"
+    }
+   },
+   {
+    "q": "45° roof pe rise aur run?",
+    "o": [
+     "Barabar",
+     "Rise double",
+     "Run double"
+    ],
+    "a": 0,
+    "e": "tan 45° = 1",
+    "dg": "pitch",
+    "dp": {
+     "rpx": 300,
+     "slope": "45°"
+    }
+   },
+   {
+    "q": "Flat roof 10 m, slope 1:100. Drop?",
+    "o": [
+     "1 cm",
+     "10 cm",
+     "1 m"
+    ],
+    "a": 1,
+    "e": "10 m ÷ 100 = 10 cm",
+    "dg": "drain",
+    "dp": {
+     "label": "1:100",
+     "drop": "drop ?"
+    }
+   },
+   {
+    "q": "Kerala jaisi bhaari baarish. Chhat?",
+    "o": [
+     "Flat",
+     "Gumbad",
+     "Steep slope"
+    ],
+    "a": 2,
+    "e": "Paani jaldi beh jaaye",
+    "dg": "roof",
+    "dp": {
+     "kind": "gable"
+    }
+   },
+   {
+    "q": "Run 4 m, rise 3 m. Rafter lambai?",
+    "o": [
+     "5 m",
+     "7 m",
+     "6 m"
+    ],
+    "a": 0,
+    "e": "√(16 + 9) = 5 m",
+    "dg": "pitch",
+    "dp": {
+     "rise": "3 m",
+     "run": "4 m",
+     "slope": "rafter ?"
+    }
+   },
+   {
+    "q": "Clay tile ya metal sheet: kisko zyada slope?",
+    "o": [
+     "Metal sheet",
+     "Clay tile",
+     "Dono same"
+    ],
+    "a": 1,
+    "e": "Tiles overlap, paani gravity se",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 58,
+  "short": "PLAN READING",
+  "title": [
+   "PLAN",
+   "PADHNA SEEKHO"
+  ],
+  "hook": "Plan ki lines kya bolti hain?",
+  "ask": "Score comment karo",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "plan",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Door ke paas ka arc kya batata?",
+    "o": [
+     "Darwaza kidhar khulta",
+     "Deewar curve",
+     "Window"
+    ],
+    "a": 0,
+    "e": "Swing ka raasta",
+    "dg": "plan",
+    "dp": {
+     "hl": "door"
+    }
+   },
+   {
+    "q": "Deewar mein patli double line?",
+    "o": [
+     "Darwaza",
+     "Khidki",
+     "Pillar"
+    ],
+    "a": 1,
+    "e": "Window ka symbol",
+    "dg": "plan",
+    "dp": {
+     "hl": "window"
+    }
+   },
+   {
+    "q": "Floor plan kis height pe kaata jaata?",
+    "o": [
+     "Zameen pe",
+     "Chhat pe",
+     "Lagbhag 1.2 m"
+    ],
+    "a": 2,
+    "e": "Khidki-darwaze dono kat jaayein",
+    "dg": "fsection",
+    "dp": {
+     "label": "cut ~1.2 m"
+    }
+   },
+   {
+    "q": "Plan mein dashed lines aksar?",
+    "o": [
+     "Upar ka beam/loft",
+     "Galti",
+     "Paani"
+    ],
+    "a": 0,
+    "e": "Cut ke upar ki cheez",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1:100 plan pe room 4.5 cm. Asli?",
+    "o": [
+     "45 m",
+     "4.5 m",
+     "0.45 m"
+    ],
+    "a": 1,
+    "e": "4.5 cm × 100 = 4.5 m",
+    "dg": "scale",
+    "dp": {
+     "label": "1:100",
+     "cm": 4.5,
+     "dl": "? m"
+    }
+   },
+   {
+    "q": "Plan pe North arrow kyun?",
+    "o": [
+     "Sajawat",
+     "Sun aur hawa ki disha",
+     "Rule hai bas"
+    ],
+    "a": 1,
+    "e": "Orientation se design",
+    "dg": "compass",
+    "dp": {
+     "hl": "N"
+    }
+   }
+  ]
  }
 ]

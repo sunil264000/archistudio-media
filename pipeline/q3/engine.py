@@ -154,9 +154,96 @@ def D_section_wall(p):
     P = [("rect", (300, 120, 420, 540), LINE, 4, (70, 60, 50)), ("hatch", (300, 120, 420, 540), DIM)]
     P += [("text", (180, 300), "Bahar", 34, GOLD), ("text", (650, 300), "Andar", 34, (120, 190, 255))]
     P += [("circle", (120, 140, 40), GOLD, 5)] + arrow((170, 200), (290, 300), GOLD, 4); return P
+
+BLUE = (120, 190, 255)
+def D_plan(p):
+    P = [("rect", (120, 120, 780, 520), LINE, 7, None), ("line", [(450, 120), (450, 520)], LINE, 5), ("line", [(120, 330), (450, 330)], LINE, 5)]
+    P += [("line", [(450, 380), (450, 450)], INK, 9), ("arc", (380, 380, 520, 520), 270, 360, GOLD, 3)]
+    P += [("line", [(250, 520), (350, 520)], BLUE, 9), ("line", [(600, 120), (700, 120)], BLUE, 9)]
+    for t, xy in zip(p.get("rooms", ["BED", "TOILET", "LIVING"]), [(285, 210), (285, 410), (615, 300)]): P += [("text", xy, t, 32, WHITE)]
+    if p.get("dim"): P += [("text", (450, 50), p["dim"], 34, GOLD)]
+    if p.get("hl") == "window": P += [("circle", (300, 520, 46), GOLD, 4)]
+    if p.get("hl") == "door": P += [("circle", (450, 420, 60), GOLD, 4)]
+    return P
+def D_floor_section(p):
+    P = [("line", [(80, 540), (820, 540)], DIM, 3), ("rect", (120, 470, 780, 520), LINE, 4, (60, 60, 70)), ("rect", (120, 250, 780, 285), LINE, 4, (60, 60, 70))]
+    P += [("rect", (120, 285, 160, 470), LINE, 3, None), ("rect", (740, 285, 780, 470), LINE, 3, None), ("rect", (120, 60, 160, 250), LINE, 3, None), ("rect", (740, 60, 780, 250), LINE, 3, None)]
+    P += [("line", [(860, 470), (860, 250)], GOLD, 4), ("text", (860, 190), p.get("ftf", "F-to-F ?"), 30, GOLD)]
+    P += [("text", (450, 360), p.get("label", "clear height"), 30, WHITE), ("text", (450, 555), p.get("plinth", "plinth"), 26, DIM)]
+    return P
+def D_grid(p):
+    P = []
+    xs = [150, 450, 750]; ys = [150, 350, 550]
+    for x in xs: P += [("line", [(x, 100), (x, 600)], DIM, 2)]
+    for y in ys: P += [("line", [(100, y), (800, y)], DIM, 2)]
+    for x in xs:
+        for y in ys: P += [("rect", (x - 18, y - 18, x + 18, y + 18), LINE, 3, (90, 100, 120))]
+    P += dim(150, 450, 60, p.get("span", "6 m"), GOLD)
+    if p.get("hl"): P += [("rect", (150, 150, 450, 350), GOLD, 5, (80, 66, 30))]
+    return P
+def D_ramp(p):
+    P = [("line", [(100, 520), (800, 520)], DIM, 3), ("line", [(100, 520), (800, 360)], GOLD, 7), ("line", [(800, 360), (800, 520)], LINE, 4)]
+    P += [("text", (860, 420), p.get("rise", "rise"), 32, WHITE), ("text", (450, 580), p.get("run", "length ?"), 32, WHITE), ("text", (400, 330), p.get("label", "1:12"), 40, GOLD)]
+    P += [("circle", (190, 470, 30), BLUE, 4), ("circle", (250, 470, 30), BLUE, 4)]
+    return P
+def D_window(p):
+    P = [("line", [(100, 560), (800, 560)], DIM, 3), ("rect", (250, 120, 650, 560), LINE, 4, None), ("rect", (330, 250, 570, 450), BLUE, 4, (30, 50, 80))]
+    P += [("rect", (300, 220, 600, 250), GOLD, 4, (80, 66, 30)), ("line", [(300, 210), (200, 210)], GOLD, 7)]
+    P += [("line", [(700, 450), (700, 560)], WHITE, 3), ("text", (770, 490), p.get("sill", "sill ?"), 30, WHITE)]
+    P += [("text", (450, 160), p.get("top", "lintel"), 30, GOLD), ("text", (150, 150), p.get("chajja", "chajja"), 28, GOLD)]
+    return P
+def D_tank(p):
+    P = [("line", [(300, 180), (700, 180), (820, 100), (420, 100), (300, 180)], LINE, 4), ("rect", (300, 180, 700, 480), LINE, 4, None)]
+    P += [("line", [(700, 480), (820, 400), (820, 100)], LINE, 4), ("rect", (304, 260, 696, 476), BLUE, 2, (30, 60, 100))]
+    P += dim(300, 700, 540, p.get("l", "L"), GOLD) + [("text", (900, 300), p.get("h", "H"), 34, GOLD), ("text", (800, 40), p.get("b", "B"), 34, GOLD)]
+    return P
+def D_parking(p):
+    P = [("line", [(100, 140), (800, 140)], LINE, 3), ("line", [(100, 400), (800, 400)], LINE, 3)]
+    for x in range(100, 801, 140): P += [("line", [(x, 140), (x, 400)], LINE, 3)]
+    P += [("rect", (130, 170, 210, 370), BLUE, 3, None), ("rect", (410, 170, 490, 370), BLUE, 3, None)]
+    P += dim(100, 240, 90, p.get("w", "2.5 m"), GOLD) + [("text", (870, 250), p.get("d", "5 m"), 32, GOLD), ("text", (450, 470), p.get("aisle", "aisle ?"), 32, WHITE)]
+    return P
+def D_lintel(p):
+    P = [("rect", (100, 100, 800, 560), LINE, 3, (70, 60, 50)), ("rect", (320, 280, 580, 560), INK, 3, (12, 14, 20)), ("rect", (260, 230, 640, 280), GOLD, 5, (80, 66, 30))]
+    P += arrow((450, 120), (450, 220), RED, 5) + dim(260, 320, 200, p.get("bear", "?"), WHITE) + dim(320, 580, 620, p.get("open", "1.2 m"), GOLD)
+    return P
+def D_wind(p):
+    P = [("rect", (220, 160, 680, 500), LINE, 6, None), ("line", [(220, 280), (220, 380)], BLUE, 10), ("line", [(680, 260 - 60 * p.get("big", 0)), (680, 360 + 60 * p.get("big", 0))], BLUE, 10)]
+    for y in (300, 330, 360):
+        P += arrow((80, y), (210, y), BLUE, 3)
+        if p.get("cross", 1): P += arrow((240, y), (660, y - 30), (180, 220, 255), 2) + arrow((700, y - 30), (840, y - 30), BLUE, 3)
+    P += [("text", (450, 110), p.get("label", "Cross ventilation"), 32, WHITE)]
+    return P
+def D_shadow(p):
+    P = [("line", [(60, 520), (860, 520)], DIM, 3), ("rect", (200, 220, 240, 520), LINE, 4, (90, 100, 120))]
+    P += [("line", [(240, 520), (240 + p.get("lpx", 300), 520)], (60, 60, 80), 14), ("line", [(220, 220), (240 + p.get("lpx", 300), 520)], GOLD, 3)]
+    P += [("circle", (90, 100, 36), GOLD, 5), ("text", (130, 360), p.get("h", "H"), 34, WHITE), ("text", (240 + p.get("lpx", 300) / 2, 560), p.get("l", "shadow ?"), 32, GOLD), ("text", (620, 440), p.get("ang", "45°"), 34, GOLD)]
+    return P
+def D_lamp(p):
+    P = [("circle", (150, 300, 30), GOLD, 6), ("line", [(180, 300), (420, 180)], GOLD, 2), ("line", [(180, 300), (420, 420)], GOLD, 2), ("line", [(180, 300), (760, 60)], DIM, 2), ("line", [(180, 300), (760, 540)], DIM, 2)]
+    P += [("rect", (410, 180, 430, 420), LINE, 4, (80, 66, 30)), ("rect", (750, 60, 770, 540), LINE, 4, None)]
+    P += [("text", (420, 470), p.get("d1", "d"), 32, WHITE), ("text", (760, 590), p.get("d2", "2d"), 32, WHITE)]
+    return P
+def D_slab(p):
+    k = p.get("kind", "one")
+    P = [("rect", (150, 150, 750, 450 if k == "one" else 550), LINE, 5, (50, 55, 70))]
+    if k == "one": P += arrow((450, 300), (450, 170), GOLD, 4) + arrow((450, 300), (450, 430), GOLD, 4) + dim(150, 750, 520, p.get("ly", "Ly"), DIM)
+    else: P += arrow((450, 350), (450, 170), GOLD, 4) + arrow((450, 350), (450, 530), GOLD, 4) + arrow((450, 350), (170, 350), GOLD, 4) + arrow((450, 350), (730, 350), GOLD, 4)
+    P += [("text", (450, 90), p.get("label", "Ly/Lx ?"), 34, WHITE)]
+    return P
+def D_pitch(p):
+    P = [("line", [(150, 500), (750, 500)], LINE, 5), ("line", [(150, 500), (450, 500 - p.get("rpx", 200))], GOLD, 6), ("line", [(450, 500), (450, 500 - p.get("rpx", 200))], DIM, 3)]
+    P += [("text", (300, 540), p.get("run", "run"), 30, WHITE), ("text", (520, 500 - p.get("rpx", 200) / 2), p.get("rise", "rise"), 30, WHITE), ("text", (250, 360), p.get("slope", "slope ?"), 32, GOLD)]
+    return P
+def D_drain(p):
+    P = [("line", [(100, 300), (800, 380)], BLUE, 10), ("line", [(100, 380), (800, 380)], DIM, 2), ("line", [(800, 300), (800, 380)], WHITE, 3)]
+    P += arrow((300, 250), (600, 285), BLUE, 3) + [("text", (450, 450), p.get("label", "1:40 slope"), 34, GOLD), ("text", (860, 330), p.get("drop", "drop ?"), 30, WHITE)]
+    return P
 def D_none(p): return []
 DIAG = dict(beam_udl=D_beam_udl, cantilever=D_cantilever, stair=D_stair, bond=D_bond, sun=D_sun, compass=D_compass, plot=D_plot, scale=D_scale,
-            arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none)
+            arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none,
+            plan=D_plan, fsection=D_floor_section, grid=D_grid, ramp=D_ramp, window=D_window, tank=D_tank, parking=D_parking, lintel=D_lintel,
+            wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain)
 
 LW = 1.5
 def draw_diagram(fr, prims, prog, ox=90, oy=470, a=1.0, sc=1.0):
