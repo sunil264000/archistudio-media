@@ -9,7 +9,7 @@ facts = [l["label"] for l in S["layers"] if l.get("label")]
 src = S.get("sources", [])
 text = (f"{S['hook']}\n\nDetail Decoded • Ep {ep:02d}: {t1} {t2.title()}\n\n" +
         "Layer by layer:\n" + "\n".join(f"▫️ {f}" for f in facts[::-1]) +
-        f"\n\n{S['end'][0]}, {S['end'][1]}.\n\n💾 Save karo, site pe kaam aayega.\n{S['next']}\nFollow @the.arch_studio_\n\n"
+        f"\n\n{S['end'][0].rstrip(',')} {S['end'][1]}.\n\n💾 Save karo, site pe kaam aayega.\n{S['next']}\nFollow @the.arch_studio_\n\n"
         "Sources: " + "; ".join(src) + "\n\n#architecture #civilengineering #construction #buildingconstruction #architecturestudent #barch #constructiondetails #hinglish #detaildecoded")
 info = {"autoPublish": True, "draft": False, "descendants": [], "firstCommentText": S.get("comment", "Agla detail kaunsa decode karun? Comment karo 👇"),
         "hasNotReadNotes": False, "media": [media], "mediaAltText": [], "providers": [{"network": "instagram"}, {"network": "youtube"}],
