@@ -1,0 +1,24 @@
+# Studio lane STATUS (progress log; newest first)
+
+## Owner-set catalogue prices
+(none yet: store shows "DM for price" until the owner writes prices here)
+
+## Run 2026-12-10 02:05 IST (run 1)
+DONE
+- Engine v1 in studio/engine/ (public code, no paid files):
+  - core.py: Plot (setbacks, facing->compass map, 3x3 zones, 32-pada front, pada names), Room (centreline rects, unions/cuts), Building (auto walls 230/115 from room edges via shapely, open edges, wall_solid height bands), indicative column grid (junctions + intermediates, span <= 4.5 m), stair generator (dog-leg/straight, 18R x 175), checks (coverage, setbacks, NBC room sizes, daylight 1/10, toilet vent), honest Vastu checker (11 rules -> score card), area statement.
+  - draw.py: one Sheet primitive list -> DXF (ezdxf R2018, mm, layers per ARCHITECT.md incl. L-SETB, A-VAST(-TEXT), A-AREA, A-ROOF, A-PARK, A-RAMP, P-SUMP, P-SEPT, S-COLS/BEAM/FOOT, A-WMRK) AND PDF (matplotlib), so both match. Title block "The Arch Studio · Concept design", watermark "CONCEPT – NOT FOR CONSTRUCTION OR SANCTION" on every sheet.
+  - sheets.py: PP-01 site+setbacks+Vastu overlay, PP-02 GF working plan, PP-03 FF / future-floor provision, PP-04 terrace, PP-05 furniture + area statement, PP-06 sections A-A/B-B, PP-07 front+side elevation (style kits: modern-glass, glass-box, contemporary, classical), PP-08 D/W schedule + notes + checks + Vastu card; PDF cover with Blender still; JSON export for Blender (wall height bands, slab, rooms, openings, columns, furniture, extras).
+  - build_plan.py <plan.py> [/tmp/studio_out]; iso_still.py <json> <png> [night] (bpy Workbench, baked face tones, works headless ~5 s).
+- Plan 1/36: studio/plans/pp_30x40_E.py = PP-30x40-E, retired couple, G only (G+1 ready), wheelchair-ready (+150 plinth, 1:12 ramp from E3 gate, 1000 doors, accessible bath with 2 sliding doors), 2BHK + pooja NE, car porch SE. 720 sft covered (60%), 621 sft built-up. All NBC/daylight checks MET. Vastu 9/11 honest: kitchen in N (SE is the covered car porch for wheelchair transfer); bath edge + 1 column touch the centre.
+- DXF audited with ezdxf recover/audit: 0 errors; 8 sheets, watermark x16, title block x8. PDF 9 pages (cover + PP-01..08), pages checked with Read.
+- Drive folder "The Arch Studio – Plot to Plan concept plans" = 1tNGDU8kPyU3nZLCN-sf1_S9YFMevR1Te: PP-30x40-E.pdf (11yEU4baQIDLB4RQjwHiRQOp6vmw5Cifa), PP-30x40-E.dxf (1FzBKyrjx6iKPm5c0QAEvGLoXQpNWsp_J).
+- Previews (low-res, watermarked): studio/previews/PP-30x40-E_{PP-01,PP-02,iso}.jpg
+
+NEXT (in order)
+1. Sheet polish for PP-30x40-E then re-upload (update_file): room sub-text/tag collisions (OP1, living dims, porch store), dim chain inside plot -> move outside, ramp hatch reads like stairs (use slope arrow only), elevation needs ramp/compound wall + chajja on W6/W8, PP-05 table next to furniture plan.
+2. RENDER pipeline per EDITOR.md on top of iso_still.py: merged walls per band (union already in JSON; fix band seam lines by merging bands into one mesh + remove_doubles/dissolve_limited), Sobel edge pass, glass, silhouettes, night palette, camera 55/-135 + shift_y, 1080x1920. Then reel pp01 (brief pipeline/briefs/pp01.md per SCRIPTING.md, chapters HOOK/PLOT/VASTU/WALLS/LIFE/LIGHT/FACE/CTA, scale-bar progress, word captions, own music -14 LUFS, DM keyword e.g. "ZEROSTEP").
+3. Schedule pp01 Sun 2026-12-13? -> check Metricool for existing Sunday 19:00 slot first (other lanes post 18:00); else Sun 2026-12-20 19:00.
+4. Plans 2..: 20x30 N (pp02 reel), 40x60 W (pp03), then the rest of ARCHITECT.md order. Engine needs multi-level (G+1 FF rooms + internal dog-leg stair placement) for 20x30 onward.
+BLOCKERS
+- none. (Drive upload by sha256 file reference needs the file in the scratchpad dir, not /tmp.)
