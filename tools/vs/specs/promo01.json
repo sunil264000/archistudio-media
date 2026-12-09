@@ -1,0 +1,9 @@
+{"seed": 3, "hook": ["3BHK WORKING PLAN", "1:50 · DXF + PDF"],
+ "shots": [
+  {"img": "store/img/3bhk-working.jpg", "dur": 3.5, "crop": [0.0, 0.0, 0.58, 0.72], "zoom": [1.0, 1.18], "cap": "Grid · dimensions · door/window schedule"},
+  {"img": "store/img/1bhk-section.jpg", "dur": 3.0, "crop": [0.0, 0.0, 1.0, 0.62], "zoom": [1.0, 1.12], "top": "SECTION A-A", "sub": "Footing, DPC, lintel, chajja, slab"},
+  {"img": "store/img/2bhk-furniture.jpg", "dur": 3.0, "crop": [0.0, 0.0, 0.86, 0.9], "zoom": [1.05, 1.2], "top": "FURNITURE PLAN", "sub": "Har room ka carpet area"},
+  {"img": "store/img/blocks.jpg", "dur": 2.5, "crop": [0.0, 0.0, 1.0, 1.0], "zoom": [1.0, 1.15], "top": "60 CAD BLOCKS", "sub": "Doors, beds, sofa, WC, car..."},
+  {"img": "store/img/course-module.jpg", "dur": 2.5, "crop": [0.0, 0.05, 1.0, 0.75], "zoom": [1.0, 1.1], "top": "AUTOCAD COURSE", "sub": "12 modules + practice DXF"}
+ ],
+ "end": ["1/2/3 BHK SETS + COURSE", "21 FILES · DXF + PDF"]}
