@@ -39,7 +39,7 @@ def brickmat():
     nt.links.new(t.outputs["Fac"], bump.inputs["Height"]); nt.links.new(bump.outputs[0], b.inputs["Normal"])
     return m
 if WB:
-    for k in ("brick", "concrete", "concrete_dark", "concrete_light", "floor", "dpc", "soil", "glass", "steel"): M[k] = texmat(k)
+    for k in ("brick", "concrete", "concrete_dark", "concrete_light", "floor", "dpc", "soil", "glass", "steel", "rebar"): M[k] = texmat(k)
 else:
     M["brick"] = brickmat()
     M["dpc"] = L.mat("dpc", (0.08, 0.10, 0.14), 0.35, noise=0.2, scale=40, emit=((1.0, 0.62, 0.10), 0.0))
@@ -48,11 +48,21 @@ else:
 # ground line: thin translucent-looking strip at ground level behind the section
 
 
-lx = spec["len_x"]; objs = []
+lx = spec["len_x"]; objs = []; base_zs = {}
 for i, ly in enumerate(spec["layers"]):
     y0, y1 = ly["y"]; z0, z1 = ly["z"]
     xa, xb = ly.get("x", [-lx / 2, lx / 2])
-    o = L.box((xa + xb) / 2, (y0 + y1) / 2, z0, xb - xa, y1 - y0, z1 - z0, M.get(ly["mat"], M["concrete"]), name=ly["name"])
+    if ly.get("parts"):
+        ps = []
+        for (px0, px1, py0, py1, pz0, pz1) in ly["parts"]:
+            ps.append(L.box((px0 + px1) / 2, (py0 + py1) / 2, pz0, px1 - px0, py1 - py0, pz1 - pz0, M.get(ly["mat"], M["concrete"]), name=ly["name"]))
+        bpy.ops.object.select_all(action="DESELECT")
+        for q in ps: q.select_set(True)
+        bpy.context.view_layer.objects.active = ps[0]; bpy.ops.object.join(); o = ps[0]; o.name = ly["name"]
+        bpy.ops.object.origin_set(type="ORIGIN_GEOMETRY", center="BOUNDS"); o.select_set(False)
+    else:
+        o = L.box((xa + xb) / 2, (y0 + y1) / 2, z0, xb - xa, y1 - y0, z1 - z0, M.get(ly["mat"], M["concrete"]), name=ly["name"])
+    base_z = o.location.z
     bpy.context.view_layer.objects.active = o; o.select_set(True)
     bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.select_all(action="SELECT"); bpy.ops.uv.cube_project(cube_size=1.0, scale_to_bounds=False, correct_aspect=False); bpy.ops.object.mode_set(mode="OBJECT"); o.select_set(False)
     tl = T0 + i * STEP; f_land = int((tl + DROP) * FPS); f_start = int(tl * FPS)
@@ -67,7 +77,7 @@ for i, ly in enumerate(spec["layers"]):
         s.default_value = 0.0; s.keyframe_insert("default_value", frame=f_land)
         s.default_value = 2.5; s.keyframe_insert("default_value", frame=f_land + int(0.3 * FPS))
         s.default_value = 0.6; s.keyframe_insert("default_value", frame=f_land + int(1.2 * FPS))
-    objs.append((o, ly, f_land))
+    objs.append((o, ly, f_land)); base_zs[ly['name']] = base_z
 
 cam = L.camera((3.2, -3.6, 1.6), (0, 0, 0.15), float(spec.get("lens", 34)), shift_y=float(spec.get("shift_y", -0.02)))
 cam.data.shift_x = float(spec.get("shift_x", 0.16))
@@ -100,7 +110,7 @@ for f in range(1, NF + 1):
         if not ly.get("label"): continue
         y0, y1 = ly["y"]; z0, z1 = ly["z"]
         xa, xb = ly.get("x", [-lx / 2, lx / 2]); ax = ly.get("ax", xb)
-        p = Vector((ax, ly.get("ay", (y0 + y1) / 2), (z0 + z1) / 2)); p.z += o.location.z - (z0 + (z1 - z0) / 2)
+        p = Vector((ax, ly.get("ay", (y0 + y1) / 2), (z0 + z1) / 2)); p.z += o.location.z - base_zs[ly['name']]
         c = world_to_camera_view(sc, cam, p); row[ly["name"]] = [round(c.x, 4), round(1 - c.y, 4)]
     anchors[f] = row
     if (not only or f in only) and f >= start and not os.path.exists(f"{out}/f_{f:04d}.png"):
