@@ -7090,7 +7090,7 @@
     "e": "Table 16: severe 45 mm (M35+ pe 40 mm)",
     "dg": "bsec",
     "dp": {
-     "cover": "45 ?",
+     "cover": "cover ?",
      "label": "SEVERE"
     }
    },
