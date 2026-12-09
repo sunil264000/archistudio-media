@@ -39,7 +39,7 @@ def brickmat():
     nt.links.new(t.outputs["Fac"], bump.inputs["Height"]); nt.links.new(bump.outputs[0], b.inputs["Normal"])
     return m
 if WB:
-    for k in ("brick", "concrete", "concrete_dark", "concrete_light", "floor", "dpc", "soil", "glass", "steel", "rebar"): M[k] = texmat(k)
+    for k in ("brick", "concrete", "concrete_dark", "concrete_light", "floor", "dpc", "soil", "glass", "steel", "rebar", "brick_plain"): M[k] = texmat(k)
 else:
     M["brick"] = brickmat()
     M["dpc"] = L.mat("dpc", (0.08, 0.10, 0.14), 0.35, noise=0.2, scale=40, emit=((1.0, 0.62, 0.10), 0.0))
