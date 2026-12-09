@@ -439,3 +439,6 @@ Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND
 - dd loudness: `LIM=0.7 python3 tools/loud.py v/ddNN.mp4` on a fresh compose gave -14.9 LUFS / -1.9 dBTP (default LIM left -0.1).
 ## Store (2026-12-09)
 Starter Bundle landing page: https://the-arch-studio.vercel.app (Vercel project "the-arch-studio", team sks-projects; index.html only, images + free sample served from GitHub Pages store/). Source: store/ on main, copied to gh-pages by tools/feed/build.py. Payment link: set CONFIG.payLink in store/index.html (until then Buy -> Instagram DM). Bundle files are NOT in this public repo.
+
+## Live feed (2026-12-09)
+Reels website auto-updates: every worker run ends with a feed sync (Metricool IG/YT metrics -> /tmp/live.json -> python3 tools/feed/live_update.py /tmp/live.json --build). The page polls feed.json every 60 s, updates status / views / likes / shares in place and shows a "new reels" pill. Status logic: past post time = "Posted" until Metricool confirms the live link. Detail Decoded (dd) series now shown.
