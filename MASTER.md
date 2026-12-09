@@ -376,3 +376,7 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 - ElevenLabs speech results already include per-word times (`words`), so line starts for `state/voice_times.json` can be read from the run status; no separate transcription needed.
 - Scheduled (Metricool): ae12 Konark Dec 31 20:00, ae13 Laurie Baker Jan 1 20:00 (first put on Dec 13/14, moved the same run to keep episode order after ae11 Dec 30), q43-q46 Jan 19-22 14:00.
 - Queue end: ae → Jan 1 (ae13; next ae14 from Jan 2). Empty ae slots Dec 13-27 stay empty unless an un-numbered extra (quiz) fills them. db → Dec 18 (db06 next, Dec 20 17:00). cd → Jan 4 (cd21 next). q → Jan 22 (q47-q50 render next, bank ready).
+
+## Reels feed (Instagram-style viewer) - since 2026-12-09
+- Live at https://sunil264000.github.io/archistudio-media/ (GitHub Pages from branch `gh-pages`; never put other files on that branch).
+- After scheduling new reels: add `id -> Metricool media URL` (createScheduledPost result `data.media[0]`) to `state/feed_media.json`, then run `python3 tools/feed/build.py`. The daily autopilot should do this at the end of every run.
