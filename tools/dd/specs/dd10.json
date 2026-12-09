@@ -1,0 +1,268 @@
+{
+ "id": "dd10",
+ "ep": 10,
+ "title": [
+  "CAVITY WALL:",
+  "DO DEEWAR, BEECH MEIN HAWA"
+ ],
+ "hook": "Ek deewar ke andar doosri deewar? Kyun?",
+ "end": [
+  "Baarish bahar ki leaf pe ruke,",
+  "andar ki deewar sookhi"
+ ],
+ "next": "Next: naya detail jald",
+ "comment": "Tumhare sheher mein cavity wall dekhi hai? Kahan? 👇",
+ "len_x": 2.2,
+ "cam_z": 0.45,
+ "cam_r": 4.4,
+ "lens": 32,
+ "shift_x": 0.08,
+ "shift_y": 0.0,
+ "cam_a": [
+  -58,
+  -36
+ ],
+ "cam_h": [
+  2.0,
+  2.7
+ ],
+ "layers": [
+  {
+   "name": "plinth",
+   "label": "Plinth · neeche ka base",
+   "x": [
+    -1.1,
+    1.1
+   ],
+   "y": [
+    -0.3,
+    0.3
+   ],
+   "z": [
+    -0.25,
+    0.0
+   ],
+   "mat": "concrete_dark",
+   "ax": 1.1,
+   "ay": -0.3
+  },
+  {
+   "name": "dpc",
+   "label": "DPC · dono leaf mein alag",
+   "parts": [
+    [
+     -1.0,
+     1.0,
+     -0.14,
+     -0.025,
+     0,
+     0.025
+    ],
+    [
+     -1.0,
+     1.0,
+     0.025,
+     0.14,
+     0,
+     0.025
+    ]
+   ],
+   "x": [
+    -1.0,
+    1.0
+   ],
+   "y": [
+    -0.14,
+    0.14
+   ],
+   "z": [
+    0,
+    0.025
+   ],
+   "mat": "dpc",
+   "ax": 0.6,
+   "ay": -0.14
+  },
+  {
+   "name": "inner",
+   "label": "Andar ki leaf · 115 mm eent",
+   "x": [
+    -1.0,
+    1.0
+   ],
+   "y": [
+    0.025,
+    0.14
+   ],
+   "z": [
+    0.025,
+    1.2
+   ],
+   "mat": "brick",
+   "ax": 1.0,
+   "ay": 0.025,
+   "az": 1.0
+  },
+  {
+   "name": "ties",
+   "label": "Wall ties · max 900 aadi, 450 khadi",
+   "parts": [
+    [
+     -0.91,
+     -0.886,
+     -0.07500000000000001,
+     0.07500000000000001,
+     0.25,
+     0.266
+    ],
+    [
+     -0.01,
+     0.014,
+     -0.07500000000000001,
+     0.07500000000000001,
+     0.25,
+     0.266
+    ],
+    [
+     0.89,
+     0.914,
+     -0.07500000000000001,
+     0.07500000000000001,
+     0.25,
+     0.266
+    ],
+    [
+     -0.46,
+     -0.436,
+     -0.07500000000000001,
+     0.07500000000000001,
+     0.7,
+     0.716
+    ],
+    [
+     0.44,
+     0.464,
+     -0.07500000000000001,
+     0.07500000000000001,
+     0.7,
+     0.716
+    ],
+    [
+     -0.91,
+     -0.886,
+     -0.07500000000000001,
+     0.07500000000000001,
+     1.15,
+     1.166
+    ],
+    [
+     -0.01,
+     0.014,
+     -0.07500000000000001,
+     0.07500000000000001,
+     1.15,
+     1.166
+    ],
+    [
+     0.89,
+     0.914,
+     -0.07500000000000001,
+     0.07500000000000001,
+     1.15,
+     1.166
+    ]
+   ],
+   "x": [
+    -0.906,
+    0.906
+   ],
+   "y": [
+    -0.07500000000000001,
+    0.07500000000000001
+   ],
+   "z": [
+    0.25,
+    1.166
+   ],
+   "mat": "rebar",
+   "ax": 0.45,
+   "ay": -0.025,
+   "az": 0.706,
+   "key": true
+  },
+  {
+   "name": "outer",
+   "label": "Bahar ki leaf · 115 mm, cavity ~50 mm",
+   "parts": [
+    [
+     -1.0,
+     -0.25,
+     -0.14,
+     -0.025,
+     0.025,
+     1.2
+    ],
+    [
+     -0.25,
+     0.3,
+     -0.14,
+     -0.025,
+     0.025,
+     0.55
+    ]
+   ],
+   "x": [
+    -1.0,
+    0.3
+   ],
+   "y": [
+    -0.14,
+    -0.025
+   ],
+   "z": [
+    0.025,
+    1.2
+   ],
+   "mat": "brick",
+   "ax": -0.25,
+   "ay": -0.14,
+   "az": 0.95,
+   "key": true
+  },
+  {
+   "name": "weep",
+   "label": "Weep hole · neeche se paani bahar",
+   "parts": [
+    [
+     -0.635,
+     -0.565,
+     -0.14600000000000002,
+     -0.138,
+     0.030000000000000002,
+     0.1
+    ]
+   ],
+   "x": [
+    -0.635,
+    -0.565
+   ],
+   "y": [
+    -0.14400000000000002,
+    -0.138
+   ],
+   "z": [
+    0.030000000000000002,
+    0.10500000000000001
+   ],
+   "mat": "dpc",
+   "ax": -0.565,
+   "ay": -0.14400000000000002,
+   "az": 0.06
+  }
+ ],
+ "sources": [
+  "theconstructor.org/structural-engg/cavity-walls-construction-advantages/14000/: cavity 4-10 cm; wall ties max 900 mm horizontal, 450 mm vertical; weep holes in outer leaf at bottom ~1 m apart; DPC for both leaves separately",
+  "labc.co.uk 'How to use cavity wall ties correctly': ties max 900 mm horizontal x 450 mm vertical, 50 mm embedment each leaf, slight outward fall",
+  "NHBC Standards 6.1.18 (Table 9): 900 mm horizontal / 450 mm vertical; ties level or sloping outwards, drip centred in cavity"
+ ]
+}

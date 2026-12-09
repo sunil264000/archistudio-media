@@ -15,7 +15,7 @@ NF_SRC = NF; NF = max(NF, int(float(spec.get("min_dur", 16.5)) * FPS)); DUR = NF
 labeled = [(i, l) for i, l in enumerate(layers) if l.get("label")]
 order = sorted(labeled, key=lambda x: -x[1]["z"][1])                      # top layer first in the column
 slot = {l["name"]: k for k, (i, l) in enumerate(order)}
-COLX0, COLX1 = 600, 1020; Y0, Y1 = 470, 1440
+COLX0, COLX1 = 600, 1020; Y0, Y1 = 440, float(spec.get("col_y1", 1215))  # v2.1: column ends above the end card (y 1230) so no label is covered
 def sy(k): return Y0 + (Y1 - Y0) * (k + 0.5) / len(order)
 land = {l["name"]: T0 + i * STEP + DROP for i, l in enumerate(layers)}
 END_T = T0 + n * STEP + 0.3
