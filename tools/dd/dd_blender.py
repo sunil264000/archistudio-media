@@ -88,7 +88,7 @@ if WB:
     sh.show_cavity = True; sh.cavity_type = "BOTH"; sh.cavity_ridge_factor = 1.2; sh.cavity_valley_factor = 1.0
     sh.show_object_outline = True; sh.object_outline_color = (0.02, 0.02, 0.03)
     sc.display.light_direction = (0.45, -0.35, 0.82); sc.display.shadow_shift = 0.1
-    sc.display.render_aa = "16"
+    sc.display.render_aa = os.environ.get("DD_AA", "8")
     sc.view_settings.view_transform = "Standard"; sc.view_settings.exposure = 0.0
 sc.render.image_settings.file_format = "PNG"
 anchors = {}
