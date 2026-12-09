@@ -127,3 +127,11 @@ Honest timeline: YouTube Partner Program needs 1,000 subs + 4,000 long-form hour
 - Promo reels (growth lane): 2 per week at 13:00, music-only, showing real bundle sheets (watermarked previews from store/img), hook like "3BHK ka poora working drawing set, 1:50, DXF mein". Max 2/week so the feed stays educational.
 - First comment on student-series reels can say "Free AutoCAD sample: link in bio".
 - Later (needs reach): brand collabs (CAD/drafting/material brands) with a media kit from Metricool numbers; YouTube memberships/Super Thanks after the 500-sub tier.
+
+## 14. Viral swings (Sunil, 2026-12-09: "logon ka channel 3-6 videos mein monetize ho jaata hai")
+It does happen: one Short that reaches millions of non-followers can bring 1,000+ subs and most of the 10M-views-in-90-days in weeks. It cannot be planned or promised, but the odds go up with more, broader, sharper attempts. So, besides the student series, make ONE "viral swing" per day (id vsNN, 21:00 IST, Instagram + YouTube Short), built for the general Indian public, not only B.Arch students:
+- Topic test: would a non-architect stop, feel something (surprise / fear of loss / pride / "mere ghar mein bhi?"), and SEND it to family? Examples: "Ghar banwa rahe ho? Ye 1 galti 5 saal mein deewar phaad degi" (DPC/curing), "Chandigarh mein Sector 13 kyun nahi hai", "Is building ka ek bhi pillar zameen ko nahi chhoota", "AC ke bina 6 degree thanda: Jaisalmer ka jaali trick", "Builder ye 3 cheezein kabhi nahi batayega", famous Indian building myths.
+- Format: 0.0 s hook with a number or stake + a striking visual (3D cut, satellite zoom, before/after), payoff by 3 s, one idea only, 12-25 s, loop the ending into the start, on-screen text big enough for mute viewing, music + SFX (voice only if credits allow).
+- Facts must still be sourced in pipeline/research/vsNN.md; no fake claims, no fear-mongering beyond what the source says, no vastu claims presented as science.
+- Measure: after 48 h compare views, shares per reach and skip rate with the student series; double down on topics that beat the average 3x, drop those that don't. Log in GROWTH.md section 10.
+- Owner: growth lane (one per day). If a swing goes viral, the growth lane immediately plans 3 follow-ups on the same topic ("part 2", deeper detail) and pins the best comment.
