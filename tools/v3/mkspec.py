@@ -208,7 +208,7 @@ PLANS = {
    ("ig_konark_orient", "in", "# PAHIYE", C(count=[0, 24], sub="7 ghode", size=200)),
    ("ig_konark_dial", "in_slow", "8 + 8", C(sub="bade + chhote spoke", size=220)),
    ("r3_konark_detail", "in", "PARCHHAI =|SAMAY", C(size=150)),
-   ("ig_konark_orient", "up", "POORAB KI|TARAF", C(size=150)),
+   ("ig_konark_orient", "in_slow", "POORAB KI|TARAF", C(size=150)),
    ("r3_konark_aerial", "out", "UNESCO|1984", C(size=170)),
    ("r3_konark_hero", "in", "₹10", C(sub="naye note pe", size=230))],
    end=dict(next_head="NEXT", next_sub="Laurie Baker: kam kharch, zyada design", ask="Konark gaye ho kabhi?")),
