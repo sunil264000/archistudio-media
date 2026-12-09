@@ -421,3 +421,10 @@ Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND
 - Next re-edits (worker 2b): quizzes q14, q16, q18-q69 in Metricool (q09/q11/q13/q15/q17 are Metricool drafts / Buffer-held: leave); dd07-dd09 cold-open recompose.
 - Loudness: re-running tools/loud.py on an already-processed file can push true peak above 0 dBTP; always run it once on the fresh render (quizzes LIM=0.56 TGT=-12.2 gave -14.4 LUFS / -2.3 dBTP).
 - Don't run two dd_compose on the same output at once (it corrupted dd10's first file); check with `ffmpeg -v error -i v/<id>.mp4 -f null -` before pushing.
+
+## Status 2026-12-09 worker run (~16:00-17:30 IST)
+- Re-edited to quiz v2.1 + v2 caption + specific first comment: q14 (Dec 21, new id 460610613), q16 (Dec 23, 460677019). **Next re-edits: q18 (459910371, uuid -8964037354199167152), q19 (459910395, uuid 7278732196925361443), q20 (459932452, uuid -471612768946467054), q21 (459932892, uuid -2092234123413467762)**, then q22-q69.
+- `tools/qfin.py <ep> [b]` (new): copies a finished quiz render to `v/qNN.mp4` + `v/qNN.jpg`, runs loud.py (LIM 0.56, TGT -12.2), integrity check, writes frame 1 to /tmp/qNN_f1.jpg for QA.
+- New quiz diagrams in engine.py: `dado` (wall elevation: dado tiles + skirting; dp h, sk, w, label, hl dado|skirting), `tilegrid` (room plan with tile grid; dp nx, ny, a, b, door, label), `layers` (ground-floor layer stack; dp t[4], earth, label, hl index). Used in q71 (Tile ka hisaab) and q72 (Floor ke neeche). Bank now ends at q72; q21, q71, q72 have hook_b.
+- dd13 Skirting + dado (spec `tools/dd/gen/dd13.py`, research `pipeline/research/dd13.md`); new dd textures `tile_white` (glazed wall tile) and `granite` (skirting) in tools/dd/tex + dd_blender WB list. dd13 end card promises "Kal: Toilet floor ki slope" = dd14.
+- Keep long option texts under ~30 characters in quizzes (option boxes overflow at ~34).
