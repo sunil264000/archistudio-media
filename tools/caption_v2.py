@@ -18,21 +18,27 @@ SEND = {"q": "📤 Ye quiz us dost ko SEND karo jo 6/6 ka daava karta hai.",
 SAVE = {"q": "💾 Save karo, NATA/exam se pehle revise karna.", "dd": "💾 Save karo, site pe kaam aayega.",
         "cd": "💾 Save karo, Chandigarh trip pe kaam aayega.", "ae": "💾 Save karo, jury mein kaam aayega.",
         "db": "💾 Save karo, sheet banate waqt kaam aayega."}
+# Earning (2026-12-09): soft product line on student-focused series. Store: https://the-arch-studio.vercel.app (link in bio).
+SHOP = {"q": "📐 Free AutoCAD sample + 1/2/3 BHK drawing bundle: link in bio",
+        "db": "📐 Free AutoCAD sample + 1/2/3 BHK drawing bundle: link in bio",
+        "dd": "📐 Construction details + BHK working drawings (DXF): link in bio",
+        "ae": "📐 Free AutoCAD sample + BHK drawing bundle: link in bio",
+        "p3d": "📐 Ye plan DXF mein chahiye? BHK drawing bundle: link in bio"}
 def v2(text, s):
     lines = [l for l in text.split("\n")]
     out = []
     for l in lines:
         if l.startswith("#"): continue                                   # old hashtag block
-        if "usse tag karo" in l or l.startswith("📤") or l.startswith("💾"): continue
+        if "usse tag karo" in l or l.startswith("📤") or l.startswith("💾") or l.startswith("📐"): continue
         out.append(l)
     body = "\n".join(out).rstrip()
     # put CTAs before the "Follow" line
-    cta = SEND[s] + "\n" + SAVE[s]
+    cta = SEND.get(s, SEND["q"]) + "\n" + SAVE.get(s, SAVE["q"]) + ("\n" + SHOP[s] if s in SHOP else "")
     if "Follow @the.arch_studio_" in body:
         i = body.rfind("\n", 0, body.find("Follow @the.arch_studio_"))
         body = body[:i] + "\n" + cta + body[i:]
     else: body += "\n\n" + cta
     body = re.sub(r"\n{3,}", "\n\n", body)
-    return body + "\n\n" + TAGS[s]
+    return body + "\n\n" + TAGS.get(s, TAGS["ae"])
 if __name__ == "__main__":
     print(v2(sys.stdin.read(), sys.argv[1]))

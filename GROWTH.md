@@ -119,3 +119,11 @@ Quizzes ran 72 days ahead (to 19 Feb) while Drawing Basics had 9 days and Chandi
 - Chandigarh Decoded is ALWAYS in the work order while ideas remain: it is the best performer (1305 views, 50% skip vs 70%+ for others) and Sunil asked for it. Aim: at least 1 CD reel per run.
 - Target runway: every series about 21 days ahead, posting daily in its own slot. Archi Quiz stays frozen until the others reach about 3 weeks.
 - Voice budget (ElevenLabs, keep 1500 spare): split remaining characters roughly CD 45%, DB 30%, AE 25% until the monthly reset. Music-only formats (dd) fill gaps when voice runs low.
+
+## 13. Earning plan (Sunil, 2026-12-09: "1-2 hafte mein thode paise chalu ho jayein")
+Honest timeline: YouTube Partner Program needs 1,000 subs + 4,000 long-form hours or 10M Shorts views in 90 days (from 1 Feb 2027 for new applicants: 8,000 h or 20M). At 57 subs this is months away, not 1-2 weeks. Money in 1-2 weeks comes from our OWN product:
+- Product: The Arch Studio Starter Bundle (AutoCAD course, 1/2/3 BHK sets, blocks, template, planning guide), store https://the-arch-studio.vercel.app, free sample PDF as lead magnet. Bundle files are NOT in this repo.
+- Captions: caption_v2 adds a soft "📐 ... link in bio" line on q, db, dd, ae, p3d (never on cd, where SEND matters most). The quality lane applies it when it re-edits posts.
+- Promo reels (growth lane): 2 per week at 13:00, music-only, showing real bundle sheets (watermarked previews from store/img), hook like "3BHK ka poora working drawing set, 1:50, DXF mein". Max 2/week so the feed stays educational.
+- First comment on student-series reels can say "Free AutoCAD sample: link in bio".
+- Later (needs reach): brand collabs (CAD/drafting/material brands) with a media kit from Metricool numbers; YouTube memberships/Super Thanks after the 500-sub tier.
