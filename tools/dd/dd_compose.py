@@ -1,0 +1,101 @@
+"""Detail Decoded: compose stage. Frames + anchors from dd_blender.py -> labelled reel with music and SFX.
+Usage: python3 tools/dd/dd_compose.py <spec.json> <framedir> <out.mp4>"""
+import sys, os, json, subprocess, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "pipeline", "fx"))
+import fx
+from fx import W, H, F, ANTON, IK, IB, IS, GOLD, WHITE, INK, ease, back, eio
+
+spec = json.load(open(sys.argv[1])); fd = sys.argv[2]; out = sys.argv[3]
+A = json.load(open(f"{fd}/anchors.json")); FPS = A["fps"]; NF = A["nf"]; T0, STEP, DROP = A["t0"], A["step"], A["drop"]
+layers = spec["layers"]; n = len(layers); DUR = NF / FPS
+labeled = [(i, l) for i, l in enumerate(layers) if l.get("label")]
+order = sorted(labeled, key=lambda x: -x[1]["z"][1])                      # top layer first in the column
+slot = {l["name"]: k for k, (i, l) in enumerate(order)}
+COLX0, COLX1 = 600, 1020; Y0, Y1 = 470, 1440
+def sy(k): return Y0 + (Y1 - Y0) * (k + 0.5) / len(order)
+land = {l["name"]: T0 + i * STEP + DROP for i, l in enumerate(layers)}
+END_T = T0 + n * STEP + 0.3
+SER = "DETAIL DECODED"
+
+def tc(d, x, y, s, f, col): w = d.textlength(s, font=f); d.text((x - w / 2, y), s, font=f, fill=col)
+def wrap(d, s, f, mw):
+    out, cur = [], ""
+    for wd in s.split():
+        t = (cur + " " + wd).strip()
+        if d.textlength(t, font=f) > mw and cur: out.append(cur); cur = wd
+        else: cur = t
+    return out + [cur]
+
+def frame(fi):
+    t = fi / FPS
+    im = Image.open(f"{fd}/f_{fi:04d}.png").convert("RGB")
+    if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
+    fr = im.convert("RGBA")
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    # top gradient + header chip
+    g = Image.new("L", (1, 520)); g.putdata([int(200 * (1 - y / 520) ** 1.6) for y in range(520)])
+    fr.alpha_composite(Image.merge("RGBA", [Image.new("L", (W, 520), 0)] * 3 + [g.resize((W, 520))]), (0, 0))
+    f = F(IK, 30); s = SER; w = d.textlength(s, font=f)
+    d.rounded_rectangle([60, 210, 60 + w + 36, 262], 12, fill=GOLD + (255,)); d.text((78, 217), s, font=f, fill=INK)
+    s2 = f"EP {spec['ep']:02d}"; w2 = d.textlength(s2, font=F(IB, 28))
+    d.rounded_rectangle([60 + w + 48, 210, 60 + w + 48 + w2 + 30, 262], 12, outline=(255, 255, 255, 200), width=2); d.text((60 + w + 63, 220), s2, font=F(IB, 28), fill=WHITE)
+    # title: big during hook, then smaller and fixed
+    L1, L2 = spec["title"]
+    big = 1 - ease((t - T0 + 0.2) / 0.5)
+    s1 = 120 * big + 64 * (1 - big)
+    a1 = min(1, back(t / 0.35)); a2 = min(1, back((t - 0.25) / 0.35))
+    y = 300 + 200 * big
+    tc(d, W / 2, y, L1, F(ANTON, s1), WHITE + (int(255 * max(0, min(1, a1))),))
+    tc(d, W / 2, y + s1 * 1.08, L2, F(ANTON, s1 * (0.8 if len(L2) > 12 else 1)), GOLD + (int(255 * max(0, min(1, a2))),))
+    if t < T0 + 0.3:
+        a = ease((t - 0.5) / 0.3) * (1 - ease((t - T0) / 0.3)); fh = F(IB, 44)
+        for k, ln in enumerate(wrap(d, spec["hook"], fh, 900)): tc(d, W / 2, 1180 + k * 58, ln, fh, WHITE + (int(255 * a),))
+    # labels column
+    anc = A["anchors"].get(str(fi), {})
+    endfade = 1 - 0.55 * ease((t - END_T) / 0.4)
+    for i, l in labeled:
+        tl = land[l["name"]]
+        if t < tl: continue
+        a = ease((t - tl) / 0.3) * endfade; k = slot[l["name"]]; yy = sy(k)
+        key = l.get("key"); fl = F(IB, 34 if not key else 36)
+        lines = wrap(d, l["label"], fl, COLX1 - COLX0 - 40); hh = len(lines) * 42 + 22
+        x0 = COLX0 + (1 - ease((t - tl) / 0.35)) * 60
+        bg = (GOLD + (int(240 * a),)) if key else ((12, 14, 20, int(215 * a)))
+        d.rounded_rectangle([x0, yy - hh / 2, COLX1, yy + hh / 2], 14, fill=bg, outline=(255, 255, 255, int(70 * a)), width=2)
+        for j, ln in enumerate(lines): d.text((x0 + 20, yy - hh / 2 + 11 + j * 42), ln, font=fl, fill=(INK if key else WHITE) + (int(255 * a),))
+        if l["name"] in anc:
+            ax, ay = anc[l["name"]]; ax *= W; ay *= H
+            d.line([(x0, yy), (ax, ay)], fill=(GOLD if key else (230, 235, 245)) + (int(220 * a),), width=3)
+            d.ellipse([ax - 9, ay - 9, ax + 9, ay + 9], fill=(GOLD if key else WHITE) + (int(255 * a),))
+    # end card
+    if t > END_T:
+        a = ease((t - END_T) / 0.4); fe = F(ANTON, 76)
+        d.rounded_rectangle([60, 1230, W - 60, 1560], 26, fill=(10, 12, 18, int(225 * a)))
+        for k, ln in enumerate(spec["end"]): tc(d, W / 2, 1255 + k * 88, ln, fe, (GOLD if k else WHITE) + (int(255 * a),))
+        tc(d, W / 2, 1450, spec["next"] + "  ·  @the.arch_studio_", F(IB, 34), WHITE + (int(230 * a),))
+    fr.alpha_composite(lay)
+    return fr.convert("RGB")
+
+tmpv = out + ".v.mp4"
+p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", tmpv], stdin=subprocess.PIPE)
+for fi in range(1, NF + 1): p.stdin.write(frame(fi).tobytes())
+p.stdin.close(); p.wait()
+# audio
+mx = fx.Mix(DUR, seed=spec["ep"])
+mx.groove(bpm=96, key=spec["ep"] % 3, start=0.0, energy=0.8)
+mx.add(mx.S, 0.05, mx.whoosh(0.6), 0.8)
+for i, l in enumerate(layers):
+    tl = land[l["name"]]
+    if l.get("key"): mx.add(mx.S, tl - 1.2, mx.riser(1.1), 0.6)
+    mx.add(mx.S, tl - 0.05, mx.impact(0.55 if not l.get("key") else 0.85), 0.7)
+    if l.get("label"): mx.add(mx.S, tl + 0.05, mx.pop(), 0.6)
+mx.add(mx.S, END_T, mx.ding(), 0.5)
+wav = out + ".wav"; mx.write(wav, music_gain=0.7)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmpv, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+                "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
+os.remove(tmpv); os.remove(wav)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(T0 + n * STEP), "-i", out, "-frames:v", "1", "-q:v", "2", out.replace(".mp4", "_cover.jpg")], check=True)
+print("OK", out, round(DUR, 1))

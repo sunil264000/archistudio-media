@@ -1,0 +1,128 @@
+{
+ "id": "dd01",
+ "ep": 1,
+ "title": [
+  "DPC:",
+  "DEEWAR KA RAINCOAT"
+ ],
+ "hook": "Neeche se deewar geeli kyun hoti hai?",
+ "end": [
+  "4 cm ki ek layer",
+  "seelan ko rok deti hai"
+ ],
+ "next": "Next: Lintel + chajja",
+ "len_x": 1.6,
+ "layers": [
+  {
+   "name": "pcc",
+   "label": "PCC bed 1:4:8 · 100 mm",
+   "y": [
+    -0.45,
+    0.45
+   ],
+   "z": [
+    -1.0,
+    -0.9
+   ],
+   "mat": "concrete_dark"
+  },
+  {
+   "name": "f1",
+   "label": "Footing · eent ke steps",
+   "y": [
+    -0.345,
+    0.345
+   ],
+   "z": [
+    -0.9,
+    -0.6
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "f2",
+   "label": "",
+   "y": [
+    -0.23,
+    0.23
+   ],
+   "z": [
+    -0.6,
+    -0.3
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "plinth",
+   "label": "Plinth · zameen se ~45 cm upar",
+   "y": [
+    -0.172,
+    0.172
+   ],
+   "z": [
+    -0.3,
+    0.45
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "floor",
+   "label": "Andar ka floor",
+   "y": [
+    0.172,
+    0.9
+   ],
+   "z": [
+    0.3,
+    0.45
+   ],
+   "mat": "floor"
+  },
+  {
+   "name": "pp",
+   "label": "Plinth protection (bahar)",
+   "y": [
+    -0.9,
+    -0.172
+   ],
+   "z": [
+    -0.05,
+    0.03
+   ],
+   "mat": "concrete"
+  },
+  {
+   "name": "dpc",
+   "label": "DPC · 40 mm CC 1:2:4 + waterproofing",
+   "y": [
+    -0.172,
+    0.172
+   ],
+   "z": [
+    0.45,
+    0.49
+   ],
+   "mat": "dpc",
+   "key": true
+  },
+  {
+   "name": "wall",
+   "label": "Deewar · DPC ke upar sookhi",
+   "y": [
+    -0.115,
+    0.115
+   ],
+   "z": [
+    0.49,
+    1.7
+   ],
+   "mat": "brick"
+  }
+ ],
+ "ground_z": 0.0,
+ "sources": [
+  "theconstructor.org (DPC: 38-50 mm M15 1:2:4 at plinth level)",
+  "infralens.in (DPC per IS 3067, with waterproofing compound)"
+ ],
+ "comment": "Tumhare ghar ki deewar neeche se geeli hai? Comment karo 👇"
+}

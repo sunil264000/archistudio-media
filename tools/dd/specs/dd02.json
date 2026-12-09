@@ -1,0 +1,21 @@
+{
+ "id": "dd02", "ep": 2,
+ "title": ["LINTEL + CHAJJA:", "KHIDKI KI CHHATRI"],
+ "hook": "Khidki ke upar ki patti mein steel kahan jaata hai?",
+ "end": ["Lintel: steel neeche", "Chajja: steel upar"],
+ "next": "Next: Parapet + coping",
+ "comment": "Tumhare ghar ke chajja ke neeche drip groove hai? Check karke batao 👇",
+ "len_x": 2.4, "cam_z": 1.55, "cam_r": 6.2, "lens": 34,
+ "layers": [
+  {"name": "sill", "label": "Sill wall · ~90 cm", "x": [-1.2, 1.2], "y": [-0.115, 0.115], "z": [0.0, 0.9], "mat": "brick"},
+  {"name": "pl", "label": "", "x": [-1.2, -0.6], "y": [-0.115, 0.115], "z": [0.9, 2.1], "mat": "brick"},
+  {"name": "pr", "label": "", "x": [0.6, 1.2], "y": [-0.115, 0.115], "z": [0.9, 2.1], "mat": "brick"},
+  {"name": "win", "label": "Window opening · 1.2 m", "x": [-0.6, 0.6], "y": [-0.03, 0.03], "z": [0.9, 2.1], "mat": "glass", "ax": 0.3},
+  {"name": "lbar", "label": "Lintel steel NEECHE (tension)", "x": [-0.75, 0.75], "y": [-0.08, 0.08], "z": [2.13, 2.15], "mat": "steel"},
+  {"name": "lintel", "label": "RCC lintel · 150 mm bearing har side", "x": [-0.75, 0.75], "y": [-0.115, 0.115], "z": [2.1, 2.25], "mat": "concrete_light", "key": true},
+  {"name": "cbar", "label": "Chajja steel UPAR (cantilever)", "x": [-0.75, 0.75], "y": [-0.55, -0.05], "z": [2.22, 2.235], "mat": "steel", "ay": -0.45},
+  {"name": "chajja", "label": "Chajja · ~45-60 cm bahar, top slope + drip", "x": [-0.75, 0.75], "y": [-0.6, -0.115], "z": [2.15, 2.25], "mat": "concrete_light", "ay": -0.5, "key": true},
+  {"name": "top", "label": "Upar ki deewar ka load", "x": [-1.2, 1.2], "y": [-0.115, 0.115], "z": [2.25, 3.0], "mat": "brick"}
+ ],
+ "sources": ["theconstructor.org & bricknbolt.com (RCC lintel min bearing 150 mm)", "studiomatrx.org (chajja: top slope + drip, projection ~450-600 mm, cantilever steel on top)", "BharatSkills Draughtsman Civil notes (lintel bearing 150 mm / lintel depth / span/10-12)"]
+}
