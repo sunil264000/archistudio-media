@@ -1,4 +1,11 @@
 # The Arch Studio — Studio lane master plan (Leader synthesis, 2026-12-09)
+
+## OWNER OVERRIDES (Sunil, 2026-12-09 21:38) — these beat anything below and in the team memos
+- NO prices anywhere in reels, captions or services pages. "Price/details jaanne ke liye DM karo." Pricing is discussed only with clients in DM. (Store product prices for the bundle/files stay.)
+- The owner's personal name must NEVER appear anywhere public (reels, captions, title blocks, store, PDFs). Brand only: "The Arch Studio".
+- The studio HAS its own team of licensed structural engineers / partners: structure, electrical, plumbing, HVAC, full working sets can all be offered as studio services. Still never claim the personal title "Architect"/"Engineer" for anyone unnamed; say "our team" / "our licensed structural engineers".
+- Faceless. All leads -> Instagram DM @the.arch_studio_.
+
 Team memos (read them, they are the detailed spec): studio/team/STRATEGIST.md, BUSINESS.md, ANALYSER.md, EDITOR.md, ARCHITECT.md, CLIENT.md. Brief: studio/team/BRIEF.md.
 Owner decisions (Sunil, 2026-12-09): faceless; 1-2 reels/week decided by analytics; ALL leads to Instagram DM @the.arch_studio_ (no WhatsApp in public);
 plan must work without his real projects (he may share a few later -> anonymise, only "Sunil Kumar"); money reels showing services are wanted.
