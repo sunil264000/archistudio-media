@@ -1977,7 +1977,8 @@
     "dg": "none",
     "dp": {}
    }
-  ]
+  ],
+  "hook_b": "Do exit paas-paas = ek bhi kaam ka nahi."
  },
  {
   "ep": 22,
@@ -6604,5 +6605,259 @@
     }
    }
   ]
+ },
+ {
+  "ep": 71,
+  "short": "TILE MATH",
+  "title": [
+   "TILE KA",
+   "HISAAB"
+  ],
+  "hook": "Tile 1 kam padi, poora floor ruk gaya.",
+  "hook_b": "3×4 ka room. Kitni tiles? 5 second.",
+  "ask": "Tumhare room mein kitni tiles hain? Gin ke batao",
+  "next": "Next: Floor ke neeche ka quiz",
+  "intro_dg": "tilegrid",
+  "intro_dp": {
+   "nx": 5,
+   "ny": 7,
+   "a": "4 m",
+   "b": "3 m",
+   "label": "kitni tiles?"
+  },
+  "qs": [
+   {
+    "q": "Room 4 m × 3 m, tile 600×600 mm. Kam se kam kitni tiles (bina wastage)?",
+    "o": [
+     "20",
+     "34",
+     "48"
+    ],
+    "a": 1,
+    "e": "12 ÷ 0.36 = 33.3 → 34 tiles (cutting ke liye extra alag)",
+    "dg": "tilegrid",
+    "dp": {
+     "nx": 7,
+     "ny": 5,
+     "a": "4 m",
+     "b": "3 m",
+     "label": "600×600"
+    }
+   },
+   {
+    "q": "Wahi room, ek door 0.9 m. Skirting kitni lambi lagegi?",
+    "o": [
+     "14 m",
+     "12 m",
+     "13.1 m"
+    ],
+    "a": 2,
+    "e": "Perimeter 2 × (4 + 3) = 14 m, door ka 0.9 m minus = 13.1 m",
+    "dg": "tilegrid",
+    "dp": {
+     "nx": 7,
+     "ny": 5,
+     "a": "4 m",
+     "b": "3 m",
+     "door": 1,
+     "label": "skirting = ?"
+    }
+   },
+   {
+    "q": "Bedroom mein skirting ki common height?",
+    "o": [
+     "75-100 mm",
+     "10 mm",
+     "600 mm"
+    ],
+    "a": 0,
+    "e": "Ghar mein 75-150 mm; bedroom 75-100, kitchen/bath 100-150",
+    "dg": "dado",
+    "dp": {
+     "sk": "? mm",
+     "h": "",
+     "label": "skirting"
+    }
+   },
+   {
+    "q": "Skirting ka asli kaam?",
+    "o": [
+     "Deewar ko strong banana",
+     "Pochhe ke paani, takkar se bachav",
+     "Light reflect karna"
+    ],
+    "a": 1,
+    "e": "Mop water, stains, furniture ki takkar: plaster neeche se kharab nahi hota",
+    "dg": "dado",
+    "dp": {
+     "hl": "skirting",
+     "h": "",
+     "sk": "skirting"
+    }
+   },
+   {
+    "q": "Bathroom wall 2 m chaudi, dado 2.1 m ooncha. Tile area?",
+    "o": [
+     "4.2 m²",
+     "2.1 m²",
+     "8.4 m²"
+    ],
+    "a": 0,
+    "e": "2 × 2.1 = 4.2 m² (dado aam taur pe 0.9-2.1 m tak)",
+    "dg": "dado",
+    "dp": {
+     "h": "2.1 m",
+     "w": "2 m",
+     "hl": "dado",
+     "sk": ""
+    }
+   },
+   {
+    "q": "Kitchen platform ke peeche dado tiles kyun?",
+    "o": [
+     "Sirf design",
+     "Chhinte, daag, garmi se bachav",
+     "Wiring chhupane ke liye"
+    ],
+    "a": 1,
+    "e": "Backsplash: paani, tel ke daag, garmi plaster tak na pahunche",
+    "dg": "dado",
+    "dp": {
+     "h": "dado",
+     "sk": "",
+     "label": "kitchen"
+    }
+   }
+  ],
+  "sources": "bricknbolt.com skirting 75-150 mm; civilplanets skirting 100-150 mm; gharpedia dado 0.9-2.1 m; casagrand / Asian Paints dado purpose"
+ },
+ {
+  "ep": 72,
+  "short": "FLOOR LAYERS",
+  "title": [
+   "FLOOR KE",
+   "NEECHE"
+  ],
+  "hook": "Tile ke neeche 25 cm. Hisaab lagao.",
+  "hook_b": "Floor dhansa? Galti neeche ki layer mein thi.",
+  "ask": "Tumhare ghar mein kabhi tile dhansi ya phooli? Batao",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "layers",
+  "intro_dp": {
+   "label": "?"
+  },
+  "qs": [
+   {
+    "q": "Ret 12 + base concrete 9 + mortar 2.5 + tile 1.5 cm. Total kitna?",
+    "o": [
+     "15 cm",
+     "25 cm",
+     "35 cm"
+    ],
+    "a": 1,
+    "e": "12 + 9 + 2.5 + 1.5 = 25 cm (BMTPC ranges ke andar)",
+    "dg": "layers",
+    "dp": {
+     "t": [
+      "tile 1.5",
+      "mortar 2.5",
+      "base 9",
+      "ret 12"
+     ],
+     "label": "total = ?"
+    }
+   },
+   {
+    "q": "Base concrete 1:3:6 ka matlab?",
+    "o": [
+     "Cement : ret : gitti",
+     "Paani : cement : ret",
+     "Gitti : ret : cement"
+    ],
+    "a": 0,
+    "e": "1 cement, 3 ret (sand), 6 gitti (coarse aggregate)",
+    "dg": "layers",
+    "dp": {
+     "hl": 2,
+     "t": [
+      "tile",
+      "mortar",
+      "1:3:6 ?",
+      "ret"
+     ]
+    }
+   },
+   {
+    "q": "Room 5 m × 4 m, base concrete 10 cm (0.1 m). Volume?",
+    "o": [
+     "20 m³",
+     "0.2 m³",
+     "2 m³"
+    ],
+    "a": 2,
+    "e": "5 × 4 × 0.1 = 2 m³",
+    "dg": "tilegrid",
+    "dp": {
+     "nx": 5,
+     "ny": 4,
+     "a": "5 m",
+     "b": "4 m",
+     "label": "× 0.1 m = ?"
+    }
+   },
+   {
+    "q": "Plinth ki mitti pehle kyun kootte (consolidate) hain?",
+    "o": [
+     "Floor baad mein na baithe",
+     "Mitti sundar lage",
+     "Paani jaldi sookhe"
+    ],
+    "a": 0,
+    "e": "Dheeli mitti baad mein dabti hai: upar ka floor dhansta aur phat-ta hai",
+    "dg": "layers",
+    "dp": {
+     "earth": "kooti mitti ?",
+     "t": [
+      "tile",
+      "mortar",
+      "base",
+      "ret"
+     ]
+    }
+   },
+   {
+    "q": "Kota stone ke neeche mortar bed lagbhag kitna mota?",
+    "o": [
+     "2 mm",
+     "2 cm",
+     "20 cm"
+    ],
+    "a": 1,
+    "e": "BMTPC: Kota stone 1:4 mortar pe avg 2 cm",
+    "dg": "layers",
+    "dp": {
+     "hl": 1,
+     "t": [
+      "Kota stone",
+      "mortar ?",
+      "base",
+      "ret"
+     ]
+    }
+   },
+   {
+    "q": "1:4 mortar mein 10 tasle ret. Cement kitne tasle?",
+    "o": [
+     "4",
+     "2.5",
+     "40"
+    ],
+    "a": 1,
+    "e": "1 : 4 → ret ÷ 4 = 10 ÷ 4 = 2.5 tasle cement",
+    "dg": "none",
+    "dp": {}
+   }
+  ],
+  "sources": "BMTPC HBD-07 (floor layers, 1:3:6 base, Kota 1:4 avg 2 cm); bricknbolt skirting 75-150 mm; gharpedia dado 0.9-2.1 m"
  }
 ]

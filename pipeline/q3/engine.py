@@ -295,10 +295,49 @@ def D_brick(p):
     P += dim(120, 620, 500, p.get("l", "190"), GOLD) + [("text", (720, 300), p.get("h", "90"), 34, GOLD), ("text", (720, 380), p.get("j", "+10 joint"), 28, DIM)]
     if p.get("label"): P += [("text", (380, 130), p["label"], 34, WHITE)]
     return P
+def D_dado(p):
+    """Wall elevation: dado tiles on the left up to height h, plaster + skirting band on the right (dd13 / finishes questions).
+    dp: h (dado label), sk (skirting label), w (width label), label (top), hl ('dado'|'skirting')."""
+    P = [("line", [(80, 500), (820, 500)], LINE, 5), ("rect", (120, 90, 780, 500), DIM, 2, (38, 44, 56))]
+    for i in range(4):
+        for k in range(4):
+            x0 = 120 + i * 82; y0 = 500 - (k + 1) * 82
+            P.append(("rect", (x0 + 3, y0 + 3, x0 + 79, y0 + 79), BLUE, 2, (52, 82, 112)))
+    P += [("rect", (450, 472, 780, 500), GOLD, 3, (150, 98, 60))]
+    P += [("line", [(95, 500), (95, 172)], GOLD, 3), ("line", [(80, 172), (110, 172)], GOLD, 3), ("text", (285, 112), p.get("h", "dado ?"), 34, GOLD)]
+    P += [("arrow", (640, 400), (640, 468), WHITE, 3), ("text", (640, 340), p.get("sk", "skirting ?"), 30, WHITE)]
+    if p.get("w"): P += dim(120, 450, 560, p["w"], GOLD)
+    if p.get("label"): P += [("text", (615, 150), p["label"], 32, WHITE)]
+    if p.get("hl") == "dado": P += [("rect", (110, 160, 460, 510), GOLD, 4, None)]
+    if p.get("hl") == "skirting": P += [("rect", (440, 462, 790, 510), GOLD, 4, None)]
+    return P
+def D_tilegrid(p):
+    """Room plan with a tile grid (n x m), dims, optional door gap. dp: nx, ny, a (width label), b (depth label), door (0/1), label."""
+    nx, ny = int(p.get("nx", 5)), int(p.get("ny", 7)); x0, y0, x1, y1 = 190, 90, 710, 480
+    P = [("rect", (x0, y0, x1, y1), LINE, 6, (34, 40, 52))]
+    for i in range(1, nx): x = x0 + (x1 - x0) * i / nx; P.append(("line", [(x, y0), (x, y1)], DIM, 2))
+    for j in range(1, ny): y = y0 + (y1 - y0) * j / ny; P.append(("line", [(x0, y), (x1, y)], DIM, 2))
+    P.append(("rect", (x0 + 3, y0 + 3, x0 + (x1 - x0) / nx - 3, y0 + (y1 - y0) / ny - 3), GOLD, 3, None))
+    if p.get("door"): P += [("line", [(x0 + 60, y1), (x0 + 160, y1)], INK, 12), ("arc", (x0 - 40, y1 - 100, x0 + 160, y1 + 100), 270, 360, GOLD, 3)]
+    P += dim(x0, x1, 540, p.get("a", "4 m"), GOLD) + [("line", [(770, y0), (770, y1)], GOLD, 3), ("text", (830, (y0 + y1) / 2 - 18), p.get("b", "3 m"), 34, GOLD)]
+    if p.get("label"): P += [("text", (450, 30), p["label"], 32, WHITE)]
+    return P
+def D_layers(p):
+    """Ground-floor layer stack (dd12): tile, mortar, base concrete, sand, earth with thickness labels. dp: t (list of 4 labels), label, hl (index)."""
+    t = p.get("t", ["tile", "mortar", "base concrete", "ret (sand)"])
+    bands = [(90, 140, (200, 205, 215)), (140, 190, (150, 150, 150)), (190, 320, (110, 112, 118)), (320, 450, (190, 160, 110))]
+    P = []
+    for i, (a, b, c) in enumerate(bands):
+        P.append(("rect", (140, a, 560, b), LINE, 3, c)); P.append(("text", (740, (a + b) / 2 - 20), t[i], 36, GOLD if p.get("hl") == i else WHITE))
+        P.append(("line", [(570, (a + b) / 2), (610, (a + b) / 2)], DIM, 2))
+    P += [("hatch", (140, 450, 560, 520), DIM), ("text", (740, 465), p.get("earth", "kooti mitti"), 32, DIM)]
+    if p.get("label"): P += [("text", (350, 30), p["label"], 34, GOLD)]
+    return P
 DIAG = dict(beam_udl=D_beam_udl, cantilever=D_cantilever, stair=D_stair, bond=D_bond, sun=D_sun, compass=D_compass, plot=D_plot, scale=D_scale,
             arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none,
             plan=D_plan, fsection=D_floor_section, grid=D_grid, ramp=D_ramp, window=D_window, tank=D_tank, parking=D_parking, lintel=D_lintel,
-            wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain, bsec=D_bsec, cavity=D_cavity, brick=D_brick)
+            wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain, bsec=D_bsec, cavity=D_cavity, brick=D_brick,
+            dado=D_dado, tilegrid=D_tilegrid, layers=D_layers)
 for _k in list(DIAG): DIAG[_k] = (lambda f: (lambda p: _fit(f(p))))(DIAG[_k])
 
 LW = 1.5
