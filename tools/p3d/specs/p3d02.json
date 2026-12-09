@@ -6,6 +6,9 @@
  "dur": 26.0,
  "min_dur": 26.0,
  "wall_h": 3.0,
+ "label_hold": 0.4,
+ "cold_src_t": 22.0,
+ "cold_dy": 230,
  "name": "3BHK · 10.8 x 11.7 m",
  "hook": [
   "1360 sq ft ka 3BHK.",
@@ -313,7 +316,7 @@
    "wet": true
   },
   {
-   "name": "TOILET",
+   "name": "TOILET 2",
    "label": "2.1 x 1.8",
    "x0": 5.4,
    "y0": 9.9,

@@ -3,7 +3,7 @@ import json, os
 E, I = 0.23, 0.115
 WOOD, TEAL, CREAM, GREY, WHITE = [0.5, 0.33, 0.2], [0.16, 0.42, 0.46], [0.88, 0.86, 0.8], [0.82, 0.8, 0.76], [0.95, 0.95, 0.95]
 S = {
- "id": "p3d02", "ep": 2, "W": 10.8, "D": 11.7, "dur": 26.0, "min_dur": 26.0, "wall_h": 3.0,
+ "id": "p3d02", "ep": 2, "W": 10.8, "D": 11.7, "dur": 26.0, "min_dur": 26.0, "wall_h": 3.0, "label_hold": 0.4, "cold_src_t": 22.0, "cold_dy": 230,
  "name": "3BHK · 10.8 x 11.7 m",
  "hook": ["1360 sq ft ka 3BHK.", "2 toilet, 1 hi deewar."],
  "times": {"draw0": 0.4, "draw1": 5.2, "ext0": 5.8, "ext1": 9.0, "furn": 9.2},
@@ -32,7 +32,7 @@ S = {
   {"name": "BEDROOM 3", "label": "3.6 x 3.6 m", "x0": 0, "y0": 8.1, "x1": 3.6, "y1": 11.7},
   {"name": "MASTER BED", "label": "5.4 x 3.9 m", "x0": 5.4, "y0": 6.0, "x1": 10.8, "y1": 9.9},
   {"name": "TOILET", "label": "1.8 x 2.1", "x0": 3.6, "y0": 9.6, "x1": 5.4, "y1": 11.7, "wet": True},
-  {"name": "TOILET", "label": "2.1 x 1.8", "x0": 5.4, "y0": 9.9, "x1": 7.5, "y1": 11.7, "wet": True},
+  {"name": "TOILET 2", "label": "2.1 x 1.8", "x0": 5.4, "y0": 9.9, "x1": 7.5, "y1": 11.7, "wet": True},
   {"name": "BALCONY", "label": "3.3 x 1.8 m", "x0": 7.5, "y0": 9.9, "x1": 10.8, "y1": 11.7},
   {"name": "foyer", "x0": 5.4, "y0": 0, "x1": 7.2, "y1": 3.0},
   {"name": "lobby", "x0": 3.6, "y0": 4.5, "x1": 5.4, "y1": 9.6},

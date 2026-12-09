@@ -41,13 +41,17 @@ def fit(d, s, path, size, mw):
     return F(path, size)
 BRI = float(spec.get("bright", 1.22))
 CSRC = int(float(spec.get("cold_src_t", 11.0)) * FPS)   # cold-open still: aerial with the house low in frame, clear of the hook
-def base(src, z=1.0):
+def base(src, z=1.0, dy=0):
     im = Image.open(f"{fd}/f_{max(1, min(src, NF)):04d}.png").convert("RGBA")
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
     a = im.getchannel("A"); im = ImageEnhance.Contrast(ImageEnhance.Brightness(im.convert("RGB")).enhance(BRI)).enhance(1.08); im.putalpha(a)
     if z != 1.0:
         cw, ch = int(W / z), int(H / z); im = im.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.LANCZOS)
-    fr = SKY.copy(); fr.alpha_composite(im); fr.alpha_composite(GT, (0, 0)); fr.alpha_composite(GB, (0, H - 760)); return fr
+    fr = SKY.copy(); dy = int(dy)
+    if dy > 0:   # shift down; fill the gap by stretching the top row (paper/ground) so no hard sky edge shows
+        fr.alpha_composite(im.crop((0, 0, W, 2)).resize((W, dy + 2)), (0, 0)); fr.alpha_composite(im.crop((0, 0, W, H - dy)), (0, dy))
+    else: fr.alpha_composite(im)
+    fr.alpha_composite(GT, (0, 0)); fr.alpha_composite(GB, (0, H - 760)); return fr
 def chips(d):
     f = F(IK, 30); w = d.textlength(SER, font=f)
     d.rounded_rectangle([60, 210, 60 + w + 36, 262], 12, fill=GOLD + (255,)); d.text((78, 217), SER, font=f, fill=INK)
@@ -56,8 +60,9 @@ def chips(d):
 
 def cold(k):
     nc = int(COLD * FPS); t = k / FPS
-    if k < nc: fr = base(CSRC, 1.0 + 0.05 * k / nc)
-    else: u = (k - nc) / max(1, int(REW * FPS)); fr = base(int(CSRC - (CSRC - F0) * u))
+    CDY = float(spec.get("cold_dy", 0))   # push the cold-open house down, clear of the hook text
+    if k < nc: fr = base(CSRC, 1.0 + 0.05 * k / nc, CDY)
+    else: u = (k - nc) / max(1, int(REW * FPS)); fr = base(int(CSRC - (CSRC - F0) * u), 1.0, CDY * (1 - u))
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); chips(d)
     a = 1.0 if k < nc else 1 - ease((k - nc) / (REW * FPS * 0.6))
     for j, ln in enumerate(spec["hook"]):
@@ -80,7 +85,7 @@ def frame(fi):
     anc = A["anchors"].get(str(src), {})
     nr = len([r for r in spec["rooms"] if r.get("label")])
     for j, r in enumerate([r for r in spec["rooms"] if r.get("label")]):
-        tl = T["draw0"] + 2.2 + 0.25 * j; a = ease((t - tl) / 0.3) * (1 - ease((t - T["ext0"] - 1.6) / 0.5))
+        tl = T["draw0"] + 2.2 + 0.25 * j; a = ease((t - tl) / 0.3) * (1 - ease((t - T["ext0"] - float(spec.get("label_hold", 1.6))) / 0.5))
         if a <= 0 or r["name"] not in anc: continue
         x, y = anc[r["name"]][0] * W, anc[r["name"]][1] * H
         fn, fs = F(IK, 30 if len(r["name"]) < 9 else 26), F(IB, 26)

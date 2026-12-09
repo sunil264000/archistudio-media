@@ -469,6 +469,10 @@ Music-only (no ElevenLabs), Blender **Workbench** renders (~2-3 s/frame at 0.75 
   - Render `python3 tools/p3d/p3d_blender.py <spec> /tmp/p3dNN 24 0.75` (`P3D_ONLY=` test frames); compose `python3 tools/p3d/p3d_compose.py <spec> /tmp/p3dNN v/p3dNN.mp4` (`P3D_PREVIEW=`), then loud.py.
   - Plans must pass NBC minimums (habitable room >= 9.5 m2 & 2.4 m wide; bath+WC >= 2.8 m2 & 1.2 m wide; check carpet area, not centre-line). Bundle plans (1/2/3BHK) are not in this repo; draw new realistic plans.
 - Captions: `tools/caption_v2.py` knows b30 / p3d (tags, SEND, SAVE; p3d gets the bundle line).
+- Run 2 (2026-12-10 ~02:30 IST): b3002 High Court (Dec 11 10:30, Metricool 461473206; end card promises **"Kal: Secretariat" = b3003**), p3d02 3BHK 2 toilets 1360 sq ft (Dec 11 15:30; end card promises **"Agla: 1BHK compact" = p3d03**). p3d plans now come from generator scripts `tools/p3d/gen/p3dNN.py` (writes the spec + prints carpet areas).
+- p3d tips: room names must be UNIQUE (anchors are keyed by name; two "TOILET" rooms collide -> use "TOILET 2"); labels of adjacent small rooms need ~150 px between anchors in the top view. Rotating camera keys with a big yaw change swing wildly (Euler interpolation): add an in-between key. Re-make anchors only: `P3D_ONLY=99999 python3 tools/p3d/p3d_blender.py <spec> <dir>`.
+- Render speed (2 CPUs): b30 ~1.5 s/frame alone; 3 Workbench processes together ~40 frames/min total. A second process for the back half: `P3D_FROM=n` / `B30_FROM=n` (frames that exist are skipped).
+- Clone tip: the old /home/claude/archistudio-media checkout may be stale; `git fetch` on a full (non-filtered) 4.6 GB clone hangs through the proxy. A fresh `git clone --filter=blob:none` takes ~5 min.
 
 ## Status 2026-12-09 worker run (~20:00-21:10 IST, main/voice lane)
 - Made + scheduled (Metricool): cd21 Modulor (Jan 5 09:00, post 460968872), db06 Dimensioning ke 5 rules (Dec 19 17:00, 460969408), db07 Door aur window plan mein (Dec 20 17:00, 460978769). All in flow Olj3bTSnUzhivNfzvIKX, sandbox session sbs_f3e7...; voice gens in state/el_media.json.
