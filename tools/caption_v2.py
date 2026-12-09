@@ -9,15 +9,20 @@ TAGS = {"q": "#architecture #architecturestudent #barch #archiquiz #nata",
         "dd": "#civilengineering #construction #constructiondetails #architecturestudent #barch",
         "cd": "#chandigarh #lecorbusier #architecture #urbanplanning #architecturestudent",
         "ae": "#architecture #architecturestudent #civilengineering #construction #barch",
-        "db": "#architecturedrawing #technicaldrawing #architecturestudent #barch #drafting"}
+        "db": "#architecturedrawing #technicaldrawing #architecturestudent #barch #drafting",
+        "b30": "#architecture #famousbuildings #lecorbusier #architecturestudent #chandigarh",
+        "p3d": "#floorplan #2bhk #houseplan #architecturestudent #homedesign"}
 SEND = {"q": "📤 Ye quiz us dost ko SEND karo jo 6/6 ka daava karta hai.",
         "dd": "📤 Us dost ko bhejo jiska ghar ban raha hai, kaam aayega.",
         "cd": "📤 Chandigarh wale dost ko bhejo, dekhte hain usko pata tha?",
         "ae": "📤 Us dost ko bhejo jo architecture ko 'bas design' samajhta hai.",
-        "db": "📤 Apne batchmate ko bhejo, jury se pehle kaam aayega."}
+        "db": "📤 Apne batchmate ko bhejo, jury se pehle kaam aayega.",
+        "b30": "📤 Us dost ko bhejo jo is building ke paas se roz guzarta hai.",
+        "p3d": "📤 Us dost ko bhejo jo ghar banwane ka soch raha hai."}
 SAVE = {"q": "💾 Save karo, NATA/exam se pehle revise karna.", "dd": "💾 Save karo, site pe kaam aayega.",
         "cd": "💾 Save karo, Chandigarh trip pe kaam aayega.", "ae": "💾 Save karo, jury mein kaam aayega.",
-        "db": "💾 Save karo, sheet banate waqt kaam aayega."}
+        "db": "💾 Save karo, sheet banate waqt kaam aayega.",
+        "b30": "💾 Save karo, trip / jury mein kaam aayega.", "p3d": "💾 Save karo, apna plan banate waqt kaam aayega."}
 # Earning (2026-12-09): soft product line on student-focused series. Store: https://the-arch-studio.vercel.app (link in bio).
 SHOP = {"q": "📐 Free AutoCAD sample + 1/2/3 BHK drawing bundle: link in bio",
         "db": "📐 Free AutoCAD sample + 1/2/3 BHK drawing bundle: link in bio",
