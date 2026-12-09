@@ -428,3 +428,12 @@ Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND
 - New quiz diagrams in engine.py: `dado` (wall elevation: dado tiles + skirting; dp h, sk, w, label, hl dado|skirting), `tilegrid` (room plan with tile grid; dp nx, ny, a, b, door, label), `layers` (ground-floor layer stack; dp t[4], earth, label, hl index). Used in q71 (Tile ka hisaab) and q72 (Floor ke neeche). Bank now ends at q72; q21, q71, q72 have hook_b.
 - dd13 Skirting + dado (spec `tools/dd/gen/dd13.py`, research `pipeline/research/dd13.md`); new dd textures `tile_white` (glazed wall tile) and `granite` (skirting) in tools/dd/tex + dd_blender WB list. dd13 end card promises "Kal: Toilet floor ki slope" = dd14.
 - Keep long option texts under ~30 characters in quizzes (option boxes overflow at ~34).
+
+## Status 2026-12-09 worker run (~18:00-18:50 IST)
+- Re-edited to quiz v2.1 + v2 caption + own first comment (bank `ask`): q18 (460783744), q19 (460827113), q20 (460791077), q21 (460784015), q22 (460797274), q23 (460791286). q18/q20/q21/q22/q23 got diagrams; q20 + q22 got new hooks (q22 old hook was a banned plain question). **Next re-edits: q24 (459935745), q25 (459935802), then q26-q69** (get ids/uuids with getScheduledPosts).
+- New quiz diagrams in engine.py: `trap` (P-trap section, water seal, sewer gas; dp seal, vent, label), `exits` (plan with two stairs; dp mode near|far, label), `lap` (lap splice of two bars; dp lap, label).
+- Made + scheduled: q73 Baarish ka hisaab (Feb 18), q74 Steel ka cover (Feb 19), dd14 Toilet floor slope (Dec 28 12:00). Trial: q21b IG TRIAL_REEL Dec 26 18:30. Bank ends at q74; q → Feb 19. **dd queue end Dec 28; dd14 end card promises "Kal: Kitchen platform ki layers" = dd15 (Dec 29 12:00).**
+- dd tip: a sloped screed reads best as a stepped wedge (`parts` with rising tops, tools/dd/gen/dd14.py) plus tiles with `rot_y`; one tilted slab leaves a visible gap. Label rule held: <= ~24 chars per label for 8 layers.
+- Helper: re-edit info = `tools/qcap.py` + videoThumbnailUrl `v/qNN.jpg` pinned to sha + firstCommentText = bank `ask` (see /tmp/mk.py pattern in this run: 8 lines, worth turning into tools/qedit.py).
+- Background-render gotcha: never wait with `pgrep -f "<args>"` inside `bash -c` (it matches itself and loops forever).
+- dd loudness: `LIM=0.7 python3 tools/loud.py v/ddNN.mp4` on a fresh compose gave -14.9 LUFS / -1.9 dBTP (default LIM left -0.1).
