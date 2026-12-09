@@ -8,7 +8,7 @@ import sys, re
 TAGS = {"q": "#architecture #architecturestudent #barch #archiquiz #nata",
         "dd": "#civilengineering #construction #constructiondetails #architecturestudent #barch",
         "cd": "#chandigarh #lecorbusier #architecture #urbanplanning #architecturestudent",
-        "ae": "#architecture #indianarchitecture #architecturestudent #heritage #barch",
+        "ae": "#architecture #architecturestudent #civilengineering #construction #barch",
         "db": "#architecturedrawing #technicaldrawing #architecturestudent #barch #drafting"}
 SEND = {"q": "📤 Ye quiz us dost ko SEND karo jo 6/6 ka daava karta hai.",
         "dd": "📤 Us dost ko bhejo jiska ghar ban raha hai, kaam aayega.",

@@ -408,3 +408,6 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 - dd labels: keep each label to ONE line (~22 chars) when a spec has 8+ layers, or give a minor layer `label: ""`; 3-line labels overlap in the column (dd08 first compose failed QA for this).
 - **dd tilted layers (new):** a layer may carry `rot_y` (degrees about the y axis) + `pivot` [x, z]; geometry is built flat, then rotated about the pivot (used for dd09 stair waist slab, `tools/dd/gen/dd09.py`). Give tilted layers an explicit label anchor `ax/ay/az` (global coords). Two processes can share one dd render: second one with `DD_FROM=<half>`.
 - **New quiz diagram `bsec`** (beam/slab cross-section: stirrup, bottom bars gold, top bars white, `b`, `d`, `cover`, `nb`, `nt`, `label`). Used in q69.
+
+## Growth v2 (2026-12-09 afternoon, chat session)
+Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND/SAVE CTAs, 5 hashtags, first comments): dd01-dd06 (new cold-open media), cd03-cd07, ae02-ae05, db01-db05. Quiz v2 re-render running; q03+ media get replaced as renders finish. dd07-dd09 still need a cold-open re-render.
