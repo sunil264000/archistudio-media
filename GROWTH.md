@@ -69,3 +69,18 @@ Suggested: Windsor.ai for Social Media (reads and replies to IG/YT comments). Ru
 - 3 pinned reels: Archi Quiz Ep 01, Chandigarh Decoded Ep 01, Detail Decoded Ep 01.
 - Highlights: Quiz, Chandigarh, Details, Drawing.
 - YouTube: one playlist per series; channel trailer = best quiz.
+
+## 10. Data so far (pulled 2026-12-09, state/analytics/)
+
+| Reel | Views | Reach | Likes | Saves | Shares | Avg watch | 3-s skip |
+|---|---|---|---|---|---|---|---|
+| CD01 Chandigarh kyun bana | 1305 | 1083 | 17 | 3 | 3 | 19.4 s | 49.9% |
+| AE01 Load path | 718 | 607 | 12 | 5 | 1 | 5.6 s | 70.6% |
+| Q01 Architect jaisa socho | 318 | 250 | 3 | 1 | 0 | 8.7 s | 72.0% |
+
+What it says (3 reels only, re-check after 2 weeks):
+- Story + stakes hook wins: "1947. Lahore Pakistan chala gaya. Ab kya?" held half the viewers. Generic question hooks ("Building khadi kaise rehti hai?") and title-card starts lose ~70% in 3 s. Every new hook needs a year/number/place, a failure, or a surprise.
+- Target: 3-s skip rate under 50%, avg watch over 40% of length, shares >= 1 per 300 reach.
+- Zero comments on all three: the pinned first-comment question is now mandatory.
+- Followers flat (+6/-6 in a week): each reel must end with a reason to follow the series ("kal: <next topic>").
+- Metricool best-time for this account peaks 17:00-19:00 IST; 09:00 is the weakest slot. New series or extra reels go to 18:00-18:30 first.
