@@ -43,3 +43,9 @@ id / series / goal (from AUDIENCE.md table) / audience (A, B or C in AUDIENCE.md
 
 ## YouTube long-form (growth lane)
 Same brief, plus: title (keyword first, <= 60 chars), thumbnail text (<= 4 words), first 30 s must restate the promise of the title, chapter list, and an end screen pointing to the next video.
+
+## Boost pass for posts (titles, tags, CTAs) — done by hand for 10-11 Dec on 2026-12-09; the quality lane does the rest
+- Caption: hook line -> 1-2 lines of real value (the insight in plain words) -> PRIMARY CTA first (matches the series goal in AUDIENCE.md) -> secondary SEND/SAVE -> 📐 shop line (q/db/dd/ae/p3d only) -> series links -> Follow -> sources/disclosures -> exactly 5 hashtags (3 niche + 2 broader, at least one topic-specific like #staircase, #floorplan, #citybeautiful).
+- firstCommentText: an easy, specific question people can answer in 1-3 words or a number ("Sector + minutes likho", "Haan / Nahi"), or a reward ("6/6 walon ka naam pin karunga").
+- YouTube title: the searched problem or keyword FIRST, in the audience's words, then "| Series Ep NN #shorts", max ~90 characters. Example: "Balcony Mein Crack Kyun? Cantilever Ka Steel Upar | Architecture Explained Ep 03 #shorts".
+- YouTube tags: 12-16, topic-specific first (what people search: "balcony crack", "stair formula", "deewar mein seelan"), then series/audience tags, ending with "the arch studio". No symbols like + in tags.
