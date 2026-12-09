@@ -314,6 +314,89 @@ def ig_jaali_pattern():
     label(d, (cx, cy + 580), "ped wali jaali (simplified)", WH, 40, IB, "ma")
     save(im, "ig_jaali_pattern")
 
+# ===== 2026-12-10: ae12 Konark, ae13 Laurie Baker (graphics only in y 860-1060 and 1345-1500) =====
+def _wheel(d, cx, cy, r, col=GOLD):
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=7)
+    d.ellipse([cx - r + 14, cy - r + 14, cx + r - 14, cy + r - 14], outline=col, width=2)
+    for k in range(16):
+        a = 2 * math.pi * k / 16; w = 8 if k % 2 == 0 else 3
+        d.line([(cx + 16 * math.cos(a), cy + 16 * math.sin(a)), (cx + (r - 14) * math.cos(a), cy + (r - 14) * math.sin(a))], fill=col, width=w)
+    for k in range(48):
+        a = 2 * math.pi * k / 48; d.ellipse([cx + (r + 9) * math.cos(a) - 3, cy + (r + 9) * math.sin(a) - 3, cx + (r + 9) * math.cos(a) + 3, cy + (r + 9) * math.sin(a) + 3], fill=col)
+    d.ellipse([cx - 16, cy - 16, cx + 16, cy + 16], fill=col)
+
+def ig_konark_dial():
+    im, d = base(); cx, cy, r = 540, 960, 88
+    _wheel(d, cx, cy, r)
+    a = math.radians(205); d.line([(cx, cy), (cx + (r + 4) * math.cos(a), cy + (r + 4) * math.sin(a))], fill=RED, width=6)   # shadow of the pin
+    for k, sx in enumerate((200, 880)):   # small sun icons left/right
+        d.ellipse([sx - 26, cy - 26, sx + 26, cy + 26], outline=(255, 190, 70), width=5)
+        for j in range(8):
+            b = 2 * math.pi * j / 8; d.line([(sx + 34 * math.cos(b), cy + 34 * math.sin(b)), (sx + 46 * math.cos(b), cy + 46 * math.sin(b))], fill=(255, 190, 70), width=4)
+    # lower band: the rim unrolled - 8 big divisions, each with beads
+    x0, x1, y = 110, 970, 1420
+    d.line([(x0, y), (x1, y)], fill=GOLD, width=5)
+    for k in range(9):
+        x = x0 + k * (x1 - x0) / 8; d.line([(x, y - 40), (x, y + 40)], fill=GOLD, width=7)
+        if k < 8:
+            xm = x + (x1 - x0) / 16; d.line([(xm, y - 22), (xm, y + 22)], fill=GOLD, width=3)
+            for j in range(1, 8):
+                xb = x + j * (x1 - x0) / 64; d.ellipse([xb - 4, y + 50, xb + 4, y + 58], fill=CY)
+    save(im, "ig_konark_dial")
+
+def ig_konark_orient():
+    im, d = base(); y = 960
+    # plan of the chariot temple: body + 12 wheel pairs along the sides, entrance (horses) facing east = right
+    d.rectangle([250, y - 60, 640, y + 60], outline=WH, width=5); d.rectangle([640, y - 45, 760, y + 45], outline=WH, width=5)
+    for k in range(6):
+        x = 280 + k * 62
+        for yy in (y - 78, y + 78): d.ellipse([x - 16, yy - 16, x + 16, yy + 16], outline=GOLD, width=4)
+    for k in range(7):
+        yy = y - 48 + k * 16; d.line([(770, yy), (830, yy)], fill=GOLD, width=5)
+    sx = 960; d.ellipse([sx - 34, y - 34, sx + 34, y + 34], fill=(255, 190, 70))
+    for k in range(3): arrow(d, (sx - 50, y - 30 + k * 30), (860, y - 30 + k * 30), (255, 190, 70), 5, 18)
+    label(d, (sx, y + 50), "E", (255, 190, 70), 40, ANTON, "ma"); label(d, (150, y - 20), "W", DIM, 40, ANTON, "ma")
+    # lower band: sunrise over the horizon
+    d.line([(80, 1470), (1000, 1470)], fill=DIM, width=4)
+    d.pieslice([790, 1400, 930, 1540], 180, 360, fill=(255, 190, 70))
+    for k in range(7):
+        b = math.radians(180 + 15 + k * 25); d.line([(860 + 80 * math.cos(b), 1470 + 80 * math.sin(b)), (860 + 120 * math.cos(b), 1470 + 120 * math.sin(b))], fill=(255, 190, 70), width=5)
+    d.polygon([(200, 1470), (240, 1370), (280, 1470)], outline=WH, width=4); d.rectangle([160, 1420, 200, 1470], outline=WH, width=4)
+    save(im, "ig_konark_orient")
+
+def ig_rattrap():
+    im, d = base(); BR = (205, 110, 70); y0 = 900
+    # plan of one course: front + back bricks on edge, cavity between, headers across
+    L, T, D = 120, 34, 120   # px
+    x = 90; d.rectangle([80, y0 - 10, 1000, y0 + D + 10], outline=DIM, width=2)
+    while x + T + L <= 1000:
+        d.rectangle([x, y0, x + T, y0 + D], fill=BR, outline=(60, 30, 20))
+        d.rectangle([x + T + 4, y0, x + T + 4 + L, y0 + T], fill=BR, outline=(60, 30, 20))
+        d.rectangle([x + T + 4, y0 + D - T, x + T + 4 + L, y0 + D], fill=BR, outline=(60, 30, 20))
+        d.rectangle([x + T + 8, y0 + T + 6, x + T + L, y0 + D - T - 6], outline=CY, width=2)   # cavity
+        x += T + L + 8
+    label(d, (540, y0 + D + 22), "cavity", CY, 30, IB, "ma")
+    # lower band: material bars, solid wall vs rat-trap
+    d.rectangle([140, 1360, 940, 1410], fill=BR)
+    d.rectangle([140, 1440, 140 + 800 * 0.72, 1490], fill=GOLD)
+    label(d, (130, 1365), "solid", WH, 30, IB, "ra"); label(d, (130, 1445), "rat-trap", WH, 30, IB, "ra")
+    save(im, "ig_rattrap")
+
+def ig_filler():
+    im, d = base(); CON = (150, 160, 175); TILE = (205, 110, 70)
+    # slab section: concrete with tiles filling the lower (tension) zone, steel bars in ribs
+    for row, y0 in enumerate((880, 1360)):
+        d.rectangle([90, y0, 990, y0 + 130], fill=CON, outline=WH, width=3)
+        if row == 0:
+            for k in range(8):
+                x = 120 + k * 110; d.rectangle([x, y0 + 55, x + 80, y0 + 125], fill=TILE, outline=(60, 30, 20), width=2)
+                d.ellipse([x + 88, y0 + 100, x + 102, y0 + 114], fill=RED)
+        else:
+            for k in range(8):
+                x = 120 + k * 110; d.ellipse([x + 88, y0 + 100, x + 102, y0 + 114], fill=RED)
+    label(d, (980, 1018), "filler slab", GOLD, 30, IB, "ra"); label(d, (980, 1498), "normal slab", WH, 30, IB, "ra")
+    save(im, "ig_filler")
+
 if __name__ == "__main__":
     os.makedirs(f"{ROOT}/r3d", exist_ok=True)
-    for fn in (ig_openhand_scale, ig_highcourt_section, ig_shadows_plan, ig_secretariat_blocks, ig_assembly_section, ig_periphery, ig_edict, ig_rose, ig_chair_auction, ig_daynight, ig_chair_timeline, ig_db_plan, ig_db_cutline, ig_db_section, ig_db_elevation, ig_db_lines, ig_db_scale, ig_vav_section, ig_vav_numbers, ig_jaali_light, ig_jaali_pattern): fn()
+    for fn in (ig_openhand_scale, ig_highcourt_section, ig_shadows_plan, ig_secretariat_blocks, ig_assembly_section, ig_periphery, ig_edict, ig_rose, ig_chair_auction, ig_daynight, ig_chair_timeline, ig_db_plan, ig_db_cutline, ig_db_section, ig_db_elevation, ig_db_lines, ig_db_scale, ig_vav_section, ig_vav_numbers, ig_jaali_light, ig_jaali_pattern, ig_konark_dial, ig_konark_orient, ig_rattrap, ig_filler): fn()

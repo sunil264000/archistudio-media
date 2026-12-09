@@ -372,3 +372,27 @@ S["cd20"] = dict(series="CHANDIGARH DECODED", ep=20, title="Asia ka sabse bada r
  ("Har saal yahan Rose Festival hota hai.", "हर साल यहाँ Rose Festival होता है।", ["Festival"]),
  ("Comment karo: Rose Festival gaye ho kabhi?", "[warm] Comment करो: Rose Festival गए हो कभी?", ["Rose"]),
 ])
+
+# ===== 2026-12-10 autopilot: ae12, ae13 =====
+S["ae12"] = dict(series="ARCHITECTURE EXPLAINED", ep=12, title="Konark: patthar ki ghadi", lines=[
+ ("Ek mandir, jiske pahiye... ghadi ka kaam karte hain.", "[intrigued] एक मंदिर, जिसके पहिये... घड़ी का काम करते हैं।", ["ghadi"]),
+ ("Ye hai Konark ka Sun Temple, Odisha mein.", "ये है कोणार्क का Sun Temple, ओडिशा में।", ["Konark"]),
+ ("Lagbhag 1250 mein, raja Narasimhadeva pehle ne banwaya.", "लगभग बारह सौ पचास में, राजा नरसिंहदेव प्रथम ने बनवाया।", ["1250"]),
+ ("Poora mandir Surya ka rath hai: 24 pahiye, 7 ghode.", "पूरा मंदिर सूर्य का रथ है: चौबीस पहिये, सात घोड़े।", ["24", "7"]),
+ ("Har pahiye mein 8 bade spoke, aur 8 chhote.", "हर पहिये में आठ बड़े spoke, और आठ छोटे।", ["8"]),
+ ("Spoke ki parchhai dekho... aur samay padho, lagbhag minute tak.", "Spoke की परछाई देखो... और समय पढ़ो, लगभग minute तक।", ["parchhai"]),
+ ("Mandir poorab ki taraf hai. Subah ki pehli kiran seedhe entrance pe.", "मंदिर पूरब की तरफ़ है। सुबह की पहली किरण सीधे entrance पे।", ["poorab"]),
+ ("1984 mein ye UNESCO World Heritage Site bana.", "उन्नीस सौ चौरासी में ये UNESCO World Heritage Site बना।", ["UNESCO"]),
+ ("Aur das rupaye ke naye note pe bhi Konark hai. Check karo!", "[excited] और दस रुपये के नए note पे भी कोणार्क है। Check करो!", ["note"]),
+])
+S["ae13"] = dict(series="ARCHITECTURE EXPLAINED", ep=13, title="Laurie Baker: kam kharch, zyada design", lines=[
+ ("Kam paise mein sundar ghar? Ek architect ne ye kar ke dikhaya.", "[curious] कम पैसे में सुंदर घर? एक architect ने ये कर के दिखाया।", ["sundar"]),
+ ("Laurie Baker. England mein paida hue, Kerala mein bas gaye.", "Laurie Baker। England में पैदा हुए, Kerala में बस गए।", ["Laurie", "Baker."]),
+ ("Log unhe kehte the: architecture ke Gandhi.", "लोग उन्हें कहते थे: architecture के गांधी।", ["Gandhi."]),
+ ("Pehla trick: rat-trap bond. Eent khadi lagao, beech mein khali jagah.", "पहला trick: rat-trap bond। ईंट खड़ी लगाओ, बीच में खाली जगह।", ["rat-trap"]),
+ ("Lagbhag 25 se 30 percent material bachta hai, aur khali jagah garmi rokti hai.", "लगभग पच्चीस से तीस percent material बचता है... और खाली जगह गर्मी रोकती है।", ["30"]),
+ ("Doosra: filler slab. Chhat ke concrete mein purani khaprail tiles.", "दूसरा: filler slab। छत के concrete में पुरानी खपरैल tiles।", ["filler"]),
+ ("Concrete kam, steel kam, kharcha kam.", "Concrete कम, steel कम, खर्चा कम।", ["kharcha"]),
+ ("Teesra: brick jaali. Hawa bhi, roshni bhi.", "तीसरा: brick जाली। हवा भी, रोशनी भी।", ["jaali."]),
+ ("Comment karo: apne ghar mein kaunsa trick lagaoge?", "[warm] Comment करो: अपने घर में कौनसा trick लगाओगे?", ["trick"]),
+])

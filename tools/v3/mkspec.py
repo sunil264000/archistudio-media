@@ -201,6 +201,28 @@ PLANS = {
    ("r3_jaali_low", "in", "PURANI TECH|AAJ BHI KAAM KI", C(size=120)),
    ("r3_jaali_aerial", "in", "KAHAN|DEKHI?", C(size=170))],
    end=dict(next_head="NEXT", next_sub="Naya episode jald", ask="Tumhare sheher mein jaali kahan hai?")),
+ "ae12": dict(plan=[
+   ("r3_konark_hero", "in_fast", "PAHIYA =|GHADI?", C(size=160, y=300)),
+   ("r3_konark_aerial", "right", "KONARK", C(sub="Sun Temple · Odisha", size=200)),
+   ("r3_konark_low", "in", "~1250", C(sub="Narasimhadeva I", size=220)),
+   ("ig_konark_orient", "in", "# PAHIYE", C(count=[0, 24], sub="7 ghode", size=200)),
+   ("ig_konark_dial", "in_slow", "8 + 8", C(sub="bade + chhote spoke", size=220)),
+   ("r3_konark_detail", "in", "PARCHHAI =|SAMAY", C(size=150)),
+   ("ig_konark_orient", "up", "POORAB KI|TARAF", C(size=150)),
+   ("r3_konark_aerial", "out", "UNESCO|1984", C(size=170)),
+   ("r3_konark_hero", "in", "₹10", C(sub="naye note pe", size=230))],
+   end=dict(next_head="NEXT", next_sub="Laurie Baker: kam kharch, zyada design", ask="Konark gaye ho kabhi?")),
+ "ae13": dict(plan=[
+   ("r3_brickwall_hero", "in_fast", "KAM PAISA,|SUNDAR GHAR?", C(size=140, y=300)),
+   ("r3_brickwall_aerial", "right", "LAURIE|BAKER", C(sub="England → Kerala", size=170)),
+   ("r3_brickwall_low", "in", "ARCHITECTURE|KE GANDHI", C(size=130)),
+   ("r3_brickwall_detail", "in", "RAT-TRAP|BOND", C(size=170)),
+   ("ig_rattrap", "in_slow", "~25-30%", C(sub="material ki bachat", size=200)),
+   ("ig_filler", "in", "FILLER|SLAB", C(size=180)),
+   ("ig_filler", "up", "KHARCHA|KAM", C(size=180)),
+   ("r3_jaali_hero", "in", "BRICK|JAALI", C(sub="hawa + roshni", size=180)),
+   ("r3_brickwall_hero", "out", "TUM KAUNSA|TRICK?", C(size=150))],
+   end=dict(next_head="NEXT", next_sub="Courtyard house: aangan ka climate", ask="Kaunsa trick pasand aaya?")),
 }
 
 if __name__ == "__main__":

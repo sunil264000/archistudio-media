@@ -1,0 +1,184 @@
+{
+ "series": "Architecture Explained",
+ "ep": 13,
+ "voice_dur": 35.44,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 4.44,
+   "roman": "Kam paise mein sundar ghar? Ek architect ne ye kar ke dikhaya."
+  },
+  {
+   "t0": 4.48,
+   "t1": 8.440000000000001,
+   "roman": "Laurie Baker. England mein paida hue, Kerala mein bas gaye."
+  },
+  {
+   "t0": 8.48,
+   "t1": 11.520000000000001,
+   "roman": "Log unhe kehte the: architecture ke Gandhi."
+  },
+  {
+   "t0": 11.56,
+   "t1": 16.400000000000002,
+   "roman": "Pehla trick: rat-trap bond. Eent khadi lagao, beech mein khali jagah."
+  },
+  {
+   "t0": 16.44,
+   "t1": 21.720000000000002,
+   "roman": "Lagbhag 25 se 30 percent material bachta hai, aur khali jagah garmi rokti hai."
+  },
+  {
+   "t0": 21.76,
+   "t1": 26.48,
+   "roman": "Doosra: filler slab. Chhat ke concrete mein purani khaprail tiles."
+  },
+  {
+   "t0": 26.52,
+   "t1": 29.130000000000003,
+   "roman": "Concrete kam, steel kam, kharcha kam."
+  },
+  {
+   "t0": 29.17,
+   "t1": 32.58,
+   "roman": "Teesra: brick jaali. Hawa bhi, roshni bhi."
+  },
+  {
+   "t0": 32.62,
+   "t1": 35.4,
+   "roman": "Comment karo: apne ghar mein kaunsa trick lagaoge?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 4.430000000000001,
+   "head": "KAM PAISA,|SUNDAR GHAR?",
+   "size": 140,
+   "y": 300
+  },
+  {
+   "t0": 4.5,
+   "t1": 8.43,
+   "head": "LAURIE|BAKER",
+   "sub": "England → Kerala",
+   "size": 170
+  },
+  {
+   "t0": 8.5,
+   "t1": 11.51,
+   "head": "ARCHITECTURE|KE GANDHI",
+   "size": 130
+  },
+  {
+   "t0": 11.58,
+   "t1": 16.39,
+   "head": "RAT-TRAP|BOND",
+   "size": 170
+  },
+  {
+   "t0": 16.46,
+   "t1": 21.71,
+   "head": "~25-30%",
+   "sub": "material ki bachat",
+   "size": 200
+  },
+  {
+   "t0": 21.78,
+   "t1": 26.47,
+   "head": "FILLER|SLAB",
+   "size": 180
+  },
+  {
+   "t0": 26.54,
+   "t1": 29.12,
+   "head": "KHARCHA|KAM",
+   "size": 180
+  },
+  {
+   "t0": 29.19,
+   "t1": 32.57,
+   "head": "BRICK|JAALI",
+   "sub": "hawa + roshni",
+   "size": 180
+  },
+  {
+   "t0": 32.64,
+   "t1": 35.39,
+   "head": "TUM KAUNSA|TRICK?",
+   "size": 150
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.48,
+   "img": "r3_brickwall_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 4.48,
+   "t1": 8.48,
+   "img": "r3_brickwall_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 8.48,
+   "t1": 11.56,
+   "img": "r3_brickwall_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 11.56,
+   "t1": 16.44,
+   "img": "r3_brickwall_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 16.44,
+   "t1": 21.76,
+   "img": "ig_rattrap",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 21.76,
+   "t1": 26.52,
+   "img": "ig_filler",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.52,
+   "t1": 29.17,
+   "img": "ig_filler",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 29.17,
+   "t1": 32.62,
+   "img": "r3_jaali_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 32.62,
+   "t1": 38.839999999999996,
+   "img": "r3_brickwall_hero",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "NEXT",
+  "next_sub": "Courtyard house: aangan ka climate",
+  "ask": "Kaunsa trick pasand aaya?"
+ }
+}

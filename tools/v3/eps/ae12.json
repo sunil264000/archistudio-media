@@ -1,0 +1,190 @@
+{
+ "series": "Architecture Explained",
+ "ep": 12,
+ "voice_dur": 35.36,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 4.68,
+   "roman": "Ek mandir, jiske pahiye... ghadi ka kaam karte hain."
+  },
+  {
+   "t0": 4.72,
+   "t1": 7.76,
+   "roman": "Ye hai Konark ka Sun Temple, Odisha mein."
+  },
+  {
+   "t0": 7.8,
+   "t1": 12.0,
+   "roman": "Lagbhag 1250 mein, raja Narasimhadeva pehle ne banwaya."
+  },
+  {
+   "t0": 12.04,
+   "t1": 16.32,
+   "roman": "Poora mandir Surya ka rath hai: 24 pahiye, 7 ghode."
+  },
+  {
+   "t0": 16.36,
+   "t1": 19.68,
+   "roman": "Har pahiye mein 8 bade spoke, aur 8 chhote."
+  },
+  {
+   "t0": 19.72,
+   "t1": 23.880000000000003,
+   "roman": "Spoke ki parchhai dekho... aur samay padho, lagbhag minute tak."
+  },
+  {
+   "t0": 23.92,
+   "t1": 28.36,
+   "roman": "Mandir poorab ki taraf hai. Subah ki pehli kiran seedhe entrance pe."
+  },
+  {
+   "t0": 28.4,
+   "t1": 31.91,
+   "roman": "1984 mein ye UNESCO World Heritage Site bana."
+  },
+  {
+   "t0": 31.95,
+   "t1": 35.32,
+   "roman": "Aur das rupaye ke naye note pe bhi Konark hai. Check karo!"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 4.67,
+   "head": "PAHIYA =|GHADI?",
+   "size": 160,
+   "y": 300
+  },
+  {
+   "t0": 4.739999999999999,
+   "t1": 7.75,
+   "head": "KONARK",
+   "sub": "Sun Temple · Odisha",
+   "size": 200
+  },
+  {
+   "t0": 7.819999999999999,
+   "t1": 11.989999999999998,
+   "head": "~1250",
+   "sub": "Narasimhadeva I",
+   "size": 220
+  },
+  {
+   "t0": 12.059999999999999,
+   "t1": 16.31,
+   "head": "# PAHIYE",
+   "count": [
+    0,
+    24
+   ],
+   "sub": "7 ghode",
+   "size": 200
+  },
+  {
+   "t0": 16.38,
+   "t1": 19.669999999999998,
+   "head": "8 + 8",
+   "sub": "bade + chhote spoke",
+   "size": 220
+  },
+  {
+   "t0": 19.74,
+   "t1": 23.87,
+   "head": "PARCHHAI =|SAMAY",
+   "size": 150
+  },
+  {
+   "t0": 23.94,
+   "t1": 28.349999999999998,
+   "head": "POORAB KI|TARAF",
+   "size": 150
+  },
+  {
+   "t0": 28.419999999999998,
+   "t1": 31.9,
+   "head": "UNESCO|1984",
+   "size": 170
+  },
+  {
+   "t0": 31.97,
+   "t1": 35.31,
+   "head": "₹10",
+   "sub": "naye note pe",
+   "size": 230
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.72,
+   "img": "r3_konark_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 4.72,
+   "t1": 7.8,
+   "img": "r3_konark_aerial",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 7.8,
+   "t1": 12.04,
+   "img": "r3_konark_low",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 12.04,
+   "t1": 16.36,
+   "img": "ig_konark_orient",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 16.36,
+   "t1": 19.72,
+   "img": "ig_konark_dial",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 19.72,
+   "t1": 23.92,
+   "img": "r3_konark_detail",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 23.92,
+   "t1": 28.4,
+   "img": "ig_konark_orient",
+   "move": "up",
+   "credit": ""
+  },
+  {
+   "t0": 28.4,
+   "t1": 31.95,
+   "img": "r3_konark_aerial",
+   "move": "out",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 31.95,
+   "t1": 38.76,
+   "img": "r3_konark_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "NEXT",
+  "next_sub": "Laurie Baker: kam kharch, zyada design",
+  "ask": "Konark gaye ho kabhi?"
+ }
+}

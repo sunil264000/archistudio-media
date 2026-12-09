@@ -231,5 +231,19 @@
   "reel_node": "30OzkZaSctt87w6XT5w4",
   "metricool_post": 459960556,
   "hosted": "metricool"
+ },
+ "ae12": {
+  "voice_gen": "flXIZAOhXeSD22ix0fyY",
+  "voice_flow": "Olj3bTSnUzhivNfzvIKX",
+  "voice_node": "buqVPCB4adPazR3kVqB9",
+  "style": "v3",
+  "credits": 481
+ },
+ "ae13": {
+  "voice_gen": "pnc2pAskmqq5xvoRz4aJ",
+  "voice_flow": "Olj3bTSnUzhivNfzvIKX",
+  "voice_node": "gI370Z75j1OPAeN4ERZD",
+  "style": "v3",
+  "credits": 485
  }
 }

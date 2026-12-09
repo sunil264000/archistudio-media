@@ -270,6 +270,76 @@ def jaali(M):
 
 SCENES.update(house=house, stepwell=stepwell, jaali=jaali)
 
+def _rot(o, rx=0.0, ry=0.0, rz=0.0):
+    o.rotation_euler = (rx, ry, rz); return o
+
+def konark(M):
+    """Konark Sun Temple chariot wheel (simplified): stone wheel, 8 thick + 8 thin spokes, beaded rim, carved plinth behind."""
+    stone = mat("khond", (0.52, 0.42, 0.33), 0.9, noise=0.5, scale=14)
+    dark = mat("khond2", (0.40, 0.32, 0.25), 0.9, noise=0.5, scale=20)
+    plane(200, 200, M["grass"], z=0)
+    plane(40, 14, mat("pave", (0.62, 0.58, 0.52), 0.8, noise=0.3, scale=8), z=0.01, y=-4)
+    # plinth wall with mouldings (wheel is carved against it), wall face at y=0
+    box(0, 1.5, 0, 30, 3, 4.6, stone)
+    for z, h, d in ((0, 0.35, 0.5), (0.6, 0.2, 0.35), (3.4, 0.25, 0.35), (4.3, 0.3, 0.5)):
+        box(0, -d / 2 + 0.01, z, 30, d, h, dark)
+    for i in range(-14, 15, 2): box(i, -0.12, 1.0, 0.7, 0.25, 2.2, dark)   # carved panels
+    upper = box(0, 3.5, 4.6, 26, 7, 5, stone)
+    for i in range(-12, 13, 3): box(i, -0.15, 5.2, 1.2, 0.3, 3.6, dark)
+    def wheel(cx, cz, R=1.55):
+        y = -0.45
+        bpy.ops.mesh.primitive_torus_add(major_radius=R, minor_radius=0.16, location=(cx, y, cz), rotation=(math.pi / 2, 0, 0), major_segments=96, minor_segments=16)
+        add(bpy.context.active_object, stone)
+        bpy.ops.mesh.primitive_torus_add(major_radius=R - 0.22, minor_radius=0.06, location=(cx, y - 0.05, cz), rotation=(math.pi / 2, 0, 0), major_segments=96)
+        add(bpy.context.active_object, dark)
+        for k in range(64):                       # beads on the rim
+            a = 2 * math.pi * k / 64
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=0.055, location=(cx + (R + 0.17) * math.cos(a), y - 0.12, cz + (R + 0.17) * math.sin(a)), segments=10, ring_count=6)
+            add(bpy.context.active_object, dark)
+        for k in range(16):
+            a = 2 * math.pi * k / 16; thick = k % 2 == 0
+            w = 0.30 if thick else 0.12; L = R - 0.28
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(cx + L / 2 * math.cos(a), y, cz + L / 2 * math.sin(a)))
+            o = bpy.context.active_object; o.scale = (L, 0.2 if thick else 0.14, w); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+            o.location = (cx + L / 2 * math.cos(a) + 0.14 * math.cos(a), y, cz + L / 2 * math.sin(a) + 0.14 * math.sin(a)); _rot(o, 0, -a, 0); add(o, stone)
+            if thick:   # carved medallion on thick spoke
+                bpy.ops.mesh.primitive_cylinder_add(radius=0.17, depth=0.12, location=(cx + L * 0.62 * math.cos(a), y - 0.12, cz + L * 0.62 * math.sin(a)), rotation=(math.pi / 2, 0, 0), vertices=24)
+                add(bpy.context.active_object, dark)
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.36, depth=0.5, location=(cx, y - 0.1, cz), rotation=(math.pi / 2, 0, 0), vertices=40); add(bpy.context.active_object, dark)
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.08, depth=0.9, location=(cx, y - 0.4, cz), rotation=(math.pi / 2, 0, 0), vertices=16); add(bpy.context.active_object, stone)   # axle pin (gnomon)
+    for cx in (-9, -3, 3, 9): wheel(cx, 1.6)
+    return {"hero": ((-1.5, -6.5, 1.9), (3, 0, 1.6), 30), "low": ((-6, -3.2, 0.5), (3, 0, 1.9), 20),
+            "aerial": ((-14, -16, 8), (0, 2, 3), 24), "detail": ((3.3, -3.0, 1.7), (3, 0, 1.6), 30)}
+
+def brickwall(M):
+    """Rat-trap bond wall (simplified, cut-away top): bricks on edge, cavity inside, header bricks across."""
+    brick = mat("brick", (0.62, 0.28, 0.17), 0.9, noise=0.35, scale=30)
+    mortar = mat("mortar", (0.78, 0.75, 0.70), 0.95)
+    plane(60, 60, mat("soil", (0.45, 0.38, 0.30), 0.95, noise=0.4, scale=10), z=0)
+    L, T, Hb, J = 0.23, 0.075, 0.11, 0.01        # brick length, thickness, height on edge, joint
+    D = 0.23                                       # wall thickness
+    box(0, 0, 0, 5.0, 0.5, 0.3, mortar)            # plinth
+    unit = T + J + L + J
+    n = int(4.2 / unit)
+    for c in range(14):
+        z = 0.3 + c * (Hb + J); off = (unit / 2) if c % 2 else 0.0
+        top = 14 - c
+        for i in range(n + 1):
+            x0 = -2.1 + i * unit + off
+            if x0 > 2.0: continue
+            cut = c >= 11 and x0 > 2.0 - (c - 10) * 0.9   # stepped cut-away at the top right
+            if cut: continue
+            box(x0 + T / 2, 0, z, T, D, Hb, brick)                       # header on edge, across the wall
+            xs = x0 + T + J + L / 2
+            if xs + L / 2 > 2.15: continue
+            box(xs, -D / 2 + T / 2, z, L, T, Hb, brick)                  # front stretcher on edge
+            box(xs, D / 2 - T / 2, z, L, T, Hb, brick)                   # back stretcher on edge
+        box(0, 0, z - J, 4.3, D, J, mortar) if c == 0 else None
+    return {"hero": ((2.9, -3.2, 2.6), (0.6, 0, 1.4), 30), "low": ((-2.6, -2.4, 0.5), (0, 0, 1.2), 22),
+            "aerial": ((1.6, -1.1, 3.6), (1.2, 0, 1.6), 30), "detail": ((1.9, -0.9, 2.3), (1.5, 0, 1.6), 34)}
+
+SCENES.update(konark=konark, brickwall=brickwall)
+
 if __name__ == "__main__":
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
     scene, out = argv[0], argv[1]; view = argv[2] if len(argv) > 2 else "hero"; samples = int(argv[3]) if len(argv) > 3 else 48
