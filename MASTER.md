@@ -492,3 +492,5 @@ Music-only (no voice credits), 2D blueprint diagrams that draw themselves (quiz 
 
 ## Studio lane: Plot to Plan (pp), Ek Plot 4 Chehre (es), Ghar Ka Naksha (gn) - since 2026-12-09
 Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lane "studio" (`lock.py acquire studio --lane studio`), slot 19:00 IST (pp/es/gn share it; 1/week on Sunday until the ANALYSER rule allows 2). Engine: studio/engine/. Never put paid plan DXF/PDF files in this repo.
+- mf03 Sariya ke 3 myths done (Dec 12 18:00, Metricool 461084827). **mf03 end card promises "Next: Plinth aur DPC ke 3 myths" = mf04 (Dec 13 18:00).** mf04 research leads in tracker sources: IS 3067:1988 (law.resource.org) Cl 6.1.1 says DPC covers FULL wall thickness excluding rendering and must not be set back for pointing; its "12 mm CM 1:4 / CC 1:2:4" is for basement walls, so do not present the common 40 mm DPC as an IS rule (call it CPWD/common practice only if a CPWD source is found). Plinth min height: verify the NBC 2016 Part 3 clause before using any number.
+- mf diagram tip: keep diagram content within y <= 470 of the 900x600 box; the FACT box covers the lower part once it appears.
