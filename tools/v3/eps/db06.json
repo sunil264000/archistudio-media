@@ -1,0 +1,150 @@
+{
+ "series": "Drawing Basics",
+ "ep": 6,
+ "voice_dur": 38.72,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.12,
+   "roman": "Drawing pe galat dimension... matlab site pe galat deewar."
+  },
+  {
+   "t0": 5.16,
+   "t1": 12.360000000000001,
+   "roman": "Pehla rule: dimension hamesha millimetre mein. Sheet pe ek baar likh do: all dimensions in mm."
+  },
+  {
+   "t0": 12.4,
+   "t1": 19.28,
+   "roman": "Doosra: extension line, object se thoda gap chhod ke shuru... aur dimension line se thoda aage."
+  },
+  {
+   "t0": 19.32,
+   "t1": 25.080000000000002,
+   "roman": "Teesra: architecture mein line ke sire pe, aksar 45 degree ka chhota tick."
+  },
+  {
+   "t0": 25.12,
+   "t1": 30.560000000000002,
+   "roman": "Chautha: number, line ke upar beech mein... aur neeche ya right se padha jaaye."
+  },
+  {
+   "t0": 30.6,
+   "t1": 36.22,
+   "roman": "Paanchva: andar kamron ki chain, bahar overall. Jodo, to total milna chahiye."
+  },
+  {
+   "t0": 36.26,
+   "t1": 38.68,
+   "roman": "Save karo... agli sheet pe kaam aayega."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.11,
+   "head": "GALAT DIMENSION =|GALAT DEEWAR",
+   "size": 115,
+   "y": 300
+  },
+  {
+   "t0": 5.18,
+   "t1": 12.35,
+   "head": "RULE 1: mm",
+   "sub": "all dimensions in mm",
+   "size": 170
+  },
+  {
+   "t0": 12.42,
+   "t1": 19.27,
+   "head": "RULE 2: GAP|+ THODA AAGE",
+   "sub": "extension line",
+   "size": 130
+  },
+  {
+   "t0": 19.34,
+   "t1": 25.07,
+   "head": "RULE 3: TICK",
+   "sub": "45° ka chhota tick",
+   "size": 160
+  },
+  {
+   "t0": 25.14,
+   "t1": 30.55,
+   "head": "RULE 4: UPAR",
+   "sub": "neeche / right se padho",
+   "size": 160
+  },
+  {
+   "t0": 30.62,
+   "t1": 36.21,
+   "head": "RULE 5: CHAIN|+ OVERALL",
+   "sub": "total milna chahiye",
+   "size": 130
+  },
+  {
+   "t0": 36.28,
+   "t1": 38.67,
+   "head": "SAVE KARO",
+   "size": 190
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.16,
+   "img": "r3_house_low",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.16,
+   "t1": 12.4,
+   "img": "ig_db_dim_mm",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.4,
+   "t1": 19.32,
+   "img": "ig_db_dim_ext",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 19.32,
+   "t1": 25.12,
+   "img": "ig_db_dim_tick",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 25.12,
+   "t1": 30.6,
+   "img": "ig_db_dim_text",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 30.6,
+   "t1": 36.26,
+   "img": "ig_db_dim_chain",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 36.26,
+   "t1": 42.12,
+   "img": "ig_db_dim_chain",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 07",
+  "next_sub": "Door aur window plan mein kaise",
+  "ask": "Tum tick lagate ho ya arrow?"
+ }
+}

@@ -396,3 +396,23 @@ S["ae13"] = dict(series="ARCHITECTURE EXPLAINED", ep=13, title="Laurie Baker: ka
  ("Teesra: brick jaali. Hawa bhi, roshni bhi.", "तीसरा: brick जाली। हवा भी, रोशनी भी।", ["jaali."]),
  ("Comment karo: apne ghar mein kaunsa trick lagaoge?", "[warm] Comment करो: अपने घर में कौनसा trick लगाओगे?", ["trick"]),
 ])
+S["cd21"] = dict(series="CHANDIGARH DECODED", ep=21, title="Modulor: Le Corbusier ka naap", lines=[
+ ("Chandigarh ke Capitol ki buildings... ek 6 foot ke aadmi se naapi gayi hain.", "[intrigued] Chandigarh के Capitol की buildings... एक छह foot के आदमी से नापी गई हैं।", ["6", "foot"]),
+ ("Le Corbusier ne is naap ko naam diya: Modulor.", "Le Corbusier ने इस नाप को नाम दिया: Modulor।", ["Modulor."]),
+ ("Pehle height thi 1.75 meter... ek aam French aadmi.", "पहले height थी एक point सात पाँच meter... एक आम French आदमी।", ["1.75"]),
+ ("Phir 1946 mein 1.83... kyunki English jasoosi novels mein handsome policewale hamesha 6 foot ke hote the!", "फिर उन्नीस सौ छियालीस में एक point आठ तीन... क्योंकि English जासूसी novels में handsome policewale हमेशा छह foot के होते थे!", ["1.83...", "policewale"]),
+ ("Haath upar: 2.26 meter. Naabhi tak: 1.13... theek aadha.", "हाथ ऊपर: दो point दो छह meter। नाभि तक: एक point एक तीन... ठीक आधा।", ["2.26", "aadha."]),
+ ("Inke beech golden ratio, lagbhag 1.618, se do scale bane: red aur blue.", "[excited] इनके बीच golden ratio, लगभग एक point छह एक आठ, से दो scale बने: red और blue।", ["golden", "ratio,"]),
+ ("Capitol Complex mein ye naap lage... aur Modulor man, concrete mein ukera gaya hai.", "Capitol Complex में ये नाप लगे... और Modulor man, concrete में उकेरा गया है।", ["concrete"]),
+ ("Einstein ne kaha tha: ye bure ko mushkil, aur achhe ko aasaan banata hai.", "Einstein ने कहा था: ये बुरे को मुश्किल, और अच्छे को आसान बनाता है।", ["Einstein", "aasaan"]),
+ ("Comment karo: tumhari height kitni hai? Modulor se match hoti hai?", "[warm] Comment करो: तुम्हारी height कितनी है? Modulor से match होती है?", ["height"]),
+])
+S["db06"] = dict(series="DRAWING BASICS", ep=6, title="Dimensioning ke 5 rules", lines=[
+ ("Drawing pe galat dimension... matlab site pe galat deewar.", "[intrigued] Drawing पे गलत dimension... मतलब site पे गलत दीवार।", ["galat", "deewar."]),
+ ("Pehla rule: dimension hamesha millimetre mein. Sheet pe ek baar likh do: all dimensions in mm.", "पहला rule: dimension हमेशा millimetre में। Sheet पे एक बार लिख दो: all dimensions in mm।", ["millimetre", "mm."]),
+ ("Doosra: extension line, object se thoda gap chhod ke shuru... aur dimension line se thoda aage.", "दूसरा: extension line, object से थोड़ा gap छोड़ के शुरू... और dimension line से थोड़ा आगे।", ["gap", "aage."]),
+ ("Teesra: architecture mein line ke sire pe, aksar 45 degree ka chhota tick.", "तीसरा: architecture में line के सिरे पे, अक्सर पैंतालीस degree का छोटा tick।", ["45", "tick."]),
+ ("Chautha: number, line ke upar beech mein... aur neeche ya right se padha jaaye.", "चौथा: number, line के ऊपर बीच में... और नीचे या right से पढ़ा जाए।", ["upar", "right"]),
+ ("Paanchva: andar kamron ki chain, bahar overall. Jodo, to total milna chahiye.", "पाँचवाँ: अंदर कमरों की chain, बाहर overall। जोड़ो, तो total मिलना चाहिए।", ["chain,", "overall."]),
+ ("Save karo... agli sheet pe kaam aayega.", "[warm] Save करो... अगली sheet पे काम आएगा।", ["Save"]),
+])

@@ -1,0 +1,72 @@
+{
+ "dur": 49.96,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 46.56,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.04,
+   "img": "r3_highcourt_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.04,
+   "t1": 8.36,
+   "img": "ig_modulor_man",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 8.36,
+   "t1": 12.92,
+   "img": "ig_modulor_height",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 12.92,
+   "t1": 21.24,
+   "img": "ig_modulor_height",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 21.24,
+   "t1": 26.89,
+   "img": "ig_modulor_man",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 26.89,
+   "t1": 33.44,
+   "img": "ig_modulor_ratio",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 33.44,
+   "t1": 38.28,
+   "img": "ig_modulor_relief",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 38.28,
+   "t1": 43.09,
+   "img": "r3_palace_low",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 43.09,
+   "t1": 49.96,
+   "img": "r3_secretariat_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "map": null
+}

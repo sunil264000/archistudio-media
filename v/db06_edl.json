@@ -1,0 +1,58 @@
+{
+ "dur": 42.12,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 38.72,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.16,
+   "img": "r3_house_low",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.16,
+   "t1": 12.4,
+   "img": "ig_db_dim_mm",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.4,
+   "t1": 19.32,
+   "img": "ig_db_dim_ext",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 19.32,
+   "t1": 25.12,
+   "img": "ig_db_dim_tick",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 25.12,
+   "t1": 30.6,
+   "img": "ig_db_dim_text",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 30.6,
+   "t1": 36.26,
+   "img": "ig_db_dim_chain",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 36.26,
+   "t1": 42.12,
+   "img": "ig_db_dim_chain",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": null
+}

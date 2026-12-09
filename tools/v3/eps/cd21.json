@@ -1,0 +1,188 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 21,
+ "voice_dur": 46.56,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.0,
+   "roman": "Chandigarh ke Capitol ki buildings... ek 6 foot ke aadmi se naapi gayi hain."
+  },
+  {
+   "t0": 5.04,
+   "t1": 8.32,
+   "roman": "Le Corbusier ne is naap ko naam diya: Modulor."
+  },
+  {
+   "t0": 8.36,
+   "t1": 12.88,
+   "roman": "Pehle height thi 1.75 meter... ek aam French aadmi."
+  },
+  {
+   "t0": 12.92,
+   "t1": 21.2,
+   "roman": "Phir 1946 mein 1.83... kyunki English jasoosi novels mein handsome policewale hamesha 6 foot ke hote the!"
+  },
+  {
+   "t0": 21.24,
+   "t1": 26.85,
+   "roman": "Haath upar: 2.26 meter. Naabhi tak: 1.13... theek aadha."
+  },
+  {
+   "t0": 26.89,
+   "t1": 33.4,
+   "roman": "Inke beech golden ratio, lagbhag 1.618, se do scale bane: red aur blue."
+  },
+  {
+   "t0": 33.44,
+   "t1": 38.24,
+   "roman": "Capitol Complex mein ye naap lage... aur Modulor man, concrete mein ukera gaya hai."
+  },
+  {
+   "t0": 38.28,
+   "t1": 43.050000000000004,
+   "roman": "Einstein ne kaha tha: ye bure ko mushkil, aur achhe ko aasaan banata hai."
+  },
+  {
+   "t0": 43.09,
+   "t1": 46.52,
+   "roman": "Comment karo: tumhari height kitni hai? Modulor se match hoti hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 4.99,
+   "head": "6 FOOT KA|AADMI = NAAP",
+   "size": 140,
+   "y": 300
+  },
+  {
+   "t0": 5.06,
+   "t1": 8.309999999999999,
+   "head": "MODULOR",
+   "sub": "Le Corbusier · 1943-48",
+   "size": 200
+  },
+  {
+   "t0": 8.379999999999999,
+   "t1": 12.87,
+   "head": "1.75 M",
+   "sub": "aam French aadmi",
+   "size": 210
+  },
+  {
+   "t0": 12.94,
+   "t1": 21.189999999999998,
+   "head": "1946: 1.83 M",
+   "sub": "novels ke policewale = 6 ft",
+   "size": 150
+  },
+  {
+   "t0": 21.259999999999998,
+   "t1": 26.84,
+   "head": "2.26 · 1.13",
+   "sub": "haath upar · naabhi = aadha",
+   "size": 150
+  },
+  {
+   "t0": 26.91,
+   "t1": 33.39,
+   "head": "1.618",
+   "sub": "golden ratio · red + blue scale",
+   "size": 220
+  },
+  {
+   "t0": 33.46,
+   "t1": 38.230000000000004,
+   "head": "CONCRETE|MEIN UKERA",
+   "sub": "Capitol Complex",
+   "size": 140
+  },
+  {
+   "t0": 38.300000000000004,
+   "t1": 43.040000000000006,
+   "head": "BURA MUSHKIL,|ACHHA AASAAN",
+   "sub": "Einstein",
+   "size": 120
+  },
+  {
+   "t0": 43.11000000000001,
+   "t1": 46.510000000000005,
+   "head": "TUMHARI|HEIGHT?",
+   "size": 170
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.04,
+   "img": "r3_highcourt_hero",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 5.04,
+   "t1": 8.36,
+   "img": "ig_modulor_man",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 8.36,
+   "t1": 12.92,
+   "img": "ig_modulor_height",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 12.92,
+   "t1": 21.24,
+   "img": "ig_modulor_height",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 21.24,
+   "t1": 26.89,
+   "img": "ig_modulor_man",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 26.89,
+   "t1": 33.44,
+   "img": "ig_modulor_ratio",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 33.44,
+   "t1": 38.28,
+   "img": "ig_modulor_relief",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 38.28,
+   "t1": 43.09,
+   "img": "r3_palace_low",
+   "move": "right",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 43.09,
+   "t1": 49.96,
+   "img": "r3_secretariat_hero",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  }
+ ],
+ "end": {
+  "next_head": "EP 22",
+  "next_sub": "Sector = 800 x 1200 m ka gaon",
+  "ask": "Tumhari height kitni hai?"
+ }
+}

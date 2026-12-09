@@ -223,6 +223,26 @@ PLANS = {
    ("r3_jaali_hero", "in", "BRICK|JAALI", C(sub="hawa + roshni", size=180)),
    ("r3_brickwall_hero", "out", "TUM KAUNSA|TRICK?", C(size=150))],
    end=dict(next_head="NEXT", next_sub="Courtyard house: aangan ka climate", ask="Kaunsa trick pasand aaya?")),
+ "cd21": dict(plan=[
+   ("r3_highcourt_hero", "in_fast", "6 FOOT KA|AADMI = NAAP", C(size=140, y=300)),
+   ("ig_modulor_man", "in", "MODULOR", C(sub="Le Corbusier · 1943-48", size=200)),
+   ("ig_modulor_height", "in_slow", "1.75 M", C(sub="aam French aadmi", size=210)),
+   ("ig_modulor_height", "in", "1946: 1.83 M", C(sub="novels ke policewale = 6 ft", size=150)),
+   ("ig_modulor_man", "in_slow", "2.26 · 1.13", C(sub="haath upar · naabhi = aadha", size=150)),
+   ("ig_modulor_ratio", "in", "1.618", C(sub="golden ratio · red + blue scale", size=220)),
+   ("ig_modulor_relief", "in_slow", "CONCRETE|MEIN UKERA", C(sub="Capitol Complex", size=140)),
+   ("r3_palace_low", "right", "BURA MUSHKIL,|ACHHA AASAAN", C(sub="Einstein", size=120)),
+   ("r3_secretariat_hero", "in", "TUMHARI|HEIGHT?", C(size=170))],
+   end=dict(next_head="EP 22", next_sub="Sector = 800 x 1200 m ka gaon", ask="Tumhari height kitni hai?")),
+ "db06": dict(plan=[
+   ("r3_house_low", "in_fast", "GALAT DIMENSION =|GALAT DEEWAR", C(size=115, y=300)),
+   ("ig_db_dim_mm", "in", "RULE 1: mm", C(sub="all dimensions in mm", size=170)),
+   ("ig_db_dim_ext", "in_slow", "RULE 2: GAP|+ THODA AAGE", C(sub="extension line", size=130)),
+   ("ig_db_dim_tick", "in", "RULE 3: TICK", C(sub="45° ka chhota tick", size=160)),
+   ("ig_db_dim_text", "in", "RULE 4: UPAR", C(sub="neeche / right se padho", size=160)),
+   ("ig_db_dim_chain", "in_slow", "RULE 5: CHAIN|+ OVERALL", C(sub="total milna chahiye", size=130)),
+   ("ig_db_dim_chain", "in", "SAVE KARO", C(size=190))],
+   end=dict(next_head="DB 07", next_sub="Door aur window plan mein kaise", ask="Tum tick lagate ho ya arrow?")),
 }
 
 if __name__ == "__main__":
