@@ -20,8 +20,8 @@ cd09,Chandigarh Decoded,9,Capitol Complex UNESCO,,scheduled,yes,2026-12-21 17:30
 cd10,Chandigarh Decoded,10,Sector 17 pedestrian paradise,,scheduled,yes,2026-12-25 17:30,buffer,ElevenLabs flow XIFO2SQSEX9I79uRPf3i (see state/el_media.json),,"Audio done in ElevenLabs flow rNOCJy9tFaqZLCYVOgiV. 2026-12-08 cloud run: download BLOCKED, proxy 403 on elevenlabsusercontent.com (cloud env network allowlist). Kept audio_ready; retry fetch once network allows it (no new generation needed). | 2026-12-08 2nd run: still 403 on elevenlabsusercontent.com; needs network All domains"
 q01,Archi Quiz,1,Architect Jaisa Socho,,scheduled,no,2026-12-08 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q01.mp4,,
 q02,Archi Quiz,2,Structure Sense,,scheduled,no,2026-12-09 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q02.mp4,,
-q03,Archi Quiz,3,Stair Logic,,scheduled,no,2026-12-10 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q03.mp4,,
-q04,Archi Quiz,4,Drawing & Scale,,scheduled,no,2026-12-11 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q04.mp4,,
+q03,Archi Quiz,3,Stair Logic,,scheduled,no,2026-12-10 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q03.mp4,,metricool 460462812
+q04,Archi Quiz,4,Drawing & Scale,,scheduled,no,2026-12-11 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q04.mp4,,metricool 460462860
 q05,Archi Quiz,5,Sun & Climate,,scheduled,no,2026-12-12 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q05.mp4,,
 q06,Archi Quiz,6,Brick & Masonry,,scheduled,no,2026-12-13 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q06.mp4,,
 q07,Archi Quiz,7,Structural Forms,,scheduled,no,2026-12-14 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q07.mp4,,

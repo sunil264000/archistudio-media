@@ -410,4 +410,4 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 - **New quiz diagram `bsec`** (beam/slab cross-section: stirrup, bottom bars gold, top bars white, `b`, `d`, `cover`, `nb`, `nt`, `label`). Used in q69.
 
 ## Growth v2 (2026-12-09 afternoon, chat session)
-Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND/SAVE CTAs, 5 hashtags, first comments): dd01-dd06 (new cold-open media), cd03-cd07, ae02-ae05, db01-db05. Quiz v2 re-render running; q03+ media get replaced as renders finish. dd07-dd09 still need a cold-open re-render.
+Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND/SAVE CTAs, 5 hashtags, first comments): dd01-dd06 (new cold-open media), cd03-cd07, ae02-ae05, db01-db05. Quiz v2 live for q03-q04 (re-rendered, Metricool media replaced). Still to do: q05-q08, q10-q16 (even), q18-q69 in Metricool (worker step 2b). Buffer-held odd quizzes stay. dd07-dd09 still need a cold-open re-render.
