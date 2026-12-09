@@ -13,7 +13,7 @@ reels=[];ideas=[]
 for x in csv.DictReader(open('content/tracker.csv')):
     i=x['id']
     if i=='trailer': continue
-    s=re.match(r'[a-z]+',i).group()
+    s=re.match(r'[a-z]+(?:30|3d)?',i).group()
     if x['status']=='idea': ideas.append(dict(id=i,s=s,t=x['title'])); continue
     if x['status'] not in('scheduled','posted') or i not in M: continue
     d=dict(id=i,s=s,ep=int(x['ep']),t=x['title'],when=x['post_date_ist'],v=M[i])
