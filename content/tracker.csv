@@ -218,3 +218,20 @@ p3d13,Plan to 3D,13,Belapur incremental housing,Charles Correa; houses around sh
 p3d14,Plan to 3D,14,Laurie Baker house plan,"curved brick walls, jaali, low cost",idea,no,,,,,newseries lane
 p3d15,Plan to 3D,15,Sangath plan,B.V. Doshi; vaults and sunken court,idea,no,,,,,newseries lane
 p3d16,Plan to 3D,16,Kitchen work triangle in a 2BHK,sink-stove-fridge triangle on a real plan,idea,no,,,,,newseries lane
+mf01,Myth vs Fact,1,Concrete ke 3 myths,zyada cement / curing 3 din / props 3 din,scheduled,no,2026-12-10 18:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf01.mp4,"IS 456:2000 Cl 8.2.4.2, 13.5.1, 11.3.1; jkcement.com/deshuttering-time",promised next: Eent aur deewar ke 3 myths; metricool 460986586
+mf02,Myth vs Fact,2,Eent aur deewar ke 3 myths,bricks bina bhigoye; mota mortar joint = strong; deewar pe curing nahi chahiye,idea,no,,,,"IS 2212 (brickwork code of practice): soaking, joint ~10 mm, curing of masonry; verify clause numbers",
+mf03,Myth vs Fact,3,Sariya ke 3 myths,zang lagi sariya bekaar/hamesha theek; mota sariya = strong slab; Fe500 vs Fe550 matlab,idea,no,,,,"IS 1786 grades; IS 456 Cl 26 (cover, spacing); CPWD specs on rust/mill scale",
+mf04,Myth vs Fact,4,Plinth aur DPC ke 3 myths,sakht mitti pe DPC nahi chahiye; DPC = bas plaster; plinth jitni neechi utni achhi,idea,no,,,,IS 2212 / CPWD spec DPC 40 mm 1:2:4 + waterproofing compound; NBC plinth height; dd01 research,
+mf05,Myth vs Fact,5,Neev (foundation) ke 3 myths,jitni gehri utni strong; har jagah same footing; mitti test zaroori nahi,idea,no,,,,"IS 1904, IS 1080 (min depth), IS 6403 SBC; verify",
+mf06,Myth vs Fact,6,Waterproofing ke 3 myths,ek coat kaafi; chhat pe slope zaroori nahi; tiles waterproof hoti hain,idea,no,,,,"IS 2645 (integral WP), IS 1346 / CPWD terrace WP, slope 1:100 (dd11 research)",
+mf07,Myth vs Fact,7,Seedhi ke 3 myths,riser jitna marzi; tread chhota chalega; handrail optional,idea,no,,,,"NBC 2016 Part 3/4 residential riser max 190 mm, tread min 250 mm, width; verify",
+mf08,Myth vs Fact,8,Khidki aur hawa ke 3 myths,badi khidki = garmi; cross ventilation filmy baat; exhaust kaafi,idea,no,,,,NBC 2016 Part 3: openings >= 1/10 floor area; verify,
+mf09,Myth vs Fact,9,Room size ke 3 myths,8x8 bedroom chalta hai; bathroom 3x4 kaafi; kitchen ka size koi rule nahi,idea,no,,,,"NBC 2016 Part 3 cl 8: habitable 9.5 m2 / 2.4 m; bath 1.8 m2, WC 1.1 m2, kitchen 5 m2; verify",
+mf10,Myth vs Fact,10,Chhat ki oonchai ke 3 myths,oonchi chhat hamesha thandi; 9 ft se kam illegal; false ceiling free hai,idea,no,,,,NBC 2016 habitable min 2.75 m (2.4 m in some cases); verify,
+mf11,Myth vs Fact,11,Ret (sand) ke 3 myths,samundar ki ret bhi chalegi; ret mein mitti se farak nahi; M-sand kamzor,idea,no,,,,"IS 383:2016 (fine aggregate, silt/clay limits, manufactured sand); verify",
+mf12,Myth vs Fact,12,Bhookamp (earthquake) ke 3 myths,mera sheher safe zone; RCC ghar kabhi nahi girta; mota column kaafi,idea,no,,,,"IS 1893:2016 seismic zones map, IS 13920:2016 ductile detailing; NDMA guidelines",
+mf13,Myth vs Fact,13,Column aur beam ke 3 myths,9x9 inch column har ghar ke liye; beam bina design; column pe column seedha nahi to chalega,idea,no,,,,"IS 13920:2016 min column dimension 300 mm (special moment frames), IS 456; verify",
+mf14,Myth vs Fact,14,Plaster aur putty ke 3 myths,mota plaster = strong; turant paint; curing plaster ki zaroorat nahi,idea,no,,,,"IS 1661 (cement plaster, thickness 12/15/20 mm, curing 7 days); verify",
+mf15,Myth vs Fact,15,Architect vs engineer vs thekedaar ke 3 myths,architect sirf design; koi bhi 'architect' likh sakta hai; engineer hi naksha pass karta hai,idea,no,,,,"Architects Act 1972 (Council of Architecture, title protection); local bylaws",
+mf16,Myth vs Fact,16,Tiles aur flooring ke 3 myths,tiles ke neeche khokhla chalta hai; joint ke bina tiles; marble hamesha best,idea,no,,,,"IS 15622 (ceramic tiles), CPWD flooring specs; verify",
+mf17,Myth vs Fact,17,Famous buildings ke 3 myths,Taj Mahal ke kaarigaron ke haath; Qutub Minar...; Chandigarh pe vastu,idea,no,,,,UNESCO / ASI pages; only myths that published historians debunk,
