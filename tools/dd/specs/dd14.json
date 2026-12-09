@@ -29,7 +29,7 @@
  "layers": [
   {
    "name": "slab",
-   "label": "Sunken RCC slab · 20-30 cm neeche",
+   "label": "Sunken slab · 20-30 cm",
    "x": [
     -1.0,
     1.0
@@ -69,7 +69,7 @@
   },
   {
    "name": "wp",
-   "label": "Waterproofing · deewar pe ~15 cm upar",
+   "label": "Waterproofing · 15 cm upar",
    "parts": [
     [
      -1.0,
@@ -128,7 +128,7 @@
   },
   {
    "name": "fill",
-   "label": "Filling · brickbat / halka",
+   "label": "Filling · brickbat",
    "x": [
     -1.0,
     1.0
@@ -148,7 +148,7 @@
   },
   {
    "name": "trap",
-   "label": "Floor trap · sabse neecha point",
+   "label": "Floor trap · sabse neecha",
    "x": [
     -0.86,
     -0.74
@@ -169,7 +169,7 @@
   },
   {
    "name": "mortar",
-   "label": "Mortar bed · slope ~1:100 trap taraf",
+   "label": "Mortar · slope ~1:100",
    "parts": [
     [
      -1.0,
