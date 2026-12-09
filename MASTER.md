@@ -487,5 +487,5 @@ Music-only (no voice credits), 2D blueprint diagrams that draw themselves (quiz 
 
 ### Store hosting (2026-12-09)
 - https://the-arch-studio.vercel.app now PROXIES gh-pages /store/ (vercel.json rewrites). Edit repo store/index.html -> run tools/feed/build.py -> live on Vercel in ~5 min. No Vercel redeploy needed.
-- Prices + payment links live in the CONFIG block at the bottom of store/index.html (bundle + 6 individual items). Empty link = WhatsApp order message to +91 77172 21111.
-- Services section ("Hire us"): per-project fixed quote, 30% advance, WhatsApp quote form. Never offer free work/samples to service clients.
+- Prices + payment links live in the CONFIG block at the bottom of store/index.html (bundle + 6 individual items). Empty link = copies an order message and opens Instagram DM @the.arch_studio_ (user wants ALL enquiries on Instagram, no WhatsApp on the site).
+- Services section ("Hire us"): per-project fixed quote, 30% advance, Instagram DM quote form. Never offer free work/samples to service clients.

@@ -139,7 +139,8 @@ h2 em{color:var(--red)}
 .svcbox form{display:grid;gap:10px}
 .svcbox input,.svcbox select,.svcbox textarea{font:15px Inter;padding:12px 14px;border-radius:10px;border:1px solid #3a3a40;background:#16161a;color:#f2efe9;width:100%}
 .svcbox textarea{min-height:90px;resize:vertical}
-.wa{background:#1f8f4e;color:#fff;box-shadow:none}.wa:hover{background:#18763f}
+.ig{background:linear-gradient(90deg,#833ab4,#e1306c,#f77737);color:#fff;justify-content:center}.ig:hover{filter:brightness(1.08)}
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:#16161a;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.3s;z-index:200;pointer-events:none}#toast.on{opacity:1;transform:translate(-50%,0)}
 /* faq */
 details{border-bottom:1px solid var(--line);padding:20px 4px}
 summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:20px}
@@ -241,9 +242,9 @@ footer a{color:var(--ink);font-weight:600}
 <section style="padding-top:0"><div class="wrap">
  <div class="head reveal"><h2>How buying <em>works.</em></h2><p>Simple and personal while we're small.</p></div>
  <div class="steps reveal">
-  <div class="step"><h4>Tap “Get the bundle”</h4><p>Pick the bundle or a single item. You'll reach checkout (or WhatsApp while checkout is being set up).</p></div>
+  <div class="step"><h4>Tap “Get the bundle”</h4><p>Pick the bundle or a single item. You'll reach checkout (or our Instagram DM while checkout is being set up).</p></div>
   <div class="step"><h4>Pay by UPI / card</h4><p>One-time payment. No subscription.</p></div>
-  <div class="step"><h4>Get your download</h4><p>Your private download link arrives on email or WhatsApp. Bundle zip is about 12 MB.</p></div>
+  <div class="step"><h4>Get your download</h4><p>Your private download link arrives on email or Instagram. Bundle zip is about 12 MB.</p></div>
   <div class="step"><h4>Free updates</h4><p>v2 adds a Chandigarh module. Buyers of v1 get it free.</p></div>
  </div>
 </div></section>
@@ -291,12 +292,12 @@ footer a{color:var(--ink);font-weight:600}
    </ol>
   </div>
   <form id="qform">
-   <div class="mono" style="color:#9c968c">Get a quote on WhatsApp</div>
+   <div class="mono" style="color:#9c968c">Get a quote on Instagram</div>
    <input name="n" placeholder="Your name" required>
    <select name="s"><option>Sketch / PDF to CAD</option><option>Working drawing set</option><option>Furniture / interior layout</option><option>3D model + views</option><option>Elevation design</option><option>Drafting support</option><option>Something else</option></select>
    <textarea name="d" placeholder="Plot size, number of floors, what you have (sketch/PDF), deadline"></textarea>
-   <button class="btn wa" type="submit">Send on WhatsApp →</button>
-   <a class="mono" style="color:#b8b2a7" href="https://ig.me/m/the.arch_studio_" target="_blank" rel="noopener">or message us on Instagram</a>
+   <button class="btn ig" type="submit">Send on Instagram →</button>
+   <small style="color:#9c968c;font-size:12.5px">Your message is copied. Just paste it in our DM at @the.arch_studio_</small>
   </form>
  </div>
 </div></section>
@@ -319,6 +320,7 @@ footer a{color:var(--ink);font-weight:600}
 </div></footer>
 
 <div class="sticky"><div><b>₹<span class="p-now">299</span></b><s>₹<span class="p-mrp">999</span></s><div style="font-size:12px;color:#aaa">Starter Bundle v1</div></div><a href="#" class="btn btn-red btn-sm buy-link" target="_blank" rel="noopener">Get it →</a></div>
+<div id="toast"></div>
 <div class="lb" id="lb"><img id="lbimg" alt=""></div>
 
 <script>
@@ -326,10 +328,9 @@ footer a{color:var(--ink);font-weight:600}
 const CONFIG = {
   price: 299, mrp: 999,                       // bundle
   payLink: "",                                // bundle payment link (Razorpay / Instamojo / Gumroad)
-  whatsapp: "917717221111",
   instagram: "https://ig.me/m/the.arch_studio_",
   products: [
-    // id, name, what's inside, price, mrp, payment link ("" = WhatsApp order)
+    // id, name, what's inside, price, mrp, payment link ("" = order via Instagram DM)
     { id:"course", name:"AutoCAD Course + 8 practice DXFs", desc:"12 modules, basic to advanced, with START/TARGET practice files and self-checks.", price:149, mrp:399, link:"" },
     { id:"3bhk", name:"3BHK Drawing Set", desc:"Working plan, furniture plan, section + elevation. DXF + PDF on A1.", price:99, mrp:299, link:"" },
     { id:"2bhk", name:"2BHK Drawing Set", desc:"Working plan, furniture plan, section + elevation. DXF + PDF.", price:79, mrp:249, link:"" },
@@ -338,8 +339,12 @@ const CONFIG = {
     { id:"guide", name:"Planning Guide + 101 Terms", desc:"Brief to plan in 8 steps, NBC 2016 room sizes, clearances and design terms.", price:79, mrp:199, link:"" }
   ]
 };
-const wa = t => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
-const orderLink = (name, price, link) => link || wa(`Hi The Arch Studio, I want to buy: ${name} (₹${price}). How do I pay?`);
+// No payment link yet -> copy a ready order message, then open our Instagram DM
+const IG = CONFIG.instagram;
+const orderLink = (name, price, link) => link || IG + "#order=" + encodeURIComponent(`Hi The Arch Studio, I want to buy: ${name} (₹${price}). How do I pay?`);
+function toast(t){ let d=document.getElementById('toast'); d.textContent=t; d.classList.add('on'); setTimeout(()=>d.classList.remove('on'),3800); }
+async function openDM(msg){ try{ await navigator.clipboard.writeText(msg); toast("Message copied. Paste it in our Instagram DM 👋"); }catch(e){ toast("Opening our Instagram DM…"); } setTimeout(()=>window.open(IG,'_blank','noopener'),700); }
+document.addEventListener('click', e => { const a = e.target.closest('a[href*="#order="]'); if (!a) return; e.preventDefault(); openDM(decodeURIComponent(a.href.split('#order=')[1])); });
 document.querySelectorAll('.p-now').forEach(e => e.textContent = CONFIG.price);
 document.querySelectorAll('.p-mrp').forEach(e => e.textContent = CONFIG.mrp);
 const bundleLink = orderLink("Starter Bundle v1 (all files)", CONFIG.price, CONFIG.payLink);
@@ -351,7 +356,7 @@ document.getElementById('prods').innerHTML =
    <div><div class="pr">₹${CONFIG.price}<s>₹${CONFIG.mrp}</s></div><div class="save">You save ₹${total - CONFIG.price} vs buying separately</div><a class="btn btn-red" style="margin-top:12px;width:100%;justify-content:center" href="${bundleLink}" target="_blank" rel="noopener">Get the bundle →</a></div></div>` +
   CONFIG.products.map(p => `<div class="prod"><h3>${p.name}</h3><p>${p.desc}</p><div class="row"><div class="pr">₹${p.price}<s>₹${p.mrp}</s></div><a class="btn btn-ghost btn-sm" href="${orderLink(p.name, p.price, p.link)}" target="_blank" rel="noopener">Buy</a></div></div>`).join('');
 document.getElementById('qform').onsubmit = e => { e.preventDefault(); const f = e.target;
-  window.open(wa(`Hi The Arch Studio, I need a quote.\nName: ${f.n.value}\nService: ${f.s.value}\nDetails: ${f.d.value}`), '_blank'); };
+  openDM(`Hi The Arch Studio, I need a quote.\nName: ${f.n.value}\nService: ${f.s.value}\nDetails: ${f.d.value}`); };
 
 const gallery = [
   ["3BHK working plan", "img/3bhk-working.jpg", "Grid A-E / 1-7, three dimension chains, door & window tags, schedule and construction notes. Sheet 3BHK-01 at 1:50 on A1."],
