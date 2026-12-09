@@ -237,6 +237,8 @@ if __name__ == "__main__":
     for qz in quizzes:
         if qz["ep"] in sel:
             od = f"/home/claude/q3/out2/ep{qz['ep']:02d}"
+            if os.environ.get("QHOOK") == "b" and qz.get("hook_b"):   # trial-reel variant (GROWTH.md 11)
+                qz = dict(qz, hook=qz["hook_b"]); od += "b"
             import glob
             if len(sys.argv) <= 3:
                 if glob.glob(od + "/Archi Quiz*.mp4") and not glob.glob(od + "/*.tmp.mp4"): continue

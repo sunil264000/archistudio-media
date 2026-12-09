@@ -84,3 +84,31 @@ What it says (3 reels only, re-check after 2 weeks):
 - Zero comments on all three: the pinned first-comment question is now mandatory.
 - Followers flat (+6/-6 in a week): each reel must end with a reason to follow the series ("kal: <next topic>").
 - Metricool best-time for this account peaks 17:00-19:00 IST; 09:00 is the weakest slot. New series or extra reels go to 18:00-18:30 first.
+
+## 11. Level-up plan (2026-12-09)
+
+### Instagram: Trial Reels engine (Metricool supports instagramData.type = "TRIAL_REEL"; account has 2000+ followers, so it qualifies)
+- Every quiz gets two hooks in bank.json: `hook` (main post) and `hook_b` (trial). Render B with `QHOOK=b python3 quiz2.py bank.json <ep>` (output out2/epNNb), file v/qNNb.mp4.
+- Schedule B as an Instagram-only TRIAL_REEL at 18:30 IST, 1-2 days BEFORE the main post. Providers: instagram only.
+- 48-72 h later compare B's 3-s skip rate and shares with earlier main posts (Metricool reels metrics IGRE23/28/30/21). The winning hook style goes into the next 5 quizzes. Log in state/trials.json.
+- Trial reels also re-use winners: any reel with skip < 50% gets a re-cut (new hook, same body) as a trial a week later.
+
+### Hooks (from the data)
+Allowed shapes: stakes ("galti = lakhon barbaad"), number/size ("Plot 100 m²..."), story/time ("1947..."), surprise/myth, direct challenge ("6/6 laoge?"). Banned: plain topic questions ("X kaise kaam karta hai?") and title-card starts.
+
+### YouTube: route to earning
+- YPP today: 1,000 subs + 4,000 long-form watch hours (12 months) or 10M Shorts views (90 days). From 1 Feb 2027 new applicants need 8,000 hours or 20M Shorts views. Shorts watch hours never count toward the hours route.
+- Earlier tier (fan funding / shopping): 500 subs + 3 uploads (90 days) + 3,000 hours or 3M Shorts views.
+- Plan: Shorts bring subscribers; long-form brings watch hours and better pay. From each finished series make one 8-15 min long video ("Chandigarh Decoded: full story", "Detail Decoded: house from neev to chhat", quiz compilations with explanations). Shorts end card / pinned comment link the long video ("full video channel pe").
+- YouTube titles: keyword first, Hinglish, <= 60 chars; one playlist per series.
+
+### Earning beyond ads (start now, no threshold)
+- Own digital products: B.Arch notes / sheet templates / NATA quiz packs on a simple site (Sunil builds sites); link in bio.
+- Brand collabs once reach is steady (software, drafting tools, material brands): media kit from Metricool numbers.
+
+### Weekly targets (review every Monday)
+| Week | IG reach/week | 3-s skip | Shares/reel | YT subs |
+|---|---|---|---|---|
+| Now | ~2,000 | 50-72% | 0-3 | 57 |
+| +4 weeks | 20,000 | < 50% | 5+ | 300 |
+| +12 weeks | 100,000 | < 40% | 15+ | 1,000 |

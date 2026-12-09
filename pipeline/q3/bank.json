@@ -484,7 +484,8 @@
    "alt": 60,
    "oh": 120,
    "label": ""
-  }
+  },
+  "hook_b": "Same ghar, ek garam, ek thanda. Kyun?"
  },
  {
   "ep": 6,
@@ -579,7 +580,8 @@
   "intro_dg": "bond",
   "intro_dp": {
    "kind": "english"
-  }
+  },
+  "hook_b": "Ye bond pehchaan liya to tum pro ho."
  },
  {
   "ep": 7,
@@ -670,7 +672,8 @@
    }
   ],
   "intro_dg": "dome",
-  "intro_dp": {}
+  "intro_dp": {},
+  "hook_b": "Anda itna mazboot kyun hai? Shape ka khel."
  },
  {
   "ep": 8,
@@ -760,7 +763,8 @@
   "intro_dg": "arch",
   "intro_dp": {
    "kind": "semi"
-  }
+  },
+  "hook_b": "Le Corbusier ya Kahn? Quote se pehchano."
  },
  {
   "ep": 9,
@@ -769,7 +773,7 @@
    "BYELAWS",
    "MATH"
   ],
-  "hook": "Plot pe kitna bana sakte ho?",
+  "hook": "Plot 100 m². Ghar kitna bada bana sakte ho?",
   "ask": "Tumhare sheher mein FAR kitna hai, pata hai?",
   "next": "Next: Materials quiz",
   "qs": [
@@ -856,7 +860,8 @@
   "intro_dp": {
    "plot": "",
    "bldg": ""
-  }
+  },
+  "hook_b": "Ek galti aur naksha reject. Bye-laws test."
  },
  {
   "ep": 10,
@@ -963,7 +968,8 @@
   "intro_dp": {
    "load": "",
    "soil": ""
-  }
+  },
+  "hook_b": "Cement, concrete, RCC: farak bata sakte ho?"
  },
  {
   "ep": 11,
@@ -972,7 +978,7 @@
    "HUMAN",
    "SCALE"
   ],
-  "hook": "Insaan ke hisaab se design",
+  "hook": "Darwaza 2.1 m ooncha hi kyun hota hai?",
   "ask": "Tumhare ghar ka kaunsa cheez galat size ka hai?",
   "next": "Next: Indian architecture quiz",
   "qs": [
@@ -1053,7 +1059,8 @@
   "intro_dp": {
    "r": "",
    "tr": ""
-  }
+  },
+  "hook_b": "Tumhara body hi design ka scale hai. Test do."
  },
  {
   "ep": 12,
@@ -1140,7 +1147,8 @@
    }
   ],
   "intro_dg": "dome",
-  "intro_dp": {}
+  "intro_dp": {},
+  "hook_b": "Hamari virasat ka science: 6/6 laoge?"
  },
  {
   "ep": 13,
@@ -1149,7 +1157,7 @@
    "LIGHT &",
    "SOUND"
   ],
-  "hook": "Daylight aur acoustics ka dimaag",
+  "hook": "Class mein peeche awaaz kyun nahi aati?",
   "ask": "Tumhara studio ka light kaisa hai?",
   "next": "Next: Foundations quiz",
   "qs": [
@@ -1231,7 +1239,8 @@
    "alt": 40,
    "oh": 0,
    "label": ""
-  }
+  },
+  "hook_b": "Roshni aur awaaz: 6 sawaal, 5 sec each."
  },
  {
   "ep": 14,
@@ -1240,7 +1249,7 @@
    "FOUNDATION",
    "FIRST"
   ],
-  "hook": "Jo dikhta nahi, wahi sabse zaroori",
+  "hook": "Neev galat to building tedhi. 6 sawaal.",
   "ask": "Tumne kabhi site pe foundation banti dekhi hai?",
   "next": "Next: Roofs & water quiz",
   "qs": [
@@ -1324,7 +1333,8 @@
   "intro_dp": {
    "load": "P",
    "soil": "SBC"
-  }
+  },
+  "hook_b": "Jo dikhta nahi, wahi building gira deta hai."
  },
  {
   "ep": 15,
@@ -1333,7 +1343,7 @@
    "ROOFS &",
    "RAIN"
   ],
-  "hook": "Chhat ka engineering",
+  "hook": "Chhat se paani tapka? Galti design ki thi.",
   "ask": "Tumhare sheher mein kaunsa roof type common hai?",
   "next": "Next: Architecture styles quiz",
   "qs": [
@@ -1419,7 +1429,8 @@
   "intro_dg": "roof",
   "intro_dp": {
    "kind": "gable"
-  }
+  },
+  "hook_b": "Flat chhat bhi flat nahi hoti. Kyun?"
  },
  {
   "ep": 16,
@@ -1428,7 +1439,7 @@
    "STYLE",
    "DETECTIVE"
   ],
-  "hook": "Feature dekho, era pehchano",
+  "hook": "Ek feature dekho, era batao. 5 second.",
   "ask": "Kaunsa architectural style tumhara favourite hai?",
   "next": "Next: Chandigarh planning quiz",
   "qs": [
@@ -1508,7 +1519,8 @@
   "intro_dg": "arch",
   "intro_dp": {
    "kind": "pointed"
-  }
+  },
+  "hook_b": "Gothic ya Baroque? Ek nazar mein batao."
  },
  {
   "ep": 17,
@@ -1517,7 +1529,7 @@
    "CHANDIGARH",
    "PLANNING"
   ],
-  "hook": "Planner ki nazar se sheher",
+  "hook": "Chandigarh ko kitna jaante ho? 6/6 laoge?",
   "ask": "Tumhare hisaab se Chandigarh ka plan kitna successful hai?",
   "next": "Next: Construction logic quiz",
   "qs": [
@@ -1598,7 +1610,8 @@
   "intro_dp": {
    "plot": "",
    "bldg": ""
-  }
+  },
+  "hook_b": "Le Corbusier ka sheher: test do."
  },
  {
   "ep": 18,
@@ -1607,7 +1620,7 @@
    "SITE",
    "LOGIC"
   ],
-  "hook": "Site pe kya, kyun, kab",
+  "hook": "Site pe ek galat order = lakhon barbaad.",
   "ask": "Site visit pe tumne kya seekha?",
   "next": "Next: Green building quiz",
   "qs": [
@@ -1688,7 +1701,8 @@
   "intro_dp": {
    "label": "",
    "span": ""
-  }
+  },
+  "hook_b": "Plaster pehle ya wiring? Socho."
  },
  {
   "ep": 19,
@@ -1697,7 +1711,7 @@
    "GREEN",
    "BUILDING"
   ],
-  "hook": "Bina AC thanda ghar?",
+  "hook": "Bina AC thanda ghar? Possible hai.",
   "ask": "Tum apne ghar mein kaunsa green idea lagaoge?",
   "next": "Next: Naya season jald hi",
   "qs": [
@@ -1781,7 +1795,8 @@
    "alt": 55,
    "oh": 120,
    "label": ""
-  }
+  },
+  "hook_b": "Bijli ka bill aadha, sirf design se."
  },
  {
   "ep": 20,
@@ -1871,7 +1886,8 @@
     "dg": "none",
     "dp": {}
    }
-  ]
+  ],
+  "hook_b": "Ramp galat bana to kisi ka rasta band."
  },
  {
   "ep": 21,
@@ -4488,7 +4504,7 @@
    "KAUNSA",
    "SYSTEM?"
   ],
-  "hook": "Building khadi kaise rehti hai? 6 sawaal.",
+  "hook": "Ek column hatao, building giregi? Socho.",
   "ask": "Kaunsa system samajh aaya?",
   "next": "Next: Naya quiz kal",
   "intro_dg": "truss",
@@ -4570,7 +4586,8 @@
     "dg": "dome",
     "dp": {}
    }
-  ]
+  ],
+  "hook_b": "Load kahan jaata hai? 6 sawaal."
  },
  {
   "ep": 51,
@@ -5271,7 +5288,7 @@
    "PLAN",
    "PADHNA SEEKHO"
   ],
-  "hook": "Plan ki lines kya bolti hain?",
+  "hook": "Plan ki ek line galat padhi = galat deewar.",
   "ask": "Score comment karo",
   "next": "Next: Naya quiz kal",
   "intro_dg": "plan",
@@ -5361,7 +5378,8 @@
      "hl": "N"
     }
    }
-  ]
+  ],
+  "hook_b": "Plan ki lines kya bolti hain? Test do."
  },
  {
   "ep": 59,
@@ -5867,7 +5885,7 @@
    "PLOT",
    "KA HISAAB"
   ],
-  "hook": "Plot pe kitna bana sakte ho?",
+  "hook": "Plot 200 m². Kitna bana sakte ho? Socho.",
   "ask": "Score batao",
   "next": "Next: Material sense",
   "intro_dg": "plot",
@@ -5961,7 +5979,8 @@
      "hl": "W"
     }
    }
-  ]
+  ],
+  "hook_b": "FAR galat samjha = naksha reject."
  },
  {
   "ep": 65,
