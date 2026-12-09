@@ -265,10 +265,21 @@ def D_drain(p):
     P += arrow((300, 250), (600, 285), BLUE, 3) + [("text", (450, 450), p.get("label", "1:40 slope"), 34, GOLD), ("text", (860, 330), p.get("drop", "drop ?"), 30, WHITE)]
     return P
 def D_none(p): return []
+def D_bsec(p):
+    """Beam / slab cross-section: concrete outline, stirrup, bottom + top bars, cover dimension, b x D labels."""
+    x0, x1, y0, y1 = 300, 600, 80, 500; c = 36
+    P = [("rect", (x0, y0, x1, y1), LINE, 5, (55, 58, 70)), ("rect", (x0 + c, y0 + c, x1 - c, y1 - c), DIM, 3, None)]
+    nb, nt = int(p.get("nb", 3)), int(p.get("nt", 2))
+    for i in range(nb): x = x0 + c + 22 + i * (x1 - x0 - 2 * c - 44) / max(1, nb - 1); P += [("circle", (x, y1 - c - 22, 12), GOLD, 12)]
+    for i in range(nt): x = x0 + c + 22 + i * (x1 - x0 - 2 * c - 44) / max(1, nt - 1); P += [("circle", (x, y0 + c + 22, 9), WHITE, 9)]
+    P += dim(x0, x1, y1 + 60, p.get("b", "b"), DIM) + [("text", (x1 + 110, (y0 + y1) / 2 - 20), p.get("d", "D"), 34, DIM)]
+    if p.get("cover"): P += [("line", [(x0 - 40, y1), (x0 - 40, y1 - c)], GOLD, 4), ("text", (x0 - 130, y1 - 60), p["cover"], 32, GOLD)]
+    if p.get("label"): P += [("text", ((x0 + x1) / 2, y0 - 60), p["label"], 34, WHITE)]
+    return P
 DIAG = dict(beam_udl=D_beam_udl, cantilever=D_cantilever, stair=D_stair, bond=D_bond, sun=D_sun, compass=D_compass, plot=D_plot, scale=D_scale,
             arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none,
             plan=D_plan, fsection=D_floor_section, grid=D_grid, ramp=D_ramp, window=D_window, tank=D_tank, parking=D_parking, lintel=D_lintel,
-            wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain)
+            wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain, bsec=D_bsec)
 for _k in list(DIAG): DIAG[_k] = (lambda f: (lambda p: _fit(f(p))))(DIAG[_k])
 
 LW = 1.5

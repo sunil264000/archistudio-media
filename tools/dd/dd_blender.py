@@ -62,6 +62,11 @@ for i, ly in enumerate(spec["layers"]):
         bpy.ops.object.origin_set(type="ORIGIN_GEOMETRY", center="BOUNDS"); o.select_set(False)
     else:
         o = L.box((xa + xb) / 2, (y0 + y1) / 2, z0, xb - xa, y1 - y0, z1 - z0, M.get(ly["mat"], M["concrete"]), name=ly["name"])
+    if ly.get("rot_y") is not None:  # tilted layer (e.g. stair waist slab): rotate about a shared pivot [x, z]
+        px, pz = ly.get("pivot", [0.0, 0.0]); sc.cursor.location = (px, 0.0, pz)
+        bpy.ops.object.select_all(action="DESELECT"); o.select_set(True); bpy.context.view_layer.objects.active = o
+        bpy.ops.object.origin_set(type="ORIGIN_CURSOR"); o.select_set(False)
+        o.rotation_euler[1] = math.radians(float(ly["rot_y"]))
     base_z = o.location.z
     bpy.context.view_layer.objects.active = o; o.select_set(True)
     bpy.ops.object.mode_set(mode="EDIT"); bpy.ops.mesh.select_all(action="SELECT"); bpy.ops.uv.cube_project(cube_size=1.0, scale_to_bounds=False, correct_aspect=False); bpy.ops.object.mode_set(mode="OBJECT"); o.select_set(False)
@@ -110,7 +115,7 @@ for f in range(1, NF + 1):
         if not ly.get("label"): continue
         y0, y1 = ly["y"]; z0, z1 = ly["z"]
         xa, xb = ly.get("x", [-lx / 2, lx / 2]); ax = ly.get("ax", xb)
-        p = Vector((ax, ly.get("ay", (y0 + y1) / 2), (z0 + z1) / 2)); p.z += o.location.z - base_zs[ly['name']]
+        p = Vector((ax, ly.get("ay", (y0 + y1) / 2), ly.get("az", (z0 + z1) / 2))); p.z += o.location.z - base_zs[ly['name']]
         c = world_to_camera_view(sc, cam, p); row[ly["name"]] = [round(c.x, 4), round(1 - c.y, 4)]
     anchors[f] = row
     if (not only or f in only) and f >= start and not os.path.exists(f"{out}/f_{f:04d}.png"):

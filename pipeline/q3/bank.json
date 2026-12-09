@@ -6346,5 +6346,121 @@
     "dp": {}
    }
   ]
+ },
+ {
+  "ep": 69,
+  "short": "BEAM SECTION",
+  "title": [
+   "BEAM KA",
+   "SECTION"
+  ],
+  "hook": "Beam ko beech se kaato. Andar kya dikhega?",
+  "ask": "Score comment karo",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "bsec",
+  "intro_dp": {
+   "nb": 3,
+   "nt": 2,
+   "b": "b",
+   "d": "D"
+  },
+  "qs": [
+   {
+    "q": "Beam 230 mm chaudi, cover 25 mm dono side. Andar ki chaudai?",
+    "o": [
+     "205 mm",
+     "180 mm",
+     "230 mm"
+    ],
+    "a": 1,
+    "e": "230 − 25 − 25 = 180 mm",
+    "dg": "bsec",
+    "dp": {
+     "b": "230",
+     "d": "D",
+     "cover": "25",
+     "nb": 3,
+     "nt": 2
+    }
+   },
+   {
+    "q": "Span 4.5 m, thumb rule depth ≈ span/12. Depth?",
+    "o": [
+     "225 mm",
+     "450 mm",
+     "375 mm"
+    ],
+    "a": 2,
+    "e": "4500 ÷ 12 = 375 mm",
+    "dg": "beam_udl",
+    "dp": {
+     "span": "4.5 m"
+    }
+   },
+   {
+    "q": "3 bars × 16 mm. Steel area lagbhag?",
+    "o": [
+     "603 mm²",
+     "201 mm²",
+     "48 mm²"
+    ],
+    "a": 0,
+    "e": "3 × π × 8² ≈ 603 mm²",
+    "dg": "bsec",
+    "dp": {
+     "b": "b",
+     "d": "D",
+     "nb": 3,
+     "nt": 2,
+     "label": "3 × 16 mm ?"
+    }
+   },
+   {
+    "q": "Concrete cover kyun dete hain?",
+    "o": [
+     "Sundar dikhe",
+     "Steel ko jung + aag se bachaye",
+     "Beam halki ho"
+    ],
+    "a": 1,
+    "e": "Nami aur aag steel tak na pahunche",
+    "dg": "bsec",
+    "dp": {
+     "b": "b",
+     "d": "D",
+     "cover": "cover ?",
+     "nb": 3,
+     "nt": 2
+    }
+   },
+   {
+    "q": "Stirrups ka main kaam?",
+    "o": [
+     "Shear rokna",
+     "Beam lambi karna",
+     "Paint pakadna"
+    ],
+    "a": 0,
+    "e": "Diagonal (shear) cracks ko rokte hain",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Slab 4 m × 9 m. Kaunsa slab?",
+    "o": [
+     "Two-way",
+     "Flat",
+     "One-way"
+    ],
+    "a": 2,
+    "e": "9 ÷ 4 = 2.25 > 2 → one-way",
+    "dg": "slab",
+    "dp": {
+     "kind": "one",
+     "label": "9 ÷ 4 = ?",
+     "ly": "9 m"
+    }
+   }
+  ]
  }
 ]
