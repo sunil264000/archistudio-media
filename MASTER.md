@@ -369,3 +369,10 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 - Post ids for everything scheduled are in `state/schedule_ids.json`.
 - Daily cloud task "ArchiStudio daily autopilot" (06:41 IST) continues from here.
 - ae08/ae09 hosting drafts dated 2027-03-01 stay untouched (never publish, never delete).
+
+## Status 2026-12-09 morning (daily cloud autopilot)
+- New 3D scenes in `tools/r3d/scenes.py`: `konark` (chariot wheel: 8 thick + 8 thin spokes, beaded rim, plinth) and `brickwall` (rat-trap bond, stepped cut-away shows the cavity). Note: inside scene code set `o.location` explicitly after `transform_apply` (bpy ops placed rotated cubes at the origin otherwise).
+- New infographics: ig_konark_dial, ig_konark_orient, ig_rattrap, ig_filler. Avoid the "up" move on plates whose graphic sits in the middle band (it slides into the headline); use in/in_slow.
+- ElevenLabs speech results already include per-word times (`words`), so line starts for `state/voice_times.json` can be read from the run status; no separate transcription needed.
+- Scheduled (Metricool): ae12 Konark Dec 13 20:00, ae13 Laurie Baker Dec 14 20:00, q43-q46 Jan 19-22 14:00.
+- Queue end: ae → Dec 30 (ae11) but ae slots Dec 15-27 still empty (next: ae14 onward, keep episode order after ae13 → schedule ae14+ into Dec 15+... ae10/ae11 sit at Dec 28/30, so new ae episodes go after Dec 30 OR fill the empty slots with non-sequenced topics). db → Dec 18 (db06 next, slot Dec 20). cd → Jan 4. q → Jan 22 (q47-q50 next).
