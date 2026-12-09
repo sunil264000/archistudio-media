@@ -454,3 +454,4 @@ Five cloud workers run in parallel, each with its own lock, its own series and i
 | growth | "ArchiStudio growth lane", every 4 h at :12 | `--lane growth` | Trial reels, YouTube long-form, analytics + GROWTH.md lessons, comment replies when a connector exists | trials 18:30, YT long-form 19:00 |
 Archi Quiz stays frozen while tools/pace.py says so. Every lane ends with the feed sync (tools/feed/live_update.py --build).
 Git: always `git pull --rebase` before push. If content/tracker.csv or a state/*.json conflicts, keep BOTH sides' rows/keys (union), never drop another lane's work.
+Live feed tip: getScheduledPosts also returns PUBLISHED posts (providers[].status + publicUrl). Put its data for the last 3 days into /tmp/live.json under "posts" too; live_update.py uses it for instant live links and ERROR flags. Watch for YouTube "Video Uploads per day" quota errors (Metricool's shared API quota; hit once on 2026-12-08 for CD01) and report them.

@@ -4,7 +4,8 @@ The agent pulls two Metricool tables with getAnalyticsDataByMetrics (brandId 865
 and saves the raw `rows` arrays to a JSON file:
   {"ig": rows of [IGRE02, IGRE03, IGRE06, IGRE23, IGRE10, IGRE07, IGRE12, IGRE21],   # time, caption, url, views, likes, comments, saves, shares
    "yt": rows of [YTVP02, YTVP17, YTVP05, YTVP06, YTVP09, YTVP11, YTVP12],          # time, title, url, views, likes, comments, shares
-   "err": {"<id>": ["youtube"]}}                                                      # optional: providers with status ERROR
+   "err": {"<id>": ["youtube"]},                                                      # optional: providers with status ERROR
+   "posts": <getScheduledPosts data for the last 3 days>}                             # optional, best: has PUBLISHED publicUrl + ERROR
 Usage: python3 tools/feed/live_update.py /tmp/live.json [--build]
 Reels are matched by the series name + episode number in the caption / title, so no ids are needed."""
 import json, re, sys, csv, os, subprocess
@@ -37,6 +38,17 @@ for r in src.get("yt", []):
     yst = {k: num(v) for k, v in zip(("yt_views", "yt_likes", "yt_comments", "yt_shares"), r[3:7]) if num(v) is not None}
     if yst: e.setdefault("stats", {}).update(yst)
     seen.add(i)
+# "posts": raw getScheduledPosts data (it also returns PUBLISHED posts with publicUrl, so this is the most real-time source)
+for p in src.get("posts", []):
+    i = rid(p.get("text", "")) or rid((p.get("youtubeData") or {}).get("title", ""))
+    if not i: continue
+    for pr in p.get("providers", []):
+        net, stt = pr.get("network"), pr.get("status")
+        if stt == "PUBLISHED" and pr.get("publicUrl") and net in ("instagram", "youtube"):
+            e = live.setdefault(i, {}); e.setdefault("live", {})[net] = pr["publicUrl"]; seen.add(i)
+            if e.get("err") and net in e["err"]: e["err"].remove(net)
+        elif stt == "ERROR" and net in ("instagram", "youtube") and not (live.get(i, {}).get("live", {}).get(net)):
+            e = live.setdefault(i, {}); e["err"] = sorted(set(e.get("err", [])) | {net})
 for i, provs in (src.get("err") or {}).items():
     e = live.setdefault(i, {}); e["err"] = sorted(set(e.get("err", [])) | set(provs))
 for e in live.values():
