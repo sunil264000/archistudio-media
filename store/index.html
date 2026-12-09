@@ -7,7 +7,13 @@
 <meta name="description" content="AutoCAD course (basic to advanced), 1BHK/2BHK/3BHK working drawing sets, 60-block library, master layer template and an NBC-based planning guide. DXF + PDF, for architecture and interior students.">
 <meta property="og:title" content="Architecture Starter Bundle | The Arch Studio">
 <meta property="og:description" content="Draw like an architect from week one. AutoCAD course + 1/2/3 BHK drawing sets + blocks + template + planning guide.">
-<meta property="og:image" content="/img/og.jpg">
+<meta property="og:image" content="https://sunil264000.github.io/archistudio-media/store/img/og.jpg">
+<meta property="og:type" content="product"><meta property="og:url" content="https://the-arch-studio.vercel.app/">
+<link rel="canonical" href="https://the-arch-studio.vercel.app/">
+<meta name="theme-color" content="#16161a">
+<meta name="keywords" content="AutoCAD course, 2BHK working drawing DXF, 3BHK plan DXF, AutoCAD blocks, layer template, architecture students India, B.Arch, interior design, CAD drafting services">
+<link rel="preload" as="image" href="img/3bhk-working.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Architecture Starter Bundle v1","brand":{"@type":"Brand","name":"The Arch Studio"},"description":"AutoCAD course, 1/2/3BHK working drawing sets, 60 CAD blocks, master layer template and planning guide. DXF + PDF.","image":"https://sunil264000.github.io/archistudio-media/store/img/og.jpg","offers":{"@type":"Offer","price":"299","priceCurrency":"INR","availability":"https://schema.org/InStock","url":"https://the-arch-studio.vercel.app/#buy"}}</script>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -114,6 +120,26 @@ h2 em{color:var(--red)}
 .pricebox s{color:#9c968c}
 .pricebox .btn{width:100%;justify-content:center;margin-top:18px}
 .pricebox small{display:block;color:#a9a399;margin-top:12px;font-size:12.5px}
+/* products */
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px;transition:.25s}
+.prod:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.prod h3{font-size:19px;line-height:1.25}.prod p{font-size:14px;color:#46423b;flex:1}
+.prod .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.prod .pr{font-size:26px;font-weight:700}.prod .pr s{font-size:14px;color:var(--muted);font-weight:400;margin-left:6px}
+.prod.best{background:var(--ink);color:#f2efe9;border-color:var(--ink);grid-column:span 3;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:24px}
+.prod.best p{color:#d7d2c8}.prod.best .pr s{color:#9c968c}
+.badge{display:inline-block;font:500 11px 'JetBrains Mono';letter-spacing:.06em;background:var(--red);color:#fff;padding:4px 10px;border-radius:999px;width:max-content}
+.save{font-size:13px;color:#b8b2a7}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:28px}
+.svc div{border-top:2px solid var(--red);padding-top:16px}.svc h4{font-size:17px;margin-bottom:6px}.svc p{font-size:14px;color:#b8b2a7}
+.svcbox{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:#202026;border:1px solid #33333a;border-radius:18px;padding:30px}
+.svcbox ol{padding-left:18px;color:#d7d2c8;font-size:15px}.svcbox li{padding:6px 0}
+.svcbox form{display:grid;gap:10px}
+.svcbox input,.svcbox select,.svcbox textarea{font:15px Inter;padding:12px 14px;border-radius:10px;border:1px solid #3a3a40;background:#16161a;color:#f2efe9;width:100%}
+.svcbox textarea{min-height:90px;resize:vertical}
+.wa{background:#1f8f4e;color:#fff;box-shadow:none}.wa:hover{background:#18763f}
 /* faq */
 details{border-bottom:1px solid var(--line);padding:20px 4px}
 summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:20px}
@@ -136,16 +162,17 @@ footer a{color:var(--ink);font-weight:600}
  .stats{grid-template-columns:repeat(3,1fr)}.stats div:nth-child(3){border-right:0}.stats div:nth-child(n+4){border-top:1px solid var(--line)}
  .grid,.who,.steps{grid-template-columns:1fr 1fr}.card.big{grid-column:span 2}
  .mods{grid-template-columns:1fr}.mod:nth-child(odd){border-right:0;padding-right:8px}.mod:nth-child(even){padding-left:8px}
+ .prods,.svc{grid-template-columns:1fr 1fr}.prod.best{grid-column:span 2;grid-template-columns:1fr}.svcbox{grid-template-columns:1fr}
  .buy{grid-template-columns:1fr;padding:26px}.buy ul{columns:1}
  section{padding:72px 0}.sticky{display:flex}
 }
-@media(max-width:560px){.grid,.who,.steps{grid-template-columns:1fr}.card.big{grid-column:auto}.stats b{font-size:34px}.sheet2{display:none}}
+@media(max-width:560px){.prods,.svc{grid-template-columns:1fr}.prod.best{grid-column:auto}.grid,.who,.steps{grid-template-columns:1fr}.card.big{grid-column:auto}.stats b{font-size:34px}.sheet2{display:none}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
  <a href="#" class="logo"><i></i>THE ARCH STUDIO</a>
- <div class="links"><a href="#inside">What's inside</a><a href="#preview">Preview</a><a href="#course">Course</a><a href="#faq">FAQ</a></div>
+ <div class="links"><a href="#shop">Shop</a><a href="#preview">Preview</a><a href="#course">Course</a><a href="#services">Hire us</a><a href="#faq">FAQ</a></div>
  <a href="#buy" class="btn btn-red btn-sm">Get the bundle</a>
 </div></nav>
 
@@ -159,8 +186,8 @@ footer a{color:var(--ink);font-weight:600}
   <div class="trust"><span>Instant DXF + PDF</span><span>Opens in AutoCAD / BricsCAD / LibreCAD</span><span>Free v2 update</span></div>
  </div>
  <div style="position:relative">
-  <div class="sheet"><span class="pin">3BHK · WORKING PLAN · 1:50</span><img src="img/3bhk-working.jpg" alt="3BHK working plan with grid, dimensions and door window schedule"></div>
-  <img class="sheet2" src="img/course-module.jpg" alt="AutoCAD course module page">
+  <div class="sheet"><span class="pin">3BHK · WORKING PLAN · 1:50</span><img fetchpriority="high" width="1400" height="990" src="img/3bhk-working.jpg" alt="3BHK working plan with grid, dimensions and door window schedule"></div>
+  <img class="sheet2" loading="lazy" width="900" height="636" src="img/course-module.jpg" alt="AutoCAD course module page">
  </div>
 </div></header>
 
@@ -184,10 +211,15 @@ footer a{color:var(--ink);font-weight:600}
  </div>
 </div></section>
 
+<section id="shop" style="padding-top:0"><div class="wrap">
+ <div class="head reveal"><h2>Buy the bundle, or just <em>what you need.</em></h2><p>Every item is a separate instant download. The bundle has all of them for less than half the total.</p></div>
+ <div class="prods reveal" id="prods"></div>
+</div></section>
+
 <section id="preview" class="dark"><div class="wrap">
  <div class="head reveal"><h2>See the actual <em>sheets.</em></h2><p>Real pages from the bundle. Tap an image to zoom. (Watermark appears only on this preview.)</p></div>
  <div class="tabs" id="tabs"></div>
- <div class="viewer" id="viewer"><img id="vimg" src="img/3bhk-working.jpg" alt=""></div>
+ <div class="viewer" id="viewer"><img id="vimg" loading="lazy" src="img/3bhk-working.jpg" alt=""></div>
  <p class="cap" id="vcap"></p>
 </div></section>
 
@@ -209,9 +241,9 @@ footer a{color:var(--ink);font-weight:600}
 <section style="padding-top:0"><div class="wrap">
  <div class="head reveal"><h2>How buying <em>works.</em></h2><p>Simple and personal while we're small.</p></div>
  <div class="steps reveal">
-  <div class="step"><h4>Tap “Get the bundle”</h4><p>You'll reach our checkout (or Instagram DM while checkout is being set up).</p></div>
+  <div class="step"><h4>Tap “Get the bundle”</h4><p>Pick the bundle or a single item. You'll reach checkout (or WhatsApp while checkout is being set up).</p></div>
   <div class="step"><h4>Pay by UPI / card</h4><p>One-time payment. No subscription.</p></div>
-  <div class="step"><h4>Get your download</h4><p>Your private download link (zip, about 12 MB) arrives on email or Instagram.</p></div>
+  <div class="step"><h4>Get your download</h4><p>Your private download link arrives on email or WhatsApp. Bundle zip is about 12 MB.</p></div>
   <div class="step"><h4>Free updates</h4><p>v2 adds a Chandigarh module. Buyers of v1 get it free.</p></div>
  </div>
 </div></section>
@@ -237,6 +269,38 @@ footer a{color:var(--ink);font-weight:600}
  </div>
 </div></section>
 
+<section id="services" class="dark"><div class="wrap">
+ <div class="head reveal"><h2>Need drawings made? <em>We'll draw them.</em></h2><p>Same standard as the bundle: clean layers, correct dimensions, plotted sheets. For homeowners, contractors, interior designers and offices.</p></div>
+ <div class="svc reveal">
+  <div><h4>Sketch / PDF to CAD</h4><p>Hand sketches, scanned plans or old PDFs redrawn as accurate, layered DWG/DXF.</p></div>
+  <div><h4>Working drawing sets</h4><p>Plans, sections, elevations, door-window schedules and dimensioned sheets ready to plot.</p></div>
+  <div><h4>Furniture + interior layouts</h4><p>Room-by-room layouts with standard clearances, ceiling and flooring plans.</p></div>
+  <div><h4>3D model + views</h4><p>Revit / SketchUp model with exterior and interior views from Lumion or Enscape.</p></div>
+  <div><h4>Elevation design</h4><p>Front elevation options for houses and small buildings, drawn and modelled.</p></div>
+  <div><h4>Drafting support</h4><p>Ongoing CAD help for architects and interior firms who need extra hands.</p></div>
+ </div>
+ <div class="svcbox reveal">
+  <div>
+   <div class="mono" style="color:#9c968c;margin-bottom:10px">How it works</div>
+   <ol>
+    <li>Send your sketch, plot size or requirement.</li>
+    <li>Get a fixed quote for the whole project. No hourly billing.</li>
+    <li>30% advance to start; larger projects paid in milestones.</li>
+    <li>Review drafts and ask for changes.</li>
+    <li>Receive editable DWG/DXF (or Revit/SketchUp) + PDF files.</li>
+   </ol>
+  </div>
+  <form id="qform">
+   <div class="mono" style="color:#9c968c">Get a quote on WhatsApp</div>
+   <input name="n" placeholder="Your name" required>
+   <select name="s"><option>Sketch / PDF to CAD</option><option>Working drawing set</option><option>Furniture / interior layout</option><option>3D model + views</option><option>Elevation design</option><option>Drafting support</option><option>Something else</option></select>
+   <textarea name="d" placeholder="Plot size, number of floors, what you have (sketch/PDF), deadline"></textarea>
+   <button class="btn wa" type="submit">Send on WhatsApp →</button>
+   <a class="mono" style="color:#b8b2a7" href="https://ig.me/m/the.arch_studio_" target="_blank" rel="noopener">or message us on Instagram</a>
+  </form>
+ </div>
+</div></section>
+
 <section id="faq" style="padding-top:0"><div class="wrap">
  <div class="head reveal"><h2>Questions.</h2></div>
  <details><summary>Which software do I need?</summary><p>Any CAD software that opens DXF: AutoCAD (any recent version), BricsCAD, DraftSight or free LibreCAD. In AutoCAD, open the DXF and Save As DWG. PDFs open on any phone or laptop.</p></details>
@@ -244,6 +308,8 @@ footer a{color:var(--ink);font-weight:600}
  <details><summary>I'm a complete beginner. Is the course enough?</summary><p>Yes. Module 01 starts with units and coordinates. By module 12 you redraw the full 2BHK set yourself and compare it with ours.</p></details>
  <details><summary>Can I use the blocks and template in my college or client work?</summary><p>Yes, that's what they're for. You just can't resell, re-upload or share the files themselves.</p></details>
  <details><summary>What if a file doesn't open?</summary><p>Message us on Instagram and we'll fix it or send another format. If we can't make it work for you, we'll refund you.</p></details>
+ <details><summary>Can I buy just one file?</summary><p>Yes. Every item in the shop is sold on its own. If you later want the full bundle, message us and we'll adjust what you already paid.</p></details>
+ <details><summary>Is the free sample really free?</summary><p>Yes. It has 4 course pages and a planning-standards page, no sign-up needed. It shows exactly how the paid files are made.</p></details>
  <details><summary>What's coming in v2?</summary><p>A Chandigarh module (Le Corbusier's sectors and buildings as drawings) and more detail sheets. Free for everyone who bought v1.</p></details>
 </div></section>
 
@@ -256,17 +322,36 @@ footer a{color:var(--ink);font-weight:600}
 <div class="lb" id="lb"><img id="lbimg" alt=""></div>
 
 <script>
-// ---- settings: change these two lines only ----
+// ---- settings: edit prices and paste payment links here ----
 const CONFIG = {
-  price: 299, mrp: 999,
-  // Paste your Razorpay / Instamojo / Gumroad payment link here. Until then, buyers are sent to Instagram DM.
-  payLink: "",
-  instagram: "https://ig.me/m/the.arch_studio_"
+  price: 299, mrp: 999,                       // bundle
+  payLink: "",                                // bundle payment link (Razorpay / Instamojo / Gumroad)
+  whatsapp: "917717221111",
+  instagram: "https://ig.me/m/the.arch_studio_",
+  products: [
+    // id, name, what's inside, price, mrp, payment link ("" = WhatsApp order)
+    { id:"course", name:"AutoCAD Course + 8 practice DXFs", desc:"12 modules, basic to advanced, with START/TARGET practice files and self-checks.", price:149, mrp:399, link:"" },
+    { id:"3bhk", name:"3BHK Drawing Set", desc:"Working plan, furniture plan, section + elevation. DXF + PDF on A1.", price:99, mrp:299, link:"" },
+    { id:"2bhk", name:"2BHK Drawing Set", desc:"Working plan, furniture plan, section + elevation. DXF + PDF.", price:79, mrp:249, link:"" },
+    { id:"1bhk", name:"1BHK Drawing Set", desc:"Working plan, furniture plan, section + elevation. DXF + PDF.", price:49, mrp:149, link:"" },
+    { id:"blocks", name:"60 Blocks + Master Layer Template", desc:"Standard-size blocks and a 37-layer template with text, dim styles and title block.", price:99, mrp:299, link:"" },
+    { id:"guide", name:"Planning Guide + 101 Terms", desc:"Brief to plan in 8 steps, NBC 2016 room sizes, clearances and design terms.", price:79, mrp:199, link:"" }
+  ]
 };
+const wa = t => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+const orderLink = (name, price, link) => link || wa(`Hi The Arch Studio, I want to buy: ${name} (₹${price}). How do I pay?`);
 document.querySelectorAll('.p-now').forEach(e => e.textContent = CONFIG.price);
 document.querySelectorAll('.p-mrp').forEach(e => e.textContent = CONFIG.mrp);
-document.querySelectorAll('.buy-link').forEach(a => a.href = CONFIG.payLink || CONFIG.instagram);
+const bundleLink = orderLink("Starter Bundle v1 (all files)", CONFIG.price, CONFIG.payLink);
+document.querySelectorAll('.buy-link').forEach(a => a.href = bundleLink);
 document.querySelectorAll('a[href="#buy"]').forEach(a => { if (CONFIG.payLink) { a.href = CONFIG.payLink; a.target = "_blank"; } });
+const total = CONFIG.products.reduce((t, p) => t + p.price, 0);
+document.getElementById('prods').innerHTML =
+  `<div class="prod best"><div><span class="badge">BEST VALUE · ALL 6 ITEMS</span><h3 style="font-size:26px;margin:12px 0 8px">Starter Bundle v1</h3><p>Everything below in one zip: course, all three BHK sets, blocks, template and planning guide. Free v2 update.</p></div>
+   <div><div class="pr">₹${CONFIG.price}<s>₹${CONFIG.mrp}</s></div><div class="save">You save ₹${total - CONFIG.price} vs buying separately</div><a class="btn btn-red" style="margin-top:12px;width:100%;justify-content:center" href="${bundleLink}" target="_blank" rel="noopener">Get the bundle →</a></div></div>` +
+  CONFIG.products.map(p => `<div class="prod"><h3>${p.name}</h3><p>${p.desc}</p><div class="row"><div class="pr">₹${p.price}<s>₹${p.mrp}</s></div><a class="btn btn-ghost btn-sm" href="${orderLink(p.name, p.price, p.link)}" target="_blank" rel="noopener">Buy</a></div></div>`).join('');
+document.getElementById('qform').onsubmit = e => { e.preventDefault(); const f = e.target;
+  window.open(wa(`Hi The Arch Studio, I need a quote.\nName: ${f.n.value}\nService: ${f.s.value}\nDetails: ${f.d.value}`), '_blank'); };
 
 const gallery = [
   ["3BHK working plan", "img/3bhk-working.jpg", "Grid A-E / 1-7, three dimension chains, door & window tags, schedule and construction notes. Sheet 3BHK-01 at 1:50 on A1."],
