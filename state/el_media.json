@@ -322,5 +322,12 @@
   "metricool_post": 461476807,
   "hosted": "metricool",
   "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-9259613670642391617.mp4"
+ },
+ "db09": {
+  "voice_gen": "MD4iNy71GnbS4aK7ocak",
+  "voice_flow": "Olj3bTSnUzhivNfzvIKX",
+  "voice_node": "zP1GIEYx32YbQEdG5Wdy",
+  "style": "v3",
+  "credits": 568
  }
 }

@@ -1,0 +1,169 @@
+{
+ "series": "Drawing Basics",
+ "ep": 9,
+ "voice_dur": 38.96,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 6.72,
+   "roman": "Site plan aur floor plan same nahi hain... galat sheet lagayi, to jury turant pakad legi."
+  },
+  {
+   "t0": 6.76,
+   "t1": 12.440000000000001,
+   "roman": "Floor plan: building ke andar. Kamre, deewarein, darwaze, sab detail mein."
+  },
+  {
+   "t0": 12.48,
+   "t1": 17.48,
+   "roman": "Site plan: poora plot, upar se. Building yahan sirf ek outline hai."
+  },
+  {
+   "t0": 17.52,
+   "t1": 22.68,
+   "roman": "Saath mein plot ki boundary... aur boundary se building ki doori, yaani setback."
+  },
+  {
+   "t0": 22.72,
+   "t1": 26.12,
+   "roman": "North arrow zaroori, aur saamne wali sadak ka naam bhi."
+  },
+  {
+   "t0": 26.16,
+   "t1": 32.37,
+   "roman": "Isliye site plan ka scale chhota hota hai... aksar 1:200 ya 1:500."
+  },
+  {
+   "t0": 32.41,
+   "t1": 36.300000000000004,
+   "roman": "Ek line mein: floor plan andar ka, site plan bahar ka."
+  },
+  {
+   "t0": 36.34,
+   "t1": 38.92,
+   "roman": "Save karo... pehli submission mein kaam aayega."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 6.71,
+   "head": "SITE vs FLOOR|SAME NAHI!",
+   "size": 130,
+   "y": 300,
+   "ink": true
+  },
+  {
+   "t0": 6.779999999999999,
+   "t1": 12.43,
+   "head": "FLOOR PLAN",
+   "sub": "building ke andar",
+   "size": 170
+  },
+  {
+   "t0": 12.5,
+   "t1": 17.47,
+   "head": "SITE PLAN",
+   "sub": "poora plot, upar se",
+   "size": 180
+  },
+  {
+   "t0": 17.54,
+   "t1": 22.669999999999998,
+   "head": "SETBACK",
+   "sub": "boundary se doori",
+   "size": 190
+  },
+  {
+   "t0": 22.74,
+   "t1": 26.11,
+   "head": "NORTH + SADAK",
+   "size": 150
+  },
+  {
+   "t0": 26.18,
+   "t1": 32.36,
+   "head": "1:200 · 1:500",
+   "sub": "chhota scale",
+   "size": 160
+  },
+  {
+   "t0": 32.43,
+   "t1": 36.290000000000006,
+   "head": "ANDAR vs BAHAR",
+   "size": 150
+  },
+  {
+   "t0": 36.36000000000001,
+   "t1": 38.910000000000004,
+   "head": "SAVE KARO",
+   "sub": "pehli submission ke liye",
+   "size": 170
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.76,
+   "img": "ig_db_site_vs",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 6.76,
+   "t1": 12.48,
+   "img": "ig_db_site_floor",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.48,
+   "t1": 17.52,
+   "img": "ig_db_site_outline",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 17.52,
+   "t1": 22.72,
+   "img": "ig_db_site_setback",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 22.72,
+   "t1": 26.16,
+   "img": "ig_db_site_north",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.16,
+   "t1": 32.41,
+   "img": "ig_db_site_scale",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 32.41,
+   "t1": 36.34,
+   "img": "ig_db_site_vs",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 36.34,
+   "t1": 42.36,
+   "img": "ig_db_site_north",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 10",
+  "next_sub": "Detailing kya hota hai?",
+  "ask": "Site plan kis scale pe banate ho?"
+ }
+}

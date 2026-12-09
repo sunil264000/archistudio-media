@@ -333,6 +333,66 @@ def ig_db_stair_dn():
 
 ALL += [ig_sector_dims, ig_sector_inside, ig_sector_v3, ig_sector_entries, ig_sector_green, ig_sector_bazaar,
         ig_db_stair_cut, ig_db_stair_break, ig_db_stair_dashed, ig_db_stair_arrow, ig_db_stair_num, ig_db_stair_dn]
+
+# ---------- Drawing Basics 09: site plan vs floor plan ----------
+def mini_floor(d, ox, oy, s, lab=True):
+    for r in ((0, 0, 6, 4.5), (6, 0, 10, 4.5), (0, 4.5, 4, 8), (4, 4.5, 10, 8)):
+        d.rectangle([ox + r[0] * s, oy + r[1] * s, ox + r[2] * s, oy + r[3] * s], outline=INKC, width=6)
+    d.arc([ox + 4 * s - 1.2 * s, oy + 4.5 * s - 1.2 * s, ox + 4 * s + 1.2 * s, oy + 4.5 * s + 1.2 * s], 0, 90, fill=INKC, width=2)
+    if lab:
+        for n, x, y in (("LIVING", 3, 2.2), ("BED", 8, 2.2), ("KITCHEN", 2, 6.2), ("BED 2", 7, 6.2)): plab(d, (ox + x * s, oy + y * s), n, 18, INKC, "mm")
+def site(d, stage, x0=380, y0=862, w=360, h=196):
+    d.rectangle([x0, y0, x0 + w, y0 + h], outline=RED2, width=4)                       # plot boundary
+    for x in range(int(x0), int(x0 + w), 22): d.line([(x, y0), (x + 10, y0)], fill=PAPER, width=5)   # dashed boundary look
+    bx0, by0, bx1, by1 = x0 + 60, y0 + 40, x0 + 250, y0 + 160
+    d.rectangle([bx0, by0, bx1, by1], fill=(200, 196, 184), outline=INKC, width=5)
+    for k in range(-120, int(bx1 - bx0), 18):           # hatch clipped to the building
+        xa, xb = bx0 + k, bx0 + k + 120; ya, yb = by1, by0
+        if xa < bx0: ya = by1 - (bx0 - xa); xa = bx0
+        if xb > bx1: yb = by0 + (xb - bx1); xb = bx1
+        if xa < xb: d.line([(xa, ya), (xb, yb)], fill=(160, 156, 146), width=1)
+    d.rectangle([bx0, by0, bx1, by1], outline=INKC, width=5)
+    if stage >= 2:   # setbacks
+        for (a, b) in (((x0, (by0 + by1) / 2), (bx0, (by0 + by1) / 2)), (((bx0 + bx1) / 2, y0), ((bx0 + bx1) / 2, by0)), ((bx1, (by0 + by1) / 2 + 30), (x0 + w, (by0 + by1) / 2 + 30))):
+            d.line([a, b], fill=RED2, width=3)
+            for p in (a, b): d.ellipse([p[0] - 5, p[1] - 5, p[0] + 5, p[1] + 5], fill=RED2)
+    if stage >= 3:   # road + north arrow
+        d.rectangle([x0 - 70, y0 - 10, x0 - 18, y0 + h + 10], fill=(90, 90, 96))
+        for yy in range(int(y0), int(y0 + h), 30): d.line([(x0 - 44, yy), (x0 - 44, yy + 14)], fill=PAPER, width=3)
+        nx, ny = x0 + w + 90, y0 + 110
+        d.polygon([(nx, ny - 80), (nx - 26, ny), (nx, ny - 20), (nx + 26, ny)], fill=INKC); plab(d, (nx, ny - 104), "N", 34, INKC, "mm", ANTON)
+def ig_db_site_vs():
+    im, d = paper(); mini_floor(d, 250, 880, 18, lab=False); site(d, 1, x0=540, w=300, h=180, y0=872)
+    plab(d, (340, 1420), "FLOOR PLAN", 40, INKC, "mm", ANTON); plab(d, (690, 1420), "SITE PLAN", 40, RED2, "mm", ANTON)
+    plab(d, (340, 1470), "andar", 28, INKC, "mm"); plab(d, (690, 1470), "bahar", 28, RED2, "mm")
+    save(im, "ig_db_site_vs")
+def ig_db_site_floor():
+    im, d = paper(); mini_floor(d, 420, 866, 24, lab=False)
+    for n, x, y in (("LIVING", 3, 2.2), ("BED", 8, 2.2), ("KITCHEN", 2, 6.2), ("BED 2", 7, 6.2)): plab(d, (420 + x * 24, 866 + y * 24), n, 17, INKC, "mm")
+    for k, t in enumerate(("kamre", "deewarein", "darwaze")): plab(d, (260 + k * 280, 1420), t, 36, INKC, "mm", ANTON)
+    save(im, "ig_db_site_floor")
+def ig_db_site_outline():
+    im, d = paper(); site(d, 1)
+    plab(d, (540, 1400), "building = sirf outline", 34, INKC, "mm"); plab(d, (540, 1460), "poora plot, upar se", 30, RED2, "mm")
+    save(im, "ig_db_site_outline")
+def ig_db_site_setback():
+    im, d = paper(); site(d, 2)
+    y = 1420; d.line([(260, y), (820, y)], fill=RED2, width=4); d.rectangle([540, y - 50, 820, y + 50], fill=(200, 196, 184), outline=INKC, width=4)
+    d.line([(260, y - 60), (260, y + 60)], fill=RED2, width=6); plab(d, (400, y - 40), "setback", 32, RED2, "mm")
+    save(im, "ig_db_site_setback")
+def ig_db_site_north():
+    im, d = paper(); site(d, 3)
+    plab(d, (330, 1420), "N  north arrow", 34, INKC, "mm"); plab(d, (760, 1420), "sadak ka naam", 34, INKC, "mm")
+    save(im, "ig_db_site_north")
+def ig_db_site_scale():
+    im, d = paper(); site(d, 3)
+    for k, (t, L) in enumerate((("1 : 200", 500), ("1 : 500", 200))):
+        y = 1385 + k * 75; x0 = 330
+        d.rectangle([x0, y, x0 + L, y + 22], outline=INKC, width=3)
+        for j in range(5): d.rectangle([x0 + j * L / 5, y, x0 + (j + 0.5) * L / 5, y + 22], fill=INKC)
+        plab(d, (x0 - 20, y + 11), t, 30, RED2, "rm", ANTON)
+    save(im, "ig_db_site_scale")
+ALL += [ig_db_site_vs, ig_db_site_floor, ig_db_site_outline, ig_db_site_setback, ig_db_site_north, ig_db_site_scale]
 if __name__ == "__main__":
     names = sys.argv[1:]
     for fn in ALL:

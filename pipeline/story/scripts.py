@@ -445,3 +445,13 @@ S["db08"] = dict(series="DRAWING BASICS", ep=8, title="Staircase plan mein kaise
  ("Upar wali floor ke plan mein, wahi seedhi DN arrow ke saath aati hai.", "ऊपर वाली floor के plan में, वही सीढ़ी DN arrow के साथ आती है।", ["DN"]),
  ("Save karo... agli sheet pe kaam aayega.", "[warm] Save करो... अगली sheet पे काम आएगा।", ["Save"]),
 ])
+S["db09"] = dict(series="DRAWING BASICS", ep=9, title="Site plan vs floor plan", lines=[
+ ("Site plan aur floor plan same nahi hain... galat sheet lagayi, to jury turant pakad legi.", "[intrigued] Site plan और floor plan same नहीं हैं... गलत sheet लगाई, तो jury तुरंत पकड़ लेगी।", ["same", "jury"]),
+ ("Floor plan: building ke andar. Kamre, deewarein, darwaze, sab detail mein.", "Floor plan: building के अंदर। कमरे, दीवारें, दरवाज़े, सब detail में।", ["andar."]),
+ ("Site plan: poora plot, upar se. Building yahan sirf ek outline hai.", "Site plan: पूरा plot, ऊपर से। Building यहाँ सिर्फ़ एक outline है।", ["plot,", "outline"]),
+ ("Saath mein plot ki boundary... aur boundary se building ki doori, yaani setback.", "साथ में plot की boundary... और boundary से building की दूरी, यानी setback।", ["boundary", "setback."]),
+ ("North arrow zaroori, aur saamne wali sadak ka naam bhi.", "North arrow ज़रूरी, और सामने वाली सड़क का नाम भी।", ["North", "sadak"]),
+ ("Isliye site plan ka scale chhota hota hai... aksar 1:200 ya 1:500.", "इसलिए site plan का scale छोटा होता है... अक्सर one is to two hundred, या one is to five hundred।", ["chhota", "1:500."]),
+ ("Ek line mein: floor plan andar ka, site plan bahar ka.", "[excited] एक line में: floor plan अंदर का, site plan बाहर का।", ["andar", "bahar"]),
+ ("Save karo... pehli submission mein kaam aayega.", "[warm] Save करो... पहली submission में काम आएगा।", ["Save"]),
+])

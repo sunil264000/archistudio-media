@@ -1,0 +1,65 @@
+{
+ "dur": 42.36,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 38.96,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.76,
+   "img": "ig_db_site_vs",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 6.76,
+   "t1": 12.48,
+   "img": "ig_db_site_floor",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.48,
+   "t1": 17.52,
+   "img": "ig_db_site_outline",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 17.52,
+   "t1": 22.72,
+   "img": "ig_db_site_setback",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 22.72,
+   "t1": 26.16,
+   "img": "ig_db_site_north",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.16,
+   "t1": 32.41,
+   "img": "ig_db_site_scale",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 32.41,
+   "t1": 36.34,
+   "img": "ig_db_site_vs",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 36.34,
+   "t1": 42.36,
+   "img": "ig_db_site_north",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": null
+}

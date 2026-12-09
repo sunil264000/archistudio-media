@@ -273,6 +273,16 @@ PLANS = {
    ("ig_db_stair_dn", "in", "UPAR = DN", C(sub="same seedhi", size=190)),
    ("ig_db_stair_num", "in", "SAVE KARO", C(sub="agli sheet ke liye", size=170))],
    end=dict(next_head="DB 09", next_sub="Site plan vs floor plan", ask="Seedhi mein kitne steps?")),
+ "db09": dict(plan=[
+   ("ig_db_site_vs", "in_fast", "SITE vs FLOOR|SAME NAHI!", C(size=130, y=300, ink=True)),
+   ("ig_db_site_floor", "in", "FLOOR PLAN", C(sub="building ke andar", size=170)),
+   ("ig_db_site_outline", "in_slow", "SITE PLAN", C(sub="poora plot, upar se", size=180)),
+   ("ig_db_site_setback", "in", "SETBACK", C(sub="boundary se doori", size=190)),
+   ("ig_db_site_north", "in", "NORTH + SADAK", C(size=150)),
+   ("ig_db_site_scale", "in_slow", "1:200 · 1:500", C(sub="chhota scale", size=160)),
+   ("ig_db_site_vs", "in", "ANDAR vs BAHAR", C(size=150)),
+   ("ig_db_site_north", "in", "SAVE KARO", C(sub="pehli submission ke liye", size=170))],
+   end=dict(next_head="DB 10", next_sub="Detailing kya hota hai?", ask="Site plan kis scale pe banate ho?")),
 }
 
 if __name__ == "__main__":
