@@ -63,7 +63,7 @@ video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;backgrou
 <button class="newpill" id="newpill"></button>
 <script>
 {
-const S0={cd:['Chandigarh Decoded','var(--cd)'],q:['Archi Quiz','var(--q)'],ae:['Architecture Explained','var(--ae)'],db:['Drawing Basics','var(--db)'],dd:['Detail Decoded','#c8102e'],b30:['Building in 30','#9b59b6'],p3d:['Plan to 3D','#2ecc71'],mf:['Myth vs Fact','#ff8fab']};
+const S0={cd:['Chandigarh Decoded','var(--cd)'],q:['Archi Quiz','var(--q)'],ae:['Architecture Explained','var(--ae)'],db:['Drawing Basics','var(--db)'],dd:['Detail Decoded','#c8102e'],b30:['Building in 30','#9b59b6'],p3d:['Plan to 3D','#2ecc71'],mf:['Myth vs Fact','#ff8fab'],vs:['Viral Swing','#ffb000'],promo:['Bundle Promo','#1f4e79']};
 const S=new Proxy(S0,{get:(o,k)=>o[k]||[String(k).toUpperCase(),'#999']});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');const N=new Date();const today=`${N.getFullYear()}-${pad(N.getMonth()+1)}-${pad(N.getDate())}`;
@@ -78,7 +78,7 @@ function statsH(r){const t=r.stats;if(!t)return '<div class="stats" data-s="'+es
 function ago(iso){if(!iso)return '';const m=Math.round((Date.now()-new Date(iso))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'}
 function showUpd(){document.getElementById('upd').innerHTML=UPD?`<i></i>Live · updated ${ago(UPD)}`:''}
 const feed=document.getElementById('feed');
-function chips(){const c=[['all','All'],['next','From today'],['cd','Chandigarh'],['q','Quiz'],['ae','Explained'],['db','Drawing'],['dd','Details'],['b30','Buildings'],['p3d','Plan to 3D'],['mf','Myths']];document.getElementById('chips').innerHTML=c.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${k===filter}">${l}</button>`).join('')}
+function chips(){const c=[['all','All'],['next','From today'],['cd','Chandigarh'],['q','Quiz'],['ae','Explained'],['db','Drawing'],['dd','Details'],['b30','Buildings'],['p3d','Plan to 3D'],['mf','Myths'],['vs','Viral'],['promo','Bundle']];document.getElementById('chips').innerHTML=c.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${k===filter}">${l}</button>`).join('')}
 function build(){
   view=R.filter(r=>filter==='all'||(filter==='next'?(r.when||'')>=today:r.s===filter));
   feed.innerHTML=view.map((r,i)=>{const[sc,sl]=st(r);const L=r.live||{};return `<section class="r" data-i="${i}"><div class="stage" style="--c:${S[r.s][1]};background-image:url('t/${esc(r.id)}.jpg')"><video playsinline loop muted preload="none" data-i="${i}"></video><div class="shade"></div><div class="big"><span>${I.play}</span></div><div class="info"><div class="tag"><i>${esc(S[r.s][0])}</i>Ep ${r.ep}</div><h2>${esc(r.t)}</h2>${r.hook?`<p>${esc(r.hook)}</p>`:''}<div class="when"><span class="st ${sc}">${sl}</span><span>${esc(fmt(r.when))}</span></div>${statsH(r)}</div><div class="rail"><button class="snd" aria-label="Sound">${muted?I.mute:I.snd}</button>${L.instagram?`<a href="${esc(L.instagram)}" target="_blank" rel="noopener">IG</a>`:''}${L.youtube?`<a href="${esc(L.youtube)}" target="_blank" rel="noopener">YT</a>`:''}</div><div class="bar"><b></b></div></div></section>`}).join('')||'<p class="err">Kuch nahi mila.</p>';

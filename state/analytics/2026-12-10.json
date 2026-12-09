@@ -1,0 +1,93 @@
+{
+ "pulled": "2026-12-10 02:10 IST",
+ "source": "Metricool (growth lane)",
+ "window": "2026-11-10..2026-12-10",
+ "instagram": {
+  "followers": 2061,
+  "followers_daily": {
+   "2026-12-06": 2051,
+   "2026-12-07": 2052,
+   "2026-12-08": 2061
+  },
+  "note": "IGEV43/44 = follows/unfollows per day (Dec 2-8: +9/-6)",
+  "reels": [
+   {
+    "id": "ae02",
+    "posted": "2026-12-09 14:31",
+    "views": 856,
+    "reach": 702,
+    "likes": 19,
+    "comments": 1,
+    "saves": 16,
+    "shares": 8,
+    "avg_watch_s": 8.339,
+    "skip_rate_3s": 57.0
+   },
+   {
+    "id": "q02",
+    "posted": "2026-12-09 08:31",
+    "views": 224,
+    "reach": 180,
+    "likes": 2,
+    "comments": 0,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_s": 4.242,
+    "skip_rate_3s": 81.4
+   },
+   {
+    "id": "cd02",
+    "posted": "2026-12-09 03:31",
+    "views": 1207,
+    "reach": 1066,
+    "likes": 15,
+    "comments": 0,
+    "saves": 0,
+    "shares": 3,
+    "avg_watch_s": 11.888,
+    "skip_rate_3s": 40.4
+   },
+   {
+    "id": "ae01",
+    "posted": "2026-12-08 14:31",
+    "views": 1204,
+    "reach": 1034,
+    "likes": 23,
+    "comments": 0,
+    "saves": 15,
+    "shares": 9,
+    "avg_watch_s": 5.914,
+    "skip_rate_3s": 70.8
+   },
+   {
+    "id": "q01",
+    "posted": "2026-12-08 08:31",
+    "views": 352,
+    "reach": 278,
+    "likes": 3,
+    "comments": 0,
+    "saves": 2,
+    "shares": 0,
+    "avg_watch_s": 8.464,
+    "skip_rate_3s": 72.5
+   },
+   {
+    "id": "cd01",
+    "posted": "2026-12-08 07:03",
+    "views": 1428,
+    "reach": 1180,
+    "likes": 23,
+    "comments": 0,
+    "saves": 3,
+    "shares": 5,
+    "avg_watch_s": 19.19,
+    "skip_rate_3s": 49.2
+   }
+  ]
+ },
+ "youtube": {
+  "subscribers": 57,
+  "views_30d": 2166,
+  "note": "YTVP rows: 14 Shorts Nov 11-Dec 7, per-video stats null in Metricool"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "updated": "2026-12-10 02:10 IST",
+ "subs": 57,
+ "shorts_views_30d_approx": 2166,
+ "targets": {
+  "early_tier": {
+   "subs": 500,
+   "uploads_90d": 3,
+   "shorts_views_90d": 3000000
+  },
+  "ypp": {
+   "subs": 1000,
+   "shorts_views_90d": 10000000,
+   "note": "from 1 Feb 2027 new applicants: 20M Shorts views or 8000 h (GROWTH.md 11)"
+  }
+ },
+ "progress": {
+  "subs_to_500": "11.4%",
+  "subs_to_1000": "5.7%",
+  "shorts_views_to_3M": "0.072%",
+  "shorts_views_to_10M": "0.0217%"
+ }
+}
