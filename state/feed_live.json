@@ -1,0 +1,22 @@
+{
+ "ae01": {
+  "live": {
+   "instagram": "https://www.instagram.com/reel/DgsOVg3tQUK/",
+   "youtube": "https://www.youtube.com/shorts/ZdKTgX9OX6U"
+  }
+ },
+ "cd01": {
+  "live": {
+   "instagram": "https://www.instagram.com/reel/DgrbDEyulCh/"
+  },
+  "err": [
+   "youtube"
+  ]
+ },
+ "q01": {
+  "live": {
+   "instagram": "https://www.instagram.com/reel/DgrlHF3hJyQ/",
+   "youtube": "https://www.youtube.com/shorts/IO3MsURuy4c"
+  }
+ }
+}

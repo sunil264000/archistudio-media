@@ -20,6 +20,6 @@ if __name__ == "__main__":
             "providers": [{"network": "instagram"}, {"network": "youtube"}], "publicationDate": {"dateTime": date, "timezone": "Asia/Calcutta"},
             "shortener": False, "smartLinkData": {"ids": []}, "text": ig,
             "instagramData": {"type": "REEL", "showReelOnFeed": True, "isAiGenerated": False},
-            "youtubeData": {"title": f"{t}? Quiz | Archi Quiz Ep {ep:02d} #shorts", "type": "short", "privacy": "public", "category": "EDUCATION", "madeForKids": False,
+            "youtubeData": {"title": f"{t.rstrip('?')}? Quiz | Archi Quiz Ep {ep:02d} #shorts", "type": "short", "privacy": "public", "category": "EDUCATION", "madeForKids": False,
                             "isAiGeneratedContent": False, "tags": ["architecture quiz", "architecture student", "b arch", "civil engineering quiz", "nata preparation", "jee paper 2", "architecture hinglish", "archi studio"]}}
     print(json.dumps(info, ensure_ascii=False))

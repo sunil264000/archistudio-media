@@ -6,6 +6,8 @@ import csv,json,os,re,subprocess,shutil,tempfile
 from PIL import Image
 M=json.load(open('state/feed_media.json'))
 caps=json.load(open('state/captions_v3.json')) if os.path.exists('state/captions_v3.json') else {}
+QH={f"q{e['ep']:02d}":e.get('hook','') for e in json.load(open('pipeline/q3/bank.json'))}
+LIVE=json.load(open('state/feed_live.json')) if os.path.exists('state/feed_live.json') else {}
 W=tempfile.mkdtemp(); os.makedirs(f'{W}/t')
 reels=[];ideas=[]
 for x in csv.DictReader(open('content/tracker.csv')):
@@ -17,6 +19,8 @@ for x in csv.DictReader(open('content/tracker.csv')):
     d=dict(id=i,s=s,ep=int(x['ep']),t=x['title'],when=x['post_date_ist'],v=M[i])
     if os.path.exists(f'v/{i}.mp4'): d['g']=f'https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/{i}.mp4'
     if i in caps: d['hook']=caps[i]['ig'].split('\n')[0]
+    elif i in QH: d['hook']=QH[i]
+    if i in LIVE: d.update(LIVE[i])
     src=f'v/{i}_cover.jpg' if os.path.exists(f'v/{i}_cover.jpg') else None
     if not src and os.path.exists(f'v/{i}_edl.json'):
         imgs=[q['img'] for q in json.load(open(f'v/{i}_edl.json'))['plates']]
