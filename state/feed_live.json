@@ -5,11 +5,11 @@
    "youtube": "https://www.youtube.com/shorts/ZdKTgX9OX6U"
   },
   "stats": {
-   "views": 718,
-   "likes": 12,
+   "views": 1204,
+   "likes": 23,
    "comments": 0,
-   "saves": 5,
-   "shares": 1
+   "saves": 15,
+   "shares": 9
   }
  },
  "cd01": {
@@ -17,11 +17,11 @@
    "instagram": "https://www.instagram.com/reel/DgrbDEyulCh/"
   },
   "stats": {
-   "views": 1305,
-   "likes": 17,
+   "views": 1428,
+   "likes": 23,
    "comments": 0,
    "saves": 3,
-   "shares": 3
+   "shares": 5
   },
   "err": [
    "youtube"
@@ -33,10 +33,10 @@
    "youtube": "https://www.youtube.com/shorts/IO3MsURuy4c"
   },
   "stats": {
-   "views": 318,
+   "views": 352,
    "likes": 3,
    "comments": 0,
-   "saves": 1,
+   "saves": 2,
    "shares": 0
   }
  },
@@ -44,18 +44,39 @@
   "live": {
    "instagram": "https://www.instagram.com/reel/Dgtnn-dhFi5/",
    "youtube": "https://www.youtube.com/shorts/zGVLa1FBqHo"
+  },
+  "stats": {
+   "views": 1207,
+   "likes": 15,
+   "comments": 0,
+   "saves": 0,
+   "shares": 3
   }
  },
  "q02": {
   "live": {
    "instagram": "https://www.instagram.com/reel/DguJ5__ovve/",
    "youtube": "https://www.youtube.com/shorts/k4GGi0qXbXU"
+  },
+  "stats": {
+   "views": 224,
+   "likes": 2,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0
   }
  },
  "ae02": {
   "live": {
    "instagram": "https://www.instagram.com/reel/DguzJFytHwE/",
    "youtube": "https://www.youtube.com/shorts/nssm_mBl00c"
+  },
+  "stats": {
+   "views": 856,
+   "likes": 19,
+   "comments": 1,
+   "saves": 16,
+   "shares": 8
   }
  }
 }

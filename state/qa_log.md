@@ -19,3 +19,14 @@
 - 2026-12-09 21:28 IST · q05 boost v1 done (new id 461071599); video pass (hook f1, quiz v2.1, -14.3 LUFS); brief written
 - 2026-12-09 21:28 IST · db02 boost v1 done (new id 461072029); video BLOCKED (partial): final mp4 only on Metricool (not reachable from cloud); overlay v/db02_ov.webm checked: handle ok, but frame 0.0 s has no hook text (headline lands ~0.2-0.5 s) -> needs overlay hold + sandbox recompose; brief written
 - 2026-12-09 21:28 IST · dd02 boost v1 done (new id 461073037); video FIXED: loudness -15.6 -> -14.3 LUFS (-1.8 dBTP); hook f1 ok; minor: last 1-2 labels sit under the end card in the final 1.5 s (old col_y1 layout, needs dd re-render, not done); brief written
+- 2026-12-10 01:35 IST · mf03 boost v1 done (new id 461395473); video pass (hook f1, handle ok, -14.9 LUFS); brief exists; caption already near-boost, added primary CTA + topic hashtags
+- 2026-12-10 01:35 IST · q06 boost v1 done (new id 461395894); video pass (hook f1, quiz v2.1, -14.3 LUFS); brief written
+- 2026-12-10 01:35 IST · cd07 boost v1 done (new id 461395946); video FIXED: white frame 0.0 s -> hook frame, end-card handle @strugglingarchistudent -> @the.arch_studio_ (-14.9 LUFS); brief written
+- 2026-12-10 01:35 IST · dd03 boost v1 done (new id 461396477); video FIXED: loudness -15.7 -> -14.6 LUFS (-1.5 dBTP); minor: last labels under end card in final 1.5 s (needs dd re-render, not done); brief written
+- 2026-12-10 01:35 IST · q07 boost v1 done (new id 461396500); video pass (hook f1, -14.4 LUFS); brief written
+- 2026-12-10 01:35 IST · db03 boost v1 done (new id 461396528); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, frame 0.0 s has no hook text -> needs overlay hold + sandbox recompose; brief written
+- 2026-12-10 01:35 IST · q08 boost v1 done (new id 461397281); video pass (hook f1, -14.3 LUFS; minor: intro diagram generic arch); brief written
+- 2026-12-10 01:35 IST · dd04 boost v1 done (new id 461397316); video FIXED: loudness -16.1 -> -14.6 LUFS (-1.1 dBTP); minor: last labels under end card; brief written
+- 2026-12-10 01:35 IST · db04 boost v1 done (new id 461397334); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, no hook text at 0.0 s; brief written
+- 2026-12-10 01:35 IST · q10 boost v1 done (new id 461397352); video pass (hook f1, -14.4 LUFS; minor: Q4 curing diagram shows stray "Ly" label); brief written
+- 2026-12-10 01:35 IST · NOTE q09 (Metricool 458865580, Dec 16 14:00) is a Metricool DRAFT with the old caption/handle and tracker says scheduler Buffer: left untouched (draft/Buffer-held); duplicate quiz slot with nothing else on Dec 16 14:00 -> main/growth lane should decide
