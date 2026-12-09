@@ -1633,8 +1633,11 @@
     ],
     "a": 1,
     "e": "Steel ko nami aur aag se bachata hai",
-    "dg": "none",
-    "dp": {}
+    "dg": "bsec",
+    "dp": {
+     "cover": "cover ?",
+     "label": ""
+    }
    },
    {
     "q": "Normal slab (span ≤ 4.5 m) ke props kitne din baad hatate hain?",
@@ -1681,20 +1684,26 @@
     ],
     "a": 1,
     "e": "Overlap se force ek bar se doosre mein jaata hai",
-    "dg": "none",
-    "dp": {}
+    "dg": "lap",
+    "dp": {
+     "lap": "lap = ?",
+     "label": "Do bars, ek force"
+    }
    },
    {
     "q": "Plinth beam ka kaam?",
     "o": [
      "Sirf sundar",
-     "Columns ko baandhna + differential settlement rokna",
+     "Columns baandhna, settlement rokna",
      "Paani"
     ],
     "a": 1,
     "e": "Ground level pe frame ko tie karta hai",
-    "dg": "none",
-    "dp": {}
+    "dg": "grid",
+    "dp": {
+     "span": "plinth beam",
+     "hl": 1
+    }
    }
   ],
   "intro_dg": "beam_udl",
@@ -1805,7 +1814,7 @@
    "BARRIER-FREE",
    "DESIGN"
   ],
-  "hook": "Wheelchair wala andar aa payega?",
+  "hook": "Ramp ka 1:12 toota = wheelchair wapas.",
   "ask": "Tumhare college mein ramp hai? Sahi slope wala?",
   "next": "Next: Fire safety quiz",
   "intro_dg": "stair",
@@ -1823,8 +1832,12 @@
     ],
     "a": 1,
     "e": "0.5 × 12 = 6 m. Har 1 cm upar = 12 cm aage",
-    "dg": "none",
-    "dp": {}
+    "dg": "ramp",
+    "dp": {
+     "rise": "0.5 m",
+     "run": "length ?",
+     "label": "1:12"
+    }
    },
    {
     "q": "Ramp 1:12, rise 0.6 m. Length?",
@@ -1835,8 +1848,12 @@
     ],
     "a": 1,
     "e": "0.6 × 12 = 7.2 m. Isliye lambe ramp mein landing chahiye",
-    "dg": "none",
-    "dp": {}
+    "dg": "ramp",
+    "dp": {
+     "rise": "0.6 m",
+     "run": "length ?",
+     "label": "1:12"
+    }
    },
    {
     "q": "Ramp ki minimum clear width (India guidelines)?",
@@ -1859,8 +1876,12 @@
     ],
     "a": 1,
     "e": "Wheelchair user ko rukne aur control ki jagah",
-    "dg": "none",
-    "dp": {}
+    "dg": "ramp",
+    "dp": {
+     "rise": "",
+     "run": "landing ?",
+     "label": "lamba ramp"
+    }
    },
    {
     "q": "Entrance pe chhota sa step kyun galat?",
@@ -1926,8 +1947,11 @@
     ],
     "a": 0,
     "e": "Exits remote hone chahiye: ek aag mein phase to doosra khula",
-    "dg": "none",
-    "dp": {}
+    "dg": "exits",
+    "dp": {
+     "mode": "near",
+     "label": "Do exits paas-paas?"
+    }
    },
    {
     "q": "Aag mein lift kyun nahi?",
@@ -1987,12 +2011,12 @@
    "PLUMBING",
    "& SERVICES"
   ],
-  "hook": "Bathroom se badbu kyun aati hai?",
+  "hook": "Naya bathroom, phir bhi badbu? Galti 5 cm ki.",
   "ask": "Ghar ka nahani trap kabhi sookha mila hai?",
   "next": "Next: Naya quiz kal",
-  "intro_dg": "rain",
+  "intro_dg": "trap",
   "intro_dp": {
-   "label": ""
+   "seal": ""
   },
   "qs": [
    {
@@ -2004,8 +2028,10 @@
     ],
     "a": 1,
     "e": "Trap mein ruka paani = gas ke liye deewar",
-    "dg": "none",
-    "dp": {}
+    "dg": "trap",
+    "dp": {
+     "label": "Trap ka kaam?"
+    }
    },
    {
     "q": "Trap ki minimum water seal?",
@@ -2016,8 +2042,10 @@
     ],
     "a": 1,
     "e": "Lagbhag 50 mm seal; floor trap mein 40 mm",
-    "dg": "none",
-    "dp": {}
+    "dg": "trap",
+    "dp": {
+     "seal": "seal ?"
+    }
    },
    {
     "q": "100 mm drain pipe ka slope?",
@@ -2028,8 +2056,11 @@
     ],
     "a": 1,
     "e": "1:40 se self-cleansing flow milta hai",
-    "dg": "none",
-    "dp": {}
+    "dg": "drain",
+    "dp": {
+     "label": "100 mm pipe: 1 in ?",
+     "drop": ""
+    }
    },
    {
     "q": "150 mm pipe 1:60 pe bhi chal jaata hai. Kyun?",
@@ -2052,8 +2083,11 @@
     ],
     "a": 0,
     "e": "Hawa ka raasta do, warna flow trap ka paani kheench leta hai",
-    "dg": "none",
-    "dp": {}
+    "dg": "trap",
+    "dp": {
+     "vent": 1,
+     "label": "Vent kyun?"
+    }
    },
    {
     "q": "30 m pipe, slope 1:40. Total girawat?",
@@ -2064,10 +2098,14 @@
     ],
     "a": 1,
     "e": "30 ÷ 40 = 0.75 m. Site pe invert level pehle socho",
-    "dg": "none",
-    "dp": {}
+    "dg": "drain",
+    "dp": {
+     "label": "30 m · 1:40",
+     "drop": "drop ?"
+    }
    }
-  ]
+  ],
+  "hook_b": "Trap sookha = ghar mein gutter ki hawa."
  },
  {
   "ep": 23,
@@ -2093,8 +2131,12 @@
     ],
     "a": 1,
     "e": "Sardi mein patte girte hain, dhoop andar aati hai",
-    "dg": "none",
-    "dp": {}
+    "dg": "sun",
+    "dp": {
+     "alt": 40,
+     "oh": 0,
+     "label": "Sardi ki dhoop"
+    }
    },
    {
     "q": "Lawn mein paani na ruke, iske liye slope lagbhag?",
@@ -2105,8 +2147,12 @@
     ],
     "a": 1,
     "e": "Lagbhag 2% (1:50) se paani beh jaata hai",
-    "dg": "none",
-    "dp": {}
+    "dg": "pitch",
+    "dp": {
+     "run": "lawn",
+     "rise": "",
+     "slope": "slope ?"
+    }
    },
    {
     "q": "Contour lines bahut paas-paas matlab?",
@@ -2153,10 +2199,15 @@
     ],
     "a": 1,
     "e": "20 × 0.02 = 0.4 m",
-    "dg": "none",
-    "dp": {}
+    "dg": "pitch",
+    "dp": {
+     "run": "20 m",
+     "rise": "?",
+     "slope": "2%"
+    }
    }
-  ]
+  ],
+  "hook_b": "Galat ped: garmi mein dhoop, sardi mein chhaya."
  },
  {
   "ep": 24,
@@ -6859,5 +6910,222 @@
    }
   ],
   "sources": "BMTPC HBD-07 (floor layers, 1:3:6 base, Kota 1:4 avg 2 cm); bricknbolt skirting 75-150 mm; gharpedia dado 0.9-2.1 m"
+ },
+ {
+  "ep": 73,
+  "short": "RAIN MATH",
+  "title": [
+   "BAARISH KA",
+   "HISAAB"
+  ],
+  "hook": "100 m² chhat = 64,000 litre muft paani.",
+  "hook_b": "Baarish ka paani naali mein? Hisaab dekho.",
+  "ask": "Tumhare ghar mein rainwater harvesting hai? Haan / Nahi",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "rain",
+  "intro_dp": {
+   "label": "Roof 100 m²"
+  },
+  "qs": [
+   {
+    "q": "1 mm baarish, 1 m² chhat. Kitna paani?",
+    "o": [
+     "1 litre",
+     "10 litre",
+     "100 ml"
+    ],
+    "a": 0,
+    "e": "1 m² × 0.001 m = 0.001 m³ = 1 litre",
+    "dg": "rain",
+    "dp": {
+     "label": "1 m² × 1 mm = ?"
+    }
+   },
+   {
+    "q": "Chhat 100 m², baarish 800 mm, coefficient 0.8. Paani?",
+    "o": [
+     "6,400 L",
+     "64,000 L",
+     "80,000 L"
+    ],
+    "a": 1,
+    "e": "100 × 0.8 m × 0.8 = 64 m³ = 64,000 litre",
+    "dg": "rain",
+    "dp": {
+     "label": "100 m² · 800 mm · 0.8"
+    }
+   },
+   {
+    "q": "Roof ka runoff coefficient 0.8 kyun, 1 kyun nahi?",
+    "o": [
+     "Sarkari rule hai",
+     "Calculation galat hai",
+     "Kuch paani bhaap/nami mein jaata"
+    ],
+    "a": 2,
+    "e": "Evaporation, gaddhe, sookhi chhat: sab paani pipe tak nahi pahunchta",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "First flush ka paani kyun phenkte hain?",
+    "o": [
+     "Sabse garam hota hai",
+     "Bahut kam hota hai",
+     "Chhat ki dhool-gandagi laata hai"
+    ],
+    "a": 2,
+    "e": "Pehli baarish chhat ki dhool, patte, kachra dho ke laati hai",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Recharge pit mein sabse upar kya bharte hain?",
+    "o": [
+     "Bade boulders",
+     "Ret (sand)",
+     "Mitti"
+    ],
+    "a": 1,
+    "e": "Neeche bade pathar, beech mein gitti, upar ret: ret filter karti hai",
+    "dg": "layers",
+    "dp": {
+     "t": [
+      "ret ?",
+      "gitti",
+      "chhote pathar",
+      "bade pathar"
+     ],
+     "hl": 0,
+     "earth": "zameen",
+     "label": "Recharge pit"
+    }
+   },
+   {
+    "q": "Tank 10,000 L. Chhat 50 m², coeff 0.8. Kitni baarish mein bharega?",
+    "o": [
+     "25 mm",
+     "250 mm",
+     "2,500 mm"
+    ],
+    "a": 1,
+    "e": "10,000 ÷ (50 × 0.8) = 250 mm",
+    "dg": "tank",
+    "dp": {
+     "l": "10,000 L",
+     "h": "",
+     "b": ""
+    }
+   }
+  ],
+  "sources": "downtoearth.org.in (volume = rainfall x area x coeff, roof 0.8, 1 L per mm per m2); indiawaterportal.org (first flush dirt load; recharge pit: big stones bottom, smaller, sand top)"
+ },
+ {
+  "ep": 74,
+  "short": "COVER",
+  "title": [
+   "STEEL KA",
+   "COVER"
+  ],
+  "hook": "Cover 20 mm kam = steel ko jang. Test do.",
+  "hook_b": "Column mein steel dikh raha? Galti yahan hai.",
+  "ask": "Kabhi chhat ya column se sariya bahar dikha hai? Kahan?",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "bsec",
+  "intro_dp": {
+   "cover": "?",
+   "label": ""
+  },
+  "qs": [
+   {
+    "q": "Slab, normal (mild) exposure. Nominal cover?",
+    "o": [
+     "20 mm",
+     "50 mm",
+     "75 mm"
+    ],
+    "a": 0,
+    "e": "IS 456 Table 16: mild = 20 mm",
+    "dg": "bsec",
+    "dp": {
+     "cover": "cover ?",
+     "label": "SLAB"
+    }
+   },
+   {
+    "q": "Column ka nominal cover (IS 456)?",
+    "o": [
+     "15 mm",
+     "40 mm",
+     "75 mm"
+    ],
+    "a": 1,
+    "e": "Cl 26.4.2.1: 40 mm (chhote column, bar ≤ 12 mm: 25 mm)",
+    "dg": "bsec",
+    "dp": {
+     "cover": "?",
+     "label": "COLUMN"
+    }
+   },
+   {
+    "q": "Footing ka cover kam se kam?",
+    "o": [
+     "15 mm",
+     "20 mm",
+     "50 mm"
+    ],
+    "a": 2,
+    "e": "Mitti se seedha contact: minimum 50 mm",
+    "dg": "footing",
+    "dp": {}
+   },
+   {
+    "q": "Samundar ke paas (severe) cover?",
+    "o": [
+     "20 mm",
+     "45 mm",
+     "10 mm"
+    ],
+    "a": 1,
+    "e": "Table 16: severe 45 mm (M35+ pe 40 mm)",
+    "dg": "bsec",
+    "dp": {
+     "cover": "45 ?",
+     "label": "SEVERE"
+    }
+   },
+   {
+    "q": "Column 300 × 300 mm, min steel 0.8%. Area?",
+    "o": [
+     "72 mm²",
+     "720 mm²",
+     "7,200 mm²"
+    ],
+    "a": 1,
+    "e": "90,000 × 0.008 = 720 mm²",
+    "dg": "bsec",
+    "dp": {
+     "b": "300",
+     "d": "300",
+     "label": "0.8% = ?"
+    }
+   },
+   {
+    "q": "Do bars ko overlap (lap) kyun karte hain?",
+    "o": [
+     "Bar chhoti padi, force aage jaaye",
+     "Sundar lage",
+     "Cover badhe"
+    ],
+    "a": 0,
+    "e": "Overlap mein bond se force ek bar se doosri mein jaata hai",
+    "dg": "lap",
+    "dp": {
+     "lap": "lap",
+     "label": "Force transfer"
+    }
+   }
+  ],
+  "sources": "IS 456:2000 Table 16 + cl 26.4.2 (via infralens.in/code/IS-456-2000): mild 20, severe 45, column 40, footing 50 mm; column steel 0.8-6%"
  }
 ]

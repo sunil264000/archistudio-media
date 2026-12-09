@@ -333,11 +333,43 @@ def D_layers(p):
     P += [("hatch", (140, 450, 560, 520), DIM), ("text", (740, 465), p.get("earth", "kooti mitti"), 32, DIM)]
     if p.get("label"): P += [("text", (350, 30), p["label"], 34, GOLD)]
     return P
+def D_trap(p):
+    """P-trap section: pipe U-bend with trapped water seal, sewer gas arrows blocked. dp: seal (label), label, vent (0/1)."""
+    BL = (120, 190, 255)
+    P = [("line", [(200, 60), (200, 330)], LINE, 8), ("line", [(300, 60), (300, 300)], LINE, 8),
+         ("line", [(200, 330), (200, 420), (560, 420), (560, 260), (820, 260)], LINE, 8),
+         ("line", [(300, 300), (300, 330), (460, 330), (460, 180), (820, 180)], LINE, 8),
+         ("rect", (206, 300, 554, 414), BL, 2, (30, 70, 120)), ("rect", (466, 300, 554, 414), BL, 2, (30, 70, 120))]
+    P += arrow((900, 220), (600, 220), RED, 4) + [("line", [(575, 190), (575, 250)], RED, 6)]
+    P += [("line", [(150, 300), (150, 330)], GOLD, 4), ("text", (110, 345), p.get("seal", "seal ?"), 32, GOLD)]
+    P += [("text", (380, 470), "water seal", 30, BL), ("text", (760, 110), "sewer gas", 30, RED)]
+    if p.get("vent"): P += [("line", [(700, 180), (700, 20)], GREEN, 6), ("text", (620, 0), "vent", 30, GREEN)]
+    if p.get("label"): P += [("text", (250, 10), p["label"], 32, WHITE)]
+    return P
+def D_exits(p):
+    """Floor plan with two exit stairs; mode 'near' (side by side, one fire blocks both) or 'far' (remote). dp: mode, label."""
+    P = [("rect", (110, 110, 790, 500), LINE, 6, (34, 40, 52)), ("line", [(110, 305), (790, 305)], DIM, 2)]
+    far = p.get("mode", "far") == "far"
+    xs = [(130, 230), (670, 770)] if far else [(130, 230), (250, 350)]
+    for a, b in xs:
+        P.append(("rect", (a, 130, b, 280), GREEN, 4, (30, 70, 50)))
+        for k in range(5): P.append(("line", [(a + 8, 150 + k * 25), (b - 8, 150 + k * 25)], GREEN, 2))
+    P += [("circle", (290 if not far else 450, 400, 46), RED, 5), ("text", (290 if not far else 450, 455), "aag", 30, RED)]
+    if not far: P += [("line", [(130, 130), (350, 280)], RED, 4), ("line", [(350, 130), (130, 280)], RED, 4)]
+    P += [("text", (450, 30), p.get("label", "EXIT ?"), 34, GOLD)]
+    return P
+def D_lap(p):
+    """Two rebars overlapping (lap splice) inside a concrete strip, lap length dimension. dp: lap (label), label."""
+    P = [("rect", (60, 220, 840, 420), LINE, 3, (60, 62, 70)), ("line", [(80, 300), (560, 300)], GOLD, 12), ("line", [(340, 340), (820, 340)], GOLD, 12)]
+    P += arrow((150, 300), (80, 300), RED, 4) + arrow((750, 340), (830, 340), RED, 4)
+    P += dim(340, 560, 500, p.get("lap", "lap = ?"), WHITE)
+    if p.get("label"): P += [("text", (450, 130), p["label"], 34, GOLD)]
+    return P
 DIAG = dict(beam_udl=D_beam_udl, cantilever=D_cantilever, stair=D_stair, bond=D_bond, sun=D_sun, compass=D_compass, plot=D_plot, scale=D_scale,
             arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none,
             plan=D_plan, fsection=D_floor_section, grid=D_grid, ramp=D_ramp, window=D_window, tank=D_tank, parking=D_parking, lintel=D_lintel,
             wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain, bsec=D_bsec, cavity=D_cavity, brick=D_brick,
-            dado=D_dado, tilegrid=D_tilegrid, layers=D_layers)
+            dado=D_dado, tilegrid=D_tilegrid, layers=D_layers, trap=D_trap, exits=D_exits, lap=D_lap)
 for _k in list(DIAG): DIAG[_k] = (lambda f: (lambda p: _fit(f(p))))(DIAG[_k])
 
 LW = 1.5
