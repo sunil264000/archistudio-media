@@ -484,3 +484,8 @@ Music-only (no voice credits), 2D blueprint diagrams that draw themselves (quiz 
 - Caption: `python3 tools/mf/mfcap.py mfNN <raw media url pinned to sha> <YYYY-MM-DDT18:00:00> <cover url>` (caption_v2 series "mf", engineer note, sources, firstCommentText from spec).
 - Research `pipeline/research/mfNN.md` (2 sources per fact, code clause numbers), brief `pipeline/briefs/mfNN.md`. Only myths with a code / govt / published source; drop any number where sources disagree.
 - Done: mf01 Concrete (Dec 10), mf02 Eent aur deewar (Dec 11). **mf02 end card promises "Next: Sariya ke 3 myths" = mf03.** Ideas mf03-mf17 in tracker (status idea, source hints in `sources`, verify each).
+
+### Store hosting (2026-12-09)
+- https://the-arch-studio.vercel.app now PROXIES gh-pages /store/ (vercel.json rewrites). Edit repo store/index.html -> run tools/feed/build.py -> live on Vercel in ~5 min. No Vercel redeploy needed.
+- Prices + payment links live in the CONFIG block at the bottom of store/index.html (bundle + 6 individual items). Empty link = WhatsApp order message to +91 77172 21111.
+- Services section ("Hire us"): per-project fixed quote, 30% advance, WhatsApp quote form. Never offer free work/samples to service clients.
