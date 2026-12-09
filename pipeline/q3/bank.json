@@ -5345,5 +5345,800 @@
     }
    }
   ]
+ },
+ {
+  "ep": 59,
+  "short": "SUN PATH",
+  "title": [
+   "SOORAJ",
+   "KA RAASTA"
+  ],
+  "hook": "Ghar kis taraf? Sooraj se poocho.",
+  "ask": "Kitne sahi?",
+  "next": "Next: Kitchen ka logic",
+  "intro_dg": "compass",
+  "intro_dp": {
+   "hl": "S"
+  },
+  "qs": [
+   {
+    "q": "North India, sardi: sooraj kis taraf jhukta?",
+    "o": [
+     "North",
+     "South",
+     "Seedha upar"
+    ],
+    "a": 1,
+    "e": "Sardi mein sun south mein neecha",
+    "dg": "compass",
+    "dp": {
+     "hl": "S"
+    }
+   },
+   {
+    "q": "Garmi ki shaam sabse garam deewar?",
+    "o": [
+     "West",
+     "North",
+     "East"
+    ],
+    "a": 0,
+    "e": "Dopahar baad ki seedhi dhoop",
+    "dg": "compass",
+    "dp": {
+     "hl": "W"
+    }
+   },
+   {
+    "q": "Pole 3 m, sun 45°. Shadow?",
+    "o": [
+     "1.5 m",
+     "6 m",
+     "3 m"
+    ],
+    "a": 2,
+    "e": "tan 45° = 1, to barabar",
+    "dg": "shadow",
+    "dp": {
+     "h": "3 m",
+     "ang": "45°"
+    }
+   },
+   {
+    "q": "Pole 2 m, sun 30°. Shadow lagbhag?",
+    "o": [
+     "3.5 m",
+     "1 m",
+     "2 m"
+    ],
+    "a": 0,
+    "e": "2 ÷ tan 30° = 3.46 m",
+    "dg": "shadow",
+    "dp": {
+     "h": "2 m",
+     "ang": "30°",
+     "lpx": 420
+    }
+   },
+   {
+    "q": "East/West khidki pe neechi dhoop kaise roko?",
+    "o": [
+     "Lamba chajja",
+     "Vertical fins/jaali",
+     "Kuch nahi"
+    ],
+    "a": 1,
+    "e": "Neecha sooraj chajja ke neeche se aata",
+    "dg": "window",
+    "dp": {
+     "chajja": "chajja kaafi?"
+    }
+   },
+   {
+    "q": "Artist studio mein north light kyun?",
+    "o": [
+     "Sasta",
+     "Garam",
+     "Ek jaisi roshni, glare nahi"
+    ],
+    "a": 2,
+    "e": "North se seedhi dhoop kam",
+    "dg": "compass",
+    "dp": {
+     "hl": "N"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 60,
+  "short": "KITCHEN",
+  "title": [
+   "KITCHEN",
+   "KA LOGIC"
+  ],
+  "hook": "Kitchen mein kamar dard? Design galat.",
+  "ask": "Score batao",
+  "next": "Next: Deewar kitni moti?",
+  "intro_dg": "plan",
+  "intro_dp": {
+   "rooms": [
+    "STORE",
+    "WASH",
+    "KITCHEN"
+   ]
+  },
+  "qs": [
+   {
+    "q": "Work triangle ke 3 kone?",
+    "o": [
+     "Sink, stove, fridge",
+     "Door, window, fan",
+     "Table, chair, TV"
+    ],
+    "a": 0,
+    "e": "Sabse zyada aana-jaana inke beech",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Kitchen counter height lagbhag?",
+    "o": [
+     "600 mm",
+     "850 mm",
+     "1200 mm"
+    ],
+    "a": 1,
+    "e": "Kohni se thoda neeche",
+    "dg": "fsection",
+    "dp": {
+     "label": "counter ?",
+     "ftf": ""
+    }
+   },
+   {
+    "q": "Counter ki gehrai aksar?",
+    "o": [
+     "300 mm",
+     "1 m",
+     "600 mm"
+    ],
+    "a": 2,
+    "e": "Haath aaram se peeche tak",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Triangle ke teeno side ka total sahi range?",
+    "o": [
+     "1-2 m",
+     "4-8 m",
+     "15 m+"
+    ],
+    "a": 1,
+    "e": "Kam = tang, zyada = chalna",
+    "dg": "plan",
+    "dp": {
+     "rooms": [
+      "SINK",
+      "STOVE",
+      "FRIDGE"
+     ]
+    }
+   },
+   {
+    "q": "Sink khidki ke paas kyun?",
+    "o": [
+     "Light aur hawa",
+     "Rule",
+     "Paani sasta"
+    ],
+    "a": 0,
+    "e": "Sabse zyada kaam sink pe",
+    "dg": "window",
+    "dp": {}
+   },
+   {
+    "q": "Stove ke upar chimney kyun?",
+    "o": [
+     "Sajawat",
+     "Dhuaan, garmi, chiknai bahar",
+     "Light"
+    ],
+    "a": 1,
+    "e": "Garam hawa upar se nikle",
+    "dg": "wind",
+    "dp": {
+     "label": "exhaust"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 61,
+  "short": "WALLS",
+  "title": [
+   "DEEWAR",
+   "KITNI MOTI?"
+  ],
+  "hook": "9 inch ya 4.5 inch? Kyun?",
+  "ask": "Kitne sahi?",
+  "next": "Next: Structure sense",
+  "intro_dg": "bond",
+  "intro_dp": {
+   "kind": "english"
+  },
+  "qs": [
+   {
+    "q": "Ek eent ki poori deewar lagbhag?",
+    "o": [
+     "230 mm",
+     "115 mm",
+     "450 mm"
+    ],
+    "a": 0,
+    "e": "Purana '9 inch' wall",
+    "dg": "bond",
+    "dp": {
+     "kind": "english"
+    }
+   },
+   {
+    "q": "Partition aksar kitni moti?",
+    "o": [
+     "230 mm",
+     "115 mm",
+     "50 mm"
+    ],
+    "a": 1,
+    "e": "Aadhi eent, load nahi uthati",
+    "dg": "bond",
+    "dp": {
+     "kind": "stretcher"
+    }
+   },
+   {
+    "q": "Rajasthan mein moti deewar kyun?",
+    "o": [
+     "Sasti",
+     "Sundar",
+     "Din ki garmi der se andar"
+    ],
+    "a": 2,
+    "e": "Thermal mass, raat ko thandi",
+    "dg": "wall",
+    "dp": {}
+   },
+   {
+    "q": "Cavity wall ka faayda?",
+    "o": [
+     "Insulation + seelan rok",
+     "Sasti",
+     "Patli"
+    ],
+    "a": 0,
+    "e": "Beech ki hawa = barrier",
+    "dg": "wall",
+    "dp": {}
+   },
+   {
+    "q": "Load-bearing building: neeche ki deewar?",
+    "o": [
+     "Patli",
+     "Moti",
+     "Same"
+    ],
+    "a": 1,
+    "e": "Upar ka saara load neeche",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Modular eent size (India)?",
+    "o": [
+     "190×90×90 mm",
+     "300×150×100 mm",
+     "100×50×50 mm"
+    ],
+    "a": 0,
+    "e": "Mortar ke saath 200×100×100",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 62,
+  "short": "STRUCTURE 2",
+  "title": [
+   "STRUCTURE",
+   "SENSE 2"
+  ],
+  "hook": "Beam kahan se tootega? Socho.",
+  "ask": "Score comment karo",
+  "next": "Next: Seelan ka ilaaj",
+  "intro_dg": "beam_udl",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Simply supported beam: max bending kahan?",
+    "o": [
+     "Support pe",
+     "Beech mein",
+     "Kahin nahi"
+    ],
+    "a": 1,
+    "e": "wL²/8 midspan pe",
+    "dg": "beam_udl",
+    "dp": {
+     "mark": [
+      [
+       450,
+       "?"
+      ]
+     ]
+    }
+   },
+   {
+    "q": "Cantilever: max bending kahan?",
+    "o": [
+     "Free end",
+     "Beech",
+     "Support pe"
+    ],
+    "a": 2,
+    "e": "Lever arm sabse lamba",
+    "dg": "cantilever",
+    "dp": {}
+   },
+   {
+    "q": "Span double, load/m same. Max moment?",
+    "o": [
+     "2 guna",
+     "4 guna",
+     "Same"
+    ],
+    "a": 1,
+    "e": "wL²/8 mein L² hai",
+    "dg": "beam_udl",
+    "dp": {
+     "span": "L → 2L"
+    }
+   },
+   {
+    "q": "Lamba patla column kaise fail?",
+    "o": [
+     "Buckling",
+     "Pighal ke",
+     "Nahi hota"
+    ],
+    "a": 0,
+    "e": "Bending se side mein mudta",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Truss ke members mein mostly?",
+    "o": [
+     "Torsion",
+     "Bending",
+     "Tension/compression"
+    ],
+    "a": 2,
+    "e": "Joints pe load, axial force",
+    "dg": "truss",
+    "dp": {
+     "hl": "top"
+    }
+   },
+   {
+    "q": "Dome ke base pe kya chahiye?",
+    "o": [
+     "Tension ring",
+     "Glass",
+     "Kuch nahi"
+    ],
+    "a": 0,
+    "e": "Base bahar phailna chahta",
+    "dg": "dome",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 63,
+  "short": "DAMPNESS",
+  "title": [
+   "SEELAN",
+   "KA ILAAJ"
+  ],
+  "hook": "Deewar pe seelan? Galti kahan?",
+  "ask": "Kitne sahi?",
+  "next": "Next: Plot ka hisaab",
+  "intro_dg": "wall",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "DPC kahan lagta?",
+    "o": [
+     "Chhat pe",
+     "Plinth level pe",
+     "Window pe"
+    ],
+    "a": 1,
+    "e": "Zameen ka paani upar na chadhe",
+    "dg": "fsection",
+    "dp": {
+     "plinth": "DPC ?"
+    }
+   },
+   {
+    "q": "Rising damp kya hai?",
+    "o": [
+     "Zameen ka paani capillary se upar",
+     "Baarish",
+     "AC ka paani"
+    ],
+    "a": 0,
+    "e": "Eent sponge jaisi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Bathroom 2 m, slope 1:100. Drop?",
+    "o": [
+     "20 cm",
+     "2 mm",
+     "2 cm"
+    ],
+    "a": 2,
+    "e": "2 m ÷ 100 = 2 cm",
+    "dg": "drain",
+    "dp": {
+     "label": "1:100",
+     "drop": "?"
+    }
+   },
+   {
+    "q": "Sill ke neeche drip groove kyun?",
+    "o": [
+     "Design",
+     "Paani deewar pe na behe",
+     "Keede"
+    ],
+    "a": 1,
+    "e": "Boond gir jaati, deewar sookhi",
+    "dg": "window",
+    "dp": {
+     "sill": "drip ?"
+    }
+   },
+   {
+    "q": "Parapet coping ka slope?",
+    "o": [
+     "Andar chhat ki taraf",
+     "Bahar",
+     "Flat"
+    ],
+    "a": 0,
+    "e": "Facade pe daag nahi",
+    "dg": "roof",
+    "dp": {
+     "kind": "shed"
+    }
+   },
+   {
+    "q": "Flat roof pe paani ruka. Kya missing?",
+    "o": [
+     "Paint",
+     "Slope",
+     "Tiles"
+    ],
+    "a": 1,
+    "e": "Drain ki taraf halka slope",
+    "dg": "drain",
+    "dp": {
+     "label": "slope?"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 64,
+  "short": "PLOT LOGIC",
+  "title": [
+   "PLOT",
+   "KA HISAAB"
+  ],
+  "hook": "Plot pe kitna bana sakte ho?",
+  "ask": "Score batao",
+  "next": "Next: Material sense",
+  "intro_dg": "plot",
+  "intro_dp": {
+   "plot": "Plot 300 m²"
+  },
+  "qs": [
+   {
+    "q": "Plot 15 m × 20 m. Area?",
+    "o": [
+     "35 m²",
+     "300 m²",
+     "3000 m²"
+    ],
+    "a": 1,
+    "e": "15 × 20 = 300 m²",
+    "dg": "plot",
+    "dp": {
+     "plot": "15 m × 20 m",
+     "bldg": "?"
+    }
+   },
+   {
+    "q": "300 m², ground coverage 60%. Footprint?",
+    "o": [
+     "180 m²",
+     "60 m²",
+     "240 m²"
+    ],
+    "a": 0,
+    "e": "300 × 0.6 = 180 m²",
+    "dg": "plot",
+    "dp": {
+     "plot": "300 m², 60%",
+     "bldg": "?"
+    }
+   },
+   {
+    "q": "Setback kyun?",
+    "o": [
+     "Tax",
+     "Sajawat",
+     "Light, hawa, fire access"
+    ],
+    "a": 2,
+    "e": "Building ke chaaron taraf khuli jagah",
+    "dg": "plot",
+    "dp": {}
+   },
+   {
+    "q": "Contour lines paas-paas matlab?",
+    "o": [
+     "Flat",
+     "Steep slope",
+     "Paani"
+    ],
+    "a": 1,
+    "e": "Kam doori mein zyada height",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Garam-sukhe climate mein courtyard kyun?",
+    "o": [
+     "Chhaanv aur raat ki thandi hawa",
+     "Parking",
+     "Sasta"
+    ],
+    "a": 0,
+    "e": "Thandi hawa neeche ruk jaati",
+    "dg": "plan",
+    "dp": {
+     "rooms": [
+      "ROOM",
+      "ROOM",
+      "AANGAN"
+     ]
+    }
+   },
+   {
+    "q": "West side pe ped kyun?",
+    "o": [
+     "Subah ki dhoop",
+     "Shaam ki dhoop rokne",
+     "Hawa rokne"
+    ],
+    "a": 1,
+    "e": "Garmi ki dopahar-shaam ki dhoop",
+    "dg": "compass",
+    "dp": {
+     "hl": "W"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 65,
+  "short": "MATERIALS 3",
+  "title": [
+   "MATERIAL",
+   "SENSE"
+  ],
+  "hook": "RCC kaam kyun karta? Ek wajah.",
+  "ask": "Kitne sahi?",
+  "next": "Next: Naap-tol math",
+  "intro_dg": "beam_udl",
+  "intro_dp": {},
+  "qs": [
+   {
+    "q": "Steel aur concrete ka thermal expansion?",
+    "o": [
+     "Lagbhag same",
+     "Steel 10 guna",
+     "Concrete zero"
+    ],
+    "a": 0,
+    "e": "Isliye saath mein crack nahi",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Concrete kismein strong?",
+    "o": [
+     "Tension",
+     "Compression",
+     "Torsion"
+    ],
+    "a": 1,
+    "e": "Kheenchne mein kamzor",
+    "dg": "beam_udl",
+    "dp": {
+     "mark": [
+      [
+       450,
+       "C / T ?"
+      ]
+     ]
+    }
+   },
+   {
+    "q": "Lakdi kis direction mein strong?",
+    "o": [
+     "Grain ke across",
+     "Koi farq nahi",
+     "Grain ke along"
+    ],
+    "a": 2,
+    "e": "Fibers lambai mein",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Glass room garam kyun ho jaata?",
+    "o": [
+     "Greenhouse effect",
+     "Glass garam",
+     "Hawa nahi"
+    ],
+    "a": 0,
+    "e": "Dhoop andar, garmi phans jaati",
+    "dg": "sun",
+    "dp": {
+     "label": "short-wave in"
+    }
+   },
+   {
+    "q": "Safed chhat kyun thandi?",
+    "o": [
+     "Sasti",
+     "Dhoop reflect karti",
+     "Moti"
+    ],
+    "a": 1,
+    "e": "Kam absorb, kam garmi",
+    "dg": "roof",
+    "dp": {
+     "kind": "shed"
+    }
+   },
+   {
+    "q": "Aluminium vs steel: same size, wajan?",
+    "o": [
+     "Same",
+     "Al bhaari",
+     "Al lagbhag 1/3"
+    ],
+    "a": 2,
+    "e": "2.7 vs 7.85 g/cm³",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 66,
+  "short": "NAAP TOL",
+  "title": [
+   "NAAP-TOL",
+   "MATH"
+  ],
+  "hook": "Feet se metre? Site pe roz chahiye.",
+  "ask": "Score comment karo",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "scale",
+  "intro_dp": {
+   "label": "1 ft = ?"
+  },
+  "qs": [
+   {
+    "q": "1 foot = ?",
+    "o": [
+     "0.3048 m",
+     "0.5 m",
+     "1.2 m"
+    ],
+    "a": 0,
+    "e": "12 inch × 2.54 cm",
+    "dg": "scale",
+    "dp": {
+     "label": "1 ft",
+     "cm": 3,
+     "dl": "? m"
+    }
+   },
+   {
+    "q": "Room 10 ft × 12 ft. m² mein lagbhag?",
+    "o": [
+     "120 m²",
+     "11.15 m²",
+     "36 m²"
+    ],
+    "a": 1,
+    "e": "120 sq ft × 0.0929",
+    "dg": "plan",
+    "dp": {
+     "dim": "10 × 12 ft"
+    }
+   },
+   {
+    "q": "1 m² = kitne sq ft?",
+    "o": [
+     "3.28",
+     "100",
+     "10.76"
+    ],
+    "a": 2,
+    "e": "3.28 × 3.28",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Room 4 × 3 m, tile 60×60 cm. Kam se kam tiles?",
+    "o": [
+     "34",
+     "12",
+     "20"
+    ],
+    "a": 0,
+    "e": "12 ÷ 0.36 = 33.3 → 34",
+    "dg": "plan",
+    "dp": {
+     "dim": "4 m × 3 m"
+    }
+   },
+   {
+    "q": "Deewar 3 × 4 m, 2 coat, 10 m²/L. Paint?",
+    "o": [
+     "1.2 L",
+     "2.4 L",
+     "12 L"
+    ],
+    "a": 1,
+    "e": "12 × 2 ÷ 10 = 2.4 L",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "1 acre lagbhag kitne m²?",
+    "o": [
+     "1000",
+     "10,000",
+     "4047"
+    ],
+    "a": 2,
+    "e": "1 hectare = 10,000 m²",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
  }
 ]
