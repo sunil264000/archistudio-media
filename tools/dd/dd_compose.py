@@ -9,7 +9,9 @@ from fx import W, H, F, ANTON, IK, IB, IS, GOLD, WHITE, INK, ease, back, eio
 
 spec = json.load(open(sys.argv[1])); fd = sys.argv[2]; out = sys.argv[3]
 A = json.load(open(f"{fd}/anchors.json")); FPS = A["fps"]; NF = A["nf"]; T0, STEP, DROP = A["t0"], A["step"], A["drop"]
-layers = spec["layers"]; n = len(layers); DUR = NF / FPS
+layers = spec["layers"]; n = len(layers)
+# hold the finished model + end card so every reel is >= min_dur (QUALITY: 15-25 s); slow push-in keeps it moving
+NF_SRC = NF; NF = max(NF, int(float(spec.get("min_dur", 16.5)) * FPS)); DUR = NF / FPS
 labeled = [(i, l) for i, l in enumerate(layers) if l.get("label")]
 order = sorted(labeled, key=lambda x: -x[1]["z"][1])                      # top layer first in the column
 slot = {l["name"]: k for k, (i, l) in enumerate(order)}
@@ -30,7 +32,8 @@ def wrap(d, s, f, mw):
 
 def frame(fi):
     t = fi / FPS
-    im = Image.open(f"{fd}/f_{fi:04d}.png").convert("RGB")
+    src = min(fi, NF_SRC)
+    im = Image.open(f"{fd}/f_{src:04d}.png").convert("RGB")
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
     fr = im.convert("RGBA")
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
@@ -53,7 +56,7 @@ def frame(fi):
         a = ease((t - 0.5) / 0.3) * (1 - ease((t - T0) / 0.3)); fh = F(IB, 44)
         for k, ln in enumerate(wrap(d, spec["hook"], fh, 900)): tc(d, W / 2, 1180 + k * 58, ln, fh, WHITE + (int(255 * a),))
     # labels column
-    anc = A["anchors"].get(str(fi), {})
+    anc = A["anchors"].get(str(min(fi, NF_SRC)), {})
     endfade = 1 - 0.55 * ease((t - END_T) / 0.4)
     for i, l in labeled:
         tl = land[l["name"]]
@@ -76,6 +79,9 @@ def frame(fi):
         for k, ln in enumerate(spec["end"]): tc(d, W / 2, 1255 + k * 88, ln, fe, (GOLD if k else WHITE) + (int(255 * a),))
         tc(d, W / 2, 1450, spec["next"] + "  ·  @the.arch_studio_", F(IB, 34), WHITE + (int(230 * a),))
     fr.alpha_composite(lay)
+    if fi > NF_SRC:  # gentle push-in during the extra hold
+        z = 1 + 0.035 * (fi - NF_SRC) / max(1, NF - NF_SRC); cw, ch = int(W / z), int(H / z)
+        fr = fr.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.LANCZOS)
     return fr.convert("RGB")
 
 tmpv = out + ".v.mp4"

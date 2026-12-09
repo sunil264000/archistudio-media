@@ -170,5 +170,5 @@ q65,Archi Quiz,65,Material Sense,,scheduled,no,2027-02-10 14:00,Metricool,https:
 q66,Archi Quiz,66,Naap-Tol Math,,scheduled,no,2027-02-11 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q66.mp4,,"rendered 2026-12-09, not queued; metricool 460363571"
 dd07,Detail Decoded,7,Isolated footing: column ka pair,,idea,no,,,,pipeline/research/dd07.md,worker 2026-12-09
 dd08,Detail Decoded,8,Plinth beam: ghar ki kamarbandh,,idea,no,,,,pipeline/research/dd08.md,worker 2026-12-09
-q67,Archi Quiz,67,Seedhi Ka Hisaab,,idea,no,,,,,worker 2026-12-09
+q67,Archi Quiz,67,Seedhi Ka Hisaab,,scheduled,no,2027-02-12 14:00,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/q67.mp4,,"worker 2026-12-09; metricool 460390382; QA: sheet+frame ok, 6 Qs maths re-checked in Python"
 q68,Archi Quiz,68,Neev Ka Logic,,idea,no,,,,IS 1904 cl 7.2; IS 456 cl 26.4 / 34.1.2,worker 2026-12-09
