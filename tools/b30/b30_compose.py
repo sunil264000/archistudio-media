@@ -60,7 +60,7 @@ def frame(fi):
     im = Image.open(f"{fd}/f_{min(fi + 1, NF):04d}.png").convert("RGBA")
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
     im = lift(im)
-    fr = SKY.copy(); fr.alpha_composite(im); fr.alpha_composite(GT, (0, 0)); fr.alpha_composite(GB, (0, H - 820))
+    fr = SKY.copy(); fr.alpha_composite(im); fr.alpha_composite(GT, (0, 0)); fr.alpha_composite(GB, (0, H - GB.size[1]))
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); chips(d)
     if t < HOOK_END:                                  # frame 1: hook fully visible (GROWTH 2), fades at the end
         a = 1 - ease((t - HOOK_END + 0.35) / 0.35)
