@@ -398,7 +398,8 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 - Known polish items: quiz `window` diagram shows default labels (chajja/lintel/sill) even when a question is about something else, pass explicit dp labels; dd layouts with wide models can sit under the label column, use shift_x/cam params and check a DD_ONLY test frame first.
 
 ## Status 2026-12-09 worker run (~12:00 IST)
-- New: q67 (Seedhi ka hisaab, 4/6 diagrams) scheduled Feb 12 14:00; q68 (Neev ka logic, 4/6 diagrams); dd07 isolated footing, dd08 plinth beam (specs built by `tools/dd/gen/dd07_08.py`; research in pipeline/research/).
+- Made + scheduled (Metricool): dd07 isolated footing Dec 21, dd08 plinth beam Dec 22, dd09 stair waist slab Dec 23 (all 12:00); q67 Feb 12, q68 Feb 13, q69 Feb 14 (14:00). Queue end: dd → Dec 23 (dd10 = cavity wall, promised on dd09's end card, Dec 24 12:00) · q → Feb 14 (bank ends at q69).
+- Specs: dd07/dd08 (specs built by `tools/dd/gen/dd07_08.py`; research in pipeline/research/).
 - **dd cadence now daily at 12:00 from Dec 20** (dd06 Dec 20 → dd07 Dec 21 → dd08 Dec 22 → dd09 Dec 23 ...). dd08's end card promises "Next: Seedhi ka waist slab" → make dd09 = staircase waist slab. (Expansion joint is ae09's "Next", so avoid it for dd.)
 - **dd render speed:** run `DD_AA=5` and start renders with `setsid nohup ... &` (a Bash timeout kills plain background jobs). ~2.5 s/frame per process on 2 CPUs; don't render a quiz at the same time (it halves the speed).
 - Camera fit for compact models (footing 1.2 m): `cam_r` 5.0, `shift_x` 0.09; wide models (2.6 m): `cam_r` 5.3, `shift_x` 0.08. Check a `DD_ONLY=300` frame first.
