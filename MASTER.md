@@ -469,3 +469,9 @@ Music-only (no ElevenLabs), Blender **Workbench** renders (~2-3 s/frame at 0.75 
   - Render `python3 tools/p3d/p3d_blender.py <spec> /tmp/p3dNN 24 0.75` (`P3D_ONLY=` test frames); compose `python3 tools/p3d/p3d_compose.py <spec> /tmp/p3dNN v/p3dNN.mp4` (`P3D_PREVIEW=`), then loud.py.
   - Plans must pass NBC minimums (habitable room >= 9.5 m2 & 2.4 m wide; bath+WC >= 2.8 m2 & 1.2 m wide; check carpet area, not centre-line). Bundle plans (1/2/3BHK) are not in this repo; draw new realistic plans.
 - Captions: `tools/caption_v2.py` knows b30 / p3d (tags, SEND, SAVE; p3d gets the bundle line).
+
+## Status 2026-12-09 worker run (~20:00-21:10 IST, main/voice lane)
+- Made + scheduled (Metricool): cd21 Modulor (Jan 5 09:00, post 460968872), db06 Dimensioning ke 5 rules (Dec 19 17:00, 460969408), db07 Door aur window plan mein (Dec 20 17:00, 460978769). All in flow Olj3bTSnUzhivNfzvIKX, sandbox session sbs_f3e7...; voice gens in state/el_media.json.
+- New plate tool `tools/v3/infog2.py` (Modulor figure/ratio/relief, dimensioning, door/window plates); call `python3 tools/v3/infog2.py <name>`; graphics stay in bands y 860-1060 / 1345-1500.
+- captions3.py now has per-id `FC` (first comment) and `SRC` (sources line) dicts; add new ids there and to the id list.
+- Queue end: cd → Jan 5 (cd22 Sector 800x1200 next, Jan 6 09:00, promised on cd21 end card) · db → Dec 20 (db08 Staircase plan next, Dec 21 17:00, promised) · ae → Jan 1 (ae14 Courtyard next, Jan 2 20:00).

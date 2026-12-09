@@ -263,13 +263,38 @@
   "voice_flow": "Olj3bTSnUzhivNfzvIKX",
   "voice_node": "fKLnIuwk6mXuAtYuHC7S",
   "style": "v3",
-  "credits": 694
+  "credits": 694,
+  "reel_node": "GFhYPZMK2vy9M3wiSfch",
+  "final_gen": "Zm8pvY2qRtLwwDCTaCwA",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "metricool_post": 460968872,
+  "hosted": "metricool",
+  "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-1134961898469924962.mp4"
  },
  "db06": {
   "voice_gen": "FMfcedbioHDfpWnWmPvA",
   "voice_flow": "Olj3bTSnUzhivNfzvIKX",
   "voice_node": "HNLfId00bXtlzNNbkks8",
   "style": "v3",
-  "credits": 509
+  "credits": 509,
+  "reel_node": "m7ap0XNBXmQe3zqPsHnJ",
+  "final_gen": "DafMPk4Aw69JvktMIsYV",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "metricool_post": 460969408,
+  "hosted": "metricool",
+  "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-10783494854836748772.mp4"
+ },
+ "db07": {
+  "voice_gen": "BIWp3KmoI93G2C6BOl36",
+  "voice_flow": "Olj3bTSnUzhivNfzvIKX",
+  "voice_node": "zPEnLy7E0ntBzuLoAAfO",
+  "style": "v3",
+  "credits": 538,
+  "reel_node": "FEzShG7yUeJLM1azOUMd",
+  "final_gen": "Lv2v8hbTfDIxu7HKKtEG",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "metricool_post": 460978769,
+  "hosted": "metricool",
+  "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-3126845915558975261.mp4"
  }
 }
