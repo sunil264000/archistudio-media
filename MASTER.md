@@ -382,3 +382,11 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 ## Reels feed (Instagram-style viewer) - since 2026-12-09
 - Live at https://sunil264000.github.io/archistudio-media/ (GitHub Pages from branch `gh-pages`; never put other files on that branch).
 - After scheduling new reels: add `id -> Metricool media URL` (createScheduledPost result `data.media[0]`) to `state/feed_media.json`, then run `python3 tools/feed/build.py`. The daily autopilot should do this at the end of every run.
+
+## Detail Decoded (dd) format - tool since 2026-12-09
+- Music-only reel (no voice credits): a construction detail assembles itself layer by layer in 3D, labels pop in with leader lines, SFX on every landing, end card.
+- Spec: `tools/dd/specs/ddNN.json` (title, hook, end lines, layers bottom-to-top with y/z extents in metres, material, label, one `key` layer). Facts in labels must come from `pipeline/research/ddNN.md` with sources.
+- Render: `python3 tools/dd/dd_blender.py tools/dd/specs/ddNN.json /tmp/ddNN 24 12 1.0` (Blender Workbench, ~2-7 s/frame; resumable, skips frames that exist; writes anchors.json at the end). Then `python3 tools/dd/dd_compose.py tools/dd/specs/ddNN.json /tmp/ddNN v/ddNN.mp4` (labels, music, SFX, -14 LUFS, cover).
+- Textures in `tools/dd/tex/` (1 m tiles; UVs are cube-projected at 1 m). Materials: brick, concrete, concrete_dark, floor, dpc, soil.
+- Schedule at 12:00 IST, tracker series "Detail Decoded", id ddNN. Ideas: lintel+chajja, parapet+coping, window sill+drip, expansion joint, rat-trap bond, RCC slab+beam, cavity wall, plinth beam, waterproofing terrace, skirting+dado.
+- Quiz diagrams now auto-fit above the timer bar (`_fit` in pipeline/q3/engine.py); 14 new diagram types available.
