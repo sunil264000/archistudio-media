@@ -3,20 +3,38 @@
   "live": {
    "instagram": "https://www.instagram.com/reel/DgsOVg3tQUK/",
    "youtube": "https://www.youtube.com/shorts/ZdKTgX9OX6U"
+  },
+  "stats": {
+   "views": 718,
+   "likes": 12,
+   "comments": 0,
+   "saves": 5,
+   "shares": 1
   }
  },
  "cd01": {
   "live": {
    "instagram": "https://www.instagram.com/reel/DgrbDEyulCh/"
   },
-  "err": [
-   "youtube"
-  ]
+  "stats": {
+   "views": 1305,
+   "likes": 17,
+   "comments": 0,
+   "saves": 3,
+   "shares": 3
+  }
  },
  "q01": {
   "live": {
    "instagram": "https://www.instagram.com/reel/DgrlHF3hJyQ/",
    "youtube": "https://www.youtube.com/shorts/IO3MsURuy4c"
+  },
+  "stats": {
+   "views": 318,
+   "likes": 3,
+   "comments": 0,
+   "saves": 1,
+   "shares": 0
   }
  }
 }

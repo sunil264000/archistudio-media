@@ -31,7 +31,8 @@ for x in csv.DictReader(open('content/tracker.csv')):
         if w>tw: im=im.crop(((w-tw)//2,0,(w-tw)//2+tw,h))
         im.resize((360,640)).save(f'{W}/t/{i}.jpg',quality=72)
     reels.append(d)
-json.dump(dict(reels=reels,ideas=ideas),open(f'{W}/feed.json','w'),ensure_ascii=False,separators=(',',':'))
+import datetime
+json.dump(dict(reels=reels,ideas=ideas,updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')),open(f'{W}/feed.json','w'),ensure_ascii=False,separators=(',',':'))
 shutil.copy('tools/feed/index.html',W); open(f'{W}/.nojekyll','w').close()
 if os.path.isdir('store'): shutil.copytree('store', f'{W}/store', dirs_exist_ok=True)   # bundle landing page (keep on every rebuild)
 url=subprocess.check_output(['git','remote','get-url','origin'],text=True).strip()

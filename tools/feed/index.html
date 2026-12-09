@@ -40,6 +40,11 @@ video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;backgrou
 .big.on{opacity:1}.big span{width:76px;height:76px;border-radius:50%;background:#0008;display:flex;align-items:center;justify-content:center}
 .big svg{width:34px;height:34px;fill:#fff}
 .bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:#ffffff26}.bar b{display:block;height:100%;width:0;background:#fff}
+.stats{margin-top:6px;display:flex;gap:10px;font-size:12.5px;font-weight:600;opacity:.95}.stats span{background:#0006;padding:2px 7px;border-radius:6px}
+.upd{position:fixed;z-index:10;left:12px;bottom:calc(env(safe-area-inset-bottom) + 6px);font-size:11px;opacity:.6}
+.upd i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#2ecc71;margin-right:5px;animation:pl 2s infinite}@keyframes pl{50%{opacity:.25}}
+.newpill{position:fixed;z-index:12;left:50%;top:calc(env(safe-area-inset-top) + 92px);transform:translateX(-50%);background:#fff;color:#000;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 6px 20px #0008;display:none}
+.shop{font:600 12px Barlow,sans-serif;background:#c8102e;color:#fff;padding:4px 10px;border-radius:999px;margin-left:8px;text-decoration:none;vertical-align:middle}
 .count{position:fixed;z-index:10;right:12px;bottom:calc(env(safe-area-inset-bottom) + 6px);font-size:11px;opacity:.6}
 .hint{position:fixed;z-index:11;left:50%;top:50%;transform:translate(-50%,-50%);background:#000b;padding:14px 18px;border-radius:12px;text-align:center;font-weight:600}
 .err{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:14px;opacity:.85}
@@ -49,26 +54,34 @@ video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;backgrou
 </head>
 <body>
 <header class="top">
-  <div class="brand">The Arch Studio<small>@the.arch_studio_</small></div>
+  <div class="brand">The Arch Studio<small>@the.arch_studio_</small><a class="shop" href="https://the-arch-studio.vercel.app" target="_blank" rel="noopener">Shop</a></div>
   <nav class="chips" id="chips" aria-label="Series"></nav>
 </header>
 <main class="feed" id="feed" aria-label="Reels"></main>
 <div class="count" id="count"></div>
+<div class="upd" id="upd"></div>
+<button class="newpill" id="newpill"></button>
 <script>
 {
-const S={cd:['Chandigarh Decoded','var(--cd)'],q:['Archi Quiz','var(--q)'],ae:['Architecture Explained','var(--ae)'],db:['Drawing Basics','var(--db)']};
+const S0={cd:['Chandigarh Decoded','var(--cd)'],q:['Archi Quiz','var(--q)'],ae:['Architecture Explained','var(--ae)'],db:['Drawing Basics','var(--db)'],dd:['Detail Decoded','#c8102e']};
+const S=new Proxy(S0,{get:(o,k)=>o[k]||[String(k).toUpperCase(),'#999']});
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');const N=new Date();const today=`${N.getFullYear()}-${pad(N.getMonth()+1)}-${pad(N.getDate())}`;
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const fmt=w=>{if(!w)return '';const[d,t]=w.split(' ');const[y,m,dd]=d.split('-').map(Number);return `${WD[new Date(y,m-1,dd).getDay()]} ${dd} ${MON[m-1]} · ${t}`};
-const st=r=>{if(r.err)return['check',r.live?'Live on IG · YT failed':'Check'];if(r.live)return['live','Live'];const d=(r.when||'').slice(0,10);if(d===today)return['today','Today'];if(d&&d<today)return['check','Check'];return['sched','Scheduled']};
+const nowS=()=>{const n=new Date();return `${n.getFullYear()}-${pad(n.getMonth()+1)}-${pad(n.getDate())} ${pad(n.getHours())}:${pad(n.getMinutes())}`};
+const st=r=>{if(r.err)return['check',r.live?'Live on IG · YT failed':'Check'];if(r.live)return['live','Live'];const w=r.when||'';if(w&&w<=nowS())return['live','Posted'];if(w.slice(0,10)===today)return['today','Today · '+w.slice(11)];return['sched','Scheduled']};
 const I={snd:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>',mute:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>',play:'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>'};
-let R=[],view=[],muted=true,cur=-1,filter='all';
+let R=[],view=[],muted=true,cur=-1,filter='all',UPD='',pending=null;
+const kf=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':String(n);
+function statsH(r){const t=r.stats;if(!t)return '<div class="stats" data-s="'+esc(r.id)+'"></div>';const a=[];const vv=t.views_total??t.views;if(vv!=null)a.push('▶ '+kf(vv));if(t.likes!=null)a.push('♥ '+kf(t.likes));if(t.shares!=null)a.push('↗ '+kf(t.shares));if(t.saves!=null)a.push('⚑ '+kf(t.saves));if(t.comments!=null)a.push('💬 '+kf(t.comments));return `<div class="stats" data-s="${esc(r.id)}">${a.map(x=>`<span>${x}</span>`).join('')}</div>`}
+function ago(iso){if(!iso)return '';const m=Math.round((Date.now()-new Date(iso))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'}
+function showUpd(){document.getElementById('upd').innerHTML=UPD?`<i></i>Live · updated ${ago(UPD)}`:''}
 const feed=document.getElementById('feed');
-function chips(){const c=[['all','All'],['next','From today'],['cd','Chandigarh'],['q','Quiz'],['ae','Explained'],['db','Drawing']];document.getElementById('chips').innerHTML=c.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${k===filter}">${l}</button>`).join('')}
+function chips(){const c=[['all','All'],['next','From today'],['cd','Chandigarh'],['q','Quiz'],['ae','Explained'],['db','Drawing'],['dd','Details']];document.getElementById('chips').innerHTML=c.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${k===filter}">${l}</button>`).join('')}
 function build(){
   view=R.filter(r=>filter==='all'||(filter==='next'?(r.when||'')>=today:r.s===filter));
-  feed.innerHTML=view.map((r,i)=>{const[sc,sl]=st(r);const L=r.live||{};return `<section class="r" data-i="${i}"><div class="stage" style="--c:${S[r.s][1]};background-image:url('t/${esc(r.id)}.jpg')"><video playsinline loop muted preload="none" data-i="${i}"></video><div class="shade"></div><div class="big"><span>${I.play}</span></div><div class="info"><div class="tag"><i>${esc(S[r.s][0])}</i>Ep ${r.ep}</div><h2>${esc(r.t)}</h2>${r.hook?`<p>${esc(r.hook)}</p>`:''}<div class="when"><span class="st ${sc}">${sl}</span><span>${esc(fmt(r.when))}</span></div></div><div class="rail"><button class="snd" aria-label="Sound">${muted?I.mute:I.snd}</button>${L.instagram?`<a href="${esc(L.instagram)}" target="_blank" rel="noopener">IG</a>`:''}${L.youtube?`<a href="${esc(L.youtube)}" target="_blank" rel="noopener">YT</a>`:''}</div><div class="bar"><b></b></div></div></section>`}).join('')||'<p class="err">Kuch nahi mila.</p>';
+  feed.innerHTML=view.map((r,i)=>{const[sc,sl]=st(r);const L=r.live||{};return `<section class="r" data-i="${i}"><div class="stage" style="--c:${S[r.s][1]};background-image:url('t/${esc(r.id)}.jpg')"><video playsinline loop muted preload="none" data-i="${i}"></video><div class="shade"></div><div class="big"><span>${I.play}</span></div><div class="info"><div class="tag"><i>${esc(S[r.s][0])}</i>Ep ${r.ep}</div><h2>${esc(r.t)}</h2>${r.hook?`<p>${esc(r.hook)}</p>`:''}<div class="when"><span class="st ${sc}">${sl}</span><span>${esc(fmt(r.when))}</span></div>${statsH(r)}</div><div class="rail"><button class="snd" aria-label="Sound">${muted?I.mute:I.snd}</button>${L.instagram?`<a href="${esc(L.instagram)}" target="_blank" rel="noopener">IG</a>`:''}${L.youtube?`<a href="${esc(L.youtube)}" target="_blank" rel="noopener">YT</a>`:''}</div><div class="bar"><b></b></div></div></section>`}).join('')||'<p class="err">Kuch nahi mila.</p>';
   cur=-1;feed.scrollTop=0;
   document.querySelectorAll('.r').forEach(s=>io.observe(s));
 }
@@ -94,8 +107,23 @@ feed.addEventListener('click',e=>{
 });
 document.getElementById('chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;filter=c.dataset.f;chips();build()});
 document.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const n=Math.max(0,Math.min(view.length-1,cur+(e.key==='ArrowDown'?1:-1)));feed.querySelector(`.r[data-i="${n}"]`)?.scrollIntoView({behavior:'smooth'})}if(e.key===' '){e.preventDefault();const v=vid(cur);v&&(v.paused?v.play():v.pause())}});
+const prep=d=>d.reels.filter(r=>r.v).sort((a,b)=>(a.when||'9').localeCompare(b.when||'9'));
+function patch(d){                       // update statuses/stats in place, never interrupt the playing video
+  const NR=prep(d);UPD=d.updated||UPD;showUpd();
+  const old=new Set(R.map(r=>r.id));const add=NR.filter(r=>!old.has(r.id)).length;
+  const by=Object.fromEntries(NR.map(r=>[r.id,r]));
+  view.forEach((r,i)=>{const n=by[r.id];if(!n)return;Object.assign(r,{live:n.live,err:n.err,stats:n.stats,when:n.when});
+    const sec=feed.querySelector(`.r[data-i="${i}"]`);if(!sec)return;const[sc,sl]=st(r);const e=sec.querySelector('.st');if(e){e.className='st '+sc;e.textContent=sl}
+    const sv=sec.querySelector('.stats');if(sv)sv.outerHTML=statsH(r);
+    const L=r.live||{},rail=sec.querySelector('.rail');if(rail){rail.querySelectorAll('a').forEach(a=>a.remove());if(L.instagram)rail.insertAdjacentHTML('beforeend',`<a href="${esc(L.instagram)}" target="_blank" rel="noopener">IG</a>`);if(L.youtube)rail.insertAdjacentHTML('beforeend',`<a href="${esc(L.youtube)}" target="_blank" rel="noopener">YT</a>`)}});
+  if(add>0){pending=NR;const b=document.getElementById('newpill');b.textContent=`${add} new reel${add>1?'s':''} · tap`;b.style.display='block'}
+}
+document.getElementById('newpill').onclick=()=>{if(!pending)return;const id=view[cur]?.id;R=pending;pending=null;document.getElementById('newpill').style.display='none';build();const i=view.findIndex(r=>r.id===id);if(i>0)feed.querySelector(`.r[data-i="${i}"]`).scrollIntoView()};
+setInterval(()=>{if(document.hidden)return;fetch('feed.json?'+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(patch).catch(()=>{})},60000);
+setInterval(showUpd,30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)fetch('feed.json?'+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(patch).catch(()=>{})});
 fetch('feed.json?'+Date.now()).then(r=>r.json()).then(d=>{
-  R=d.reels.filter(r=>r.v).sort((a,b)=>(a.when||'9').localeCompare(b.when||'9'));chips();build();
+  R=prep(d);UPD=d.updated||'';showUpd();chips();build();
   const h=location.hash.slice(1);const i=view.findIndex(r=>r.id===h);if(i>0)feed.querySelector(`.r[data-i="${i}"]`).scrollIntoView();
   try{if(!localStorage.getItem('fh')){document.body.insertAdjacentHTML('beforeend','<div class="hint" id="hint">Upar swipe karo · tap = sound on</div>');setTimeout(()=>document.getElementById('hint')?.remove(),2600);localStorage.setItem('fh','1')}}catch(e){}
 }).catch(()=>{feed.innerHTML='<p class="err">List load nahi hui. Page reload karo.</p>'});
