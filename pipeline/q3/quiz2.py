@@ -9,7 +9,7 @@ sys.argv = _argv
 import fx
 from fx import W, H, FPS, GOLD, WHITE, INK, GREEN, RED, CYAN, F, IK, IB, IS, ANTON, ease, eio, back, layer, slam
 
-INTRO, QD, TQ, OUTRO = 3.2, 9.6, 5.0, 7.0
+INTRO, QD, TQ, OUTRO = 1.7, 8.2, 5.0, 4.8   # v2 (2026-12-09): hook-first, tighter for retention
 T_REV = 1.0 + TQ
 OPT_H, OPT_G, OPT_BOTTOM, OX0, OX1 = 104, 16, 1540, 60, W - 140
 
@@ -108,27 +108,30 @@ def question(fr, quiz, qi, t):
         fx.confetti(fr, t - T_REV, (OX0 + OX1) / 2, top + q["a"] * (OPT_H + OPT_G) + OPT_H / 2, seed=qi * 7 + quiz["ep"])
 
 def intro(fr, quiz, t):
-    header(fr, quiz, None, 0, t - 0.6)
-    L1, L2 = quiz["title"]
-    slam(fr, L1, 470, t - 0.05, size=170 if len(L1) < 11 else 140, color=WHITE, bar=False)
-    slam(fr, L2, 660, t - 0.35, size=170 if len(L2) < 11 else 140, color=GOLD)
+    # v2: the hook question IS the first frame (no slow title card); title shrinks to a chip
+    header(fr, quiz, None, 0, t + 0.3)
     lay = layer(); d = ImageDraw.Draw(lay)
-    c = back((t - 1.0) / 0.4); ca = ease((t - 1.0) / 0.25)
-    if ca > 0:
-        f = F(IK, 50); ls = wrap(d, quiz["hook"], f, 860)
-        for i, l in enumerate(ls):
-            lw = d.textlength(l, font=f); y = 960 + i * 66 + (1 - min(1, c)) * 40
-            d.rounded_rectangle([W / 2 - lw / 2 - 24, y - 8, W / 2 + lw / 2 + 24, y + 62], 16, fill=(255, 255, 255, int(240 * ca)))
-            d.text((W / 2 - lw / 2, y), l, font=f, fill=INK + (int(255 * ca),))
-    chips = [f"{len(quiz['qs'])} SAWAAL", "5 SEC EACH", "DIMAAG LAGAO"]
-    x = W / 2 - 400
+    hk = quiz["hook"]; f = F(ANTON, 104 if len(hk) < 34 else 92); ls = wrap(d, hk.upper(), f, 940)
+    y0 = 560 - len(ls) * 56
+    for i, l in enumerate(ls):
+        a = min(1.0, back((t + 0.25 - i * 0.08) / 0.3)); al = ease((t + 0.3 - i * 0.08) / 0.2)
+        if al <= 0: continue
+        lw = d.textlength(l, font=f); sc = 1.0 + 0.25 * (1 - min(1, a))
+        col = (GOLD if i == len(ls) - 1 else WHITE) + (int(255 * al),)
+        d.text((W / 2 - lw / 2, y0 + i * (f.size * 1.08)), l, font=f, fill=col)
+    L1, L2 = quiz["title"]; ft = F(IK, 40); s2 = f"{L1} {L2}"; w2 = d.textlength(s2, font=ft); e2 = ease((t - 0.45) / 0.25)
+    if e2 > 0:
+        d.rounded_rectangle([W / 2 - w2 / 2 - 26, 800, W / 2 + w2 / 2 + 26, 868], 20, fill=(255, 255, 255, int(235 * e2)))
+        d.text((W / 2 - w2 / 2, 811), s2, font=ft, fill=INK + (int(255 * e2),))
+    chips = [f"{len(quiz['qs'])} SAWAAL", "5 SEC EACH", "SCORE COMMENT KARO"]
+    x = W / 2 - 440
     for i, s in enumerate(chips):
-        e = ease((t - 1.6 - i * 0.12) / 0.25)
+        e = ease((t - 0.7 - i * 0.1) / 0.2)
         if e <= 0: continue
-        w = fx.chip(d, x, 1180 + (1 - e) * 30, s, F(IK, 32), (GOLD if i == 2 else (255, 255, 255)) + (int(230 * e),), INK, pad=18); x += w + 16
+        w = fx.chip(d, x, 940 + (1 - e) * 30, s, F(IK, 32), (GOLD if i == 2 else (255, 255, 255)) + (int(230 * e),), INK, pad=18); x += w + 16
     fr.alpha_composite(lay)
     prims = E.DIAG[quiz.get("intro_dg", "truss")](quiz.get("intro_dp", {}))
-    E.draw_diagram(fr, prims, eio(t / 2.4), ox=140, oy=1290, a=0.25, sc=0.9)
+    E.draw_diagram(fr, prims, eio((t + 0.4) / 1.4), ox=140, oy=1090, a=0.35, sc=0.9)
 
 def outro(fr, quiz, t):
     n = len(quiz["qs"]); header(fr, quiz, n, n, 1.0)
@@ -136,19 +139,19 @@ def outro(fr, quiz, t):
     lay = layer(); d = ImageDraw.Draw(lay)
     tiers = [(f"0-{n // 3}", "Abhi practice chahiye"), (f"{n // 3 + 1}-{n - 2}", "Solid archi student"), (f"{n - 1}-{n}", "Architect level")]
     for i, (sc, lb) in enumerate(tiers):
-        b = back((t - 0.45 - i * 0.14) / 0.4); al = ease((t - 0.45 - i * 0.14) / 0.25)
+        b = back((t - 0.2 - i * 0.1) / 0.35); al = ease((t - 0.2 - i * 0.1) / 0.2)
         if al <= 0: continue
         y = 610 + i * 112; x = 90 + (1 - min(1, b)) * -500
         d.rounded_rectangle([x, y, x + 840, y + 94], 24, fill=(GOLD if i == 2 else (16, 19, 30)) + (int(235 * al),), outline=(255, 255, 255, int(90 * al)), width=2)
         d.text((x + 30, y + 12), sc, font=F(ANTON, 60), fill=(INK if i == 2 else GOLD) + (int(255 * al),))
         d.text((x + 230, y + 22), lb, font=F(IK, 44), fill=(INK if i == 2 else WHITE) + (int(255 * al),))
-    pa = back((t - 1.3) / 0.4); pal = ease((t - 1.3) / 0.25)
+    pa = back((t - 0.7) / 0.35); pal = ease((t - 0.7) / 0.2)
     if pal > 0:
-        pulse = 1 + 0.04 * math.sin(max(0, t - 1.8) * 7); s = "FOLLOW · roz naya Archi Quiz"; f = F(IK, 44); w = d.textlength(s, font=f)
+        pulse = 1 + 0.04 * math.sin(max(0, t - 1.1) * 7); s = "FOLLOW + dost ko SEND karo"; f = F(IK, 44); w = d.textlength(s, font=f)
         bw, bh = (w + 90) * pulse * min(1.05, pa), 100 * pulse * min(1.05, pa); cy = 1010
         d.rounded_rectangle([W / 2 - bw / 2, cy - bh / 2, W / 2 + bw / 2, cy + bh / 2], int(bh / 2), fill=GOLD + (int(255 * pal),))
         if pa > 0.8: d.text((W / 2 - w / 2, cy - 27), s, font=f, fill=INK + (int(255 * pal),))
-    c = back((t - 1.8) / 0.4); ca = ease((t - 1.8) / 0.25)
+    c = back((t - 1.0) / 0.35); ca = ease((t - 1.0) / 0.2)
     if ca > 0:
         f3 = F(IK, 46); ls = wrap(d, quiz["ask"], f3, 800)
         bw = max(d.textlength(l, font=f3) for l in ls) + 90; bh = 76 + len(ls) * 60; x0, y0 = W / 2 - bw / 2, 1100 + (1 - min(1, c)) * 50
@@ -157,7 +160,7 @@ def outro(fr, quiz, t):
         d.text((x0 + 45, y0 + 16), "COMMENT KARO", font=F(IK, 26), fill=(120, 120, 130, int(255 * ca)))
         for i, l in enumerate(ls):
             lw = d.textlength(l, font=f3); d.text((W / 2 - lw / 2, y0 + 52 + i * 60), l, font=f3, fill=INK + (int(255 * ca),))
-    g = ease((t - 2.4) / 0.35)
+    g = ease((t - 1.4) / 0.3)
     if g > 0:
         for i, s in enumerate([quiz["next"], "Shuru se: Archi Quiz Ep 01 profile pe"]):
             f4 = F(IB, 32 if i == 0 else 30); w4 = d.textlength(s, font=f4); yy = 1340 + i * 62
@@ -201,14 +204,14 @@ def sound(Q, path):
     quiz = Q.q; m = fx.Mix(Q.dur, seed=quiz["ep"]); n = len(quiz["qs"])
     m.groove(bpm=[112, 118, 108, 120, 104][quiz["ep"] % 5], key=quiz["ep"], energy=1.0)
     m.add(m.S, 0.0, m.impact(), 0.9); m.add(m.S, 0.3, m.impact(0.6), 0.6)
-    m.add(m.S, INTRO - 1.0, m.riser(1.0), 0.5)
+    m.add(m.S, INTRO - 0.8, m.riser(0.8), 0.5)
     for qi, s0 in enumerate(Q.qstarts):
         m.add(m.S, s0 - 0.15, m.whoosh(0.4), 0.6)
         for i in range(len(quiz["qs"][qi]["o"])): m.add(m.S, s0 + 0.6 + i * 0.12, m.pop(), 0.35)
         for k in range(5): m.add(m.S, s0 + 1.0 + k, m.tick(1800 if k < 3 else 2400), 0.5 if k < 3 else 0.75)
         m.add(m.S, s0 + T_REV, m.ding(), 0.8); m.add(m.S, s0 + T_REV, m.impact(0.5), 0.5)
     m.add(m.S, Q.outro - 0.2, m.whoosh(0.5), 0.7); m.add(m.S, Q.outro, m.impact(), 0.8)
-    m.add(m.S, Q.outro + 1.3, m.pop(1200, 500), 0.5); m.add(m.S, Q.outro + 1.8, m.pop(1000, 420), 0.5)
+    m.add(m.S, Q.outro + 0.7, m.pop(1200, 500), 0.5); m.add(m.S, Q.outro + 1.0, m.pop(1000, 420), 0.5)
     m.write(path, music_gain=0.8)
 
 def render(quiz, outdir, stills=None):
