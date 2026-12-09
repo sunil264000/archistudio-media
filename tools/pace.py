@@ -5,13 +5,14 @@ MAX_AHEAD days beyond the shortest one is FROZEN (no new reels of it) until the 
 Usage: python3 tools/pace.py            -> table + the order to work in"""
 import csv, re, datetime as dt
 TARGET, MAX_AHEAD = 21, 14
-NAMES = {"cd": "Chandigarh Decoded", "ae": "Architecture Explained", "db": "Drawing Basics", "dd": "Detail Decoded", "q": "Archi Quiz"}
+NAMES = {"cd": "Chandigarh Decoded", "ae": "Architecture Explained", "db": "Drawing Basics", "dd": "Detail Decoded", "q": "Archi Quiz",
+         "b30": "Building in 30", "p3d": "Plan to 3D", "mf": "Myth vs Fact"}
 VOICED = {"cd", "ae", "db"}
 ALWAYS = {"cd"}   # best performer in the data (GROWTH.md 10) + Sunil asked for it: at least 1 Chandigarh reel every run while ideas remain
 today = dt.date.today()
 S = {k: dict(last=None, sched=0, ideas=0) for k in NAMES}
 for r in csv.DictReader(open('content/tracker.csv')):
-    m = re.match(r'[a-z]+', r['id']); s = m.group() if m else ''
+    m = re.match(r'[a-z]+(?:30|3d)?', r['id']); s = m.group() if m else ''
     if s not in S: continue
     if r['status'] == 'idea': S[s]['ideas'] += 1
     if r['status'] in ('scheduled', 'posted') and r['post_date_ist']:
@@ -19,7 +20,10 @@ for r in csv.DictReader(open('content/tracker.csv')):
         if d >= today: S[s]['sched'] += 1
         S[s]['last'] = max(S[s]['last'] or d, d)
 for s in S: S[s]['run'] = ((S[s]['last'] - today).days if S[s]['last'] else 0)
-low = min(v['run'] for v in S.values())
+started = {s for s in S if S[s]['last'] or S[s]['ideas']}
+for s in list(S):
+    if s not in started and s in ('b30', 'p3d', 'mf'): S[s]['run'] = 0   # new series not started yet
+low = min(v['run'] for k, v in S.items() if k in NAMES and k not in ('b30', 'p3d', 'mf'))
 order = sorted(S, key=lambda s: S[s]['run'])
 print(f"{'series':24} {'runway':>7} {'upcoming':>8} {'ideas':>6}  status")
 for s in order:
