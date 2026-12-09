@@ -7,5 +7,5 @@
 
 - 2026-12-09 late (chat): composed+QA ae10, ae11, cd19 (recompose, new handle); scheduled in Metricool db04 Dec16, db05 Dec18, ae10 Dec28, ae11 Dec30, cd19 Jan3, q31-q37 Jan7-13. q36/q37 rendered; q38-q50 rendering.
 - 2026-12-09 late: q38-q42 rendered+scheduled Jan 14-18. q43-q50 left to render from pipeline/q3/bank.json.
-- 2026-12-09 07:28 IST · daily cloud autopilot · made ae12 (Konark), ae13 (Laurie Baker), q43-q46; scheduled ae12 Dec13, ae13 Dec14, q43-q46 Jan19-22 (Metricool); EL ~16.3k chars left
+- 2026-12-09 07:28 IST · daily cloud autopilot · made ae12 (Konark), ae13 (Laurie Baker), q43-q46; scheduled ae12 Dec31, ae13 Jan1, q43-q46 Jan19-22 (Metricool); EL ~16.3k chars left
 - 2026-12-09 07:28 IST · daily autopilot · autopilot: ae12+ae13 voiced, q43-q46 quiz; scheduled Dec13/14 + Jan19-22
