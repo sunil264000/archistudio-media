@@ -1,5 +1,7 @@
 # ArchiStudio Reels Autopilot: Master File
 
+> **Read QUALITY.md first (v4, 2026-12-09): quality beats count. Every new reel must clear that checklist.**
+
 Using a new or different Claude account? Read **START_HERE.md** first.
 
 This file has everything needed to keep the reel pipeline running from any Claude account or chat. A new Claude session should read this file first. It should not need to ask the owner anything except for logins.
