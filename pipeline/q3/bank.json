@@ -6140,5 +6140,211 @@
     "dp": {}
    }
   ]
+ },
+ {
+  "ep": 67,
+  "short": "SEEDHI MATH",
+  "title": [
+   "SEEDHI KA",
+   "HISAAB"
+  ],
+  "hook": "Seedhi galat bani to roz pair phislega. Hisaab lagao!",
+  "ask": "Score comment karo",
+  "next": "Next: Neev ka logic",
+  "intro_dg": "stair",
+  "intro_dp": {
+   "r": "R",
+   "tr": "T"
+  },
+  "qs": [
+   {
+    "q": "Floor-to-floor 3200 mm, riser 160 mm. Kitne risers?",
+    "o": [
+     "18",
+     "20",
+     "22"
+    ],
+    "a": 1,
+    "e": "3200 ÷ 160 = 20",
+    "dg": "stair",
+    "dp": {
+     "r": "160",
+     "tr": "T",
+     "height": "3200"
+    }
+   },
+   {
+    "q": "Ek seedhi flight mein 20 risers. Treads kitne?",
+    "o": [
+     "19",
+     "20",
+     "21"
+    ],
+    "a": 0,
+    "e": "Aakhri step = upar ka floor → 20 − 1",
+    "dg": "stair",
+    "dp": {
+     "r": "20 R",
+     "tr": "? T"
+    }
+   },
+   {
+    "q": "R = 150 mm, T = 300 mm. 2R + T = ?",
+    "o": [
+     "450 mm",
+     "750 mm",
+     "600 mm"
+    ],
+    "a": 2,
+    "e": "2×150 + 300 = 600 → aaram ki range",
+    "dg": "stair",
+    "dp": {
+     "r": "150",
+     "tr": "300"
+    }
+   },
+   {
+    "q": "19 treads × 300 mm. Seedhi kitni lambi (plan mein)?",
+    "o": [
+     "5.7 m",
+     "3.0 m",
+     "6.0 m"
+    ],
+    "a": 0,
+    "e": "19 × 0.3 = 5.7 m going",
+    "dg": "stair",
+    "dp": {
+     "r": "R",
+     "tr": "300",
+     "height": ""
+    }
+   },
+   {
+    "q": "Same height, riser 200 mm kar diya. Kya hoga?",
+    "o": [
+     "Seedhi lambi",
+     "Seedhi steep, thakaan",
+     "Kuch farak nahi"
+    ],
+    "a": 1,
+    "e": "Kam steps, har step ooncha → steep",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Sabse kam floor area mein kaunsi seedhi?",
+    "o": [
+     "Straight flight",
+     "Dog-legged",
+     "Spiral"
+    ],
+    "a": 2,
+    "e": "Spiral ek gol jagah mein ghoomti hai",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
+ },
+ {
+  "ep": 68,
+  "short": "NEEV LOGIC",
+  "title": [
+   "NEEV KA",
+   "LOGIC"
+  ],
+  "hook": "Building ka pair kitna bada ho? Mitti batati hai.",
+  "ask": "Score comment karo",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "footing",
+  "intro_dp": {
+   "load": "P",
+   "soil": "SBC"
+  },
+  "qs": [
+   {
+    "q": "Column load 450 kN, SBC 150 kN/m². Footing area?",
+    "o": [
+     "0.33 m²",
+     "3 m²",
+     "300 m²"
+    ],
+    "a": 1,
+    "e": "Area = Load ÷ SBC = 450 ÷ 150",
+    "dg": "footing",
+    "dp": {
+     "load": "450 kN",
+     "soil": "SBC 150 kN/m²"
+    }
+   },
+   {
+    "q": "Area 3 m², square footing. Side lagbhag?",
+    "o": [
+     "1.73 m",
+     "1.5 m",
+     "3 m"
+    ],
+    "a": 0,
+    "e": "√3 ≈ 1.73 m",
+    "dg": "footing",
+    "dp": {
+     "load": "450 kN",
+     "soil": "A = 3 m²"
+    }
+   },
+   {
+    "q": "Mitti ka dabav neeche se upar. Footing ka main steel?",
+    "o": [
+     "Upar",
+     "Beech mein",
+     "Neeche, dono taraf"
+    ],
+    "a": 2,
+    "e": "Footing ulta cantilever → tension neeche",
+    "dg": "footing",
+    "dp": {
+     "load": "P",
+     "soil": "mitti ka dabav ↑"
+    }
+   },
+   {
+    "q": "Same load, SBC double (300). Footing area?",
+    "o": [
+     "Double",
+     "Aadha",
+     "Same"
+    ],
+    "a": 1,
+    "e": "450 ÷ 300 = 1.5 m² (aadha)",
+    "dg": "footing",
+    "dp": {
+     "load": "450 kN",
+     "soil": "SBC 300 kN/m²"
+    }
+   },
+   {
+    "q": "Mitti ko chhoone wale footing pe min cover (IS 456)?",
+    "o": [
+     "50 mm",
+     "20 mm",
+     "15 mm"
+    ],
+    "a": 0,
+    "e": "Nami + mitti se steel ko bachana",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "IS 1904: neev kam se kam kitni gehri?",
+    "o": [
+     "15 cm",
+     "50 cm",
+     "3 m"
+    ],
+    "a": 1,
+    "e": "Natural ground level se ≥ 50 cm",
+    "dg": "none",
+    "dp": {}
+   }
+  ]
  }
 ]
