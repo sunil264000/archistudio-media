@@ -390,3 +390,9 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 - Textures in `tools/dd/tex/` (1 m tiles; UVs are cube-projected at 1 m). Materials: brick, concrete, concrete_dark, floor, dpc, soil.
 - Schedule at 12:00 IST (every 2nd day), tracker series "Detail Decoded", id ddNN. After scheduling run `python3 tools/record.py <id> "<date time>" <post id> <metricool media url>` then `python3 tools/feed/build.py`. When re-uploading a changed file, pin raw URLs to the commit sha (main URL may serve a cached old file).
 - Quiz diagrams now auto-fit above the timer bar (`_fit` in pipeline/q3/engine.py); 14 new diagram types available.
+
+## Status 2026-12-09 midday (chat session)
+- Made + scheduled today in chat: q47-q66 (20 quizzes, q51+ with the new diagram engine), Detail Decoded dd01-dd06 (DPC, lintel+chajja, parapet, window sill, beam+slab steel, rat-trap bond).
+- Queue end: dd → Dec 20 (12:00, every 2nd day) · q → Feb 11 · cd → Jan 4 · ae → Jan 1 · db → Dec 18.
+- Next for workers: dd07+ (isolated footing, plinth beam, expansion joint, cavity wall, terrace waterproofing layers, staircase waist slab), quizzes q67+ (bank ends at q66), more Drawing Basics / Chandigarh Decoded voiced reels within the ElevenLabs budget (~15.8k chars left until 2027-01-08).
+- Known polish items: quiz `window` diagram shows default labels (chajja/lintel/sill) even when a question is about something else, pass explicit dp labels; dd layouts with wide models can sit under the label column, use shift_x/cam params and check a DD_ONLY test frame first.
