@@ -73,8 +73,9 @@ cam = L.camera((3.2, -3.6, 1.6), (0, 0, 0.15), float(spec.get("lens", 34)), shif
 cam.data.shift_x = float(spec.get("shift_x", 0.16))
 tgt = Vector((0.1, 0, float(spec.get("cam_z", 0.35)))); R = float(spec.get("cam_r", 5.0))
 for f in range(1, NF + 1, 6):
-    u = f / NF; a = math.radians(-58 + 34 * u); h = 1.2 + 0.9 * u
-    cam.location = (R * math.cos(a) + 0.4, R * math.sin(a), h)
+    A0, A1 = spec.get("cam_a", [-58, -24]); H0, H1 = spec.get("cam_h", [1.2, 2.1])
+    u = f / NF; a = math.radians(A0 + (A1 - A0) * u); h = H0 + (H1 - H0) * u
+    cam.location = (R * math.cos(a) + tgt.x, R * math.sin(a), h)
     cam.rotation_euler = (tgt - Vector(cam.location)).to_track_quat("-Z", "Y").to_euler()
     cam.keyframe_insert("location", frame=f); cam.keyframe_insert("rotation_euler", frame=f)
 
