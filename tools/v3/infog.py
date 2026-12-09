@@ -379,7 +379,6 @@ def ig_rattrap():
     # lower band: material bars, solid wall vs rat-trap
     d.rectangle([140, 1360, 940, 1410], fill=BR)
     d.rectangle([140, 1440, 140 + 800 * 0.72, 1490], fill=GOLD)
-    label(d, (130, 1365), "solid", WH, 30, IB, "ra"); label(d, (130, 1445), "rat-trap", WH, 30, IB, "ra")
     save(im, "ig_rattrap")
 
 def ig_filler():
@@ -394,7 +393,6 @@ def ig_filler():
         else:
             for k in range(8):
                 x = 120 + k * 110; d.ellipse([x + 88, y0 + 100, x + 102, y0 + 114], fill=RED)
-    label(d, (980, 1018), "filler slab", GOLD, 30, IB, "ra"); label(d, (980, 1498), "normal slab", WH, 30, IB, "ra")
     save(im, "ig_filler")
 
 if __name__ == "__main__":
