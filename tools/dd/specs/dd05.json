@@ -14,16 +14,16 @@
  "comment": "Site pe kabhi slab ka steel dekha hai? Photo yaad hai? 👇",
  "len_x": 2.4,
  "cam_z": 0.2,
- "cam_r": 3.3,
+ "cam_r": 3.4,
  "lens": 32,
- "shift_x": 0.15,
+ "shift_x": 0.17,
  "cam_a": [
   -62,
   -38
  ],
  "cam_h": [
-  1.7,
-  1.4
+  2.6,
+  2.3
  ],
  "layers": [
   {
@@ -864,5 +864,6 @@
  "sources": [
   "IS 456:2000 (nominal cover 20 mm for mild exposure; main steel in tension zone)",
   "Standard RCC practice: one-way slab main bars along short span at bottom, distribution bars on top of them; beam stirrups for shear"
- ]
+ ],
+ "shift_y": 0.0
 }
