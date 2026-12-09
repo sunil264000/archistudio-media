@@ -1,0 +1,21 @@
+{
+ "id": "dd03", "ep": 3,
+ "title": ["PARAPET:", "CHHAT KA KINARA"],
+ "hook": "Chhat leak hoti hai? Aksar galti kinare pe hoti hai.",
+ "end": ["Waterproofing ko", "deewar pe 30 cm upar le jao"],
+ "next": "Next: Window sill + drip",
+ "comment": "Tumhari chhat pe parapet kitna ooncha hai? Naap ke batao 👇",
+ "len_x": 1.6, "cam_z": 0.55, "cam_r": 5.0, "lens": 32, "shift_x": 0.12, "cam_a": [38, 62], "cam_h": [1.6, 2.4],
+ "layers": [
+  {"name": "below", "label": "", "y": [-0.115, 0.115], "z": [-0.8, 0.0], "mat": "brick"},
+  {"name": "slab", "label": "RCC roof slab", "y": [-0.115, 1.3], "z": [0.0, 0.15], "mat": "concrete", "ay": 1.0},
+  {"name": "coba", "label": "Brick bat coba · slope ke liye (~120 mm)", "y": [0.115, 1.3], "z": [0.15, 0.27], "mat": "concrete_dark", "ay": 0.9},
+  {"name": "gola", "label": "Gola (fillet) · kone pe gol bharav", "y": [0.115, 0.2], "z": [0.27, 0.33], "mat": "concrete_light", "ay": 0.15},
+  {"name": "memb", "label": "", "y": [0.115, 1.3], "z": [0.27, 0.285], "mat": "dpc"},
+  {"name": "up", "label": "Waterproofing ~30 cm deewar pe upar", "y": [0.115, 0.13], "z": [0.285, 0.6], "mat": "dpc", "ay": 0.13, "key": true},
+  {"name": "tile", "label": "Terrace tiles", "y": [0.13, 1.3], "z": [0.285, 0.31], "mat": "floor", "ay": 1.1},
+  {"name": "par", "label": "Parapet · finished floor se kam se kam 1.0 m", "y": [-0.115, 0.115], "z": [0.15, 1.31], "mat": "brick"},
+  {"name": "coping", "label": "Coping · andar ki taraf slope + drip", "y": [-0.16, 0.16], "z": [1.31, 1.39], "mat": "concrete_light", "key": true}
+ ],
+ "sources": ["NBC 2016 Part 4 via studiomatrx.org / elevations.pages.dev (accessible roof barrier min ~1.0 m from finished level)", "IS 3067 (waterproofing tucked into parapet groove at least 150 mm above roof)", "CPWD-style specs (waterproofing up to 300 mm on parapet; brick bat coba avg 120 mm, min 65 mm)", "studiomatrx.org roof detailing (coping falls inward with drip)"]
+}

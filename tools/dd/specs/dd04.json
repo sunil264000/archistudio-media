@@ -1,0 +1,19 @@
+{
+ "id": "dd04", "ep": 4,
+ "title": ["WINDOW SILL:", "DRIP KA JAADU"],
+ "hook": "Khidki ke neeche deewar pe kaale daag kyun?",
+ "end": ["Bahar slope + drip groove", "= sookhi deewar"],
+ "next": "Next: Beam + slab ka steel",
+ "comment": "Apni khidki ki sill dekho: slope bahar hai ya andar? 👇",
+ "len_x": 2.0, "cam_z": 0.95, "cam_r": 4.2, "lens": 32, "shift_x": 0.12, "cam_a": [-72, -46], "cam_h": [0.35, 0.75],
+ "layers": [
+  {"name": "below", "label": "Sill wall", "x": [-1.0, 1.0], "y": [-0.115, 0.115], "z": [0.0, 0.86], "mat": "brick", "ax": 0.8},
+  {"name": "pl", "label": "", "x": [-1.0, -0.6], "y": [-0.115, 0.115], "z": [0.86, 1.6], "mat": "brick"},
+  {"name": "pr", "label": "", "x": [0.6, 1.0], "y": [-0.115, 0.115], "z": [0.86, 1.6], "mat": "brick"},
+  {"name": "sill", "label": "Sill · ~50 mm bahar nikli, 5-10° bahar slope", "x": [-0.7, 0.7], "y": [-0.165, 0.135], "z": [0.86, 0.9], "mat": "concrete_light", "ax": 0.7, "ay": -0.12, "key": true},
+  {"name": "drip", "label": "Drip groove · paani yahin se toot ke girta", "x": [-0.7, 0.7], "y": [-0.152, -0.142], "z": [0.85, 0.86], "mat": "dpc", "ax": 0.7, "key": true},
+  {"name": "frame", "label": "Window frame + sealant", "x": [-0.6, 0.6], "y": [-0.04, 0.04], "z": [0.9, 0.96], "mat": "steel", "ax": 0.6},
+  {"name": "glass", "label": "Glass ka paani sill pe aata", "x": [-0.58, 0.58], "y": [-0.015, 0.015], "z": [0.96, 1.6], "mat": "glass", "ax": 0.4}
+ ],
+ "sources": ["studiomatrx.org (monsoon-friendly windows: sill slopes 5-10° outward, drip groove under the projection)", "constructionworld.in / wfmmedia.com (sill slope 5-8°, about 50 mm projection)"]
+}
