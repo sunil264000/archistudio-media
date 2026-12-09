@@ -1,0 +1,171 @@
+{
+ "series": "Drawing Basics",
+ "ep": 8,
+ "voice_dur": 37.52,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.56,
+   "roman": "Plan mein seedhi beech mein kati hui dikhti hai... ye galti nahi, rule hai."
+  },
+  {
+   "t0": 5.6,
+   "t1": 10.08,
+   "roman": "Plan lagbhag khidki ki height pe kaata jaata hai... saadhe chaar feet ke aas paas."
+  },
+  {
+   "t0": 10.12,
+   "t1": 14.72,
+   "roman": "Seedhi bhi wahin kat-ti hai. Us cut ko dikhati hai ek tirchhi break line."
+  },
+  {
+   "t0": 14.76,
+   "t1": 20.400000000000002,
+   "roman": "Break line ke upar wala hissa... ya to chhod do, ya halki dashed lines mein dikhao."
+  },
+  {
+   "t0": 20.44,
+   "t1": 25.52,
+   "roman": "Ab arrow: chadhne ki direction batata hai. Saath mein likho UP."
+  },
+  {
+   "t0": 25.56,
+   "t1": 30.44,
+   "roman": "Har step ki line ek tread hai. Steps pe number likho, to ginti saaf."
+  },
+  {
+   "t0": 30.48,
+   "t1": 35.02,
+   "roman": "Upar wali floor ke plan mein, wahi seedhi DN arrow ke saath aati hai."
+  },
+  {
+   "t0": 35.06,
+   "t1": 37.480000000000004,
+   "roman": "Save karo... agli sheet pe kaam aayega."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.55,
+   "head": "SEEDHI KATI?|GALTI NAHI, RULE",
+   "size": 110,
+   "y": 300,
+   "ink": true
+  },
+  {
+   "t0": 5.619999999999999,
+   "t1": 10.069999999999999,
+   "head": "CUT ~4.5 FT",
+   "sub": "khidki ki height",
+   "size": 160
+  },
+  {
+   "t0": 10.139999999999999,
+   "t1": 14.709999999999999,
+   "head": "BREAK LINE",
+   "sub": "tirchhi · zig-zag",
+   "size": 170
+  },
+  {
+   "t0": 14.78,
+   "t1": 20.39,
+   "head": "UPAR KA HISSA",
+   "sub": "chhodo ya dashed",
+   "size": 150
+  },
+  {
+   "t0": 20.46,
+   "t1": 25.509999999999998,
+   "head": "ARROW + UP",
+   "sub": "chadhne ki direction",
+   "size": 170
+  },
+  {
+   "t0": 25.58,
+   "t1": 30.43,
+   "head": "1 · 2 · 3 ...",
+   "sub": "har tread pe number",
+   "size": 170
+  },
+  {
+   "t0": 30.5,
+   "t1": 35.010000000000005,
+   "head": "UPAR = DN",
+   "sub": "same seedhi",
+   "size": 190
+  },
+  {
+   "t0": 35.080000000000005,
+   "t1": 37.470000000000006,
+   "head": "SAVE KARO",
+   "sub": "agli sheet ke liye",
+   "size": 170
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.6,
+   "img": "ig_db_stair_break",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 5.6,
+   "t1": 10.12,
+   "img": "ig_db_stair_cut",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 10.12,
+   "t1": 14.76,
+   "img": "ig_db_stair_break",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 14.76,
+   "t1": 20.44,
+   "img": "ig_db_stair_dashed",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 20.44,
+   "t1": 25.56,
+   "img": "ig_db_stair_arrow",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 25.56,
+   "t1": 30.48,
+   "img": "ig_db_stair_num",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 30.48,
+   "t1": 35.06,
+   "img": "ig_db_stair_dn",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 35.06,
+   "t1": 40.92,
+   "img": "ig_db_stair_num",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 09",
+  "next_sub": "Site plan vs floor plan",
+  "ask": "Seedhi mein kitne steps?"
+ }
+}

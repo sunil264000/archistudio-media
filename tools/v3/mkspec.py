@@ -252,6 +252,27 @@ PLANS = {
    ("ig_db_tags", "in", "D1 · W1", C(sub="size schedule mein", size=200)),
    ("ig_db_door_parts", "in", "ANDAR YA|BAHAR?", C(size=160))],
    end=dict(next_head="DB 08", next_sub="Staircase plan mein kaise", ask="Darwaza andar khulta hai ya bahar?")),
+ "cd22": dict(plan=[
+   ("r3_sector_aerial", "in_fast", "800 x 1200 M|EK CHHOTA SHEHER", C(size=110, y=300)),
+   ("ig_sector_inside", "in", "SAB ANDAR", C(sub="dukaan · school · mandir", size=180)),
+   ("ig_sector_v3", "in_slow", "V3 PE|EK BHI DARWAZA NAHI", C(size=110)),
+   ("ig_sector_entries", "in", "SIRF 4 ENTRY", C(sub="har side se ek", size=150)),
+   ("ig_sector_green", "in_slow", "HARI PATTI", C(sub="gaadi mana", size=180)),
+   ("ig_sector_bazaar", "in", "BAZAAR STREET", C(sub="chaudaai mein", size=140)),
+   ("r3_sector_hero", "in_slow", "PAIDAL", C(sub="traffic bahar", size=200)),
+   ("ig_sector_dims", "in", "TUMHARA|SECTOR?", C(size=160))],
+   end=dict(next_head="EP 23", next_sub="Sector 22: sabse pehla sector", ask="Kaunse sector mein rehte ho?"),
+   map_beat=dict(line=0, center=[30.7340, 76.7760], z0=1.1, z1=1.8, zones=[], pins=[{"at": [30.7340, 76.7760], "label": "EK SECTOR"}])),
+ "db08": dict(plan=[
+   ("ig_db_stair_break", "in_fast", "SEEDHI KATI?|GALTI NAHI, RULE", C(size=110, y=300, ink=True)),
+   ("ig_db_stair_cut", "in", "CUT ~4.5 FT", C(sub="khidki ki height", size=160)),
+   ("ig_db_stair_break", "in_slow", "BREAK LINE", C(sub="tirchhi · zig-zag", size=170)),
+   ("ig_db_stair_dashed", "in", "UPAR KA HISSA", C(sub="chhodo ya dashed", size=150)),
+   ("ig_db_stair_arrow", "in", "ARROW + UP", C(sub="chadhne ki direction", size=170)),
+   ("ig_db_stair_num", "in_slow", "1 · 2 · 3 ...", C(sub="har tread pe number", size=170)),
+   ("ig_db_stair_dn", "in", "UPAR = DN", C(sub="same seedhi", size=190)),
+   ("ig_db_stair_num", "in", "SAVE KARO", C(sub="agli sheet ke liye", size=170))],
+   end=dict(next_head="DB 09", next_sub="Site plan vs floor plan", ask="Seedhi mein kitne steps?")),
 }
 
 if __name__ == "__main__":

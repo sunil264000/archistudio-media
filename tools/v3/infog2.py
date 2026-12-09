@@ -204,6 +204,135 @@ def ig_db_tags():
     save(im, "ig_db_tags")
 
 ALL = [ig_db_door_arc, ig_db_door_parts, ig_db_sliding, ig_db_window, ig_db_tags, ig_modulor_man, ig_modulor_height, ig_modulor_relief, ig_modulor_ratio, ig_db_dim_ext, ig_db_dim_tick, ig_db_dim_text, ig_db_dim_chain, ig_db_dim_mm]
+
+# ---------- Chandigarh Decoded 22: the sector ----------
+GRN = (70, 180, 100)
+def sector(d, stage, x0=380, y0=862, w=320, h=196):
+    """Schematic sector plan, long axis (1200 m) horizontal. stage adds layers."""
+    x1, y1 = x0 + w, y0 + h
+    if stage >= 2:   # V3 ring road
+        d.rectangle([x0 - 18, y0 - 14, x1 + 18, y1 + 14], outline=GOLD, width=10)
+    d.rectangle([x0, y0, x1, y1], fill=(28, 40, 62), outline=CY, width=4)
+    if stage >= 4:   # green strip along the long axis
+        d.rectangle([x0 + 6, y0 + h / 2 - 16, x1 - 6, y0 + h / 2 + 16], fill=GRN)
+    if stage >= 5:   # bazaar street across the short axis
+        cx = x0 + w / 2; d.rectangle([cx - 10, y0 + 4, cx + 10, y1 - 4], fill=RED)
+        for yy in list(range(int(y0 + 10), int(y0 + h / 2 - 22), 18)) + list(range(int(y0 + h / 2 + 22), int(y1 - 12), 18)):
+            d.rectangle([cx - 26, yy, cx - 14, yy + 12], fill=(255, 150, 120)); d.rectangle([cx + 14, yy, cx + 26, yy + 12], fill=(255, 150, 120))
+    # house blocks (backs to the ring road)
+    for bx in range(int(x0 + 16), int(x1 - 20), 30):
+        if stage >= 5 and abs(bx + 8 - (x0 + w / 2)) < 34: continue
+        for by in (y0 + 12, y1 - 28):
+            d.rectangle([bx, by, bx + 18, by + 16], fill=(120, 140, 170))
+    if stage >= 3:   # four entries, one per side
+        cx, cy = x0 + w / 2, y0 + h / 2
+        for a, b in (((cx - 60, y0 - 60), (cx - 60, y0 + 6)), ((cx + 60, y1 + 60), (cx + 60, y1 - 6)), ((x0 - 70, cy - 50), (x0 + 6, cy - 50)), ((x1 + 70, cy + 50), (x1 - 6, cy + 50))):
+            arrow(d, a, b, WH, 6, 20)
+    if stage == 2:   # no doors onto V3
+        for (x, y) in ((x0 + 60, y0 - 14), (x1 - 60, y1 + 14), (x0 - 18, y0 + 70)):
+            d.line([(x - 14, y - 14), (x + 14, y + 14)], fill=RED, width=6); d.line([(x - 14, y + 14), (x + 14, y - 14)], fill=RED, width=6)
+
+def _icons(d, y=1400):
+    # shop, school, temple: simple glyphs in the lower band
+    xs = (300, 540, 780)
+    d.rectangle([xs[0] - 50, y - 10, xs[0] + 50, y + 60], outline=GOLD, width=5); d.polygon([(xs[0] - 60, y - 10), (xs[0] + 60, y - 10), (xs[0] + 40, y - 45), (xs[0] - 40, y - 45)], outline=GOLD, width=5)
+    d.rectangle([xs[1] - 60, y - 20, xs[1] + 60, y + 60], outline=CY, width=5); d.polygon([(xs[1] - 70, y - 20), (xs[1], y - 60), (xs[1] + 70, y - 20)], outline=CY, width=5)
+    d.rectangle([xs[1] - 14, y + 20, xs[1] + 14, y + 60], outline=CY, width=4)
+    d.rectangle([xs[2] - 40, y + 5, xs[2] + 40, y + 60], outline=RED, width=5); d.polygon([(xs[2] - 40, y + 5), (xs[2], y - 55), (xs[2] + 40, y + 5)], outline=RED, width=5)
+    for x, t in zip(xs, ("dukaan", "school", "mandir · gurudwara")): label(d, (x, y + 72), t, WH, 26, IB, "ma")
+
+def ig_sector_dims():
+    im, d = base(); sector(d, 0)
+    y = 1420; x0, x1 = 200, 880
+    d.line([(x0, y), (x1, y)], fill=GOLD, width=5)
+    for x in (x0, x1): d.line([(x, y - 20), (x, y + 20)], fill=GOLD, width=5)
+    label(d, ((x0 + x1) / 2, y - 52), "1200 m", GOLD, 34, IB, "ma"); label(d, ((x0 + x1) / 2, y + 26), "800 m chauda", WH, 28, IB, "ma")
+    save(im, "ig_sector_dims")
+def ig_sector_inside():
+    im, d = base(); sector(d, 1); _icons(d); save(im, "ig_sector_inside")
+def ig_sector_v3():
+    im, d = base(); sector(d, 2)
+    y = 1420; d.rectangle([200, y - 8, 880, y + 8], fill=GOLD); label(d, (540, y + 22), "V3 · tez traffic", GOLD, 28, IB, "ma")
+    for x in (330, 540, 750):
+        d.rectangle([x - 30, y - 80, x + 30, y - 24], fill=(120, 140, 170))
+        d.line([(x - 12, y - 22), (x + 12, y - 2)], fill=RED, width=5); d.line([(x - 12, y - 2), (x + 12, y - 22)], fill=RED, width=5)
+    save(im, "ig_sector_v3")
+def ig_sector_entries():
+    im, d = base(); sector(d, 3)
+    for k in range(4):
+        x = 270 + k * 180; arrow(d, (x, 1490), (x, 1380), WH, 8, 26)
+    save(im, "ig_sector_entries")
+def ig_sector_green():
+    im, d = base(); sector(d, 4)
+    d.rectangle([160, 1395, 920, 1440], fill=GRN)
+    for x in range(200, 900, 90): d.ellipse([x - 16, 1375, x + 16, 1407], fill=(40, 130, 70))
+    for x in (380, 700): d.line([(x - 14, 1400), (x + 14, 1436)], fill=RED, width=6); d.line([(x - 14, 1436), (x + 14, 1400)], fill=RED, width=6)
+    label(d, (540, 1452), "gaadi mana", RED, 28, IB, "ma")
+    save(im, "ig_sector_green")
+def ig_sector_bazaar():
+    im, d = base(); sector(d, 5)
+    for k in range(6):
+        x = 220 + k * 110; d.rectangle([x, 1380, x + 90, 1460], outline=(255, 150, 120), width=5); d.line([(x - 6, 1380), (x + 96, 1380)], fill=RED, width=8)
+    save(im, "ig_sector_bazaar")
+
+# ---------- Drawing Basics 08: stairs in plan ----------
+def stair_plan(d, stage, x0=170, x1=900, y0=905, y1=1035, n=13, dn=False):
+    d.rectangle([x0 - 10, y0 - 22, x1 + 10, y0], fill=INKC); d.rectangle([x0 - 10, y1, x1 + 10, y1 + 22], fill=INKC)
+    step = (x1 - x0) / n; xb = x0 + step * 7.4          # break position (cut at ~4.5 ft)
+    for k in range(n + 1):
+        x = x0 + k * step
+        if stage >= 1 and not dn and x > xb + 30:
+            if stage >= 3:
+                for yy in range(int(y0), int(y1), 16): d.line([(x, yy), (x, yy + 8)], fill=(150, 150, 150), width=2)
+            continue
+        d.line([(x, y0), (x, y1)], fill=INKC, width=3)
+    if stage >= 1 and not dn:   # diagonal break line with zig-zag
+        a, b = (xb - 20, y1), (xb + 40, y0); m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+        d.line([a, (m[0] - 6, m[1] + 14)], fill=RED2, width=5); d.line([(m[0] - 6, m[1] + 14), (m[0] + 12, m[1] - 4)], fill=RED2, width=5)
+        d.line([(m[0] + 12, m[1] - 4), (m[0] - 2, m[1] - 10)], fill=RED2, width=5); d.line([(m[0] - 2, m[1] - 10), b], fill=RED2, width=5)
+    yc = (y0 + y1) / 2
+    if stage >= 4 or dn:
+        if dn:
+            d.line([(x1 - step / 2, yc), (x0 + 20, yc)], fill=RED2, width=4); d.polygon([(x0 + 4, yc), (x0 + 30, yc - 12), (x0 + 30, yc + 12)], fill=RED2)
+            plab(d, (x1 - 20, yc - 50), "DN", 40, RED2, "rm", ANTON); d.ellipse([x1 - step / 2 - 8, yc - 8, x1 - step / 2 + 8, yc + 8], fill=RED2)
+        else:
+            d.ellipse([x0 + step / 2 - 8, yc - 8, x0 + step / 2 + 8, yc + 8], fill=RED2)
+            d.line([(x0 + step / 2, yc), (xb - 30, yc)], fill=RED2, width=4); d.polygon([(xb - 10, yc), (xb - 36, yc - 12), (xb - 36, yc + 12)], fill=RED2)
+            plab(d, (x0 + 10, yc - 50), "UP", 40, RED2, "lm", ANTON)
+    if stage >= 5 and not dn:
+        for k in range(7): plab(d, (x0 + step * (k + 0.5), y1 - 22), str(k + 1), 24, INKC, "mm")
+def _stair_side(d, cut=True):
+    # side view strip in the lower band: steps rising left->right, cut line at ~4.5 ft
+    x0, yb, n = 200, 1495, 13; sw, sh = 52, 11
+    pts = [(x0, yb)]
+    for k in range(n): pts += [(x0 + k * sw, yb - (k + 1) * sh), (x0 + (k + 1) * sw, yb - (k + 1) * sh)]
+    pts += [(x0 + n * sw, yb)]; d.polygon(pts, outline=INKC, fill=(215, 210, 196), width=3)
+    if cut:
+        yc = yb - 7.4 * sh
+        for x in range(150, 900, 36): d.line([(x, yc), (x + 20, yc)], fill=RED2, width=4)
+        plab(d, (140, yc), "cut", 26, RED2, "rm")
+def ig_db_stair_cut():
+    im, d = paper(); stair_plan(d, 0); _stair_side(d); save(im, "ig_db_stair_cut")
+def ig_db_stair_break():
+    im, d = paper(); stair_plan(d, 1); _stair_side(d); save(im, "ig_db_stair_break")
+def ig_db_stair_dashed():
+    im, d = paper(); stair_plan(d, 3); _stair_side(d); save(im, "ig_db_stair_dashed")
+def ig_db_stair_arrow():
+    im, d = paper(); stair_plan(d, 4)
+    plab(d, (540, 1420), "UP", 90, RED2, "mm", ANTON); arrow(d, (640, 1420), (860, 1420), RED2, 6, 26)
+    save(im, "ig_db_stair_arrow")
+def ig_db_stair_num():
+    im, d = paper(); stair_plan(d, 5)
+    for k in range(7):
+        x = 220 + k * 95; d.rectangle([x, 1380, x + 80, 1460], outline=INKC, width=3); plab(d, (x + 40, 1420), str(k + 1), 36, INKC, "mm", ANTON)
+    save(im, "ig_db_stair_num")
+def ig_db_stair_dn():
+    im, d = paper(); stair_plan(d, 0, dn=True)
+    plab(d, (540, 1380), "UPAR WALI FLOOR", 34, INKC, "mm", ANTON); plab(d, (540, 1450), "same seedhi · DN", 30, RED2, "mm")
+    save(im, "ig_db_stair_dn")
+
+ALL += [ig_sector_dims, ig_sector_inside, ig_sector_v3, ig_sector_entries, ig_sector_green, ig_sector_bazaar,
+        ig_db_stair_cut, ig_db_stair_break, ig_db_stair_dashed, ig_db_stair_arrow, ig_db_stair_num, ig_db_stair_dn]
 if __name__ == "__main__":
     names = sys.argv[1:]
     for fn in ALL:

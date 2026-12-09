@@ -425,3 +425,23 @@ S["db07"] = dict(series="DRAWING BASICS", ep=7, title="Door aur window plan mein
  ("Har opening pe tag: D1, W1. Size aur detail... schedule mein.", "हर opening पे tag: D1, W1। Size और detail... schedule में।", ["tag:", "schedule"]),
  ("Comment karo: tumhare kamre ka darwaza andar khulta hai ya bahar?", "[warm] Comment करो: तुम्हारे कमरे का दरवाज़ा अंदर खुलता है या बाहर?", ["andar", "bahar?"]),
 ])
+S["cd22"] = dict(series="CHANDIGARH DECODED", ep=22, title="Sector = 800 x 1200 m ka gaon", lines=[
+ ("Chandigarh ka har sector... 800 meter chauda, 1200 meter lamba. Ek poora chhota sheher.", "[intrigued] Chandigarh का हर sector... आठ सौ meter चौड़ा, बारह सौ meter लंबा। एक पूरा छोटा शहर।", ["800", "1200"]),
+ ("Le Corbusier ka idea: dukaan, school, mandir-gurudwara... sab sector ke andar.", "Le Corbusier का idea: दुकान, school, मंदिर-गुरुद्वारा... सब sector के अंदर।", ["andar."]),
+ ("Bahar tez sadkein, V3, sector ko gherti hain... par kisi ghar ka darwaza un par nahi khulta.", "बाहर तेज़ सड़कें, V3, sector को घेरती हैं... पर किसी घर का दरवाज़ा उन पर नहीं खुलता।", ["V3,", "darwaza"]),
+ ("Gaadi andar aa sakti hai sirf chaar jagah se... har side se ek.", "गाड़ी अंदर आ सकती है सिर्फ़ चार जगह से... हर side से एक।", ["chaar"]),
+ ("Lambaai mein, beech se ek hari patti chalti hai... jahan gaadi mana hai.", "लंबाई में, बीच से एक हरी पट्टी चलती है... जहाँ गाड़ी मना है।", ["hari", "patti"]),
+ ("Aur chaudaai mein, ek bazaar street... sector ki dukaanein yahin.", "और चौड़ाई में, एक bazaar street... sector की दुकानें यहीं।", ["bazaar"]),
+ ("Maqsad: rozmarra ka kaam paidal, aur tez traffic bahar hi rahe.", "[excited] मकसद: रोज़मर्रा का काम पैदल, और तेज़ traffic बाहर ही रहे।", ["paidal,", "bahar"]),
+ ("Comment karo: tum kaunse sector mein rehte ho, ya rahe ho?", "[warm] Comment करो: तुम कौनसे sector में रहते हो, या रहे हो?", ["sector"]),
+])
+S["db08"] = dict(series="DRAWING BASICS", ep=8, title="Staircase plan mein kaise dikhate", lines=[
+ ("Plan mein seedhi beech mein kati hui dikhti hai... ye galti nahi, rule hai.", "[intrigued] Plan में सीढ़ी बीच में कटी हुई दिखती है... ये गलती नहीं, rule है।", ["kati", "rule"]),
+ ("Plan lagbhag khidki ki height pe kaata jaata hai... saadhe chaar feet ke aas paas.", "Plan लगभग खिड़की की height पे काटा जाता है... साढ़े चार feet के आस पास।", ["khidki", "feet"]),
+ ("Seedhi bhi wahin kat-ti hai. Us cut ko dikhati hai ek tirchhi break line.", "सीढ़ी भी वहीं कटती है। उस cut को दिखाती है एक तिरछी break line।", ["tirchhi", "break"]),
+ ("Break line ke upar wala hissa... ya to chhod do, ya halki dashed lines mein dikhao.", "Break line के ऊपर वाला हिस्सा... या तो छोड़ दो, या हल्की dashed lines में दिखाओ।", ["dashed"]),
+ ("Ab arrow: chadhne ki direction batata hai. Saath mein likho UP.", "अब arrow: चढ़ने की direction बताता है। साथ में लिखो UP।", ["arrow:", "UP."]),
+ ("Har step ki line ek tread hai. Steps pe number likho, to ginti saaf.", "हर step की line एक tread है। Steps पे number लिखो, तो गिनती साफ़।", ["tread", "number"]),
+ ("Upar wali floor ke plan mein, wahi seedhi DN arrow ke saath aati hai.", "ऊपर वाली floor के plan में, वही सीढ़ी DN arrow के साथ आती है।", ["DN"]),
+ ("Save karo... agli sheet pe kaam aayega.", "[warm] Save करो... अगली sheet पे काम आएगा।", ["Save"]),
+])

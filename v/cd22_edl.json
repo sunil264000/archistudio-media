@@ -1,0 +1,84 @@
+{
+ "dur": 43.08,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 39.68,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.96,
+   "img": "r3_sector_aerial",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 6.96,
+   "t1": 12.84,
+   "img": "ig_sector_inside",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.84,
+   "t1": 19.44,
+   "img": "ig_sector_v3",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 19.44,
+   "t1": 23.56,
+   "img": "ig_sector_entries",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 23.56,
+   "t1": 27.96,
+   "img": "ig_sector_green",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 27.96,
+   "t1": 31.85,
+   "img": "ig_sector_bazaar",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 31.85,
+   "t1": 36.34,
+   "img": "r3_sector_hero",
+   "move": "in_slow",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 36.34,
+   "t1": 43.08,
+   "img": "ig_sector_dims",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": {
+  "center": [
+   30.734,
+   76.776
+  ],
+  "z0": 1.1,
+  "z1": 1.8,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.734,
+     76.776
+    ],
+    "label": "EK SECTOR"
+   }
+  ],
+  "t0": 0.0,
+  "t1": 6.96
+ }
+}

@@ -79,7 +79,7 @@ def headline(fr, b, t):
     lines = txt.split("|")
     y = b.get("y", 360)
     for i, ln in enumerate(lines):
-        col = ACC if i == len(lines) - 1 else WHITE
+        col = ACC if i == len(lines) - 1 else ((22, 26, 36) if b.get("ink") else WHITE)   # ink: dark first line on paper plates
         w = d.textlength(ln, font=f)
         d.text(((W - w) / 2 + 6, y + 8), ln, font=f, fill=(0, 0, 0, 150))
         d.text(((W - w) / 2, y), ln, font=f, fill=col)
