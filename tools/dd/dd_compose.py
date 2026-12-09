@@ -84,24 +84,57 @@ def frame(fi):
         fr = fr.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.LANCZOS)
     return fr.convert("RGB")
 
+# ---- v2 cold open (2026-12-09): show the FINISHED detail + the hook question in frame 1, then rewind and build it.
+COLD, REW = float(spec.get("cold", 1.4)), 0.5
+F0 = max(1, int(T0 * FPS))                      # skip the old empty title/hook intro
+def coldframe(k):
+    nc = int(COLD * FPS); t = k / FPS
+    if k < nc: src = NF_SRC
+    else:                                          # fast rewind from finished model to the empty start
+        u = (k - nc) / max(1, int(REW * FPS)); src = max(F0, int(NF_SRC - (NF_SRC - F0) * u))
+    im = Image.open(f"{fd}/f_{src:04d}.png").convert("RGB")
+    if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
+    if k < nc:                                     # slow push-in on the finished model
+        z = 1.0 + 0.05 * (k / nc); cw, ch = int(W / z), int(H / z)
+        im = im.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.LANCZOS)
+    fr = im.convert("RGBA"); lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    g = Image.new("L", (1, 760)); g.putdata([int(225 * (1 - y / 760) ** 1.3) for y in range(760)])
+    fr.alpha_composite(Image.merge("RGBA", [Image.new("L", (W, 760), 0)] * 3 + [g.resize((W, 760))]), (0, 0))
+    f = F(IK, 30); w = d.textlength(SER, font=f)
+    d.rounded_rectangle([60, 210, 60 + w + 36, 262], 12, fill=GOLD + (255,)); d.text((78, 217), SER, font=f, fill=INK)
+    fh = F(ANTON, 96); ls = wrap(d, spec["hook"].upper(), fh, 960)
+    a = 1.0 if k < nc else 1 - ease((k - nc) / (REW * FPS * 0.6))
+    for j, ln in enumerate(ls):
+        tc(d, W / 2, 300 + j * 104, ln, fh, (GOLD if j == len(ls) - 1 else WHITE) + (int(255 * a),))
+    if k < nc:
+        s2 = "Dekho layer by layer kaise banta hai"; f2 = F(IB, 36); w2 = d.textlength(s2, font=f2); e2 = ease((t - 0.5) / 0.25)
+        d.rounded_rectangle([W / 2 - w2 / 2 - 24, 1450, W / 2 + w2 / 2 + 24, 1510], 30, fill=(10, 12, 18, int(220 * e2)))
+        d.text((W / 2 - w2 / 2, 1460), s2, font=f2, fill=WHITE + (int(255 * e2),))
+    fr.alpha_composite(lay)
+    return fr.convert("RGB")
+NCOLD = int((COLD + REW) * FPS); SHIFT = (COLD + REW) - F0 / FPS   # new_time = old_time + SHIFT
+
 tmpv = out + ".v.mp4"
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", tmpv], stdin=subprocess.PIPE)
-for fi in range(1, NF + 1): p.stdin.write(frame(fi).tobytes())
+for k in range(NCOLD): p.stdin.write(coldframe(k).tobytes())
+for fi in range(F0, NF + 1): p.stdin.write(frame(fi).tobytes())
 p.stdin.close(); p.wait()
 # audio
-mx = fx.Mix(DUR, seed=spec["ep"])
+DUR2 = (NCOLD + NF - F0 + 1) / FPS
+mx = fx.Mix(DUR2, seed=spec["ep"])
 mx.groove(bpm=96, key=spec["ep"] % 3, start=0.0, energy=0.8)
-mx.add(mx.S, 0.05, mx.whoosh(0.6), 0.8)
+mx.add(mx.S, 0.0, mx.impact(0.9), 0.8); mx.add(mx.S, COLD - 0.1, mx.whoosh(0.6), 0.9); mx.add(mx.S, COLD, mx.riser(REW), 0.5)
 for i, l in enumerate(layers):
     tl = land[l["name"]]
+    tl += SHIFT
     if l.get("key"): mx.add(mx.S, tl - 1.2, mx.riser(1.1), 0.6)
     mx.add(mx.S, tl - 0.05, mx.impact(0.55 if not l.get("key") else 0.85), 0.7)
     if l.get("label"): mx.add(mx.S, tl + 0.05, mx.pop(), 0.6)
-mx.add(mx.S, END_T, mx.ding(), 0.5)
+mx.add(mx.S, END_T + SHIFT, mx.ding(), 0.5)
 wav = out + ".wav"; mx.write(wav, music_gain=0.7)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmpv, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
                 "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
 os.remove(tmpv); os.remove(wav)
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(T0 + n * STEP), "-i", out, "-frames:v", "1", "-q:v", "2", out.replace(".mp4", "_cover.jpg")], check=True)
-print("OK", out, round(DUR, 1))
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.6", "-i", out, "-frames:v", "1", "-q:v", "2", out.replace(".mp4", "_cover.jpg")], check=True)
+print("OK", out, round(DUR2, 1))

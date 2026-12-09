@@ -1,5 +1,7 @@
 """Metricool post info for a Detail Decoded reel.
 Usage: python3 tools/dd/ddcap.py <ddNN> <media_url> <YYYY-MM-DDTHH:MM:SS> [cover_ms]"""
+import os as _o, sys as _s; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "..") if "dd" in __file__ or "v3" in __file__ else _o.path.dirname(_o.path.abspath(__file__)))
+from caption_v2 import v2 as _v2
 import sys, json, os
 i, media, when = sys.argv[1], sys.argv[2], sys.argv[3]
 S = json.load(open(f"tools/dd/specs/{i}.json"))
@@ -19,4 +21,5 @@ info = {"autoPublish": True, "draft": False, "descendants": [], "firstCommentTex
                         "madeForKids": False, "isAiGeneratedContent": False,
                         "tags": ["construction detail", "civil engineering", "architecture student", "building construction", "b arch", "hinglish", "archi studio"]}}
 if len(sys.argv) > 4: info["videoCoverMilliseconds"] = int(sys.argv[4])
+info["text"] = _v2(info["text"], "dd")
 print(json.dumps(info, ensure_ascii=False))

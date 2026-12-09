@@ -1,4 +1,6 @@
 """Quiz caption + Metricool info JSON. python3 tools/qcap.py <ep> <media_url> <date YYYY-MM-DDTHH:MM:SS>"""
+import os as _o, sys as _s; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), "..") if "dd" in __file__ or "v3" in __file__ else _o.path.dirname(_o.path.abspath(__file__)))
+from caption_v2 import v2 as _v2
 import json, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 b = {e["ep"]: e for e in json.load(open(f"{ROOT}/pipeline/q3/bank.json"))}
@@ -22,4 +24,5 @@ if __name__ == "__main__":
             "instagramData": {"type": "REEL", "showReelOnFeed": True, "isAiGenerated": False},
             "youtubeData": {"title": f"{t.rstrip('?')}? Quiz | Archi Quiz Ep {ep:02d} #shorts", "type": "short", "privacy": "public", "category": "EDUCATION", "madeForKids": False,
                             "isAiGeneratedContent": False, "tags": ["architecture quiz", "architecture student", "b arch", "civil engineering quiz", "nata preparation", "jee paper 2", "architecture hinglish", "archi studio"]}}
+    info["text"] = _v2(info["text"], "q")
     print(json.dumps(info, ensure_ascii=False))
