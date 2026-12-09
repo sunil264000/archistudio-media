@@ -9,7 +9,7 @@ weep=[[x-0.035,x+0.035,yo[0]-0.006,yo[0]+0.002,Z0+0.005,Z0+0.075] for x in (-0.6
 dd10=dict(id="dd10",ep=10,title=["CAVITY WALL:","DO DEEWAR, BEECH MEIN HAWA"],
  hook="Ek deewar ke andar doosri deewar? Kyun?",
  end=["Baarish bahar ki leaf pe ruke,","andar ki deewar sookhi"],
- next="Next: naya detail jald",comment="Tumhare sheher mein cavity wall dekhi hai? Kahan? 👇",
+ next="Kal: Terrace waterproofing",comment="Tumhare sheher mein cavity wall dekhi hai? Kahan? 👇",
  len_x=2.2,cam_z=0.45,cam_r=4.4,lens=32,shift_x=0.08,shift_y=0.0,cam_a=[-58,-36],cam_h=[2.0,2.7],
  layers=[
   dict(name="plinth",label="Plinth · neeche ka base",x=[-1.1,1.1],y=[-0.3,0.3],z=[-0.25,0.0],mat="concrete_dark",ax=1.1,ay=-0.3),
