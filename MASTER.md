@@ -437,3 +437,5 @@ Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND
 - Helper: re-edit info = `tools/qcap.py` + videoThumbnailUrl `v/qNN.jpg` pinned to sha + firstCommentText = bank `ask` (see /tmp/mk.py pattern in this run: 8 lines, worth turning into tools/qedit.py).
 - Background-render gotcha: never wait with `pgrep -f "<args>"` inside `bash -c` (it matches itself and loops forever).
 - dd loudness: `LIM=0.7 python3 tools/loud.py v/ddNN.mp4` on a fresh compose gave -14.9 LUFS / -1.9 dBTP (default LIM left -0.1).
+## Store (2026-12-09)
+Starter Bundle landing page: https://the-arch-studio.vercel.app (Vercel project "the-arch-studio", team sks-projects; index.html only, images + free sample served from GitHub Pages store/). Source: store/ on main, copied to gh-pages by tools/feed/build.py. Payment link: set CONFIG.payLink in store/index.html (until then Buy -> Instagram DM). Bundle files are NOT in this public repo.
