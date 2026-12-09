@@ -2,7 +2,7 @@
 rewind, plan draws with room labels, walls rise, furniture, fly-through with sourced fact cards, end card, music + SFX.
 Usage: python3 tools/p3d/p3d_compose.py <spec.json> <framedir> <out.mp4>    (P3D_PREVIEW=0.3,4,12 -> jpg stills only)"""
 import sys, os, json, subprocess
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageEnhance
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "pipeline", "fx"))
 import fx
 from fx import W, H, F, ANTON, IK, IB, IS, GOLD, WHITE, INK, ease, back
@@ -39,9 +39,12 @@ def wrap(d, s, f, mw):
 def fit(d, s, path, size, mw):
     while size > 30 and d.textlength(s, font=F(path, size)) > mw: size -= 4
     return F(path, size)
+BRI = float(spec.get("bright", 1.22))
+CSRC = int(float(spec.get("cold_src_t", 11.0)) * FPS)   # cold-open still: aerial with the house low in frame, clear of the hook
 def base(src, z=1.0):
     im = Image.open(f"{fd}/f_{max(1, min(src, NF)):04d}.png").convert("RGBA")
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS)
+    a = im.getchannel("A"); im = ImageEnhance.Contrast(ImageEnhance.Brightness(im.convert("RGB")).enhance(BRI)).enhance(1.08); im.putalpha(a)
     if z != 1.0:
         cw, ch = int(W / z), int(H / z); im = im.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.LANCZOS)
     fr = SKY.copy(); fr.alpha_composite(im); fr.alpha_composite(GT, (0, 0)); fr.alpha_composite(GB, (0, H - 760)); return fr
@@ -53,13 +56,13 @@ def chips(d):
 
 def cold(k):
     nc = int(COLD * FPS); t = k / FPS
-    if k < nc: fr = base(NF, 1.0 + 0.05 * k / nc)
-    else: u = (k - nc) / max(1, int(REW * FPS)); fr = base(int(NF - (NF - F0) * u))
+    if k < nc: fr = base(CSRC, 1.0 + 0.05 * k / nc)
+    else: u = (k - nc) / max(1, int(REW * FPS)); fr = base(int(CSRC - (CSRC - F0) * u))
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay); chips(d)
     a = 1.0 if k < nc else 1 - ease((k - nc) / (REW * FPS * 0.6))
     for j, ln in enumerate(spec["hook"]):
         f = fit(d, ln.upper(), ANTON, 118, 950); tc(d, W / 2, 300 + j * 136, ln.upper(), f, (WHITE if j == 0 else GOLD) + (int(255 * a),))
-    s = spec["name"]; tc(d, W / 2, 580, s, fit(d, s, IB, 42, 940), (230, 236, 245, int(235 * a)))
+    s = spec["name"]; tc(d, W / 2, 600, s, fit(d, s, IB, 42, 940), (230, 236, 245, int(235 * a)))
     fr.alpha_composite(lay); return fr.convert("RGB")
 
 STEPS = [(T["draw0"], "STEP 1 · PLAN DRAW HOTA HAI"), (T["ext0"], "STEP 2 · DEEWAREIN 3.0 m UTHI"), (T["furn"], "STEP 3 · FURNITURE + ANDAR CHALO")]

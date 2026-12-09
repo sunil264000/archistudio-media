@@ -1,13 +1,57 @@
-{"id": "b3001", "ep": 1, "scene": "palace", "dur": 26,
- "name": "Palace of Assembly", "place": "Chandigarh · Le Corbusier",
- "orbit": {"target": [0, -8, 14], "r": 200, "r1": 0.78, "h0": 18, "h1": 105, "a0": -48, "a1": -128, "lens0": 30, "lens1": 32},
- "hook": ["Ek building.", "2 states ki assembly."],
- "facts": [
-  {"big": "2 STATES", "line": "Punjab + Haryana, dono ki Vidhan Sabha isi ek building mein", "src": "haryanaassembly.gov.in"},
-  {"big": "SHELL + PYRAMID", "line": "Punjab chamber shell ke neeche, Haryana chamber pyramid ke neeche", "src": "haryanaassembly.gov.in"},
-  {"big": "COOLING TOWER", "line": "Shell ka shape power station ke cooling tower se liya gaya", "src": "Studio Matrx (Architecture Canon)"},
-  {"big": "1964", "line": "15 April 1964 ko formally khuli. Enamel door Paris se aaya, sirf khaas mauke pe khulta hai", "src": "Wikipedia · haryanaassembly.gov.in"},
-  {"big": "UNESCO 2016", "line": "Le Corbusier ki 17 sites, 7 desh: Capitol Complex unmein se ek", "src": "indiaculture.gov.in · UNESCO"}
+{
+ "id": "b3001",
+ "ep": 1,
+ "scene": "palace",
+ "dur": 26,
+ "name": "Palace of Assembly",
+ "place": "Chandigarh · Le Corbusier",
+ "orbit": {
+  "target": [
+   0,
+   -8,
+   14
+  ],
+  "r": 200,
+  "r1": 0.78,
+  "h0": 18,
+  "h1": 105,
+  "a0": -48,
+  "a1": -128,
+  "lens0": 30,
+  "lens1": 32
+ },
+ "hook": [
+  "Ek building.",
+  "2 states ki assembly."
  ],
- "next": "Kal: High Court ki chhatri"
+ "facts": [
+  {
+   "big": "2 STATES",
+   "line": "Punjab + Haryana, dono ki Vidhan Sabha isi ek building mein",
+   "src": "haryanaassembly.gov.in"
+  },
+  {
+   "big": "SHELL + PYRAMID",
+   "line": "Punjab chamber shell ke neeche, Haryana chamber pyramid ke neeche",
+   "src": "haryanaassembly.gov.in"
+  },
+  {
+   "big": "COOLING TOWER",
+   "line": "Shell ka shape power station ke cooling tower se liya gaya",
+   "src": "Studio Matrx (Architecture Canon)"
+  },
+  {
+   "big": "1964",
+   "line": "15 April 1964 ko formally khuli. Enamel door Paris se aaya, sirf khaas mauke pe khulta hai",
+   "src": "Wikipedia · haryanaassembly.gov.in"
+  },
+  {
+   "big": "UNESCO 2016",
+   "line": "Le Corbusier ki 17 sites, 7 desh: Capitol Complex unmein se ek",
+   "src": "indiaculture.gov.in · UNESCO"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: High Court ki chhatri"
 }
