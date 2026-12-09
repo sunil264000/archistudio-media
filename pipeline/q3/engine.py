@@ -276,10 +276,29 @@ def D_bsec(p):
     if p.get("cover"): P += [("line", [(x0 - 40, y1), (x0 - 40, y1 - c)], GOLD, 4), ("text", (x0 - 130, y1 - 60), p["cover"], 32, GOLD)]
     if p.get("label"): P += [("text", ((x0 + x1) / 2, y0 - 60), p["label"], 34, WHITE)]
     return P
+def D_cavity(p):
+    """Cavity wall plan-section: outer + inner brick leaf, air gap, wall ties (sloping outwards), weep hole + DPC at the base."""
+    BR = (150, 70, 45)
+    P = [("rect", (150, 120, 330, 520), LINE, 4, BR), ("rect", (410, 120, 590, 520), LINE, 4, BR)]
+    for y in (200, 330, 460): P += [("line", [(250, y + 8), (490, y)], GOLD, 6)]
+    P += [("line", [(150, 520), (330, 520)], BLUE, 8), ("line", [(410, 520), (590, 520)], BLUE, 8)]
+    P += arrow((60, 160), (140, 160), BLUE, 4) + arrow((60, 230), (140, 230), BLUE, 4)
+    if p.get("weep", 1): P += [("rect", (150, 480, 175, 505), BLUE, 3, (20, 30, 50))] + arrow((150, 495), (70, 545), BLUE, 3)
+    P += [("text", (240, 80), p.get("lo", "bahar"), 30, DIM), ("text", (500, 80), p.get("li", "andar"), 30, DIM)]
+    P += dim(330, 410, 590, p.get("gap", "cavity"), GOLD)
+    if p.get("label"): P += [("text", (760, 300), p["label"], 32, WHITE)]
+    return P
+def D_brick(p):
+    """One brick in elevation + side, with mortar joint and size labels (modular brick questions)."""
+    P = [("rect", (120, 200, 620, 420), LINE, 5, (150, 70, 45)), ("rect", (620, 200, 650, 420), DIM, 2, (200, 195, 185)),
+         ("rect", (120, 420, 650, 450), DIM, 2, (200, 195, 185))]
+    P += dim(120, 620, 500, p.get("l", "190"), GOLD) + [("text", (720, 300), p.get("h", "90"), 34, GOLD), ("text", (720, 380), p.get("j", "+10 joint"), 28, DIM)]
+    if p.get("label"): P += [("text", (380, 130), p["label"], 34, WHITE)]
+    return P
 DIAG = dict(beam_udl=D_beam_udl, cantilever=D_cantilever, stair=D_stair, bond=D_bond, sun=D_sun, compass=D_compass, plot=D_plot, scale=D_scale,
             arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none,
             plan=D_plan, fsection=D_floor_section, grid=D_grid, ramp=D_ramp, window=D_window, tank=D_tank, parking=D_parking, lintel=D_lintel,
-            wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain, bsec=D_bsec)
+            wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain, bsec=D_bsec, cavity=D_cavity, brick=D_brick)
 for _k in list(DIAG): DIAG[_k] = (lambda f: (lambda p: _fit(f(p))))(DIAG[_k])
 
 LW = 1.5

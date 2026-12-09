@@ -114,7 +114,7 @@ def intro(fr, quiz, t):
     hk = quiz["hook"]; f = F(ANTON, 104 if len(hk) < 34 else 92); ls = wrap(d, hk.upper(), f, 940)
     y0 = 560 - len(ls) * 56
     for i, l in enumerate(ls):
-        a = min(1.0, back((t + 0.25 - i * 0.08) / 0.3)); al = ease((t + 0.3 - i * 0.08) / 0.2)
+        a = min(1.0, back((t + 0.6 - i * 0.08) / 0.3)); al = ease((t + 0.6 - i * 0.08) / 0.2)
         if al <= 0: continue
         lw = d.textlength(l, font=f); sc = 1.0 + 0.25 * (1 - min(1, a))
         col = (GOLD if i == len(ls) - 1 else WHITE) + (int(255 * al),)
@@ -187,15 +187,14 @@ class Quiz:
         else: outro(fr, self.q, T - self.outro)
         d = ImageDraw.Draw(fr); fx.progress_bar(d, T / self.dur)
         im = fr.convert("RGB")
-        z = 1 + 0.2 * (1 - ease(T / 0.6)) + fx.punch(T, self.qstarts + [self.outro], 0.05, 0.25) + fx.punch(T, self.reveals, 0.035, 0.2) + 0.01 * math.sin(T * 0.8)
-        sx, sy = fx.shake(T, 0.0, 14, 0.35)
+        z = 1 + 0.05 * (1 - ease(T / 0.8)) + fx.punch(T, self.qstarts + [self.outro], 0.05, 0.25) + fx.punch(T, self.reveals, 0.035, 0.2) + 0.01 * math.sin(T * 0.8)
+        sx, sy = 0.0, 0.0  # growth v2.1: frame 1 must be crisp (no start shake)
         for r in self.reveals: a, b = fx.shake(T, r, 9, 0.25, seed=int(r)); sx += a; sy += b
         im = fx.cam_transform(im, z, sx, sy, 0.003 * math.sin(T * 0.6))
         kb = 0.0
         for s in self.qstarts + [self.outro]: kb = max(kb, 1 - abs(T - s) / 0.12)
-        if T < 0.45: kb = max(kb, 1 - T / 0.45)
         im = fx.zoom_blur(im, kb)
-        im = fx.flash(im, 0.85 * (1 - ease(T / 0.16)))
+        pass  # growth v2.1: no white flash on frame 1 (hook must be readable at t=0)
         for r in self.reveals:
             if r <= T < r + 0.2: im = fx.flash(im, 0.25 * (1 - (T - r) / 0.2), (120, 255, 180))
         return im

@@ -411,3 +411,11 @@ ElevenLabs links expire in ~2-3 h. For every finished voiced reel: Metricool `cr
 
 ## Growth v2 (2026-12-09 afternoon, chat session)
 Read GROWTH.md before every run. Re-edited in Metricool today (v2 captions, SEND/SAVE CTAs, 5 hashtags, first comments): dd01-dd06 (new cold-open media), cd03-cd07, ae02-ae05, db01-db05. Quiz v2 live for q03-q04 (re-rendered, Metricool media replaced). Still to do: q05-q08, q10-q16 (even), q18-q69 in Metricool (worker step 2b). Buffer-held odd quizzes stay. dd07-dd09 still need a cold-open re-render.
+
+## Status 2026-12-09 worker run (~14:00 IST)
+- **Quiz v2.1 (pipeline/q3/quiz2.py):** frame 1 is now crisp: removed the start zoom-blur, white flash, shake and 1.2x zoom; hook lines are fully visible at t=0. Every quiz rendered from now on has a readable hook in frame 1 (GROWTH.md 2).
+- **Hooks follow GROWTH.md 10 (data):** a number / place / failure / surprise, not "6/6 laa paoge?". Re-edited q05-q08, q10, q12 got new hooks in bank.json (q10 also got 3 diagrams).
+- **New quiz diagrams:** `cavity` (cavity wall plan: leaves, ties, weep hole, DPC; dp: label, gap, weep, lo, li) and `brick` (modular brick with joint; dp: l, h, j, label). Used in q70 (Eent ka hisaab).
+- **dd_compose v2.1:** label column now ends at y 1215 (spec `col_y1`), above the end card (y 1230). Before this, the bottom 1-2 labels of every dd were covered by the end card. dd07-dd09 still need the cold-open recompose (render frames again first, they are not in the container).
+- **dd10 cavity wall** made + scheduled Dec 24 12:00; its end card promises "Kal: Terrace waterproofing" = **dd11** (spec + research done this run, `tools/dd/gen/dd11.py`). dd11 end card promises "Kal: Floor ki layers" = dd12.
+- Don't run two dd_compose on the same output at once (it corrupted dd10's first file); check with `ffmpeg -v error -i v/<id>.mp4 -f null -` before pushing.

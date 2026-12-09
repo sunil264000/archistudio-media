@@ -396,7 +396,7 @@
    "SUN &",
    "CLIMATE"
   ],
-  "hook": "Building ko garmi se kaise bachaoge?",
+  "hook": "Shaam 4 baje West wall tandoor kyun?",
   "ask": "Tumhara room kis direction mein hai?",
   "next": "Next: Brick & masonry quiz",
   "qs": [
@@ -493,7 +493,7 @@
    "BRICK &",
    "MASONRY"
   ],
-  "hook": "Diwar dekho aur bond pehchaano",
+  "hook": "Joint seedha mila, deewar phati. Kyun?",
   "ask": "Tumne site pe kaunsa bond sabse zyada dekha?",
   "next": "Next: Structural forms quiz",
   "qs": [
@@ -588,7 +588,7 @@
    "STRUCTURAL",
    "FORMS"
   ],
-  "hook": "Shape hi structure hai",
+  "hook": "Roman arch 2000 saal se khada. Kaise?",
   "ask": "Tumhara favourite structural form kaunsa hai?",
   "next": "Next: Masters of architecture",
   "qs": [
@@ -679,7 +679,7 @@
    "THINK LIKE",
    "THE MASTERS"
   ],
-  "hook": "Quote se architect pehchano",
+  "hook": "'Less is more' kisne kaha? 6 quotes",
   "ask": "Kaunse architect ki philosophy tumhe sabse sahi lagti hai?",
   "next": "Next: Byelaws math quiz",
   "qs": [
@@ -865,7 +865,7 @@
    "MATERIAL",
    "SCIENCE"
   ],
-  "hook": "Concrete aur steel ki dosti samjho",
+  "hook": "Concrete khinchne pe 10 guna kamzor. Phir?",
   "ask": "Tumhara favourite material kaunsa hai aur kyun?",
   "next": "Next: Human scale quiz",
   "qs": [
@@ -878,8 +878,15 @@
     ],
     "a": 0,
     "e": "Concrete dabaav sahta hai, kheench mein ~10% hi",
-    "dg": "none",
-    "dp": {}
+    "dg": "beam_udl",
+    "dp": {
+     "mark": [
+      [
+       450,
+       "C / T ?"
+      ]
+     ]
+    }
    },
    {
     "q": "RCC mein steel kyun daalte hain?",
@@ -890,8 +897,15 @@
     ],
     "a": 1,
     "e": "Steel tension leta hai, concrete compression: perfect team",
-    "dg": "none",
-    "dp": {}
+    "dg": "bsec",
+    "dp": {
+     "b": "230",
+     "d": "450",
+     "cover": "25",
+     "nb": 3,
+     "nt": 2,
+     "label": "RCC beam"
+    }
    },
    {
     "q": "M20 concrete ka matlab?",
@@ -914,8 +928,10 @@
     ],
     "a": 1,
     "e": "Paani se cement ki hydration poori hoti hai → strength",
-    "dg": "none",
-    "dp": {}
+    "dg": "slab",
+    "dp": {
+     "label": "curing: 7+ din geela"
+    }
    },
    {
     "q": "Kiska thermal mass sabse zyada?",
@@ -1045,7 +1061,7 @@
    "INDIAN",
    "ARCHITECTURE"
   ],
-  "hook": "Hamari virasat ka science",
+  "hook": "Baoli sadiyon se thandi kaise rehti hai?",
   "ask": "Kaunsi Indian building tumhe sabse inspire karti hai?",
   "next": "Next: Light & acoustics quiz",
   "qs": [
@@ -6459,6 +6475,112 @@
      "kind": "one",
      "label": "9 ÷ 4 = ?",
      "ly": "9 m"
+    }
+   }
+  ]
+ },
+ {
+  "ep": 70,
+  "short": "EENT + CAVITY",
+  "title": [
+   "EENT KA",
+   "HISAAB"
+  ],
+  "hook": "1 m³ mein kitni eent? 500? 1000?",
+  "ask": "Score comment karo",
+  "next": "Next: Naya quiz kal",
+  "intro_dg": "cavity",
+  "intro_dp": {
+   "label": "?"
+  },
+  "qs": [
+   {
+    "q": "Modular eent 190×90×90 + 10 mm joint. Nominal size?",
+    "o": [
+     "190×90×90",
+     "200×100×100",
+     "230×115×75"
+    ],
+    "a": 1,
+    "e": "190 + 10 = 200, 90 + 10 = 100 → 200×100×100",
+    "dg": "brick",
+    "dp": {
+     "l": "190",
+     "h": "90",
+     "j": "+10 joint",
+     "label": "nominal = ?"
+    }
+   },
+   {
+    "q": "Nominal 200×100×100 mm. 1 m³ mein kitni eent?",
+    "o": [
+     "250",
+     "1000",
+     "500"
+    ],
+    "a": 2,
+    "e": "1 ÷ (0.2 × 0.1 × 0.1) = 1 ÷ 0.002 = 500",
+    "dg": "brick",
+    "dp": {
+     "l": "200",
+     "h": "100",
+     "j": "",
+     "label": "1 m³ = ?"
+    }
+   },
+   {
+    "q": "Deewar 3 m lambi, 3 m oonchi, 230 mm moti. Volume?",
+    "o": [
+     "2.07 m³",
+     "20.7 m³",
+     "0.69 m³"
+    ],
+    "a": 0,
+    "e": "3 × 3 × 0.23 = 2.07 m³",
+    "dg": "none",
+    "dp": {}
+   },
+   {
+    "q": "Cavity wall mein ties ki max horizontal spacing?",
+    "o": [
+     "300 mm",
+     "2000 mm",
+     "900 mm"
+    ],
+    "a": 2,
+    "e": "Max 900 mm aadi, 450 mm khadi (NHBC / LABC)",
+    "dg": "cavity",
+    "dp": {
+     "label": "ties ?"
+    }
+   },
+   {
+    "q": "Wall tie kis taraf slope kare?",
+    "o": [
+     "Bahar ki taraf (ya level)",
+     "Andar ki taraf",
+     "Koi farak nahi"
+    ],
+    "a": 0,
+    "e": "Paani tie se andar ki leaf tak na pahunche",
+    "dg": "cavity",
+    "dp": {
+     "label": "slope ?",
+     "weep": 0
+    }
+   },
+   {
+    "q": "Weep holes kahan dete hain?",
+    "o": [
+     "Andar ki leaf ke upar",
+     "Bahar ki leaf ke neeche",
+     "Chhat pe"
+    ],
+    "a": 1,
+    "e": "Cavity ka paani neeche se bahar nikle (~1 m c/c)",
+    "dg": "cavity",
+    "dp": {
+     "label": "paani kahan se?"
     }
    }
   ]
