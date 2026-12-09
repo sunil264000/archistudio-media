@@ -155,6 +155,31 @@ def D_section_wall(p):
     P += [("text", (180, 300), "Bahar", 34, GOLD), ("text", (650, 300), "Andar", 34, (120, 190, 255))]
     P += [("circle", (120, 140, 40), GOLD, 5)] + arrow((170, 200), (290, 300), GOLD, 4); return P
 
+def _fit(P, ymax=520):
+    ys = []
+    for pr in P:
+        k = pr[0]
+        if k == "line": ys += [q[1] for q in pr[1]]
+        elif k in ("rect", "hatch", "arc"): ys += [pr[1][1], pr[1][3]]
+        elif k == "text": ys += [pr[1][1], pr[1][1] + pr[3]]
+        elif k == "circle": ys += [pr[1][1] - pr[1][2], pr[1][1] + pr[1][2]]
+        elif k == "arrow": ys += [pr[1][1], pr[2][1]]
+    if not ys: return P
+    y0, y1 = min(ys), max(ys)
+    if y1 <= ymax: return P
+    top = max(0, y0); kf = (ymax - top) / (y1 - top)
+    Y = lambda y: top + (y - top) * kf
+    out = []
+    for pr in P:
+        k = pr[0]
+        if k == "line": out.append((k, [(x, Y(y)) for x, y in pr[1]]) + tuple(pr[2:]))
+        elif k in ("rect", "hatch", "arc"): b = pr[1]; out.append((k, (b[0], Y(b[1]), b[2], Y(b[3]))) + tuple(pr[2:]))
+        elif k == "text": out.append((k, (pr[1][0], Y(pr[1][1]))) + tuple(pr[2:]))
+        elif k == "circle": out.append((k, (pr[1][0], Y(pr[1][1]), pr[1][2])) + tuple(pr[2:]))
+        elif k == "arrow": out.append((k, (pr[1][0], Y(pr[1][1])), (pr[2][0], Y(pr[2][1]))) + tuple(pr[3:]))
+        else: out.append(pr)
+    return out
+
 BLUE = (120, 190, 255)
 def D_plan(p):
     P = [("rect", (120, 120, 780, 520), LINE, 7, None), ("line", [(450, 120), (450, 520)], LINE, 5), ("line", [(120, 330), (450, 330)], LINE, 5)]
@@ -244,6 +269,7 @@ DIAG = dict(beam_udl=D_beam_udl, cantilever=D_cantilever, stair=D_stair, bond=D_
             arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none,
             plan=D_plan, fsection=D_floor_section, grid=D_grid, ramp=D_ramp, window=D_window, tank=D_tank, parking=D_parking, lintel=D_lintel,
             wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain)
+for _k in list(DIAG): DIAG[_k] = (lambda f: (lambda p: _fit(f(p))))(DIAG[_k])
 
 LW = 1.5
 def draw_diagram(fr, prims, prog, ox=90, oy=470, a=1.0, sc=1.0):
