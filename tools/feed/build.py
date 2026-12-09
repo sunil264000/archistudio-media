@@ -33,6 +33,7 @@ for x in csv.DictReader(open('content/tracker.csv')):
     reels.append(d)
 json.dump(dict(reels=reels,ideas=ideas),open(f'{W}/feed.json','w'),ensure_ascii=False,separators=(',',':'))
 shutil.copy('tools/feed/index.html',W); open(f'{W}/.nojekyll','w').close()
+if os.path.isdir('store'): shutil.copytree('store', f'{W}/store', dirs_exist_ok=True)   # bundle landing page (keep on every rebuild)
 url=subprocess.check_output(['git','remote','get-url','origin'],text=True).strip()
 for c in (['git','init','-q','-b','gh-pages'],['git','add','-A'],['git','-c','user.name=archistudio-bot','-c','user.email=bot@localhost','commit','-qm','feed update'],['git','push','-qf',url,'gh-pages']):
     subprocess.run(c,cwd=W,check=True)
