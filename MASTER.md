@@ -489,3 +489,6 @@ Music-only (no voice credits), 2D blueprint diagrams that draw themselves (quiz 
 - Main URL https://thearchstudio-store.vercel.app (also the-arch-studio.vercel.app, archstudio-shop.vercel.app) PROXIES gh-pages /store/ (vercel.json rewrites). Edit repo store/index.html -> run tools/feed/build.py -> live on Vercel in ~5 min. No Vercel redeploy needed.
 - Prices + payment links live in the CONFIG block at the bottom of store/index.html (bundle + 6 individual items). Empty link = copies an order message and opens Instagram DM @the.arch_studio_ (user wants ALL enquiries on Instagram, no WhatsApp on the site).
 - Services section ("Hire us"): per-project fixed quote, 30% advance, Instagram DM quote form. Never offer free work/samples to service clients.
+
+## Studio lane: Plot to Plan (pp), Ek Plot 4 Chehre (es), Ghar Ka Naksha (gn) - since 2026-12-09
+Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lane "studio" (`lock.py acquire studio --lane studio`), slot 19:00 IST (pp/es/gn share it; 1/week on Sunday until the ANALYSER rule allows 2). Engine: studio/engine/. Never put paid plan DXF/PDF files in this repo.
