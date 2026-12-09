@@ -1,0 +1,57 @@
+{
+ "id": "b3002",
+ "ep": 2,
+ "scene": "highcourt",
+ "dur": 26,
+ "name": "High Court",
+ "place": "Chandigarh · Le Corbusier",
+ "orbit": {
+  "target": [
+   4,
+   -6,
+   12
+  ],
+  "r": 230,
+  "r1": 0.86,
+  "h0": 7,
+  "h1": 70,
+  "a0": -58,
+  "a1": -125,
+  "lens0": 30,
+  "lens1": 32
+ },
+ "hook": [
+  "Chhat ke upar",
+  "ek aur chhat. Kyun?"
+ ],
+ "facts": [
+  {
+   "big": "PARASOL ROOF",
+   "line": "Upar wali chhat poori building ko chhaon deti hai: neeche wali chhat seedhi dhoop se bachti hai",
+   "src": "highcourtchd.gov.in"
+  },
+  {
+   "big": "HAWA KA GAP",
+   "line": "Dono chhaton ke beech khula gap: hawa aar-paar behti hai, garmi nikal jaati hai",
+   "src": "highcourtchd.gov.in (architectural design note)"
+  },
+  {
+   "big": "BAARISH",
+   "line": "Chhat baarish ka paani jama karke bade spouts se neeche pools mein girati hai",
+   "src": "highcourtchd.gov.in (architectural design note)"
+  },
+  {
+   "big": "3 PYLONS",
+   "line": "Entrance ke 3 vishal pillar: green, yellow, red. Pehle safed the, 1958 mein Corbusier ne rang chune",
+   "src": "highcourtchd.gov.in"
+  },
+  {
+   "big": "1955",
+   "line": "19 March 1955: Nehru ne button dabaakar building kholi. Tab 8 courtrooms the, aaj 40",
+   "src": "The Tribune (1955, 2005) · highcourtchd.gov.in"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Secretariat"
+}
