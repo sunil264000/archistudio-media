@@ -112,3 +112,10 @@ Allowed shapes: stakes ("galti = lakhon barbaad"), number/size ("Plot 100 m²...
 | Now | ~2,000 | 50-72% | 0-3 | 57 |
 | +4 weeks | 20,000 | < 50% | 5+ | 300 |
 | +12 weeks | 100,000 | < 40% | 15+ | 1,000 |
+
+## 12. Pacing (Sunil, 2026-12-09): all series move together
+Quizzes ran 72 days ahead (to 19 Feb) while Drawing Basics had 9 days and Chandigarh Decoded was behind its potential. From now:
+- Run `python3 tools/pace.py` at the start of every run and make reels in its WORK ORDER. FROZEN series get no new reels (re-edits are fine).
+- Chandigarh Decoded is ALWAYS in the work order while ideas remain: it is the best performer (1305 views, 50% skip vs 70%+ for others) and Sunil asked for it. Aim: at least 1 CD reel per run.
+- Target runway: every series about 21 days ahead, posting daily in its own slot. Archi Quiz stays frozen until the others reach about 3 weeks.
+- Voice budget (ElevenLabs, keep 1500 spare): split remaining characters roughly CD 45%, DB 30%, AE 25% until the monthly reset. Music-only formats (dd) fill gaps when voice runs low.
