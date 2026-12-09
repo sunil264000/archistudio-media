@@ -135,3 +135,6 @@ It does happen: one Short that reaches millions of non-followers can bring 1,000
 - Facts must still be sourced in pipeline/research/vsNN.md; no fake claims, no fear-mongering beyond what the source says, no vastu claims presented as science.
 - Measure: after 48 h compare views, shares per reach and skip rate with the student series; double down on topics that beat the average 3x, drop those that don't. Log in GROWTH.md section 10.
 - Owner: growth lane (one per day). If a swing goes viral, the growth lane immediately plans 3 follow-ups on the same topic ("part 2", deeper detail) and pins the best comment.
+
+## 15. Scripting framework (Sunil's prompt, 2026-12-09)
+Every reel and YouTube video now starts with a brief (SCRIPTING.md) built on AUDIENCE.md: audience problem in their own words, chosen angle, best of 5 text + 5 verbal hooks, HOOK -> VALUE -> SOLUTION -> CTA, a retention pass and one CTA matching the series goal. The growth lane keeps AUDIENCE.md real by logging phrases from comments/DMs, and compares brief choices (angle type, hook type) against the 48-h data in section 10.

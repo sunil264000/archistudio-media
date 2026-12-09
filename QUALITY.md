@@ -1,5 +1,7 @@
 # QUALITY.md — the bar every new reel must clear (v4, from 2026-12-09)
 
+> **2026-12-09, mandatory for every lane:** before rendering or voicing any new reel, write its brief `pipeline/briefs/<id>.md` exactly as **SCRIPTING.md** describes (audience from **AUDIENCE.md**, angle, 5 text + 5 verbal hooks, HOOK -> VALUE -> SOLUTION -> CTA, retention pass, one goal-matched CTA). No brief, no schedule.
+
 Sunil's feedback (2026-12-09): "84 reels bani, par masterpiece / satisfaction wali reel nahi dikh rahi." From now on
 **quality beats count**. A reel that fails this checklist is not scheduled; fix it or drop it. Count still matters:
 keep producing every run, but never ship a weak reel to hit a number.
@@ -58,6 +60,7 @@ Music-only or text-led formats with strong visuals, to grow volume without Eleve
 Add these as tracker rows (`series` new name, id prefix as above) and slot them after the existing series.
 
 ## 8. QA gate before scheduling
+0. Brief exists in pipeline/briefs/<id>.md (SCRIPTING.md) and the video follows it: chosen hook in frame 1, payoff on time, exactly one CTA matching the series goal (AUDIENCE.md).
 1. Facts table complete, sources in caption.
 2. Preview sheet + 3 full-res frames looked at with Read: no text overlap, no cut-off text, correct handle.
 3. Duration 15-60 s; loudness measured; audio heard in the sheet's sync check (subtitles match words).
