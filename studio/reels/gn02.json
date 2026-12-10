@@ -1,0 +1,35 @@
+{
+ "id": "gn02", "no": 2,
+ "plan_json": "/tmp/studio_out/PP-20x30-N.json",
+ "sheets_dir": "/tmp/gn02_sheets/png",
+ "cam_env": {"REEL_ORTHO": 29, "REEL_TZ": 4.0},
+ "hook_state": {"ff": 1, "ffoff": 2600, "fffurn": 1},
+ "keyword": "SHURU",
+ "timeline": {"hook": 2.4, "per": 3.0, "dur": 23.6},
+ "counter_top": "SEND US FIRST", "counter_unit": "THINGS",
+ "side_labels": ["20'-0\" FRONT", "30'-0\"", "20'-0\" REAR", "30'-0\""],
+ "diag_label": "DIAGONAL 36'-1\"",
+ "plot_note": "4 SIDES + 1 DIAGONAL · TAPE SE NAAPO, ANDAAZA NAHI · PLOT TEDHA HAI YA NAHI",
+ "road_label": "ROAD WIDTH ?",
+ "facing_note": "FACING = ROAD WALI SIDE · GATE PE KHADE HOKAR COMPASS KI PHOTO",
+ "chapters": [
+  {"name": "PLOT: 4 SIDES + DIAGONAL", "kind": "plotdims"},
+  {"name": "FACING + ROAD WIDTH", "kind": "facing"},
+  {"name": "AUTHORITY + SETBACK RULES", "kind": "sheet", "kf": [{"sheet": "PP-01", "c0": [776, 1130], "w0": 1600, "c1": [776, 1560], "w1": 950}]},
+  {"name": "FAMILY: WHO LIVES, WHAT ROOMS", "kind": "sheet2", "kf": [{"sheet": "PP-05", "c0": [1002, 1150], "w0": 1800, "c1": [1002, 1150], "w1": 1600},
+                                                                  {"sheet": "PP-05", "c0": [2420, 590], "w0": 900, "c1": [2420, 590], "w1": 760}]},
+  {"name": "SITE PHOTOS + ROAD LEVEL", "kind": "sheet", "kf": [{"sheet": "PP-06", "c0": [826, 1400], "w0": 1400, "c1": [520, 1760], "w1": 760}]}
+ ],
+ "captions": [
+  [0.1, "Naksha order karne se pehle ye 5 cheezein bhejo.", "pehle"],
+  [2.5, "1. Plot ke 4 sides aur 1 diagonal.", "diagonal"],
+  [5.5, "2. Facing aur saamne road kitni chaudi.", "road"],
+  [8.5, "3. Kaunsi authority, kitna setback.", "setback"],
+  [11.5, "4. Family: kaun rehta, kitne rooms.", "Family"],
+  [14.5, "5. Site photos, road se plot ka level.", "level"]
+ ],
+ "checklist": ["Plot: 4 sides + 1 diagonal", "Facing + road width", "Authority / setback rules", "Family: members, rooms, parking", "Site photos + road-to-plot level"],
+ "thumb_l1": "YOU SEND 5", "thumb_l2": "WE SEND 8 SHEETS",
+ "sample_line": "SAMPLE: CONCEPT SET PP-20x30-N · NOT A CLIENT PROJECT",
+ "cta_pre": "Price + details:", "cta_kw": "DM “SHURU”", "cta_post": "on Instagram · @the.arch_studio_"
+}
