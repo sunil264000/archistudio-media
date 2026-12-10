@@ -62,6 +62,7 @@ spec = {"ep": 17, "id": "mf17", "title": "Famous buildings ke 3 myths", "hue": [
                   {"short": "Pisa design?", "myth": "Pisa ki minar jaan-boojh ke tedhi banayi gayi",
                    "fact": "Galti thi! 3rd manzil banate hi naram mitti beth gayi. 1990-2001 mein mitti nikaal ke stable ki",
                    "src": "History.com; History Hit", "myth_d": m3, "fact_d": f3}],
+        "note": "Note: history ke facts UNESCO, Govt of India aur published historians se; guides ki kahaniyan aksar records se match nahi karti.",
         "end": ["Kaunsa myth", "tum maante the?"], "ask": "Comment mein number likho: 1, 2 ya 3", "next": "Next: Seelan (dampness) ke 3 myths",
         "comment": "Guide ne tumhe kaunsi kahani sunayi thi jo baad mein galat nikli? Comment karo 👇 (Jo history lover hai use bhejo)",
         "sources": ["Reuters via Dawn, 'History: the Taj Mahal's macabre myth' (dawn.com/news/1667195): no evidence for the hands-cutting story; Mughal architecture historian Ebba Koch calls such stories 'guides' tales' (The Complete Taj Mahal and the Riverfront Gardens of Agra)",
