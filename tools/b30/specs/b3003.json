@@ -1,0 +1,57 @@
+{
+ "id": "b3003",
+ "ep": 3,
+ "scene": "secretariat",
+ "dur": 26,
+ "name": "Secretariat",
+ "place": "Chandigarh · Le Corbusier",
+ "orbit": {
+  "target": [
+   -10,
+   0,
+   16
+  ],
+  "r": 210,
+  "r1": 1.25,
+  "h0": 5,
+  "h1": 120,
+  "a0": -28,
+  "a1": -118,
+  "lens0": 24,
+  "lens1": 28
+ },
+ "hook": [
+  "254 m lambi building.",
+  "3.5 Qutub Minar jitni!"
+ ],
+ "facts": [
+  {
+   "big": "254 M",
+   "line": "Capitol ki sabse badi building: 254 m lambi, 42 m oonchi. Qutub Minar sirf 72.5 m",
+   "src": "archeyes.com · The Tribune · UNESCO (Qutb Minar)"
+  },
+  {
+   "big": "6 BLOCKS",
+   "line": "Ek slab nahi: 6 blocks, har ek 8 manzil ka, beech mein expansion joints",
+   "src": "architectuul.com · wikiwand (Capitol Complex)"
+  },
+  {
+   "big": "2 RAMPS",
+   "line": "Facade se bahar nikle 2 bade ramp: upar-neeche jaane ka sculptural raasta",
+   "src": "architectuul.com · archeyes.com"
+  },
+  {
+   "big": "SUN-BREAKERS",
+   "line": "Gehri concrete brise-soleil dhoop rokti hai. Beech ke bade khaane = ministers ke offices",
+   "src": "archeyes.com"
+  },
+  {
+   "big": "2016",
+   "line": "UNESCO World Heritage: Le Corbusier ki 17 sites mein Capitol Complex bhi",
+   "src": "whc.unesco.org/en/list/1321 · Wikipedia"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Open Hand"
+}
