@@ -485,3 +485,23 @@ S["db11"] = dict(series="DRAWING BASICS", ep=11, title="Wall section kaise padhe
  ("Sabse upar slab... aur chalne wali chhat pe lagbhag ek meter ka parapet.", "सबसे ऊपर slab... और चलने वाली छत पे लगभग एक meter का parapet।", ["slab...", "parapet."]),
  ("Save karo... agli sheet pe kaam aayega.", "[warm] Save करो... अगली sheet पे काम आएगा।", ["Save"]),
 ])
+S["cd24"] = dict(series="CHANDIGARH DECODED", ep=24, title="Leisure Valley: 8 km hari patti", lines=[
+ ("Chandigarh ke beech ek kati-phati, sookhi ghaati thi... Le Corbusier ne use bharwaya nahi.", "[intrigued] Chandigarh के बीच एक कटी-फटी, सूखी घाटी थी... Le Corbusier ने उसे भरवाया नहीं।", ["ghaati", "nahi."]),
+ ("Ye ek mausami nadi ki ghaati thi: baarish mein paani, baaki saal sookhi.", "ये एक मौसमी नदी की घाटी थी: बारिश में पानी, बाकी साल सूखी।", ["mausami", "nadi"]),
+ ("Unhone ise waise hi rakha... aur bana diya ek lamba park: Leisure Valley.", "उन्होंने इसे वैसे ही रखा... और बना दिया एक लंबा park: Leisure Valley।", ["Leisure", "Valley."]),
+ ("Lambai: 8 kilometer se zyada. Sector 1 se shuru, Sector 53 tak.", "लंबाई: आठ kilometer से ज़्यादा। Sector एक से शुरू, Sector तिरपन तक।", ["8", "53"]),
+ ("Raste mein ek ke baad ek garden: Rajendra Park, Rose Garden, Terrace Garden.", "रास्ते में एक के बाद एक garden: Rajendra Park, Rose Garden, Terrace Garden।", ["Rose", "Garden,"]),
+ ("Isiliye ise kehte hain: Chandigarh ke phephde.", "इसीलिए इसे कहते हैं: Chandigarh के फेफड़े।", ["phephde."]),
+ ("Lesson: zameen ki kamzori ko chhupao mat... use design bana do.", "[excited] Lesson: ज़मीन की कमज़ोरी को छुपाओ मत... उसे design बना दो।", ["kamzori", "design"]),
+ ("Comment karo: Leisure Valley ka tumhara favourite garden kaunsa?", "[warm] Comment करो: Leisure Valley का तुम्हारा favourite garden कौनसा?", ["favourite"]),
+])
+S["db12"] = dict(series="DRAWING BASICS", ep=12, title="Hatching: material ka code", lines=[
+ ("Section mein hatching nahi kiya... to brick aur concrete ek jaise dikhte hain.", "[intrigued] Section में hatching नहीं किया... तो brick और concrete एक जैसे दिखते हैं।", ["hatching", "jaise"]),
+ ("Hatching ek code hai: har material ka apna pattern, bina ek bhi shabd likhe.", "Hatching एक code है: हर material का अपना pattern, बिना एक भी शब्द लिखे।", ["code", "pattern,"]),
+ ("Brick: 45 degree ki tirchhi lines.", "Brick: पैंतालीस degree की तिरछी lines।", ["Brick:", "45"]),
+ ("Concrete: dots aur chhote triangles... jaise ret aur gitti.", "Concrete: dots और छोटे triangles... जैसे रेत और गिट्टी।", ["Concrete:", "triangles..."]),
+ ("Insulation: ek lehraati zigzag line. Aur patla steel: poora kaala.", "Insulation: एक लहराती zigzag line। और पतला steel: पूरा काला।", ["zigzag", "kaala."]),
+ ("Rule number one: hatch sirf wahi karo jo cut hua hai... door dikhne wali cheez nahi.", "Rule number one: hatch सिर्फ वही करो जो cut हुआ है... दूर दिखने वाली चीज़ नहीं।", ["cut", "nahi."]),
+ ("IS 962 bhi kehta hai: hatching ki doori aur disha poori sheet mein ek jaisi rakho.", "[excited] I S नौ सौ बासठ भी कहता है: hatching की दूरी और दिशा पूरी sheet में एक जैसी रखो।", ["962", "disha"]),
+ ("Save karo... agla episode: title block aur sheet layout.", "[warm] Save करो... अगला episode: title block और sheet layout।", ["Save"]),
+])
