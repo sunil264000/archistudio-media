@@ -1,0 +1,9 @@
+{"seed": 7, "hook": ["AUTOCAD OFFICE JAISA", "12 MODULES · 8 PRACTICE DXF"],
+ "shots": [
+  {"img": "store/img/course-module.jpg", "dur": 3.5, "crop": [0.0, 0.0, 1.0, 0.75], "zoom": [1.0, 1.15], "cap": "Har module: commands, steps, self-check"},
+  {"img": "store/img/layers.jpg", "dur": 3.0, "crop": [0.0, 0.0, 1.0, 0.8], "zoom": [1.0, 1.12], "top": "37 LAYERS TEMPLATE", "sub": "Colours, lineweights, A1/A3 sheets"},
+  {"img": "store/img/guide-standards.jpg", "dur": 3.0, "crop": [0.0, 0.0, 1.0, 0.8], "zoom": [1.02, 1.16], "top": "PLANNING GUIDE", "sub": "NBC 2016 based + 101 terms"},
+  {"img": "store/img/2bhk-furniture.jpg", "dur": 2.5, "crop": [0.0, 0.0, 0.86, 0.9], "zoom": [1.0, 1.15], "top": "1/2/3 BHK SETS", "sub": "1:1 mm mein drawn, DXF + PDF"},
+  {"img": "store/img/blocks.jpg", "dur": 2.5, "crop": [0.0, 0.0, 1.0, 1.0], "zoom": [1.0, 1.12], "top": "60 CAD BLOCKS", "sub": "Standard sizes, ready to use"}
+ ],
+ "end": ["COURSE + SETS + TEMPLATE", "DXF + PDF · FREE SAMPLE"]}

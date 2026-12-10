@@ -70,13 +70,19 @@ Suggested: Windsor.ai for Social Media (reads and replies to IG/YT comments). Ru
 - Highlights: Quiz, Chandigarh, Details, Drawing.
 - YouTube: one playlist per series; channel trailer = best quiz.
 
-## 10. Data so far (pulled 2026-12-09, state/analytics/)
+## 10. Data so far (pulled 2026-12-10 17:55 IST, state/analytics/2026-12-10.json; Dec 10+ posts not yet in metrics)
 
-| Reel | Views | Reach | Likes | Saves | Shares | Avg watch | 3-s skip |
-|---|---|---|---|---|---|---|---|
-| CD01 Chandigarh kyun bana | 1305 | 1083 | 17 | 3 | 3 | 19.4 s | 49.9% |
-| AE01 Load path | 718 | 607 | 12 | 5 | 1 | 5.6 s | 70.6% |
-| Q01 Architect jaisa socho | 318 | 250 | 3 | 1 | 0 | 8.7 s | 72.0% |
+| Reel | Views | Reach | Saves | Shares | Avg watch | 3-s skip |
+|---|---|---|---|---|---|---|
+| CD01 Chandigarh kyun bana | 1428 | 1180 | 3 | 5 | 19.2 s | 49.2% |
+| CD02 Pehla plan kiska tha | 1207 | 1066 | 0 | 3 | 11.9 s | **40.4%** |
+| AE01 Load path | 1204 | 1034 | 15 | 9 | 5.9 s | 70.8% |
+| AE02 Beam gehra kyun | 856 | 702 | **16** | **8** | 8.3 s | 57.0% |
+| Q01 Architect jaisa socho | 352 | 278 | 2 | 0 | 8.5 s | 72.5% |
+| Q02 Sirf 10% log 6/6 | 224 | 180 | 0 | 0 | 4.2 s | 81.4% |
+
+Series averages (for the 48-h swing check, vs01 from Dec 12 21:00): views ~880, skip ~62%, shares ~4/reel, saves ~6/reel. A swing "wins 3x" at ~2,600 views or ~12 shares.
+Update 2026-12-10 (6 reels): CD holds best (40-49% skip, story/"who really" hooks); AE gets the saves and sends (AE02: 1 share per 88 reach, 1 save per 44 reach: "why X" + diagram is saveable); quiz is weakest and the "Sirf 10% log" challenge hook did WORSE than Q01 (81% skip) -> keep quiz frozen, trials test hook_b shapes (stakes/surprise) before any quiz restart. Followers 2061 (+9/-6 Dec 2-8), YT 57 subs: nothing moves followers yet; vs01-vs04 (Dec 10-13) are the first general-public test.
 
 What it says (3 reels only, re-check after 2 weeks):
 - Story + stakes hook wins: "1947. Lahore Pakistan chala gaya. Ab kya?" held half the viewers. Generic question hooks ("Building khadi kaise rehti hai?") and title-card starts lose ~70% in 3 s. Every new hook needs a year/number/place, a failure, or a surprise.
