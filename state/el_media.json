@@ -443,13 +443,23 @@
   "voice_flow": "Olj3bTSnUzhivNfzvIKX",
   "voice_node": "gm2AT6oj3LUpnnZZQntU",
   "style": "v3",
-  "credits": 301
+  "credits": 301,
+  "final_gen": "1DRxvQR4ghTN21bXOmuT",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "metricool_post": 462377015,
+  "hosted": "metricool",
+  "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-4057615420276400764.mp4"
  },
  "db15": {
   "voice_gen": "DxWh0IifJ6WMlt3SThPv",
   "voice_flow": "Olj3bTSnUzhivNfzvIKX",
   "voice_node": "0QemIcb6VSvUOCSYPGte",
   "style": "v3",
-  "credits": 262
+  "credits": 262,
+  "final_gen": "qG7R0H2ER3CIzmvyleT0",
+  "flow": "Olj3bTSnUzhivNfzvIKX",
+  "metricool_post": 462377449,
+  "hosted": "metricool",
+  "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-1198082269901796524.mp4"
  }
 }

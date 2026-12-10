@@ -41,7 +41,7 @@ SRC.update({"cd24": "Sources: chandigarhdistrict.nic.in (Leisure Valley: eroded 
 EXTRA.update({"db13": "#titleblock #sheetlayout"})
 FC.update({"db13": "Tumhari submission sheet kaunsi hoti hai? A1 / A2 / A3 👇"})
 SRC.update({"db13": "Sources: IS 10711:2001 (BIS) Cl 3.1 sheet sizes (A1 594x841, A2 420x594), Cl 4.1 title block bottom right, Cl 4.2 border 20 mm left / 10 mm others; NPTEL Engineering Drawing, Layout of a drawing sheet (filing margin 20 mm, title block bottom right); IS 962:1989 Cl 6.2 (title block visible on folded drawings)"})
-MAP.add("cd25")
+MAP.add("cd25"); MAP.add("cd26")
 EXTRA.update({"cd25": "#sector17 #chandigarhplaza"})
 FC.update({"cd25": "Sector 17 mein tumhari favourite jagah kaunsi? Ek naam likho 👇"})
 SRC.update({"cd25": "Sources: en.wikipedia.org/wiki/Sector-17,_Chandigarh (no vehicles on the plaza, multilevel parking, fountain, Neelam/Jagat/KC); chandigarhtourism.gov.in Sector 17 (tree-lined pedestrian plaza, musical fountain shows); urbanitarian.com Pedestrian Plaza by Le Corbusier (shaded arcade, tree clumps for summer shade, cascading fountain); architexturez.net / Hindustan Times 2017 (piazza on the European pattern, pedestrian's paradise); core.ac.uk Heart of Chandigarh study (concrete buildings, banks and offices on upper floors, shops at ground)"})
