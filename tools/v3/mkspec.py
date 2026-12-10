@@ -456,6 +456,43 @@ PLANS.update({
    end=dict(next_head="EP 16", next_sub="Lotus Temple: petals ka structure", ask="College mein arch hai?")),
 })
 
+# prepared 2026-12-11 (worker): run only after voicing (needs state/voice_times.json entries)
+PLANS.update({
+ "cd28": dict(plan=[
+   ("ig_cd28_hook", "in_fast", "JUNGLE BOOK|SE CHANDIGARH?", C(size=100, y=300)),
+   ("ig_cd28_mayo", "in", "1875 · LAHORE", C(sub="Mayo School of Art · Lockwood Kipling", size=130)),
+   ("ig_cd28_split", "in", "1947", C(sub="Lahore gaya, school bhi", size=200)),
+   ("ig_cd28_shimla", "in_slow", "16 AUG 1951", C(sub="Shimla mein naya school", size=130)),
+   ("ig_cd28_sector10", "in", "1962 · SECTOR 10", C(sub="museum ke bagal mein", size=120)),
+   ("ig_cd28_complex", "in", "CULTURAL|COMPLEX", C(sub="Le Corbusier", size=120)),
+   ("ig_cd28_studio", "in_slow", "NATURAL ROSHNI", C(sub="bade studios", size=120)),
+   ("ig_cd28_journey", "in", "# SAAL KA SAFAR", C(count=[0, 87], sub="Lahore · Shimla · Chandigarh", size=120)),
+   ("ig_cd28_ask", "in", "ARTIST KO|JAANTE HO?", C(size=130))],
+   end=dict(next_head="EP 29", next_sub="Le Corbusier Centre, Sector 19", ask="Is college ke kisi artist ko jaante ho?")),
+ "db17": dict(plan=[
+   ("ig_db17_hook", "in_fast", "CHHAT PE|PAANI RUKA?", C(size=120, y=300, ink=True)),
+   ("ig_db17_what", "in", "ROOF PLAN", C(sub="upar se: parapet · tanki · mumty", size=170)),
+   ("ig_db17_flat", "in", "FLAT NAHI", C(sub="halka slope hota hai", size=170)),
+   ("ig_db17_ratio", "in_slow", "1 IN 100", C(sub="1 metre = 1 cm neeche", size=180)),
+   ("ig_db17_arrows", "in", "ARROW → OUTLET", C(sub="paani ki disha", size=130)),
+   ("ig_db17_pipe", "in", "~40 m² = 1 PIPE", C(sub="100 mm · thumb rule", size=120)),
+   ("ig_db17_two", "in", "2 OUTLETS", C(sub="ek band, doosra chalu", size=170)),
+   ("ig_db17_pay", "in_slow", "EK BOOND|NAHI RUKEGI", C(size=120)),
+   ("ig_db17_save", "in", "SAVE KARO", C(sub="next: levels +0.00", size=170))],
+   end=dict(next_head="DB 18", next_sub="Levels: +0.00 ka matlab", ask="Tumhari chhat pe paani rukta hai?")),
+ "ae16": dict(plan=[
+   ("ig_ae16_hook", "in_fast", "MARBLE NAHI,|CONCRETE!", C(size=120, y=300)),
+   ("ig_ae16_petals", "in", "# PETALS", C(count=[0, 27], sub="3 ke group · 9 side · 9 darwaze", size=160)),
+   ("ig_ae16_shell", "in", "CURVE = TAAKAT", C(sub="jaise ande ka chhilka", size=130)),
+   ("ig_ae16_cast", "in", "SITE PE DHALA", C(sub="andar bina plaster", size=140)),
+   ("ig_ae16_marble", "in", "GREECE KA MARBLE", C(sub="sirf bahar ki chaadar", size=120)),
+   ("ig_ae16_air", "in_slow", "BINA AC", C(sub="neeche se andar · upar se bahar", size=170)),
+   ("ig_ae16_pools", "in", "9 POOL", C(sub="phool paani pe tairta lage", size=170)),
+   ("ig_ae16_pay", "in_slow", "TAAKAT + HAWA", C(sub="shape hi structure hai", size=130)),
+   ("ig_ae16_ask", "in", "ANDAR SE|DEKHA HAI?", C(size=130))],
+   end=dict(next_head="EP 17", next_sub="B.V. Doshi: Aranya housing", ask="Lotus Temple andar se dekha hai?")),
+})
+
 if __name__ == "__main__":
-    for k in (sys.argv[1:] or PLANS):
+    for k in (sys.argv[1:] or [k for k in PLANS if k in TIMES]):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))

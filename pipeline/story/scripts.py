@@ -595,3 +595,37 @@ S["ae14"] = dict(series="ARCHITECTURE EXPLAINED", ep=14, title="Aangan: ghar ka 
  ("Lesson: aangan dhakna hai to ventilator chhodo, warna wahi aangan garmi ka jaal ban jaata hai.", "[excited] Lesson: आँगन ढकना है तो ventilator छोड़ो, वरना वही आँगन गर्मी का जाल बन जाता है।", ["ventilator", "jaal"]),
  ("Comment karo: tumhare ghar mein aangan hai?", "[warm] Comment करो: तुम्हारे घर में आँगन है?", ["aangan"]),
 ])
+# --- prepared 2026-12-11 02:30 IST by worker, NOT voiced yet (EL reserve until ~2027-01-08) ---
+S["cd28"] = dict(series="CHANDIGARH DECODED", ep=28, title="College of Art: Lahore se Chandigarh", lines=[
+ ("Jungle Book wale Rudyard Kipling ke pita ne jo art school shuru kiya... uska ek hissa aaj Chandigarh mein hai.", "[intrigued] Jungle Book वाले Rudyard Kipling के पिता ने जो art school शुरू किया... उसका एक हिस्सा आज Chandigarh में है।", ["Kipling", "Chandigarh"]),
+ ("1875, Lahore: Mayo School of Art. Pehle principal: Lockwood Kipling.", "अठारह सौ पचहत्तर, Lahore: Mayo School of Art। पहले principal: Lockwood Kipling।", ["1875,", "Kipling."]),
+ ("1947 mein Lahore Pakistan chala gaya, aur school wahin reh gaya.", "उन्नीस सौ सैंतालीस में Lahore Pakistan चला गया, और school वहीं रह गया।", ["1947", "wahin"]),
+ ("Toh 16 August 1951 ko Shimla mein naya art school shuru hua, Mayo School ke model pe.", "तो सोलह August उन्नीस सौ इक्यावन को Shimla में नया art school शुरू हुआ, Mayo School के model पे।", ["Shimla", "naya"]),
+ ("1962 mein ye Chandigarh aaya: Sector 10, Government Museum ke bilkul bagal mein.", "उन्नीस सौ बासठ में ये Chandigarh आया: Sector दस, Government Museum के बिल्कुल बगल में।", ["1962", "bagal"]),
+ ("Le Corbusier ne museum aur college ko ek saath, ek cultural complex ki tarah socha.", "Le Corbusier ने museum और college को एक साथ, एक cultural complex की तरह सोचा।", ["cultural", "complex"]),
+ ("Andar bade studios, aur natural roshni: painter ke liye sabse zaroori cheez.", "अंदर बड़े studios, और natural रोशनी: painter के लिए सबसे ज़रूरी चीज़।", ["studios,", "roshni:"]),
+ ("Lahore se Shimla, Shimla se Chandigarh: ek art school ka 87 saal ka safar.", "[excited] Lahore से Shimla, Shimla से Chandigarh: एक art school का सत्तासी साल का सफ़र।", ["87", "safar."]),
+ ("Comment karo: is college ke kisi artist ko jaante ho?", "[warm] Comment करो: इस college के किसी artist को जानते हो?", ["artist"]),
+])
+S["db17"] = dict(series="DRAWING BASICS", ep=17, title="Roof plan aur terrace slope", lines=[
+ ("Chhat pe paani ruk gaya? Galti roof plan mein hui thi.", "[intrigued] छत पे पानी रुक गया? गलती roof plan में हुई थी।", ["paani", "roof"]),
+ ("Roof plan matlab building ko upar se dekhna: chhat, parapet, tanki, seedhi ka mumty.", "Roof plan मतलब building को ऊपर से देखना: छत, parapet, टंकी, सीढ़ी का mumty।", ["upar", "parapet,"]),
+ ("Flat chhat dikhti flat hai... par hoti nahi. Usme halka slope hota hai.", "Flat छत दिखती flat है... पर होती नहीं। उसमें हल्का slope होता है।", ["flat", "slope"]),
+ ("Kam se kam lagbhag 1 in 100: yaani har metre pe 1 centimetre neeche.", "कम से कम लगभग one in hundred: यानी हर metre पे एक centimetre नीचे।", ["100:", "centimetre"]),
+ ("Plan pe ye slope arrows se dikhate hain: arrow paani ki disha mein, seedha outlet ki taraf.", "Plan पे ये slope arrows से दिखाते हैं: arrow पानी की दिशा में, सीधा outlet की तरफ़।", ["arrows", "outlet"]),
+ ("Outlet pe rainwater pipe. Thumb rule: lagbhag har 40 square metre chhat pe ek 100 mm ka pipe.", "Outlet पे rainwater pipe। Thumb rule: लगभग हर चालीस square metre छत पे एक सौ mm का pipe।", ["40", "pipe."]),
+ ("Aur kam se kam do outlets: ek band ho jaaye, toh doosra kaam kare.", "और कम से कम दो outlets: एक बंद हो जाए, तो दूसरा काम करे।", ["do", "doosra"]),
+ ("Arrows sahi, outlets sahi... toh chhat pe ek boond nahi rukegi.", "[excited] Arrows सही, outlets सही... तो छत पे एक बूँद नहीं रुकेगी।", ["sahi...", "boond"]),
+ ("Save karo... agla episode: levels, plus zero zero ka matlab.", "[warm] Save करो... अगला episode: levels, plus zero zero का मतलब।", ["Save", "levels,"]),
+])
+S["ae16"] = dict(series="ARCHITECTURE EXPLAINED", ep=16, title="Lotus Temple: 27 petals ka structure", lines=[
+ ("Lotus Temple marble ka nahi hai. Har petal concrete ka hai, marble sirf upar ki chaadar.", "[intrigued] Lotus Temple marble का नहीं है। हर petal concrete का है, marble सिर्फ़ ऊपर की चादर।", ["concrete", "chaadar."]),
+ ("27 petals, teen teen ke group mein: aur building ke nau side, nau darwaze.", "सत्ताईस petals, तीन तीन के group में: और building के नौ side, नौ दरवाज़े।", ["27", "nau"]),
+ ("Har petal ek curved shell hai. Curve hi uski taakat hai, jaise ande ka chhilka.", "हर petal एक curved shell है। Curve ही उसकी ताकत है, जैसे अंडे का छिलका।", ["curved", "ande"]),
+ ("Ye shells site pe hi dhaali gayi, aur andar se bina plaster ke chhod di gayi.", "ये shells site पे ही ढाली गईं, और अंदर से बिना plaster के छोड़ दी गईं।", ["dhaali", "plaster"]),
+ ("Bahar Greece ke Pentelic marble ki safed chaadar chadhi.", "बाहर Greece के Pentelic marble की सफ़ेद चादर चढ़ी।", ["Greece", "safed"]),
+ ("Aur thandak bina AC: neeche basement ke openings se hawa andar, upar ke opening se garam hawa bahar. Chimney jaisa.", "और ठंडक बिना AC: नीचे basement के openings से हवा अंदर, ऊपर के opening से गरम हवा बाहर। Chimney जैसा।", ["AC:", "Chimney"]),
+ ("Chaaron taraf nau pool: patte, taaki phool paani pe tairta lage.", "चारों तरफ़ नौ pool: पत्ते, ताकि फूल पानी पे तैरता लगे।", ["pool:", "tairta"]),
+ ("Matlab phool ki shape sirf sundar nahi: curve se taakat, khulepan se hawa.", "[excited] मतलब फूल की shape सिर्फ़ सुंदर नहीं: curve से ताकत, खुलेपन से हवा।", ["taakat,", "hawa."]),
+ ("Comment karo: Lotus Temple andar se dekha hai?", "[warm] Comment करो: Lotus Temple अंदर से देखा है?", ["andar"]),
+])
