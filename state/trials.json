@@ -36,7 +36,17 @@
   "trial_post": "2026-12-12 18:30",
   "main_post": "2026-12-14 14:00",
   "result": null,
-  "metricool_id": 461466988,
+  "metricool_id": 461538973,
   "media": "https://static.metricool.com/planner/202612/8653064-file-7666638783868160518.mp4"
+ },
+ "q08b": {
+  "main": "q08",
+  "hook_main": "'Less is more' kisne kaha? 6 quotes",
+  "hook_trial": "Le Corbusier ya Kahn? Quote se pehchano.",
+  "trial_post": "2026-12-13 18:30",
+  "main_post": "2026-12-15 14:00",
+  "result": null,
+  "metricool_id": 462328472,
+  "media": "https://static.metricool.com/planner/202612/8653064-file-9921626676550472771.mp4"
  }
 }
