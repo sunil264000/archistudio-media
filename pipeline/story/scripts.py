@@ -555,3 +555,13 @@ S["db15"] = dict(series="DRAWING BASICS", ep=15, title="Bubble diagram se design
  ("Bubbles sahi baith gaye? Ab unhe rooms mein badlo... plan apne aap banne lagta hai.", "[excited] Bubbles सही बैठ गए? अब उन्हें rooms में बदलो... plan अपने आप बनने लगता है।", ["rooms", "plan"]),
  ("Save karo... agla episode: north arrow aur orientation.", "[warm] Save करो... अगला episode: north arrow और orientation।", ["Save", "north"]),
 ])
+S["ae14"] = dict(series="ARCHITECTURE EXPLAINED", ep=14, title="Aangan: ghar ka natural AC", lines=[
+ ("Aangan ke upar sheet daal di... aur ghar pehle se zyada garam ho gaya?", "[intrigued] आँगन के ऊपर sheet डाल दी... और घर पहले से ज़्यादा गरम हो गया?", ["sheet", "garam"]),
+ ("Kyunki aangan sirf khuli jagah nahi, ghar ka natural AC hai.", "क्योंकि आँगन सिर्फ खुली जगह नहीं, घर का natural AC है।", ["natural", "AC"]),
+ ("Din mein garam hawa halki hokar aangan se upar nikalti hai, aur kamron se hawa kheench leti hai. Ise kehte hain stack effect.", "दिन में गरम हवा हल्की होकर आँगन से ऊपर निकलती है, और कमरों से हवा खींच लेती है। इसे कहते हैं stack effect।", ["upar", "stack"]),
+ ("Raat ko ulta: thandi hawa aangan mein neeche jama hoti hai, aur kamron tak pahunchti hai.", "रात को उल्टा: ठंडी हवा आँगन में नीचे जमा होती है, और कमरों तक पहुँचती है।", ["Raat", "thandi"]),
+ ("Oonchi deewarein aangan ko chhaon deti hain. Isliye gehra, patla aangan thanda rehta hai.", "ऊँची दीवारें आँगन को छाँव देती हैं। इसीलिए गहरा, पतला आँगन ठंडा रहता है।", ["chhaon", "gehra,"]),
+ ("Jaisalmer ki haveliyon mein do aangan: ek chhota, chhaon wala... aur ek bada, dhoop wala, jo garam hawa upar bhej kar poore ghar mein hawa chalata hai.", "Jaisalmer की हवेलियों में दो आँगन: एक छोटा, छाँव वाला... और एक बड़ा, धूप वाला, जो गरम हवा ऊपर भेज कर पूरे घर में हवा चलाता है।", ["do", "aangan:"]),
+ ("Lesson: aangan dhakna hai to ventilator chhodo, warna wahi aangan garmi ka jaal ban jaata hai.", "[excited] Lesson: आँगन ढकना है तो ventilator छोड़ो, वरना वही आँगन गर्मी का जाल बन जाता है।", ["ventilator", "jaal"]),
+ ("Comment karo: tumhare ghar mein aangan hai?", "[warm] Comment करो: तुम्हारे घर में आँगन है?", ["aangan"]),
+])

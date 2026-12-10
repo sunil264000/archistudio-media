@@ -209,3 +209,114 @@ DB15 = [ig_db15_hook, ig_db15_circles, ig_db15_size, ig_db15_zones, ig_db15_link
 if __name__ == "__main__":
     for a in sys.argv[1:] or ["cd26", "db15"]:
         for f in {"cd26": CD26, "db15": DB15}.get(a, []): f()
+
+# ---------------- ae14 Aangan: ghar ka natural AC (blueprint style) ----------------
+HOT = (255, 120, 70); COLD = (90, 180, 255); WALL = (70, 86, 112)
+
+def court_section(d, gy=1050, cw=220, rw=230, h=150, roof=True):
+    """Section: room | courtyard | room. returns (court x0, x1, top)."""
+    cx0 = 540 - cw // 2; cx1 = 540 + cw // 2; top = gy - h
+    d.line([(150, gy), (930, gy)], fill=DIM, width=4)
+    for x0, x1 in ((cx0 - rw, cx0), (cx1, cx1 + rw)):
+        d.rectangle([x0, top, x1, gy], outline=WH, width=3, fill=(26, 38, 58))
+        d.rectangle([x0 - 6, top - 12, x1 + 6, top], fill=WALL, outline=WH, width=2)   # roof slab
+    for x in (cx0, cx1): d.rectangle([x - 7, top, x + 7, gy], fill=WALL, outline=WH, width=2)
+    for x in (cx0, cx1): d.rectangle([x - 8, gy - 95, x + 8, gy - 20], fill=(10, 18, 34))   # openings into rooms
+    return cx0, cx1, top
+
+def court_plan(d, y0=1355, y1=1495, x0=300, x1=780, court=(0.36, 0.64), lab=True):
+    d.rectangle([x0, y0, x1, y1], fill=(26, 38, 58), outline=WH, width=4)
+    a = x0 + (x1 - x0) * court[0]; b = x0 + (x1 - x0) * court[1]
+    cy0 = y0 + (y1 - y0) * 0.28; cy1 = y0 + (y1 - y0) * 0.72
+    d.rectangle([a, cy0, b, cy1], fill=(70, 120, 80), outline=GOLD, width=3)
+    for xx in (x0 + (x1 - x0) * 0.2, x1 - (x1 - x0) * 0.2): d.line([(xx, y0), (xx, cy0 if False else y0 + 20)], fill=WH, width=3)
+    if lab: label(d, ((a + b) / 2, (cy0 + cy1) / 2), "AANGAN", WH, 26, ANTON, "mm")
+
+def ig_ae14_sheet():
+    im, d = base()
+    cx0, cx1, top = court_section(d)
+    d.rectangle([cx0 - 10, top - 20, cx1 + 10, top - 10], fill=(170, 190, 210))
+    for x in range(cx0 + 30, cx1 - 20, 50):
+        for k in range(3): d.ellipse([x - 8, top + 20 + k * 40, x + 8, top + 36 + k * 40], fill=HOT)
+    d.line([(cx0 + 10, top + 5), (cx1 - 10, 1045)], fill=RED, width=8); d.line([(cx0 + 10, 1045), (cx1 - 10, top + 5)], fill=RED, width=8)
+    # lower band: thermometer up
+    d.rounded_rectangle([510, 1350, 570, 1470], radius=28, outline=WH, width=5)
+    d.ellipse([494, 1440, 586, 1500], fill=HOT, outline=WH, width=4); d.rectangle([528, 1375, 552, 1450], fill=HOT)
+    arrow(d, (640, 1470), (640, 1370), HOT, 8, 26)
+    save(im, "ig_ae14_sheet")
+
+def ig_ae14_ac():
+    im, d = base()
+    court_section(d)
+    for k in range(3): arrow(d, (540 + (k - 1) * 60, 1000), (540 + (k - 1) * 60, 870), CY, 4, 16)
+    court_plan(d)
+    save(im, "ig_ae14_ac")
+
+def ig_ae14_day():
+    im, d = base()
+    cx0, cx1, top = court_section(d)
+    d.ellipse([830, 868, 880, 918], fill=GOLD)
+    for k in range(3): arrow(d, (500 + k * 40, 1010), (500 + k * 40, 872), HOT, 6, 20)
+    arrow(d, (230, 1000), (cx0 + 30, 1000), CY, 5, 18); arrow(d, (850, 1000), (cx1 - 30, 1000), CY, 5, 18)
+    # lower band: warm air rises (density)
+    for k in range(5): d.ellipse([300 + k * 40, 1470 - k * 28, 330 + k * 40, 1500 - k * 28], outline=HOT, width=4)
+    label(d, (620, 1420), "garam = halki", HOT, 38, ANTON, "lm")
+    save(im, "ig_ae14_day")
+
+def ig_ae14_night():
+    im, d = base()
+    cx0, cx1, top = court_section(d)
+    d.ellipse([830, 868, 870, 908], fill=WH); d.ellipse([846, 862, 886, 902], fill=(14, 24, 44))
+    for k in range(3): arrow(d, (500 + k * 40, 880), (500 + k * 40, 1000), COLD, 6, 20)
+    arrow(d, (cx0 + 20, 1020), (230, 1020), COLD, 5, 18); arrow(d, (cx1 - 20, 1020), (850, 1020), COLD, 5, 18)
+    for k in range(5): d.ellipse([300 + k * 40, 1360 + k * 28, 330 + k * 40, 1390 + k * 28], outline=COLD, width=4)
+    label(d, (620, 1420), "thandi = bhaari", COLD, 38, ANTON, "lm")
+    save(im, "ig_ae14_night")
+
+def ig_ae14_shade():
+    im, d = base()
+    cx0, cx1, top = court_section(d, cw=170, h=170)
+    d.polygon([(cx0 + 8, top), (cx1 - 8, top), (cx1 - 8, 1048), (cx0 + 8, 1048)], fill=(12, 20, 36))
+    d.ellipse([860, 860, 904, 904], fill=GOLD)
+    for k in range(4): d.line([(cx1 + 4 + k * 10, top - 16 - k * 4), (cx0 + 10 + k * 14, top + 30 + k * 10)], fill=GOLD, width=3)
+    d.polygon([(cx0 + 8, top), (cx0 + 8, top + 70), (cx0 + 60, top)], fill=(110, 90, 40))
+    label(d, (540, 1010), "CHHAON", CY, 28, ANTON, "mm")
+    # lower band: H vs W
+    d.rectangle([420, 1350, 480, 1495], outline=WH, width=3); d.rectangle([600, 1350, 660, 1495], outline=WH, width=3)
+    d.line([(480, 1480), (600, 1480)], fill=GOLD, width=3); label(d, (540, 1460), "W", GOLD, 34, ANTON, "mm")
+    d.line([(700, 1350), (700, 1495)], fill=GOLD, width=3); label(d, (720, 1420), "H > W", GOLD, 40, ANTON, "lm")
+    save(im, "ig_ae14_shade")
+
+def ig_ae14_haveli():
+    im, d = base()
+    # upper band: haveli section with small shaded court (left) and big sunny court (right)
+    gy = 1050
+    d.line([(150, gy), (930, gy)], fill=DIM, width=4)
+    d.rectangle([180, 880, 900, gy], outline=WH, width=3, fill=(40, 34, 26))
+    d.rectangle([300, 880, 380, gy], fill=(16, 26, 44)); d.rectangle([600, 880, 800, gy], fill=(70, 62, 40))
+    d.ellipse([840, 862, 880, 902], fill=GOLD)
+    for k in range(2): arrow(d, (680 + k * 50, 1020), (680 + k * 50, 872), HOT, 5, 18)
+    arrow(d, (340, 1035), (580, 1035), CY, 5, 18)
+    # lower band: plan, two courts
+    d.rectangle([220, 1355, 860, 1495], fill=(40, 34, 26), outline=WH, width=4)
+    d.rectangle([310, 1395, 390, 1455], fill=(16, 26, 44), outline=CY, width=3)
+    d.rectangle([570, 1375, 790, 1475], fill=(70, 62, 40), outline=GOLD, width=3)
+    label(d, (350, 1425), "1", CY, 32, ANTON, "mm"); label(d, (680, 1425), "2", GOLD, 40, ANTON, "mm")
+    save(im, "ig_ae14_haveli")
+
+def ig_ae14_vent():
+    im, d = base()
+    cx0, cx1, top = court_section(d)
+    d.rectangle([cx0 - 10, top - 60, cx1 + 10, top - 50], fill=(170, 190, 210))
+    for x in (cx0 - 10, cx1 + 4): d.rectangle([x, top - 50, x + 6, top], fill=(170, 190, 210))
+    for x in (cx0 + 2, cx1 - 2): arrow(d, (x, top + 20), (x + (-60 if x < 540 else 60), top - 40), HOT, 5, 18)
+    for k in range(2): arrow(d, (510 + k * 60, 1010), (510 + k * 60, top + 10), HOT, 5, 16)
+    # lower band: OK / NOT OK
+    d.rectangle([250, 1380, 470, 1395], fill=(170, 190, 210)); label(d, (360, 1450), "BAND", RED, 40, ANTON, "mm")
+    d.rectangle([610, 1380, 690, 1395], fill=(170, 190, 210)); d.rectangle([750, 1380, 830, 1395], fill=(170, 190, 210))
+    arrow(d, (720, 1420), (720, 1360), HOT, 5, 16); label(d, (720, 1460), "VENTILATOR", (90, 220, 120), 34, ANTON, "mm")
+    save(im, "ig_ae14_vent")
+
+AE14 = [ig_ae14_sheet, ig_ae14_ac, ig_ae14_day, ig_ae14_night, ig_ae14_shade, ig_ae14_haveli, ig_ae14_vent]
+if __name__ == "__main__" and "ae14" in sys.argv[1:]:
+    for f in AE14: f()

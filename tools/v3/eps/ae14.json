@@ -1,0 +1,167 @@
+{
+ "series": "Architecture Explained",
+ "ep": 14,
+ "voice_dur": 48.08,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 4.8,
+   "roman": "Aangan ke upar sheet daal di... aur ghar pehle se zyada garam ho gaya?"
+  },
+  {
+   "t0": 4.84,
+   "t1": 9.440000000000001,
+   "roman": "Kyunki aangan sirf khuli jagah nahi, ghar ka natural AC hai."
+  },
+  {
+   "t0": 9.48,
+   "t1": 17.48,
+   "roman": "Din mein garam hawa halki hokar aangan se upar nikalti hai, aur kamron se hawa kheench leti hai. Ise kehte hain stack effect."
+  },
+  {
+   "t0": 17.52,
+   "t1": 23.16,
+   "roman": "Raat ko ulta: thandi hawa aangan mein neeche jama hoti hai, aur kamron tak pahunchti hai."
+  },
+  {
+   "t0": 23.2,
+   "t1": 29.240000000000002,
+   "roman": "Oonchi deewarein aangan ko chhaon deti hain. Isliye gehra, patla aangan thanda rehta hai."
+  },
+  {
+   "t0": 29.28,
+   "t1": 39.4,
+   "roman": "Jaisalmer ki haveliyon mein do aangan: ek chhota, chhaon wala... aur ek bada, dhoop wala, jo garam hawa upar bhej kar poore ghar mein hawa chalata hai."
+  },
+  {
+   "t0": 39.44,
+   "t1": 45.707,
+   "roman": "Lesson: aangan dhakna hai to ventilator chhodo, warna wahi aangan garmi ka jaal ban jaata hai."
+  },
+  {
+   "t0": 45.747,
+   "t1": 48.04,
+   "roman": "Comment karo: tumhare ghar mein aangan hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 4.79,
+   "head": "SHEET DAALI|GARMI BADHI?",
+   "size": 105,
+   "y": 300
+  },
+  {
+   "t0": 4.859999999999999,
+   "t1": 9.43,
+   "head": "NATURAL AC",
+   "sub": "aangan = ghar ke beech khuli jagah",
+   "size": 170
+  },
+  {
+   "t0": 9.5,
+   "t1": 17.47,
+   "head": "STACK EFFECT",
+   "sub": "din: garam hawa upar",
+   "size": 150
+  },
+  {
+   "t0": 17.54,
+   "t1": 23.15,
+   "head": "RAAT: ULTA",
+   "sub": "thandi hawa neeche",
+   "size": 170
+  },
+  {
+   "t0": 23.22,
+   "t1": 29.23,
+   "head": "GEHRA = THANDA",
+   "sub": "deewarein chhaon deti hain",
+   "size": 140
+  },
+  {
+   "t0": 29.3,
+   "t1": 39.39,
+   "head": "JAISALMER:|2 AANGAN",
+   "size": 120
+  },
+  {
+   "t0": 39.46,
+   "t1": 45.697,
+   "head": "VENTILATOR|CHHODO",
+   "size": 130
+  },
+  {
+   "t0": 45.767,
+   "t1": 48.03,
+   "head": "AANGAN HAI?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 4.84,
+   "img": "ig_ae14_sheet",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 4.84,
+   "t1": 9.48,
+   "img": "ig_ae14_ac",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 9.48,
+   "t1": 17.52,
+   "img": "ig_ae14_day",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 17.52,
+   "t1": 23.2,
+   "img": "ig_ae14_night",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 23.2,
+   "t1": 29.28,
+   "img": "ig_ae14_shade",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 29.28,
+   "t1": 39.44,
+   "img": "ig_ae14_haveli",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 39.44,
+   "t1": 45.747,
+   "img": "ig_ae14_vent",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 45.747,
+   "t1": 51.48,
+   "img": "ig_ae14_ac",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "EP 15",
+  "next_sub": "IIM Ahmedabad: Kahn ki eent",
+  "ask": "Ghar mein aangan hai?"
+ }
+}

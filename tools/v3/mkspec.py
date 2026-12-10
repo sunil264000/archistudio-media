@@ -407,6 +407,19 @@ PLANS.update({
    end=dict(next_head="DB 16", next_sub="North arrow aur orientation", ask="Bubble diagram banaya hai?")),
 })
 
+PLANS.update({
+ "ae14": dict(plan=[
+   ("ig_ae14_sheet", "in_fast", "SHEET DAALI|GARMI BADHI?", C(size=105, y=300)),
+   ("ig_ae14_ac", "in", "NATURAL AC", C(sub="aangan = ghar ke beech khuli jagah", size=170)),
+   ("ig_ae14_day", "in_slow", "STACK EFFECT", C(sub="din: garam hawa upar", size=150)),
+   ("ig_ae14_night", "in", "RAAT: ULTA", C(sub="thandi hawa neeche", size=170)),
+   ("ig_ae14_shade", "in", "GEHRA = THANDA", C(sub="deewarein chhaon deti hain", size=140)),
+   ("ig_ae14_haveli", "in_slow", "JAISALMER:|2 AANGAN", C(size=120)),
+   ("ig_ae14_vent", "in", "VENTILATOR|CHHODO", C(size=130)),
+   ("ig_ae14_ac", "in", "AANGAN HAI?", C(size=160))],
+   end=dict(next_head="EP 15", next_sub="IIM Ahmedabad: Kahn ki eent", ask="Ghar mein aangan hai?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))
