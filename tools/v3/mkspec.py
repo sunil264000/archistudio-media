@@ -343,6 +343,19 @@ PLANS.update({
    end=dict(next_head="DB 13", next_sub="Title block aur sheet layout", ask="Sabse confusing pattern?")),
 })
 
+PLANS.update({
+ "db13": dict(plan=[
+   ("ig_db13_q", "in_fast", "TITLE BLOCK NAHI?|SHEET ADHOORI", C(size=100, y=300, ink=True)),
+   ("ig_db13_sizes", "in", "A1 = 2 x A2", C(sub="594 x 841 mm", size=170)),
+   ("ig_db13_border", "in_slow", "20 MM | 10 MM", C(sub="left | baaki teen", size=150)),
+   ("ig_db13_file", "in", "FILE + PUNCH", C(sub="isliye left zyada", size=150)),
+   ("ig_db13_tb", "in", "NEECHE RIGHT", C(sub="IS 10711", size=160)),
+   ("ig_db13_fields", "in_slow", "NAAM · NO. · SCALE", C(size=120)),
+   ("ig_db13_fold", "in", "FOLD KE BAAD BHI", C(sub="title block upar", size=130)),
+   ("ig_db13_all", "in", "SAVE KARO", C(sub="next: plan se 3D", size=170))],
+   end=dict(next_head="DB 14", next_sub="Plan se 3D sochna", ask="Tumhari sheet A1 ya A2?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))

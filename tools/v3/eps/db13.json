@@ -1,0 +1,170 @@
+{
+ "series": "Drawing Basics",
+ "ep": 13,
+ "voice_dur": 41.36,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.44,
+   "roman": "Drawing perfect ho... par title block na ho, to sheet adhoori hai."
+  },
+  {
+   "t0": 5.48,
+   "t1": 13.520000000000001,
+   "roman": "Shuru karo sheet size se: A1 hai 594 by 841 millimeter, aur A2 uska aadha."
+  },
+  {
+   "t0": 13.56,
+   "t1": 17.96,
+   "roman": "Phir border: left mein 20 millimeter, baaki teen taraf 10."
+  },
+  {
+   "t0": 18.0,
+   "t1": 22.12,
+   "roman": "Left wala zyada kyun? Wahan sheet file hoti hai, punch lagte hain."
+  },
+  {
+   "t0": 22.16,
+   "t1": 28.16,
+   "roman": "Aur title block hamesha neeche, right kone mein. IS 10711 yahi kehta hai."
+  },
+  {
+   "t0": 28.2,
+   "t1": 32.28,
+   "roman": "Ismein likho: drawing ka naam, drawing number, aur scale."
+  },
+  {
+   "t0": 32.32,
+   "t1": 37.88,
+   "roman": "Fold karne ke baad bhi title block upar dikhta hai... ek nazar mein pata, kaunsi sheet hai."
+  },
+  {
+   "t0": 37.92,
+   "t1": 41.32,
+   "roman": "Save karo... agla episode: plan se 3D sochna."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.430000000000001,
+   "head": "TITLE BLOCK NAHI?|SHEET ADHOORI",
+   "size": 100,
+   "y": 300,
+   "ink": true
+  },
+  {
+   "t0": 5.5,
+   "t1": 13.51,
+   "head": "A1 = 2 x A2",
+   "sub": "594 x 841 mm",
+   "size": 170
+  },
+  {
+   "t0": 13.58,
+   "t1": 17.95,
+   "head": "20 MM | 10 MM",
+   "sub": "left | baaki teen",
+   "size": 150
+  },
+  {
+   "t0": 18.02,
+   "t1": 22.11,
+   "head": "FILE + PUNCH",
+   "sub": "isliye left zyada",
+   "size": 150
+  },
+  {
+   "t0": 22.18,
+   "t1": 28.15,
+   "head": "NEECHE RIGHT",
+   "sub": "IS 10711",
+   "size": 160
+  },
+  {
+   "t0": 28.22,
+   "t1": 32.27,
+   "head": "NAAM · NO. · SCALE",
+   "size": 120
+  },
+  {
+   "t0": 32.34,
+   "t1": 37.870000000000005,
+   "head": "FOLD KE BAAD BHI",
+   "sub": "title block upar",
+   "size": 130
+  },
+  {
+   "t0": 37.940000000000005,
+   "t1": 41.31,
+   "head": "SAVE KARO",
+   "sub": "next: plan se 3D",
+   "size": 170
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.48,
+   "img": "ig_db13_q",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 5.48,
+   "t1": 13.56,
+   "img": "ig_db13_sizes",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 13.56,
+   "t1": 18.0,
+   "img": "ig_db13_border",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 18.0,
+   "t1": 22.16,
+   "img": "ig_db13_file",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 22.16,
+   "t1": 28.2,
+   "img": "ig_db13_tb",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 28.2,
+   "t1": 32.32,
+   "img": "ig_db13_fields",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 32.32,
+   "t1": 37.92,
+   "img": "ig_db13_fold",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 37.92,
+   "t1": 44.76,
+   "img": "ig_db13_all",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 14",
+  "next_sub": "Plan se 3D sochna",
+  "ask": "Tumhari sheet A1 ya A2?"
+ }
+}

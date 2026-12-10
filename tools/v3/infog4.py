@@ -254,8 +254,119 @@ def ig_db12_sheet():
     plab(d, (370, 1480), "insulation", 28, INKC, "mm"); plab(d, (710, 1480), "steel (patla)", 28, INKC, "mm")
     save(im, "ig_db12_sheet")
 
+# ---------------- db13 Title block + sheet layout ----------------
+def sheet(d, x0, y0, w, h, border=True, tb=True, tbhl=False, drawing=True, s=None):
+    """A-series landscape sheet (ratio 1:1.414) with 20/10 mm border (exaggerated x2 for readability), title block bottom right."""
+    d.rectangle([x0, y0, x0 + w, y0 + h], fill=(250, 248, 242), outline=INKC, width=3)
+    k = w / 594.0                                   # px per mm (A2 = 594 wide)
+    L, O = 20 * k * 2, 10 * k * 2
+    fx0, fy0, fx1, fy1 = x0 + L, y0 + O, x0 + w - O, y0 + h - O
+    if border: d.rectangle([fx0, fy0, fx1, fy1], outline=INKC, width=4)
+    if drawing:
+        house_plan_s(d, fx0 + (fx1 - fx0) * 0.12, fy0 + (fy1 - fy0) * 0.15, (fx1 - fx0) * 0.42, (fy1 - fy0) * 0.6)
+    if tb:
+        tw, th = (fx1 - fx0) * 0.36, (fy1 - fy0) * 0.26
+        box = [fx1 - tw, fy1 - th, fx1, fy1]
+        d.rectangle(box, fill=(255, 225, 160) if tbhl else (250, 248, 242), outline=RED2 if tbhl else INKC, width=4 if tbhl else 3)
+        d.line([(box[0], box[1] + th * 0.45), (box[2], box[1] + th * 0.45)], fill=INKC, width=2)
+        d.line([(box[0] + tw * 0.5, box[1] + th * 0.45), (box[0] + tw * 0.5, box[3])], fill=INKC, width=2)
+    return (fx0, fy0, fx1, fy1)
+
+def house_plan_s(d, x, y, w, h):
+    d.rectangle([x, y, x + w, y + h], outline=INKC, width=4)
+    d.line([(x + w * 0.55, y), (x + w * 0.55, y + h * 0.7)], fill=INKC, width=3)
+    d.line([(x, y + h * 0.5), (x + w * 0.55, y + h * 0.5)], fill=INKC, width=3)
+    d.arc([x + w * 0.55 - 20, y + h * 0.7 - 20, x + w * 0.55 + 20, y + h * 0.7 + 20], 0, 90, fill=INKC, width=2)
+
+SX, SY, SW, SH = 400, 864, 276, 195     # sheet in the upper band (A-series ratio 1.414)
+def ig_db13_q():
+    im, d = paper()
+    f = sheet(d, SX, SY, SW, SH, tb=False)
+    tw, th = (f[2] - f[0]) * 0.36, (f[3] - f[1]) * 0.26
+    for k in range(0, int(tw), 14): d.line([(f[2] - tw + k, f[3] - th), (f[2] - tw + k + 7, f[3] - th)], fill=RED2, width=3)
+    for k in range(0, int(th), 14): d.line([(f[2] - tw, f[3] - th + k), (f[2] - tw, f[3] - th + k + 7)], fill=RED2, width=3)
+    plab(d, (f[2] - tw / 2, f[3] - th / 2), "?", 40, RED2, "mm", ANTON)
+    plab(d, (540, 1420), "title block = ?", 44, RED2, "mm", ANTON)
+    save(im, "ig_db13_q")
+
+def ig_db13_sizes():
+    im, d = paper()
+    # A1 split into two A2 (upper band)
+    x0, y0, w, h = 362, 866, 278 * 1.2, 196
+    d.rectangle([x0, y0, x0 + w, y0 + h], fill=(250, 248, 242), outline=INKC, width=4)
+    d.line([(x0 + w / 2, y0), (x0 + w / 2, y0 + h)], fill=RED2, width=4)
+    plab(d, (x0 + w / 4, y0 + h / 2), "A2", 46, RED2, "mm", ANTON); plab(d, (x0 + 3 * w / 4, y0 + h / 2), "A2", 46, RED2, "mm", ANTON)
+    plab(d, (540, 1390), "A1 = 594 x 841 mm", 42, INKC, "mm", ANTON)
+    plab(d, (540, 1455), "A2 = 420 x 594 mm (aadha)", 34, RED2, "mm", ANTON)
+    save(im, "ig_db13_sizes")
+
+def ig_db13_border():
+    im, d = paper()
+    f = sheet(d, SX, SY, SW, SH, tb=False, drawing=False)
+    d.rectangle([SX, SY, f[0], SY + SH], fill=(255, 210, 190)); d.rectangle([SX, SY, SX + SW, SY + SH], outline=INKC, width=3)
+    d.rectangle([f[0], f[1], f[2], f[3]], outline=INKC, width=4)
+    # dims in lower band (enlarged corner)
+    d.line([(300, 1360), (300, 1490)], fill=INKC, width=4); d.line([(380, 1380), (780, 1380)], fill=INKC, width=4); d.line([(380, 1380), (380, 1490)], fill=INKC, width=4)
+    arrow(d, (300, 1440), (380, 1440), RED2, 3, 12); arrow(d, (380, 1440), (300, 1440), RED2, 3, 12)
+    plab(d, (340, 1470), "20", 34, RED2, "ma", ANTON)
+    d.line([(380, 1360), (780, 1360)], fill=(170, 165, 150), width=2)
+    plab(d, (600, 1430), "baaki: 10 mm", 36, INKC, "mm", ANTON)
+    save(im, "ig_db13_border")
+
+def ig_db13_file():
+    im, d = paper()
+    f = sheet(d, SX, SY, SW, SH, tb=True)
+    for k in (0.3, 0.7):
+        y = SY + SH * k; d.ellipse([SX + 6, y - 7, SX + 20, y + 7], fill=PAPER, outline=INKC, width=2)
+    # file/binder icon lower band
+    d.rounded_rectangle([380, 1360, 700, 1490], radius=10, fill=(90, 120, 160), outline=INKC, width=3)
+    for k in (0.3, 0.7):
+        y = 1360 + 130 * k; d.ellipse([400, y - 10, 420, y + 10], fill=(220, 220, 220), outline=INKC, width=2)
+    plab(d, (560, 1425), "FILE", 44, (240, 244, 250), "mm", ANTON)
+    save(im, "ig_db13_file")
+
+def ig_db13_tb():
+    im, d = paper()
+    f = sheet(d, SX, SY, SW, SH, tb=True, tbhl=True)
+    arrow(d, (760, 1058), (f[2] - 20, f[3] - 10), RED2, 4, 14)
+    plab(d, (540, 1420), "NEECHE + RIGHT", 52, RED2, "mm", ANTON)
+    save(im, "ig_db13_tb")
+
+def ig_db13_fields():
+    im, d = paper()
+    f = sheet(d, SX, SY, SW, SH, tb=True, tbhl=True)
+    # enlarged title block in the lower band
+    x0, y0, x1, y1 = 300, 1350, 780, 1495
+    d.rectangle([x0, y0, x1, y1], fill=(255, 238, 200), outline=INKC, width=4)
+    d.line([(x0, y0 + 62), (x1, y0 + 62)], fill=INKC, width=3); d.line([(540, y0 + 62), (540, y1)], fill=INKC, width=3)
+    plab(d, (x0 + 14, y0 + 31), "TITLE: Ground floor plan", 28, INKC, "lm", IB)
+    plab(d, (x0 + 14, y0 + 103), "DRG NO. 01", 28, INKC, "lm", IB)
+    plab(d, (554, y0 + 103), "SCALE 1:100", 28, RED2, "lm", IB)
+    save(im, "ig_db13_fields")
+
+def ig_db13_fold():
+    im, d = paper()
+    # stack of folded sheets (upper band), title block on top fold
+    for k in range(3):
+        x, y = 470 + k * 10, 880 + k * 10
+        d.rectangle([x, y, x + 140, y + 160], fill=(250, 248, 242), outline=INKC, width=3)
+    x, y = 490, 900
+    d.rectangle([x + 20, y + 100, x + 130, y + 150], fill=(255, 225, 160), outline=RED2, width=4)
+    plab(d, (540, 1390), "sheet fold ki", 36, INKC, "mm", ANTON)
+    plab(d, (540, 1450), "title block upar dikhe", 32, RED2, "mm", IB)
+    save(im, "ig_db13_fold")
+
+def ig_db13_all():
+    im, d = paper()
+    f = sheet(d, SX, SY, SW, SH, tb=True, tbhl=True)
+    plab(d, (540, 1380), "border 20 / 10 mm", 32, INKC, "mm", IB)
+    plab(d, (540, 1430), "title block: neeche right", 32, INKC, "mm", IB)
+    plab(d, (540, 1480), "naam · number · scale", 32, RED2, "mm", IB)
+    save(im, "ig_db13_all")
+
 ALL = [ig_cd24_valley, ig_cd24_park, ig_cd24_length, ig_cd24_gardens, ig_cd24_lungs, ig_cd24_lesson,
-       ig_db12_q, ig_db12_code, ig_db12_brick, ig_db12_conc, ig_db12_ins, ig_db12_cut, ig_db12_uniform, ig_db12_sheet]
+       ig_db12_q, ig_db12_code, ig_db12_brick, ig_db12_conc, ig_db12_ins, ig_db12_cut, ig_db12_uniform, ig_db12_sheet,
+       ig_db13_q, ig_db13_sizes, ig_db13_border, ig_db13_file, ig_db13_tb, ig_db13_fields, ig_db13_fold, ig_db13_all]
 if __name__ == "__main__":
     names = sys.argv[1:]
     for fn in ALL:

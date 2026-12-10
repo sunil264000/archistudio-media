@@ -1,0 +1,65 @@
+{
+ "dur": 44.76,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 41.36,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.48,
+   "img": "ig_db13_q",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 5.48,
+   "t1": 13.56,
+   "img": "ig_db13_sizes",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 13.56,
+   "t1": 18.0,
+   "img": "ig_db13_border",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 18.0,
+   "t1": 22.16,
+   "img": "ig_db13_file",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 22.16,
+   "t1": 28.2,
+   "img": "ig_db13_tb",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 28.2,
+   "t1": 32.32,
+   "img": "ig_db13_fields",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 32.32,
+   "t1": 37.92,
+   "img": "ig_db13_fold",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 37.92,
+   "t1": 44.76,
+   "img": "ig_db13_all",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": null
+}

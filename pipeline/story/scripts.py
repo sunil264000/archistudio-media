@@ -505,3 +505,13 @@ S["db12"] = dict(series="DRAWING BASICS", ep=12, title="Hatching: material ka co
  ("IS 962 bhi kehta hai: hatching ki doori aur disha poori sheet mein ek jaisi rakho.", "[excited] I S नौ सौ बासठ भी कहता है: hatching की दूरी और दिशा पूरी sheet में एक जैसी रखो।", ["962", "disha"]),
  ("Save karo... agla episode: title block aur sheet layout.", "[warm] Save करो... अगला episode: title block और sheet layout।", ["Save"]),
 ])
+S["db13"] = dict(series="DRAWING BASICS", ep=13, title="Title block aur sheet layout", lines=[
+ ("Drawing perfect ho... par title block na ho, to sheet adhoori hai.", "[intrigued] Drawing perfect हो... पर title block ना हो, तो sheet अधूरी है।", ["title", "adhoori"]),
+ ("Shuru karo sheet size se: A1 hai 594 by 841 millimeter, aur A2 uska aadha.", "शुरू करो sheet size से: A1 है पाँच सौ चौरानवे by आठ सौ इकतालीस millimeter, और A2 उसका आधा।", ["A1", "aadha."]),
+ ("Phir border: left mein 20 millimeter, baaki teen taraf 10.", "फिर border: left में बीस millimeter, बाकी तीन तरफ दस।", ["20", "10."]),
+ ("Left wala zyada kyun? Wahan sheet file hoti hai, punch lagte hain.", "Left वाला ज़्यादा क्यों? वहाँ sheet file होती है, punch लगते हैं।", ["file", "punch"]),
+ ("Aur title block hamesha neeche, right kone mein. IS 10711 yahi kehta hai.", "और title block हमेशा नीचे, right कोने में। I S दस हज़ार सात सौ ग्यारह यही कहता है।", ["neeche,", "right"]),
+ ("Ismein likho: drawing ka naam, drawing number, aur scale.", "इसमें लिखो: drawing का नाम, drawing number, और scale।", ["naam,", "scale."]),
+ ("Fold karne ke baad bhi title block upar dikhta hai... ek nazar mein pata, kaunsi sheet hai.", "[excited] Fold करने के बाद भी title block ऊपर दिखता है... एक नज़र में पता, कौनसी sheet है।", ["Fold", "nazar"]),
+ ("Save karo... agla episode: plan se 3D sochna.", "[warm] Save करो... अगला episode: plan से 3D सोचना।", ["Save"]),
+])
