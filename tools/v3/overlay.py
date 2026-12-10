@@ -68,6 +68,7 @@ def headline(fr, b, t):
     a0, a1 = b["t0"], b["t1"]
     if not (a0 - 0.02 <= t <= a1): return
     p = (t - a0) / 0.28; out = clamp((a1 - t) / 0.16)
+    if a0 <= 0.1: p = max(p, 1.0)   # hook beat: fully visible from frame 0 (GROWTH: hook in frame 1)
     s = back(clamp(p)); al = clamp(p * 2.5) * out
     txt = b["head"]
     if "count" in b:

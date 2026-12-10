@@ -319,6 +319,30 @@ PLANS.update({
    end=dict(next_head="DB 12", next_sub="Hatching: material ka code", ask="Plinth tumhare ghar mein kitni oonchi?")),
 })
 
+PLANS.update({
+ "cd24": dict(plan=[
+   ("r3_sector_aerial", "in_fast", "SOOKHI GHAATI|BHARWAYI NAHI", C(size=100, y=300)),
+   ("ig_cd24_valley", "in", "MAUSAMI NADI", C(sub="baarish mein paani", size=160)),
+   ("ig_cd24_park", "in_slow", "LEISURE VALLEY", C(sub="ghaati = park", size=150)),
+   ("ig_cd24_length", "in", "# KM+", C(count=[0, 8], sub="Sector 1 se 53 tak", size=200)),
+   ("ig_cd24_gardens", "in", "GARDEN HI GARDEN", C(sub="ek ke baad ek", size=140)),
+   ("ig_cd24_lungs", "in_slow", "SHEHER KE|PHEPHDE", C(size=150)),
+   ("ig_cd24_lesson", "in", "KAMZORI = DESIGN", C(sub="chhupao mat", size=140)),
+   ("ig_cd24_gardens", "in", "TUMHARA|FAVOURITE?", C(size=150))],
+   end=dict(next_head="EP 25", next_sub="Sector 17 ka Plaza", ask="Favourite garden kaunsa?"),
+   map_beat=dict(line=0, center=[30.7425, 76.7740], z0=1.0, z1=1.5, zones=[], pins=[{"at": [30.7461, 76.7819], "label": "ROSE GARDEN"}])),
+ "db12": dict(plan=[
+   ("ig_db12_q", "in_fast", "HATCHING NAHI?|SAB EK JAISA", C(size=100, y=300, ink=True)),
+   ("ig_db12_code", "in", "MATERIAL KA CODE", C(sub="bina ek shabd", size=140)),
+   ("ig_db12_brick", "in_slow", "BRICK = 45°", C(sub="tirchhi lines", size=160)),
+   ("ig_db12_conc", "in", "CONCRETE", C(sub="dots + triangles", size=170)),
+   ("ig_db12_ins", "in", "ZIGZAG · KAALA", C(sub="insulation · patla steel", size=130)),
+   ("ig_db12_cut", "in_slow", "SIRF CUT HATCH", C(sub="rule no. 1", size=140)),
+   ("ig_db12_uniform", "in", "IS 962", C(sub="doori + disha ek jaisi", size=180)),
+   ("ig_db12_sheet", "in", "SAVE KARO", C(sub="next: title block", size=170))],
+   end=dict(next_head="DB 13", next_sub="Title block aur sheet layout", ask="Sabse confusing pattern?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))

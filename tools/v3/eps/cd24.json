@@ -1,0 +1,192 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 24,
+ "voice_dur": 39.36,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 6.6,
+   "roman": "Chandigarh ke beech ek kati-phati, sookhi ghaati thi... Le Corbusier ne use bharwaya nahi."
+  },
+  {
+   "t0": 6.64,
+   "t1": 11.600000000000001,
+   "roman": "Ye ek mausami nadi ki ghaati thi: baarish mein paani, baaki saal sookhi."
+  },
+  {
+   "t0": 11.64,
+   "t1": 17.16,
+   "roman": "Unhone ise waise hi rakha... aur bana diya ek lamba park: Leisure Valley."
+  },
+  {
+   "t0": 17.2,
+   "t1": 22.48,
+   "roman": "Lambai: 8 kilometer se zyada. Sector 1 se shuru, Sector 53 tak."
+  },
+  {
+   "t0": 22.52,
+   "t1": 28.240000000000002,
+   "roman": "Raste mein ek ke baad ek garden: Rajendra Park, Rose Garden, Terrace Garden."
+  },
+  {
+   "t0": 28.28,
+   "t1": 31.400000000000002,
+   "roman": "Isiliye ise kehte hain: Chandigarh ke phephde."
+  },
+  {
+   "t0": 31.44,
+   "t1": 35.95,
+   "roman": "Lesson: zameen ki kamzori ko chhupao mat... use design bana do."
+  },
+  {
+   "t0": 35.99,
+   "t1": 39.32,
+   "roman": "Comment karo: Leisure Valley ka tumhara favourite garden kaunsa?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 6.59,
+   "head": "SOOKHI GHAATI|BHARWAYI NAHI",
+   "size": 100,
+   "y": 300
+  },
+  {
+   "t0": 6.659999999999999,
+   "t1": 11.59,
+   "head": "MAUSAMI NADI",
+   "sub": "baarish mein paani",
+   "size": 160
+  },
+  {
+   "t0": 11.66,
+   "t1": 17.15,
+   "head": "LEISURE VALLEY",
+   "sub": "ghaati = park",
+   "size": 150
+  },
+  {
+   "t0": 17.22,
+   "t1": 22.47,
+   "head": "# KM+",
+   "count": [
+    0,
+    8
+   ],
+   "sub": "Sector 1 se 53 tak",
+   "size": 200
+  },
+  {
+   "t0": 22.54,
+   "t1": 28.23,
+   "head": "GARDEN HI GARDEN",
+   "sub": "ek ke baad ek",
+   "size": 140
+  },
+  {
+   "t0": 28.3,
+   "t1": 31.39,
+   "head": "SHEHER KE|PHEPHDE",
+   "size": 150
+  },
+  {
+   "t0": 31.46,
+   "t1": 35.940000000000005,
+   "head": "KAMZORI = DESIGN",
+   "sub": "chhupao mat",
+   "size": 140
+  },
+  {
+   "t0": 36.010000000000005,
+   "t1": 39.31,
+   "head": "TUMHARA|FAVOURITE?",
+   "size": 150
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.64,
+   "img": "r3_sector_aerial",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 6.64,
+   "t1": 11.64,
+   "img": "ig_cd24_valley",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 11.64,
+   "t1": 17.2,
+   "img": "ig_cd24_park",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 17.2,
+   "t1": 22.52,
+   "img": "ig_cd24_length",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 22.52,
+   "t1": 28.28,
+   "img": "ig_cd24_gardens",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 28.28,
+   "t1": 31.44,
+   "img": "ig_cd24_lungs",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 31.44,
+   "t1": 35.99,
+   "img": "ig_cd24_lesson",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 35.99,
+   "t1": 42.76,
+   "img": "ig_cd24_gardens",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "EP 25",
+  "next_sub": "Sector 17 ka Plaza",
+  "ask": "Favourite garden kaunsa?"
+ },
+ "map": {
+  "center": [
+   30.7425,
+   76.774
+  ],
+  "z0": 1.0,
+  "z1": 1.5,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.7461,
+     76.7819
+    ],
+    "label": "ROSE GARDEN"
+   }
+  ],
+  "t0": 0.0,
+  "t1": 6.64
+ }
+}
