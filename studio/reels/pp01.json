@@ -1,0 +1,31 @@
+{
+ "id": "pp01", "no": 1,
+ "plan_py": "studio/plans/pp_30x40_E.py",
+ "plan_json": "/tmp/studio_out/PP-30x40-E.json",
+ "keyword": "ZEROSTEP",
+ "chapters": ["PLOT", "VASTU", "WALLS", "LIFE", "LIGHT", "FACE"],
+ "timeline": {"hook": [0, 2.5], "plot": [2.5, 6.0], "vastu": [6.0, 12.3], "walls": [12.3, 17.5], "life": [17.5, 22.8],
+              "light": [22.8, 27.3], "face": [27.3, 32.3], "end": [32.3, 38.0]},
+ "plot_w_label": "30'-0\"", "plot_d_label": "40'-0\"", "road_label": "ROAD · EAST",
+ "vastu_tags": [["NE", "POOJA NE", true], ["SW", "MASTER SW", true], ["N", "KITCHEN N", false], ["", "CENTRE: BATH EDGE", false]],
+ "vastu_why_short": "2 MISSES SHOWN BELOW",
+ "wall_tags": [[6329, 600, "RAMP 1:12"], [6479, 3444, "1000 DOORS"], [2329, 6444, "1.5 m TURN BATH"]],
+ "life_tags": [[2900, 9300, "MASTER BED"], [6700, 6100, "KITCHEN 850 H"], [3425, 11480, "FUTURE STAIR → G+1"]],
+ "captions": [
+  [0.0, "30×40 East. Ek bhi step nahi.", "step"],
+  [2.7, "Pehle plot: 1,200 sq ft, road east pe.", "east"],
+  [6.2, "Pooja NE. Master SW.", "SW"],
+  [7.9, "Kitchen north mein, kyunki SE pe car porch.", "porch"],
+  [10.6, "Vastu 9/11. Honest score.", "Honest"],
+  [12.5, "Retired couple ke liye: zero step.", "zero"],
+  [14.6, "Ramp 1:12. 1 m doors. Bada bath.", "1:12"],
+  [17.8, "Sab kuch ek floor pe.", "ek"],
+  [20.0, "Upar G+1 ka provision ready.", "G+1"],
+  [23.0, "Har kamre mein seedhi daylight.", "daylight"],
+  [25.3, "Sab NBC checks: MET.", "MET"],
+  [27.5, "Ek plan. 4 chehre.", "4"]
+ ],
+ "end": {"l1": "Plot to Plan Nº01", "l2": "30×40 East · 2BHK · zero step",
+         "checks": ["8 sheets: plans, sections, elevations", "Vastu card + area statement", "DXF + PDF"],
+         "cta_pre": "Ye plan chahiye? DM karo", "cta_kw": "“ZEROSTEP”", "cta_post": "@the.arch_studio_ · price + details DM mein"}
+}
