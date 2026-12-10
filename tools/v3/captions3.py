@@ -15,7 +15,8 @@ EXTRA = {"cd11": "#openhand #capitolcomplex", "cd12": "#vidhansabha #capitolcomp
          "cd15": "#towerofshadows #brisesoleil", "cd16": "#capitolcomplex #geometrichill", "cd17": "#chandigarhchair #pierrejeanneret", "cd18": "#edictofchandigarh #publicspace",
          "cd19": "#peripherycontrolact #tricity", "cd20": "#rosegarden #zakirhussainrosegarden", "ae10": "#ranikivav #stepwell", "ae11": "#jaali #jaaliwork", "ae12": "#konark #suntemple #odisha", "ae13": "#lauriebaker #rattrapbond #sustainablearchitecture",
          "db01": "#floorplan", "db02": "#section", "db03": "#elevation", "db04": "#lineweight", "db05": "#scale", "cd21": "#modulor #capitolcomplex", "db06": "#dimensioning #autocad", "db07": "#floorplan #doorsandwindows", "cd22": "#chandigarhsectors #neighbourhoodplanning", "db08": "#staircase #floorplan", "db09": "#siteplan #floorplan", "ae08": "#dampproofing #construction", "ae09": "#expansionjoint #structure"}
-MAP = {"cd11", "cd20", "cd22"}
+MAP = {"cd11", "cd20", "cd22", "cd23"}
+EXTRA.update({"cd23": "#sector22 #kirancinema", "db10": "#detaildrawing #workingdrawing", "db11": "#wallsection #workingdrawing"})
 def dd(t):
     seen = []
     [seen.append(w) for w in t.split() if w not in seen]
@@ -28,8 +29,12 @@ SRC = {"db09": "Sources: RMIT Learning Lab, Build Right: Site plans (1:500 / 1:2
        "cd21": "Sources: Le Corbusier, Le Modulor (1948); en.wikipedia.org/wiki/Modulor; highcourtchd.gov.in (Building & Architecture); cca.qc.ca (Modulor bas-relief, Chandigarh); iconeye.com",
        "db07": "Sources: nobledesktop.com (doors and windows in floor plans: leaf, hinge, swing arc, tags + schedule); roomsketcher.com (floor plan symbols: sliding door lines)",
        "db06": "Source: IS 962:1989 (BIS, architectural & building drawings), clause 10.2 Dimensioning"}
+FC.update({"cd23": "Sector 22 ki kaunsi jagah yaad hai? Ek naam likho 👇", "db10": "Tumne kabhi 1:5 ka detail banaya hai? Haan / Nahi 👇", "db11": "Tumhare ghar ka plinth kitna ooncha hai? Andaza likho cm mein 👇"})
+SRC.update({"cd23": "Sources: Planning Perspectives (2013), Sector-22 = first portion of Chandigarh built, Jane Drew / Maxwell Fry (architexturez.net); The Tribune: The hole story of Chandigarh; Tribune: Heritage panel shoots down proposal to raze Kiran Cinema; Tribune: Ray of hope eludes Kiran Cinema",
+            "db10": "Sources: designingbuildings.co.uk (Detail drawing; Drawing scales: plan 1:100, component 1:5); LibreCAD docs Common drawing scales (details 1:1-1:10); graduateschool.edu Blueprint reading (enlarged details referenced in plans); vdci.edu (callouts to detail sheets)",
+            "db11": "Sources: Model Building Bye-Laws 2016 Cl 4.2.1 (plinth min 45 cm above avg road level; local bye-laws override); NBC 2016 Part 4 (roof parapet ~1.0 m); studiomatrx.org Building section (footing, plinth, DPC, sill, lintel, chhajja); vdci.edu Wall sections"})
 EXT_END = {"ae08": {"ask": "Ghar mein seelan ki problem hai?", "next_sub": "Expansion joint"}, "ae09": {"ask": "Kahin expansion joint dekha hai?", "next_sub": "Rani ki Vav: ulta mandir"}}
-for k in "ae08 ae09 cd11 cd12 cd13 cd14 cd15 cd16 cd17 cd18 cd19 cd20 db01 db02 db03 db04 db05 ae10 ae11 ae12 ae13 cd21 db06 db07 cd22 db08 db09".split():
+for k in "ae08 ae09 cd11 cd12 cd13 cd14 cd15 cd16 cd17 cd18 cd19 cd20 db01 db02 db03 db04 db05 ae10 ae11 ae12 ae13 cd21 db06 db07 cd22 db08 db09 cd23 db10 db11".split():
     s = S[k]; end = EXT_END[k] if k in EXT_END else json.load(open(f"{ROOT}/tools/v3/eps/{k}.json")).get("end", {})
     pre = k[:2]; name, tags, pin, yt_tags = SER[pre]; ep = int(k[2:])
     if k in EXT_END: yt_tags = ["architecture explained", "building construction", "architecture student", "b arch", "architecture hinglish", "archi studio"]; tags = "#architecture #architecturestudent #barch #civilengineering #construction #buildingconstruction #designstudent #hinglish"

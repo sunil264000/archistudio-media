@@ -285,6 +285,40 @@ PLANS = {
    end=dict(next_head="DB 10", next_sub="Detailing kya hota hai?", ask="Site plan kis scale pe banate ho?")),
 }
 
+PLANS.update({
+ "cd23": dict(plan=[
+   ("r3_sector_aerial", "in_fast", "SABSE PEHLA SECTOR?|1 NAHI, 17 NAHI", C(size=100, y=300)),
+   ("ig_cd23_first", "in", "YAHIN SE SHURU", C(sub="sheher ka pehla hissa", size=150)),
+   ("ig_cd23_drew", "in_slow", "JANE DREW", C(sub="Le Corbusier ki team", size=180)),
+   ("ig_cd23_fry", "in", "MAXWELL FRY", C(sub="yahan ke ghar", size=170)),
+   ("ig_cd23_cinema", "in", "PEHLA CINEMA|KIRAN", C(size=140)),
+   ("ig_cd23_heritage", "in_slow", "TODNA? NAHI.", C(sub="heritage committee", size=170)),
+   ("r3_sector_hero", "in_slow", "PEHLA DIN", C(sub="= Sector 22", size=200)),
+   ("ig_cd23_grid", "in", "TUMHARI|YAAD?", C(size=160))],
+   end=dict(next_head="EP 24", next_sub="Leisure Valley: 8 km hari patti", ask="Sector 22 ki kaunsi jagah?"),
+   map_beat=dict(line=0, center=[30.7318, 76.7712], z0=1.0, z1=1.7, zones=[], pins=[{"at": [30.7318, 76.7712], "label": "SECTOR 22"}])),
+ "db10": dict(plan=[
+   ("ig_db10_q", "in_fast", "KHIDKI LAGEGI KAISE?|PLAN CHUP HAI", C(size=100, y=300, ink=True)),
+   ("ig_db10_zoom", "in", "DETAIL = ZOOM", C(sub="chhota hissa, bada drawing", size=160)),
+   ("ig_db10_scales", "in_slow", "1:100 vs 1:5", C(sub="plan vs detail", size=170)),
+   ("ig_db10_20x", "in", "20 GUNA BADA", C(sub="1:5 vs 1:100", size=160)),
+   ("ig_db10_sill", "in", "MATERIAL · MOTAI · JOD", C(size=110)),
+   ("ig_db10_callout", "in_slow", "CIRCLE = PATA", C(sub="detail kis sheet pe", size=160)),
+   ("ig_db10_kya", "in", "PLAN: KYA|DETAIL: KAISE", C(size=140, ink=True)),
+   ("ig_db10_zoom", "in", "SAVE KARO", C(sub="next: wall section", size=170))],
+   end=dict(next_head="DB 11", next_sub="Wall section kaise padhein", ask="Kaunsa detail sabse mushkil laga?")),
+ "db11": dict(plan=[
+   ("ig_db11_all", "in_fast", "EK CUT|POORE GHAR KI KAHANI", C(size=110, y=300, ink=True)),
+   ("ig_db11_nolab", "in", "WALL SECTION", C(sub="neev se parapet tak", size=160)),
+   ("ig_db11_footing", "in", "FOOTING", C(sub="load mitti par", size=190)),
+   ("ig_db11_plinth", "in_slow", "PLINTH 45 CM+", C(sub="sadak level se (bye-laws)", size=150)),
+   ("ig_db11_dpc", "in", "DPC", C(sub="seelan stop", size=200)),
+   ("ig_db11_sill", "in", "SILL · LINTEL · CHHAJJA", C(size=110)),
+   ("ig_db11_parapet", "in_slow", "PARAPET ~1 M", C(sub="chalne wali chhat", size=160)),
+   ("ig_db11_all", "in", "SAVE KARO", C(sub="agli sheet ke liye", size=170))],
+   end=dict(next_head="DB 12", next_sub="Hatching: material ka code", ask="Plinth tumhare ghar mein kitni oonchi?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))

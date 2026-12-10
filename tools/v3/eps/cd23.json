@@ -1,0 +1,188 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 23,
+ "voice_dur": 38.48,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 6.6,
+   "roman": "Chandigarh mein sabse pehle bana sector... 1 nahi, 17 nahi... Sector 22."
+  },
+  {
+   "t0": 6.64,
+   "t1": 10.8,
+   "roman": "Jab naya sheher banna shuru hua, sabse pehle yahi hissa khada hua."
+  },
+  {
+   "t0": 10.84,
+   "t1": 15.520000000000001,
+   "roman": "Iska design kiya Jane Drew ne... Le Corbusier ki team ki British architect."
+  },
+  {
+   "t0": 15.56,
+   "t1": 19.28,
+   "roman": "Aur yahan ke ghar design kiye unke saathi, Maxwell Fry ne."
+  },
+  {
+   "t0": 19.32,
+   "t1": 25.96,
+   "roman": "Isi sector mein bana sheher ka pehla cinema: Kiran. Kaam shuru hua 1950s ki shuruaat mein."
+  },
+  {
+   "t0": 26.0,
+   "t1": 31.09,
+   "roman": "Aaj usse tod kar multiplex banane ki maang aayi... par heritage committee ne mana kar diya."
+  },
+  {
+   "t0": 31.13,
+   "t1": 35.09,
+   "roman": "Matlab Chandigarh ka pehla din dekhna ho... to Sector 22 jao."
+  },
+  {
+   "t0": 35.13,
+   "t1": 38.44,
+   "roman": "Comment karo: Sector 22 ki kaunsi jagah tumhe yaad hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 6.59,
+   "head": "SABSE PEHLA SECTOR?|1 NAHI, 17 NAHI",
+   "size": 100,
+   "y": 300
+  },
+  {
+   "t0": 6.659999999999999,
+   "t1": 10.79,
+   "head": "YAHIN SE SHURU",
+   "sub": "sheher ka pehla hissa",
+   "size": 150
+  },
+  {
+   "t0": 10.86,
+   "t1": 15.51,
+   "head": "JANE DREW",
+   "sub": "Le Corbusier ki team",
+   "size": 180
+  },
+  {
+   "t0": 15.58,
+   "t1": 19.27,
+   "head": "MAXWELL FRY",
+   "sub": "yahan ke ghar",
+   "size": 170
+  },
+  {
+   "t0": 19.34,
+   "t1": 25.95,
+   "head": "PEHLA CINEMA|KIRAN",
+   "size": 140
+  },
+  {
+   "t0": 26.02,
+   "t1": 31.08,
+   "head": "TODNA? NAHI.",
+   "sub": "heritage committee",
+   "size": 170
+  },
+  {
+   "t0": 31.15,
+   "t1": 35.080000000000005,
+   "head": "PEHLA DIN",
+   "sub": "= Sector 22",
+   "size": 200
+  },
+  {
+   "t0": 35.150000000000006,
+   "t1": 38.43,
+   "head": "TUMHARI|YAAD?",
+   "size": 160
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.64,
+   "img": "r3_sector_aerial",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 6.64,
+   "t1": 10.84,
+   "img": "ig_cd23_first",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 10.84,
+   "t1": 15.56,
+   "img": "ig_cd23_drew",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 15.56,
+   "t1": 19.32,
+   "img": "ig_cd23_fry",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 19.32,
+   "t1": 26.0,
+   "img": "ig_cd23_cinema",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.0,
+   "t1": 31.13,
+   "img": "ig_cd23_heritage",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 31.13,
+   "t1": 35.13,
+   "img": "r3_sector_hero",
+   "move": "in_slow",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 35.13,
+   "t1": 41.879999999999995,
+   "img": "ig_cd23_grid",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "EP 24",
+  "next_sub": "Leisure Valley: 8 km hari patti",
+  "ask": "Sector 22 ki kaunsi jagah?"
+ },
+ "map": {
+  "center": [
+   30.7318,
+   76.7712
+  ],
+  "z0": 1.0,
+  "z1": 1.7,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.7318,
+     76.7712
+    ],
+    "label": "SECTOR 22"
+   }
+  ],
+  "t0": 0.0,
+  "t1": 6.64
+ }
+}

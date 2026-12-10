@@ -1,0 +1,170 @@
+{
+ "series": "Drawing Basics",
+ "ep": 10,
+ "voice_dur": 45.04,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.96,
+   "roman": "Mistri poochhta hai: ye khidki lagegi kaise? Plan mein iska jawab hai hi nahi."
+  },
+  {
+   "t0": 6.0,
+   "t1": 11.760000000000002,
+   "roman": "Jawab hai detail drawing: ek chhote hisse ka bada, zoom kiya hua drawing."
+  },
+  {
+   "t0": 11.8,
+   "t1": 20.96,
+   "roman": "Plan banta hai 1:100 ya 1:50 pe. Detail 1:10, 1:5... kabhi 1:1 bhi."
+  },
+  {
+   "t0": 21.0,
+   "t1": 26.04,
+   "roman": "1:5 ka matlab: 1:100 wale plan se poora bees guna bada."
+  },
+  {
+   "t0": 26.08,
+   "t1": 32.24,
+   "roman": "Detail batata hai: kaunsa material, kitna mota, aur do cheezein aapas mein kaise judti hain."
+  },
+  {
+   "t0": 32.28,
+   "t1": 37.11,
+   "roman": "Plan pe ek chhota circle aur number... batata hai detail kis sheet pe hai."
+  },
+  {
+   "t0": 37.15,
+   "t1": 41.74,
+   "roman": "Yaad rakho: plan batata hai kya... detail batata hai kaise."
+  },
+  {
+   "t0": 41.78,
+   "t1": 45.0,
+   "roman": "Save karo... agla episode: wall section padhna."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.95,
+   "head": "KHIDKI LAGEGI KAISE?|PLAN CHUP HAI",
+   "size": 100,
+   "y": 300,
+   "ink": true
+  },
+  {
+   "t0": 6.02,
+   "t1": 11.75,
+   "head": "DETAIL = ZOOM",
+   "sub": "chhota hissa, bada drawing",
+   "size": 160
+  },
+  {
+   "t0": 11.82,
+   "t1": 20.95,
+   "head": "1:100 vs 1:5",
+   "sub": "plan vs detail",
+   "size": 170
+  },
+  {
+   "t0": 21.02,
+   "t1": 26.029999999999998,
+   "head": "20 GUNA BADA",
+   "sub": "1:5 vs 1:100",
+   "size": 160
+  },
+  {
+   "t0": 26.099999999999998,
+   "t1": 32.230000000000004,
+   "head": "MATERIAL · MOTAI · JOD",
+   "size": 110
+  },
+  {
+   "t0": 32.300000000000004,
+   "t1": 37.1,
+   "head": "CIRCLE = PATA",
+   "sub": "detail kis sheet pe",
+   "size": 160
+  },
+  {
+   "t0": 37.17,
+   "t1": 41.730000000000004,
+   "head": "PLAN: KYA|DETAIL: KAISE",
+   "size": 140,
+   "ink": true
+  },
+  {
+   "t0": 41.800000000000004,
+   "t1": 44.99,
+   "head": "SAVE KARO",
+   "sub": "next: wall section",
+   "size": 170
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.0,
+   "img": "ig_db10_q",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 6.0,
+   "t1": 11.8,
+   "img": "ig_db10_zoom",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 11.8,
+   "t1": 21.0,
+   "img": "ig_db10_scales",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 21.0,
+   "t1": 26.08,
+   "img": "ig_db10_20x",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.08,
+   "t1": 32.28,
+   "img": "ig_db10_sill",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 32.28,
+   "t1": 37.15,
+   "img": "ig_db10_callout",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 37.15,
+   "t1": 41.78,
+   "img": "ig_db10_kya",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 41.78,
+   "t1": 48.44,
+   "img": "ig_db10_zoom",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 11",
+  "next_sub": "Wall section kaise padhein",
+  "ask": "Kaunsa detail sabse mushkil laga?"
+ }
+}
