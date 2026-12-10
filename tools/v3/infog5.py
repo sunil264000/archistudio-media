@@ -144,3 +144,113 @@ if __name__ == "__main__":
     names = sys.argv[1:]
     for f in ALL:
         if not names or f.__name__ in names: f()
+
+# ---------------- db14 Plan se 3D sochna (paper style) ----------------
+from infog import PAPER, INKC, RED2, paper, plab
+BLU = (40, 110, 200)
+
+def iso(cx, cy, s):
+    def P(x, y, z):   # x right, y depth, z up (metres) -> screen
+        return (cx + (x - y) * s * 0.866, cy + (x + y) * s * 0.5 - z * s)
+    return P
+
+def iso_box(d, P, L=6, Wd=4, Hh=3, col=INKC, w=3, fill=None):
+    top = [P(0, 0, Hh), P(L, 0, Hh), P(L, Wd, Hh), P(0, Wd, Hh)]
+    fr = [P(0, Wd, 0), P(L, Wd, 0), P(L, Wd, Hh), P(0, Wd, Hh)]
+    sd = [P(L, 0, 0), P(L, Wd, 0), P(L, Wd, Hh), P(L, 0, Hh)]
+    for poly, f in ((top, (246, 243, 235)), (fr, (232, 226, 212)), (sd, (220, 213, 198))):
+        d.polygon(poly, fill=fill or f, outline=col)
+        d.line(poly + [poly[0]], fill=col, width=w)
+    return top, fr, sd
+
+def mini_plan(d, x0, y0, w, h, t=8):
+    d.rectangle([x0, y0, x0 + w, y0 + h], outline=INKC, width=t)
+    d.line([(x0 + w * 0.6, y0), (x0 + w * 0.6, y0 + h * 0.4)], fill=INKC, width=t // 2 + 1)
+    d.line([(x0 + w * 0.6, y0 + h * 0.65), (x0 + w * 0.6, y0 + h)], fill=INKC, width=t // 2 + 1)
+    d.rectangle([x0 + w * 0.2, y0 - t / 2, x0 + w * 0.4, y0 + t / 2], fill=PAPER)
+    for k in (-3, 3): d.line([(x0 + w * 0.2, y0 + k), (x0 + w * 0.4, y0 + k)], fill=INKC, width=2)
+
+def mini_section(d, x0, gy, w, h):
+    d.line([(x0 - 20, gy), (x0 + w + 20, gy)], fill=INKC, width=5)
+    for x in (x0, x0 + w * 0.6, x0 + w): d.rectangle([x - 6, gy - h, x + 6, gy], fill=INKC)
+    d.rectangle([x0 - 12, gy - h - 12, x0 + w + 12, gy - h], fill=INKC)
+
+def mini_elev(d, x0, gy, w, h):
+    d.line([(x0 - 20, gy), (x0 + w + 20, gy)], fill=INKC, width=5)
+    d.rectangle([x0, gy - h, x0 + w, gy], outline=INKC, width=4)
+    d.rectangle([x0 + w * 0.15, gy - h * 0.7, x0 + w * 0.4, gy - h * 0.3], outline=INKC, width=3)
+    d.rectangle([x0 + w * 0.6, gy - h * 0.75, x0 + w * 0.78, gy], outline=INKC, width=3)
+
+def ig_db14_q():
+    im, d = paper()
+    mini_plan(d, 330, 880, 420, 170)
+    plab(d, (800, 965), "?", 90, RED2, "mm", ANTON)
+    plab(d, (540, 1420), "oonchai = ?", 52, RED2, "mm", ANTON)
+    save(im, "ig_db14_q")
+
+def ig_db14_cut():
+    im, d = paper()
+    P = iso(470, 975, 30)
+    iso_box(d, P, 6, 4, 3)
+    z = 1.2; pl = [P(-0.8, -0.8, z), P(6.8, -0.8, z), P(6.8, 4.8, z), P(-0.8, 4.8, z)]
+    d.polygon(pl, outline=RED2); d.line(pl + [pl[0]], fill=RED2, width=4)
+    arrow(d, (760, 905), (700, 945), BLU, 4, 14); plab(d, (760, 880), "upar se", 30, BLU, "mm")
+    # lower band: floor + cut height dimension
+    d.line([(260, 1490), (820, 1490)], fill=INKC, width=5)
+    d.line([(260, 1380), (820, 1380)], fill=RED2, width=4)
+    arrow(d, (330, 1485), (330, 1386), INKC, 3, 12); arrow(d, (330, 1386), (330, 1485), INKC, 3, 12)
+    plab(d, (560, 1435), "lagbhag 4 ft (1.2 m)", 40, INKC, "mm", ANTON)
+    save(im, "ig_db14_cut")
+
+def ig_db14_lw():
+    im, d = paper()
+    x0, y0, w, h = 330, 912, 420, 140
+    mini_plan(d, x0, y0, w, h)
+    d.line([(x0, y0 - 18), (x0 + w, y0 - 18)], fill=RED2, width=3); plab(d, (x0 + w / 2, y0 - 22), "LAMBAI", 28, RED2, "mb", ANTON)
+    d.line([(x0 + w + 22, y0), (x0 + w + 22, y0 + h)], fill=RED2, width=3); plab(d, (x0 + w + 34, y0 + h / 2), "CHAUDAI", 28, RED2, "lm", ANTON)
+    plab(d, (420, 1420), "L x W", 56, INKC, "mm", ANTON)
+    plab(d, (700, 1420), "H NAHI", 56, RED2, "mm", ANTON)
+    save(im, "ig_db14_lw")
+
+def ig_db14_sec():
+    im, d = paper()
+    P = iso(470, 975, 30)
+    iso_box(d, P, 6, 4, 3)
+    x = 3.6; pl = [P(x, -0.8, -0.3), P(x, 4.8, -0.3), P(x, 4.8, 3.8), P(x, -0.8, 3.8)]
+    d.polygon(pl, outline=RED2); d.line(pl + [pl[0]], fill=RED2, width=4)
+    mini_section(d, 330, 1490, 420, 120)
+    d.line([(800, 1490), (800, 1370)], fill=RED2, width=3); plab(d, (812, 1430), "H", 40, RED2, "lm", ANTON)
+    save(im, "ig_db14_sec")
+
+def ig_db14_elev():
+    im, d = paper()
+    mini_elev(d, 290, 1055, 350, 160)
+    arrow(d, (810, 975), (680, 975), BLU, 5, 18); plab(d, (745, 935), "bahar se", 30, BLU, "mm")
+    plab(d, (540, 1420), "FRONT ELEVATION", 48, INKC, "mm", ANTON)
+    save(im, "ig_db14_elev")
+
+def ig_db14_join():
+    im, d = paper()
+    mini_plan(d, 170, 920, 190, 110, 6); plab(d, (265, 1058), "PLAN", 24, INKC, "ma", ANTON)
+    plab(d, (395, 975), "+", 50, RED2, "mm", ANTON)
+    mini_section(d, 450, 1035, 180, 100); plab(d, (540, 1058), "SECTION", 24, INKC, "ma", ANTON)
+    plab(d, (690, 975), "+", 50, RED2, "mm", ANTON)
+    mini_elev(d, 740, 1035, 180, 100); plab(d, (830, 1058), "ELEV", 24, INKC, "ma", ANTON)
+    P = iso(470, 1395, 16)
+    iso_box(d, P, 6, 4, 3, col=RED2)
+    plab(d, (760, 1420), "= 3D", 52, RED2, "mm", ANTON)
+    save(im, "ig_db14_join")
+
+def ig_db14_rule():
+    im, d = paper()
+    mini_section(d, 200, 1050, 260, 140)
+    mini_elev(d, 620, 1050, 260, 140)
+    y = 1050 - 140
+    for x in range(170, 910, 26): d.line([(x, y - 6), (x + 14, y - 6)], fill=RED2, width=3)
+    plab(d, (540, 1420), "+3.00  =  +3.00", 52, RED2, "mm", ANTON)
+    save(im, "ig_db14_rule")
+
+ALL += [ig_db14_q, ig_db14_cut, ig_db14_lw, ig_db14_sec, ig_db14_elev, ig_db14_join, ig_db14_rule]
+if __name__ == "__main__" and any(n.startswith("ig_db14") or n == "db14" for n in sys.argv[1:]):
+    for f in ALL:
+        if f.__name__.startswith("ig_db14"): f()

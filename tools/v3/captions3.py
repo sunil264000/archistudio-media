@@ -45,8 +45,11 @@ MAP.add("cd25")
 EXTRA.update({"cd25": "#sector17 #chandigarhplaza"})
 FC.update({"cd25": "Sector 17 mein tumhari favourite jagah kaunsi? Ek naam likho 👇"})
 SRC.update({"cd25": "Sources: en.wikipedia.org/wiki/Sector-17,_Chandigarh (no vehicles on the plaza, multilevel parking, fountain, Neelam/Jagat/KC); chandigarhtourism.gov.in Sector 17 (tree-lined pedestrian plaza, musical fountain shows); urbanitarian.com Pedestrian Plaza by Le Corbusier (shaded arcade, tree clumps for summer shade, cascading fountain); architexturez.net / Hindustan Times 2017 (piazza on the European pattern, pedestrian's paradise); core.ac.uk Heart of Chandigarh study (concrete buildings, banks and offices on upper floors, shops at ground)"})
+EXTRA.update({"db14": "#plansectionelevation #orthographic"})
+FC.update({"db14": "Plan dekh ke 3D imagine hota hai? Haan / Thoda / Bilkul nahi 👇"})
+SRC.update({"db14": "Sources: studiomatrx.org Multiview drawings (plan = horizontal slice ~1.2-1.4 m above floor, shows width and length but never height; section = vertical cut showing heights; heights must agree between section and elevation); CUNY City Tech ARCH 1101 Plan-Section-Elevation (plan cut at about 4 ft above floor; section = vertical slice; elevation = view of one side); IS 962:1989 (BIS) Cl 8 methods of projection"})
 EXT_END = {"ae08": {"ask": "Ghar mein seelan ki problem hai?", "next_sub": "Expansion joint"}, "ae09": {"ask": "Kahin expansion joint dekha hai?", "next_sub": "Rani ki Vav: ulta mandir"}}
-for k in "ae08 ae09 cd11 cd12 cd13 cd14 cd15 cd16 cd17 cd18 cd19 cd20 db01 db02 db03 db04 db05 ae10 ae11 ae12 ae13 cd21 db06 db07 cd22 db08 db09 cd23 db10 db11 cd24 db12 db13 cd25".split():
+for k in "ae08 ae09 cd11 cd12 cd13 cd14 cd15 cd16 cd17 cd18 cd19 cd20 db01 db02 db03 db04 db05 ae10 ae11 ae12 ae13 cd21 db06 db07 cd22 db08 db09 cd23 db10 db11 cd24 db12 db13 cd25 db14".split():
     s = S[k]; end = EXT_END[k] if k in EXT_END else json.load(open(f"{ROOT}/tools/v3/eps/{k}.json")).get("end", {})
     pre = k[:2]; name, tags, pin, yt_tags = SER[pre]; ep = int(k[2:])
     if k in EXT_END: yt_tags = ["architecture explained", "building construction", "architecture student", "b arch", "architecture hinglish", "archi studio"]; tags = "#architecture #architecturestudent #barch #civilengineering #construction #buildingconstruction #designstudent #hinglish"

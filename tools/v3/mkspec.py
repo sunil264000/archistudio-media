@@ -370,6 +370,19 @@ PLANS.update({
    map_beat=dict(line=0, center=[30.7405, 76.7800], z0=1.0, z1=1.6, zones=[], pins=[{"at": [30.7398, 76.7830], "label": "SECTOR 17 PLAZA"}])),
 })
 
+PLANS.update({
+ "db14": dict(plan=[
+   ("ig_db14_q", "in_fast", "PLAN SE GHAR|NAHI DIKHTA?", C(size=100, y=300, ink=True)),
+   ("ig_db14_cut", "in", "HORIZONTAL CUT", C(sub="floor se ~4 ft upar", size=140)),
+   ("ig_db14_lw", "in", "SIRF L x W", C(sub="plan mein oonchai nahi", size=160)),
+   ("ig_db14_sec", "in_slow", "SECTION = OONCHAI", C(sub="khada cut", size=130)),
+   ("ig_db14_elev", "in", "ELEVATION", C(sub="bahar ka seedha chehra", size=160)),
+   ("ig_db14_join", "in", "TEENO JODO = 3D", C(size=130)),
+   ("ig_db14_rule", "in_slow", "HEIGHT MATCH", C(sub="section = elevation", size=150)),
+   ("ig_db14_join", "in", "SAVE KARO", C(sub="next: bubble diagram", size=170))],
+   end=dict(next_head="DB 15", next_sub="Bubble diagram se design", ask="Plan se 3D imagine hota hai?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))
