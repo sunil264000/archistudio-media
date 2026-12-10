@@ -3,6 +3,22 @@
 ## Owner-set catalogue prices
 (none yet: store shows "DM for price" until the owner writes prices here)
 
+## Run 2026-12-10 11:45 IST (run 3)
+DONE
+- es pipeline: studio/engine/reel_es_blender.py = FULL-HEIGHT 3D house from engine JSON (all wall bands + roof slab + parapet, glass + mullions + sills, free porch columns, compound wall + gates, lawn, trees, car, people, roof OHT + solar from extras) with 3D elevation KITS: modern-glass (450 overhang, lintel fins, wood HPL strips), contemporary (brick skin piers + brick parapet, vertical fins 230 c/c, jaali at entry porch), classical (stepped cornice, chajjas + window surrounds, round pillars w/ base+capital, balusters, string band), glass-box (projecting white frame + wood lining, full-height curtain glass, glass rail, boxed side windows); + night version. ~2.5 s per style (Workbench AA16). studio/engine/reel_es.py = 15 s loop composer (night snap hook, wipe + terracotta scan line between styles, big serif numeral + kit line, 4-segment scale bar, 2x2 vote grid, own music -14 LUFS).
+- es01 (15 s, -14.2 LUFS): spec studio/reels/es01.json, brief pipeline/briefs/es01.md, v/es01.mp4 + cover, preview studio/previews/es01_frames.jpg. SCHEDULED Sun 2026-12-20 19:00 IST IG REEL + YT Short, Metricool 461933570, comment 1-4 + DM "CHEHRE".
+- gn pipeline: studio/engine/reel_gn.py = proof-first money reel: real sheet zooms (sheet PNGs at DPI=150: `DPI=150 python3 studio/engine/build_plan.py <plan> /tmp/gn01_sheets`), X-ray structure (columns rise via cam.json affine, beams <=4.6 m, dashed footings, tag "designed & stamped by our licensed structural engineers"), X-ray services at night (DB -> room points amber dashed, OHT -> wet rooms blue, drainage to septic brown), counter "n/6 LAYERS", CTA sheet thumbnails + checklist + "Price + details: DM NAKSHA on Instagram".
+- gn01 (25.8 s, -14.0 LUFS): spec studio/reels/gn01.json, brief pipeline/briefs/gn01.md, v/gn01.mp4 + cover, preview studio/previews/gn01_frames.jpg. SCHEDULED Wed 2026-12-16 19:00 IST as Instagram TRIAL_REEL (non-followers, not on feed) + YT Short, Metricool 461936802. Decision: trial reels do not count against the Sunday-only feed cadence (PLAN: gn max 1/week, first as TRIAL).
+- 13 frames checked with Read across es01/gn01. Tracker rows + record.py done.
+
+NEXT (in order)
+1. pp01 measure: 24h (Mon 2026-12-14 19:00), 72h (Wed 12-16 19:00) into state/pp_kpi.csv; gn01 trial 24h/72h too.
+2. Engine multi-level G+1 (FF rooms + internal dog-leg stair placement, FF wall bands in JSON, reel_es_blender reading levels) -> plan 2: 20x30 N (pp02, next Sunday slot Sun 2026-12-27 19:00) and gn02 "5 things to send before ordering" (trial, Wed 2026-12-23).
+3. Sheet polish for PP-30x40-E (run 1 list) then re-upload to Drive (update_file).
+4. Reel polish: es scrim band edge visible on gn services frame; es could add a front-elevation camera move (pitch 90) as a 5th beat.
+BLOCKERS
+- none.
+
 ## Run 2026-12-10 07:45 IST (run 2)
 DONE
 - RENDER pipeline (public code, studio/engine/):
