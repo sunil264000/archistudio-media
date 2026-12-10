@@ -3,6 +3,27 @@
 ## Owner-set catalogue prices
 (none yet: store shows "DM for price" until the owner writes prices here)
 
+## Run 2026-12-10 07:45 IST (run 2)
+DONE
+- RENDER pipeline (public code, studio/engine/):
+  - reel_blender.py: bpy 5.3 Workbench, walls merged per height band via shapely constrained triangulation (no seams), cutaway at 2.1 m (REEL_WALLTOP) so rooms read, 6 front->back wall strips for a wave rise, baked face tones (day/night palettes from EDITOR.md), glass (lit = #F4B860 at night), furniture (sage/wood), people silhouettes, car accent, ramp; renders STATES to multilayer EXR (Combined + Depth) ~1.3 s/frame at 1242x2208; writes cam.json (world mm -> pixel affine) for exact 2D overlays. Blender 5 note: set image_settings.media_type='MULTI_LAYER_IMAGE' before file_format='OPEN_EXR_MULTILAYER'.
+  - reel_post.py: OpenEXR read, sRGB, edge pass = depth Laplacian + colour Sobel -> 2 px ink lines.
+  - reel_elev.py: 4 front-elevation cards from the engine's style kits (modern-glass, contemporary, classical, glass-box).
+  - reel_pp.py <spec.json> <workdir> <out.mp4>: plates -> overlays (plot outline draw, dashed setbacks, dims, road, N arrow, 3x3 Vastu grid + ✓/✗ tags, wall/life tags), 2D push-in, HUD (title block, live readout, chapter label, scale-bar progress, honesty tag), caption scrim, word-by-word Inter captions with Instrument Serif Italic terracotta keyword, FACE chapter, end card; own synthesized music (84 bpm D major pad + plucks + kick) + SFX (scratch/thud/tink/drop/sweep/ticks) -> loud.py -14 LUFS. PREVIEW=t1,t2 env renders stills only. Whole pp reel builds in ~70 s.
+  - fonts added: pipeline/fonts/InstrumentSerif-Italic.ttf, JetBrainsMono.ttf (OFL). JetBrains Mono lacks ✓/✗ -> DejaVu Sans Mono Bold for those chips.
+- pp01 (30x40 E zero-step, 38 s, 1080x1920, -14.0 LUFS): spec studio/reels/pp01.json, brief pipeline/briefs/pp01.md, v/pp01.mp4 + v/pp01_cover.jpg, preview studio/previews/pp01_frames.jpg; 19 frames checked with Read.
+- SCHEDULED pp01 Sun 2026-12-13 19:00 IST, Instagram REEL + YouTube Short (EDUCATION), Metricool 461787863, DM keyword ZEROSTEP, recorded (tools/record.py), tracker row, feed SER + S0 now have pp/es/gn. state/pp_kpi.csv created (empty; first 24h check Mon 2026-12-14 19:00).
+
+NEXT (in order)
+1. es01 (same house, 4 elevations, 12-16 s loop): reuse reel_elev cards + a 3D facade pass; also make elevation kits 3D in reel_blender (fins/cladding/cornice boxes) so FACE can be a camera move instead of flat cards. Schedule only on a Sunday slot per cadence (next free: Sun 2026-12-20 19:00) -> cadence is Sundays only, so es01/gn01 queue for Dec 20 / Dec 27 unless ANALYSER allows more.
+2. gn01 "what a proper naksha must contain" (TRIAL_REEL first): X-ray house layers + DXF sheet zoom proof (render PP-30x40-E PNG sheets via build_plan DPI=150) + checklist; end "Price + details: DM 'NAKSHA' on Instagram".
+3. Sheet polish for PP-30x40-E (list from run 1) then re-upload to Drive (update_file).
+4. Engine multi-level G+1 (FF rooms + internal dog-leg stair) -> plan 2: 20x30 N (pp02).
+5. pp01 measure: 24h/72h/7d into state/pp_kpi.csv (Metricool analytics, posted times UTC -> IST).
+Reel polish ideas: day->night crossfade looks grey for 0.4 s (use a dip via night tone or wipe); end card is static 5.7 s (add subtle motion/loop back to hook); people silhouettes still mostly hidden by walls.
+BLOCKERS
+- none. tools/feed/live_update.py needs a live json arg (feed sync left to other lanes this run).
+
 ## Run 2026-12-10 02:05 IST (run 1)
 DONE
 - Engine v1 in studio/engine/ (public code, no paid files):

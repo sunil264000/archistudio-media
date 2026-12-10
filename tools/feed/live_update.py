@@ -9,7 +9,7 @@ and saves the raw `rows` arrays to a JSON file:
 Usage: python3 tools/feed/live_update.py /tmp/live.json [--build]
 Reels are matched by the series name + episode number in the caption / title, so no ids are needed."""
 import json, re, sys, csv, os, subprocess
-SER = [("chandigarh decoded", "cd"), ("archi quiz", "q"), ("architecture explained", "ae"), ("drawing basics", "db"), ("detail decoded", "dd"), ("building in 30", "b30"), ("plan to 3d", "p3d"), ("myth vs fact", "mf")]
+SER = [("chandigarh decoded", "cd"), ("archi quiz", "q"), ("architecture explained", "ae"), ("drawing basics", "db"), ("detail decoded", "dd"), ("building in 30", "b30"), ("plan to 3d", "p3d"), ("myth vs fact", "mf"), ("plot to plan", "pp"), ("ek plot 4 chehre", "es"), ("ghar ka naksha", "gn")]
 # Reels whose captions carry no "<series> Ep NN" (viral swings vs, bundle promos): caption/title prefix -> id, in state/feed_hooks.json
 HOOKS = json.load(open('state/feed_hooks.json')) if os.path.exists('state/feed_hooks.json') else {}
 def rid(text):

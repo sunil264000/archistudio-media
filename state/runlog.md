@@ -47,3 +47,4 @@
 - 2026-12-10 07:28 IST · quality [quality] · boosted 11, fixed 3, blocked 4
 - 2026-12-10 07:40 IST · visual [visual] · visual: made mf08 Khidki aur hawa (MBBL 4.30.1.1-3, 4.5.3) + mf09 Room size (MBBL 4.3.1.1, 4.3.2, 4.5.2); QA stills (8+9) + 4 video frames each read, fixed label overlaps, -14.9/-15.0 LUFS, 27.6 s; scheduled mf08 Dec 17 18:00 (461768193), mf09 Dec 18 18:00 (461771186); mf10 Ret (sand) promised (tracker mf10/mf11 swapped); feed synced; runway dd 18d / mf 8d. Note: dd has 0 idea rows left, next dd run should add ideas (dd15 kitchen platform).
 - 2026-12-10 07:37 IST · visual [visual] · visual: made mf08+mf09, scheduled Dec 17/18 18:00; runway dd 18d / mf 8d
+- 2026-12-10 08:05 IST · studio [studio] · studio: reel pipeline (bpy plates + depth edge pass + overlays + own music) built; pp01 30x40 E zero-step made (38 s, -14 LUFS) and scheduled Sun Dec 13 19:00 (461787863, DM ZEROSTEP); feed S0/SER + pp/es/gn
