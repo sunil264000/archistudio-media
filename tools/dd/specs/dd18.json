@@ -1,0 +1,186 @@
+{
+ "id": "dd18",
+ "ep": 18,
+ "title": [
+  "EXPANSION JOINT:",
+  "BUILDING KI SAANS"
+ ],
+ "hook": "Building mein ye gap galti nahi hai",
+ "end": [
+  "45 m+ RCC building = joint,",
+  "sariya gap ke paar nahi"
+ ],
+ "next": "Kal: Rainwater outlet (khurra)",
+ "comment": "Tumhare college / society ki building mein ye joint line dekhi hai? Haan / Na likho 👇",
+ "len_x": 1.6,
+ "ground_z": 0.0,
+ "cam_z": 0.5,
+ "cam_r": 5.6,
+ "lens": 34,
+ "shift_x": -0.02,
+ "shift_y": 0.0,
+ "cam_a": [
+  -30,
+  -8
+ ],
+ "cam_h": [
+  1.6,
+  2.3
+ ],
+ "layers": [
+  {
+   "name": "footing",
+   "label": "Footing ek hi: joint yahan ruk jaata hai",
+   "y": [
+    -0.85,
+    0.85
+   ],
+   "z": [
+    -1.0,
+    -0.7
+   ],
+   "mat": "concrete_dark",
+   "key": true
+  },
+  {
+   "name": "colL",
+   "label": "Twin columns: dono taraf alag",
+   "parts": [
+    [
+     -0.115,
+     0.115,
+     -0.265,
+     -0.035,
+     -0.7,
+     1.5
+    ],
+    [
+     -0.115,
+     0.115,
+     0.035,
+     0.265,
+     -0.7,
+     1.5
+    ]
+   ],
+   "y": [
+    -0.265,
+    0.265
+   ],
+   "z": [
+    -0.7,
+    1.5
+   ],
+   "mat": "concrete",
+   "key": true
+  },
+  {
+   "name": "slab",
+   "label": "Slab do hisson mein (gap)",
+   "parts": [
+    [
+     -0.8,
+     0.8,
+     -1.0,
+     -0.035,
+     1.5,
+     1.65
+    ],
+    [
+     -0.8,
+     0.8,
+     0.035,
+     1.0,
+     1.5,
+     1.65
+    ]
+   ],
+   "y": [
+    -1.0,
+    1.0
+   ],
+   "z": [
+    1.5,
+    1.65
+   ],
+   "mat": "concrete_light"
+  },
+  {
+   "name": "filler",
+   "label": "Filler board: bitumen / foam",
+   "y": [
+    -0.035,
+    0.035
+   ],
+   "z": [
+    -0.7,
+    1.65
+   ],
+   "mat": "dpc",
+   "key": true
+  },
+  {
+   "name": "kerb",
+   "label": "Raised kerb dono taraf",
+   "parts": [
+    [
+     -0.8,
+     0.8,
+     -0.25,
+     -0.035,
+     1.65,
+     1.85
+    ],
+    [
+     -0.8,
+     0.8,
+     0.035,
+     0.25,
+     1.65,
+     1.85
+    ]
+   ],
+   "y": [
+    -0.25,
+    0.25
+   ],
+   "z": [
+    1.65,
+    1.85
+   ],
+   "mat": "concrete"
+  },
+  {
+   "name": "seal",
+   "label": "Sealant: paani + kachra band",
+   "y": [
+    -0.035,
+    0.035
+   ],
+   "z": [
+    1.65,
+    1.85
+   ],
+   "mat": "rebar"
+  },
+  {
+   "name": "cover",
+   "label": "Cover upar: paani andar nahi",
+   "y": [
+    -0.3,
+    0.3
+   ],
+   "z": [
+    1.85,
+    1.88
+   ],
+   "mat": "steel",
+   "key": true
+  }
+ ],
+ "sources": [
+  "IS 456:2000 Cl 27.1 (expansion joints where plan changes abruptly; joint allows movement, reinforcement must not cross it) and 27.2 (structures exceeding 45 m normally have one or more expansion joints; design per IS 3414)",
+  "IS 3414:1968 Code of practice for design and installation of joints in buildings: Cl 4.4.1 joint not taken through foundation concrete; 4.4.3 in RCC frames from top of column to top of pedestal; 5.1.2-5.1.3 compressible filler (bitumen, cork, rubber, foam); 5.2.1 sealing compound; 6.3.1 masonry walls joints max 30 m apart; 6.4.1 roof joints with waterbar/cover",
+  "housing.com, Expansion joint: meaning, types and importance (45 m rule; 30 m in IS 3414)"
+ ]
+}
