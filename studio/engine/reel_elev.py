@@ -15,7 +15,7 @@ def cards(plan_py, out, px_w=1000):
     spec = importlib.util.spec_from_file_location("plan", plan_py); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     b = m.make()
     fp = b.footprint().buffer(EXT / 2, join_style=2); x0, y0, x1, y1 = fp.bounds
-    top = b.plinth + b.ftf + b.parapet
+    top = b.plinth + b.ftf * b.n_levels() + b.parapet
     pad = 1400
     Wm, Hm = (x1 - x0) + 2 * pad, top + 1600 + 600
     os.makedirs(out, exist_ok=True); paths = {}

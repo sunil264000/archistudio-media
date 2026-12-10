@@ -39,23 +39,32 @@ eio = lambda t: (lambda u: 4 * u ** 3 if u < .5 else 1 - (-2 * u + 2) ** 3 / 2)(
 # ------------------------------------------------------------------ plates
 def render_plates(spec, J, wd):
     D = J["plot"]["D"]
+    FFX = dict(ff=1, ffoff=spec["ff"]["off"], ffwalls=1, fffurn=1) if spec.get("ff") else {}
     states = [dict(name="empty", walls=0, furn=0, floors=0, slab=0),
               dict(name="slab", walls=0, furn=0, floors=1, slab=1),
               dict(name="walls", walls=1, furn=0),
-              dict(name="day", walls=1, furn=1, people=1),
-              dict(name="ndark", walls=1, furn=1, people=1, night=1, lit=0),
-              dict(name="nlit", walls=1, furn=1, people=1, night=1, lit=1)]
+              dict(name="day", walls=1, furn=1, people=1, **FFX),
+              dict(name="ndark", walls=1, furn=1, people=1, night=1, lit=0, **FFX),
+              dict(name="nlit", walls=1, furn=1, people=1, night=1, lit=1, **FFX)]
+    NL = 0
+    if spec.get("ff"):   # first floor: walls rise on the GF (closed box), then the whole floor lifts to the exploded view
+        states.append(dict(name="ffwalls", walls=1, furn=0, ff=1, ffoff=spec["ff"]["off"], ffwalls=1, fffurn=0))
+        NL = 60
+        for i in range(NL):
+            t = i / (NL - 1); a = clamp(t / 0.45); b = ease((t - 0.45) / 0.55)
+            states.append(dict(name="lift%03d" % i, walls=1, furn=0, ff=1, ffoff=spec["ff"]["off"] * b,
+                               ffwalls=[ease((a - k * 0.08) / 0.6) for k in range(6)], fffurn=0))
     NR = 54  # wall rise frames (1.8 s)
     for i in range(NR):
         t = i / (NR - 1)
         states.append(dict(name="rise%03d" % i, walls=[ease((t * 1.0 - k * 0.09) / 0.55) for k in range(6)], furn=0))
     NF = 27
     for i in range(NF):
-        states.append(dict(name="furn%03d" % i, walls=1, furn=ease(i / (NF - 1)), people=0))
+        states.append(dict(name="furn%03d" % i, walls=1, furn=ease(i / (NF - 1)), people=0, **dict(FFX, fffurn=ease(i / (NF - 1))) if FFX else {}))
     sp = os.path.join(wd, "states.json"); json.dump(states, open(sp, "w"))
     if not os.path.exists(os.path.join(wd, "plates", "furn%03d.exr" % (NF - 1))):
         subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "reel_blender.py"), spec["plan_json"], sp, os.path.join(wd, "plates")], check=True,
-                       stdout=subprocess.DEVNULL)
+                       stdout=subprocess.DEVNULL, env=dict(os.environ, **{k: str(v) for k, v in spec.get("cam_env", {}).items()}))
     cache = {}
     def plate(name, night=False):
         if name not in cache:
@@ -66,6 +75,7 @@ def render_plates(spec, J, wd):
             if len(cache) > 12: cache.pop(next(iter(cache)))
         return cache[name]
     cam = json.load(open(os.path.join(wd, "plates", "cam.json")))
+    plate.NL = NL
     return plate, NR, NF, cam
 
 
@@ -170,19 +180,24 @@ def compose(spec, wd, out):
     plate, NR, NF, camj = render_plates(spec, J, wd)
     cam = Cam(camj); PW, PH = camj["res"]
     Wp, Dp = J["plot"]["W"], J["plot"]["D"]; sb = J["plot"]["setbacks"]  # front, rear, left, right (mm)
-    T = spec["timeline"]
+    T = dict(spec["timeline"])
+    if "first floor" in T: T["upper"] = T["first floor"]
     CW = caption_words(spec["captions"])
     from sheets import EXT  # noqa
     import reel_elev
     elev = reel_elev.cards(spec["plan_py"], os.path.join(wd, "elev"), px_w=980)
     elev_im = {k: Image.open(v).convert("RGBA") for k, v in elev.items()}
+    for k, im in list(elev_im.items()):   # G+1 cards are taller: keep them above the style list (y < 930)
+        bb = im.getbbox() or (0, 0, im.width, im.height); im = im.crop((0, bb[1], im.width, bb[3]))
+        if im.height > 660: im = im.resize((int(im.width * 660 / im.height), 660), Image.LANCZOS)
+        elev_im[k] = im
     dur = T["end"][1]; N = int(dur * FPS)
     # zone helper (east road: +x north, +y west) -> generic from json rooms
+    FAC = {"E": ((0, 1), (-1, 0)), "N": ((-1, 0), (0, -1)), "W": ((0, -1), (1, 0)), "S": ((1, 0), (0, 1))}[J["plot"].get("facing", "E")]
     def zone_xy(z):
-        ns = {"N": 2.5, "S": 0.5, "": 1.5}; ew = {"E": 0.5, "W": 2.5, "": 1.5}
-        n_ = "N" if "N" in z else "S" if "S" in z else ""; e_ = "E" if "E" in z else "W" if "W" in z else ""
-        fx, fy = spec.get("axis", {"N": "+x", "E": "-y"})["N"], None
-        return (Wp * ns[n_] / 3, Dp * ew[e_] / 3) if spec.get("axis_mode", "E") == "E" else (Wp / 2, Dp / 2)
+        e = 1 if "E" in z else -1 if "W" in z else 0; n_ = 1 if "N" in z else -1 if "S" in z else 0
+        (ux, uy) = FAC; fx = e * ux[0] + n_ * ux[1]; fy = e * uy[0] + n_ * uy[1]
+        return (Wp / 2 * (1 + fx * 2 / 3), Dp / 2 * (1 + fy * 2 / 3))
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", os.path.join(wd, "video.mp4")], stdin=subprocess.PIPE)
     sfx = []  # (t, kind)
@@ -204,7 +219,12 @@ def compose(spec, wd, out):
         elif t < T["walls"][1]:
             a = T["walls"][0] + 0.3; k = int(clamp((t - a) / (NR / FPS)) * (NR - 1))
             base = plate("rise%03d" % k).copy() if t < a + NR / FPS else plate("walls").copy()
-            readout = ("BUILT-UP", f"{int(J['area']['builtup_enclosed_sqft'] * ease((t - a) / 2.0)):,} SQ FT")
+            readout = ("BUILT-UP", f"{int((J['area']['levels'][0]['builtup_sqft'] if spec.get('ff') else J['area']['builtup_enclosed_sqft']) * ease((t - a) / 2.0)):,} SQ FT", "GROUND FLOOR" if spec.get("ff") else "")
+        elif "upper" in T and t < T["upper"][1]:
+            a = T["upper"][0] + 0.2; NLf = plate.NL; k = int(clamp((t - a) / (NLf / FPS)) * (NLf - 1))
+            base = plate("lift%03d" % k).copy() if t < a + NLf / FPS else plate("lift%03d" % (NLf - 1)).copy()
+            lv = J["area"]["levels"]
+            readout = ("BUILT-UP", f"{int(lv[0]['builtup_sqft'] + lv[1]['builtup_sqft'] * ease((t - a) / 1.6)):,} SQ FT", "G + 1")
         elif t < T["life"][1]:
             a = T["life"][0] + 0.2; k = int(clamp((t - a) / (NF / FPS)) * (NF - 1))
             base = plate("furn%03d" % k).copy() if t < a + NF / FPS else plate("day").copy()
@@ -281,6 +301,17 @@ def compose(spec, wd, out):
                     if abs(t - tt) < 0.5 / FPS: sfx.append((t, "tink"))
                     al = int(255 * ease((t - tt) / (4 / FPS))); p = cam(x, y, 3300)
                     chip(od, p, lab, F(MONO, 26, b"Bold"), INK, PAPER, alpha=al)
+        if "upper" in T and T["upper"][0] <= t < T["upper"][1]:
+            a = T["upper"][0] + 0.2; NLf = plate.NL
+            if abs(t - (a + 0.45 * NLf / FPS)) < 0.5 / FPS: sfx.append((t, "sweep"))
+            if abs(t - (a + 0.1)) < 0.5 / FPS: sfx.append((t, "thud"))
+            if t > a + NLf / FPS + 0.2:
+                for k, tg in enumerate(spec["ff_tags"]):
+                    x, y, z, lab = tg; tt = a + NLf / FPS + 0.2 + k * 0.55
+                    if t < tt: continue
+                    if abs(t - tt) < 0.5 / FPS: sfx.append((t, "tink"))
+                    al = int(255 * ease((t - tt) / (4 / FPS))); p = cam(x, y, z)
+                    chip(od, p, lab, F(MONO, 26, b"Bold"), ACC if k == 0 else INK, PAPER, alpha=al)
         if T["life"][0] <= t < T["life"][1]:
             a = T["life"][0] + 0.2
             if abs(t - a) < 0.5 / FPS: sfx.append((t, "drop"))
@@ -289,7 +320,7 @@ def compose(spec, wd, out):
                     tt = a + NF / FPS + 0.3 + k * 0.6
                     if t < tt: continue
                     if abs(t - tt) < 0.5 / FPS: sfx.append((t, "tink"))
-                    al = int(255 * ease((t - tt) / (4 / FPS))); p = cam(x, y, 3300)
+                    al = int(255 * ease((t - tt) / (4 / FPS))); p = cam(x, y, LZ[k] if (LZ := spec.get("life_z")) else 3300)
                     chip(od, p, lab, F(MONO, 26, b"Bold"), ACC, PAPER, alpha=al)
         if T["light"][0] <= t < T["light"][1] and abs(t - (T["light"][0] + 1.2)) < 0.5 / FPS: sfx.append((t, "sweep"))
         base = Image.alpha_composite(base.convert("RGBA"), ov).convert("RGB")
@@ -315,7 +346,7 @@ def compose(spec, wd, out):
             im = elev_im[st]; s_ = 1.0 + 0.02 * ((t - a - 0.4 - k * per) / per)
             im2 = im.resize((int(im.width * s_), int(im.height * s_)), Image.BICUBIC)
             wipe = clamp((t - a - 0.4 - k * per) / 0.25) if t > a + 0.4 else ease((t - a) / 0.4)
-            ex, ey = (W - im2.width) // 2, 560 - im2.height // 2
+            ex, ey = (W - im2.width) // 2, (585 if spec.get("ff") else 560) - im2.height // 2
             if wipe < 1:
                 mask = Image.new("L", im2.size, 0); ImageDraw.Draw(mask).rectangle([0, 0, im2.width * wipe, im2.height], fill=255)
                 if k > 0: ui.alpha_composite(elev_im[styles[k - 1]].resize(im2.size), (ex, ey))

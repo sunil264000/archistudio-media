@@ -91,7 +91,9 @@ def paint(ob, night):
 def build(J, sc):
     W, D = J["plot"]["W"], J["plot"]["D"]
     Pl = J["plinth"]
-    objs = {"walls": [], "floors": [], "furn": [], "glass": [], "people": [], "slab": [], "site": []}
+    objs = {"walls": [], "floors": [], "furn": [], "glass": [], "people": [], "slab": [], "site": [], "stair": [],
+            "ffwalls": [], "ffglass": [], "fffloor": [], "fffurn": [], "ffpeople": []}
+    FTF = J.get("ftf", 3150); NL = J.get("levels", 1)
     # ground + road strip (road along y<0 = front)
     bm = bmesh.new(); tri_mesh(bm, box(-1500, -4600, W + 1500, D + 1500), -80, 0)
     objs["site"].append(mkobj("ground", bm, sc, json.dumps({"0": PAL[0]["ground"], "1": PAL[1]["ground"]})))
@@ -103,46 +105,75 @@ def build(J, sc):
         objs["slab"].append(mkobj("plinth", bm, sc, json.dumps({"0": PAL[0]["plinth"], "1": PAL[1]["plinth"]})))
     # floors per room
     for r in J["rooms"]:
+        lv = r.get("level", 0); z = Pl + lv * FTF
         for pg in r["poly"]:
-            bm = bmesh.new(); tri_mesh(bm, Polygon(pg["ext"], pg["holes"]), Pl, Pl + 8, side=False)
+            bm = bmesh.new(); tri_mesh(bm, Polygon(pg["ext"], pg["holes"]), z, z + 8, side=False)
             ob = mkobj("floor_" + r["key"], bm, sc, json.dumps({"0": FLOOR[0].get(r["kind"], "#F3EFE8"), "1": FLOOR[1].get(r["kind"], "#2E353E")}))
-            objs["floors"].append(ob)
+            ob["z0"] = z
+            objs["floors" if lv == 0 else "fffloor"].append(ob)
+    for fs in J.get("floor_slabs", []):   # FF slab with stair void (sits under the FF floors)
+        for pg in fs["polys"]:
+            bm = bmesh.new(); tri_mesh(bm, Polygon(pg["ext"], pg["holes"]), Pl + fs["z"], Pl + fs["z"] + fs["t"] - 2, bottom=True)
+            ob = mkobj("ffslab", bm, sc, json.dumps({"0": PAL[0]["plinth"], "1": PAL[1]["plinth"]})); ob["z0"] = Pl + fs["z"]
+            objs["fffloor"].append(ob)
+    st = J["extras"].get("stair")
+    if NL > 1 and st and st.get("treads") and not st.get("future"):
+        R = st["riser"]
+        for i, t_ in enumerate(st["treads"]):
+            bm = bmesh.new(); tri_mesh(bm, box(t_[0] + 4, t_[1] + 2, t_[2] - 4, t_[3] - 2), Pl, Pl + (i + 1) * R, bottom=False)
+            ob = mkobj("step%02d" % i, bm, sc, json.dumps({"0": "#F7F3EC", "1": "#323942"})); ob["i"] = i
+            objs["stair"].append(ob)
     # walls: strips along y (front -> back) so they can rise in a wave
     NS = 6; edges = [D * i / NS for i in range(NS + 1)]
     for si in range(NS):
         bm = bmesh.new(); any_ = False
         cut = box(-1e5, edges[si], 1e5, edges[si + 1])
         for band in J["wall_bands"]:
-            if band["z0"] >= WALLTOP: continue
+            if band.get("level", 0) != 0 or band["z0"] >= WALLTOP: continue
             U = unary_union([Polygon(p["ext"], p["holes"]).buffer(0) for p in band["polys"]]).intersection(cut)
             if U.is_empty: continue
             tri_mesh(bm, U, Pl + band["z0"], Pl + min(band["z1"], WALLTOP)); any_ = True
         if any_:
             ob = mkobj("walls_%d" % si, bm, sc); ob["strip"] = si; objs["walls"].append(ob)
+        # first-floor walls (same strips, cut at FFL + WALLTOP)
+        bm = bmesh.new(); any_ = False
+        for band in J["wall_bands"]:
+            if band.get("level", 0) != 1 or band["z0"] >= FTF + WALLTOP: continue
+            U = unary_union([Polygon(p["ext"], p["holes"]).buffer(0) for p in band["polys"]]).intersection(cut)
+            if U.is_empty: continue
+            tri_mesh(bm, U, Pl + band["z0"], Pl + min(band["z1"], FTF + WALLTOP)); any_ = True
+        if any_:
+            ob = mkobj("ffwalls_%d" % si, bm, sc); ob["strip"] = si; ob["z0"] = Pl + FTF; objs["ffwalls"].append(ob)
     # glass panes in windows (thin, centred in wall)
     for o in J["openings"]:
         if o["kind"] != "window": continue
         (xa, ya), (xb, yb) = o["a"], o["b"]
-        t = 40
+        t = 40; lv = o.get("level", 0); zb = Pl; ztop = lv * FTF + WALLTOP   # opening sill/head are absolute (above plinth)
+        if o["sill"] >= ztop: continue
         g = box(min(xa, xb) - (t if xa == xb else 0), min(ya, yb) - (t if ya == yb else 0), max(xa, xb) + (t if xa == xb else 0), max(ya, yb) + (t if ya == yb else 0))
-        bm = bmesh.new(); tri_mesh(bm, g, Pl + o["sill"], Pl + o["head"], bottom=True)
-        ob = mkobj("glass_" + o["tag"], bm, sc, kind="glass"); ob["strip"] = int(min(ya, yb) / D * 6) if True else 0
-        objs["glass"].append(ob)
+        bm = bmesh.new(); tri_mesh(bm, g, zb + o["sill"], zb + min(o["head"], ztop), bottom=True)
+        ob = mkobj("glass_" + o["tag"], bm, sc, kind="glass"); ob["strip"] = min(5, int(min(ya, yb) / D * 6)); ob["z0"] = Pl + lv * FTF
+        objs["glass" if lv == 0 else "ffglass"].append(ob)
     # furniture
-    for f in J["furniture"]:
+    for f, lv in [(f, 0) for f in J["furniture"]] + [(f, 1) for f in J.get("furniture_ff", [])]:
         it = f[1]
         if it[0] != "rect": continue
+        zf = Pl + lv * FTF
         x0, y0, x1, y1 = it[1]; lab = str(it[2]) if len(it) > 2 else ""
-        h = 550 if ("BED" in lab or "DOUBLE" in lab) else 2100 if "WARDROBE" in lab else 850 if "COUNTER" in lab else 750 if ("TABLE" in lab or "DINING" in lab or "STUDY" in lab) else 420 if "SOFA" in lab else 500 if "TV" in lab else 400 if "WC" in lab else 850 if "BASIN" in lab else 30 if "SHOWER" in lab else 1800 if "SHELF" in lab else 550
-        bm = bmesh.new(); tri_mesh(bm, box(x0 + 30, y0 + 30, x1 - 30, y1 - 30), Pl + 8, Pl + 8 + h, bottom=True)
-        tc = {"0": "#C9A27E", "1": "#5B4A3C"} if ("BED" in lab or "DOUBLE" in lab or "SOFA" in lab) else {"0": "#9DAF8A", "1": "#4A5644"} if ("WARDROBE" in lab or "TV" in lab) else {"0": "#FFFFFF", "1": "#3A424C"}
-        ob = mkobj("furn", bm, sc, json.dumps(tc), kind="furn"); ob["h"] = h; objs["furn"].append(ob)
+        h = 550 if ("BED" in lab or "DOUBLE" in lab or "QUEEN" in lab) else 2100 if "WARDROBE" in lab else 850 if "COUNTER" in lab else 750 if ("TABLE" in lab or "DINING" in lab or "STUDY" in lab) else 420 if "SOFA" in lab else 500 if "TV" in lab else 400 if "WC" in lab else 850 if "BASIN" in lab else 30 if "SHOWER" in lab else 1800 if "SHELF" in lab else 550
+        bm = bmesh.new(); tri_mesh(bm, box(x0 + 30, y0 + 30, x1 - 30, y1 - 30), zf + 8, zf + 8 + h, bottom=True)
+        tc = {"0": "#C9A27E", "1": "#5B4A3C"} if ("BED" in lab or "DOUBLE" in lab or "SOFA" in lab or "QUEEN" in lab) else {"0": "#9DAF8A", "1": "#4A5644"} if ("WARDROBE" in lab or "TV" in lab) else {"0": "#FFFFFF", "1": "#3A424C"}
+        ob = mkobj("furn", bm, sc, json.dumps(tc), kind="furn"); ob["h"] = h; objs["furn" if lv == 0 else "fffurn"].append(ob)
     # car (accent)
     car = J["extras"].get("car")
     if car:
         x0, y0, x1, y1 = car
         bm = bmesh.new(); tri_mesh(bm, box(x0, y0, x1, y1), 150, 800, bottom=True); tri_mesh(bm, box(x0 + 150, y0 + 900, x1 - 150, y1 - 900), 800, 1350)
         ob = mkobj("car", bm, sc, kind="accent"); objs["furn"].append(ob); ob["h"] = 0
+    for bk in J["extras"].get("bikes", []):
+        x0, y0, x1, y1 = bk
+        bm = bmesh.new(); tri_mesh(bm, box(x0 + 250, y0 + 200, x1 - 250, y1 - 200), 250, 900, bottom=True)
+        ob = mkobj("bike", bm, sc, kind="accent"); objs["furn"].append(ob); ob["h"] = 0
     ramp = J["extras"].get("ramp")
     if ramp:
         x0, y0, x1, y1 = ramp["box"]
@@ -153,13 +184,14 @@ def build(J, sc):
     # people: 5 silhouettes (capsule-ish prisms) in open areas
     spots = []
     for r in J["rooms"]:
-        if r["kind"] in ("hab", "open", "circ", "kitchen") and len(spots) < 6:
-            c = Polygon(r["poly"][0]["ext"], r["poly"][0]["holes"]).representative_point(); spots.append((c.x, c.y))
-    for i, (cx, cy) in enumerate(spots[:6]):
-        bm = bmesh.new()
-        tri_mesh(bm, Polygon([(cx + 180 * math.cos(a), cy + 180 * math.sin(a)) for a in [k * math.pi / 6 for k in range(12)]]), Pl + 8, Pl + 1450, bottom=True)
-        tri_mesh(bm, Polygon([(cx + 110 * math.cos(a), cy + 110 * math.sin(a)) for a in [k * math.pi / 6 for k in range(12)]]), Pl + 1500, Pl + 1720, bottom=True)
-        objs["people"].append(mkobj("person", bm, sc, kind="people"))
+        if r["kind"] in ("hab", "open", "circ", "kitchen") and len([s_ for s_ in spots if s_[2] == r.get("level", 0)]) < 4:
+            c = Polygon(r["poly"][0]["ext"], r["poly"][0]["holes"]).representative_point(); spots.append((c.x, c.y, r.get("level", 0)))
+    for i, (cx, cy, lv) in enumerate(spots[:8]):
+        bm = bmesh.new(); zp = Pl + lv * FTF
+        tri_mesh(bm, Polygon([(cx + 180 * math.cos(a), cy + 180 * math.sin(a)) for a in [k * math.pi / 6 for k in range(12)]]), zp + 8, zp + 1450, bottom=True)
+        tri_mesh(bm, Polygon([(cx + 110 * math.cos(a), cy + 110 * math.sin(a)) for a in [k * math.pi / 6 for k in range(12)]]), zp + 1500, zp + 1720, bottom=True)
+        ob = mkobj("person", bm, sc, kind="people"); ob["z0"] = zp
+        objs["people" if lv == 0 else "ffpeople"].append(ob)
     return objs
 
 
@@ -169,7 +201,7 @@ def setup_cam(J, sc, scale):
     cam_d.type = 'ORTHO'; cam_d.ortho_scale = scale; cam_d.clip_start = 1; cam_d.clip_end = 200
     cam_d.shift_y = float(os.environ.get("REEL_SHIFTY", "-0.10"))
     cam.rotation_euler = (math.radians(55), 0, math.radians(-135 + 180))
-    tgt = mathutils.Vector((W / 2 * M, D / 2 * M, 1.0)); d = mathutils.Vector((0, 0, 1)); d.rotate(cam.rotation_euler)
+    tgt = mathutils.Vector((W / 2 * M, D / 2 * M, float(os.environ.get("REEL_TZ", "1.0")))); d = mathutils.Vector((0, 0, 1)); d.rotate(cam.rotation_euler)
     cam.location = tgt + d * 60
     return cam
 
@@ -233,6 +265,25 @@ def main():
             ob.hide_render = loc <= 0.001
             ob.location.z = (1 - loc) ** 3 * 0.9
         for ob in objs["people"]: ob.hide_render = not st.get("people", 0)
+        # stair: steps appear with the walls (stair = fraction of steps shown)
+        sf = st.get("stair", 1.0 if st.get("walls", 1.0) not in (0, 0.0) else 0.0)
+        for ob in objs["stair"]: ob.hide_render = ob["i"] >= sf * len(objs["stair"]) - 1e-6
+        # first floor: "ff" = 0 hidden / 1 shown, "ffoff" = extra lift (mm) for the exploded view, "ffwalls" = wall rise 0..1
+        ffon = st.get("ff", 0); off = st.get("ffoff", 0) * M
+        fw = st.get("ffwalls", 1.0)
+        for ob in objs["fffloor"]:
+            ob.hide_render = not ffon; ob.location.z = off
+        for ob in objs["ffwalls"] + objs["ffglass"]:
+            f = fw if isinstance(fw, (int, float)) else fw[min(ob["strip"], len(fw) - 1)]
+            f = max(0.001, min(1.0, f)); ob.hide_render = (not ffon) or f <= 0.0011
+            ob.scale.z = f; ob.location.z = ob["z0"] * M * (1 - f) + off
+        fft = st.get("fffurn", 0)
+        for i, ob in enumerate(objs["fffurn"]):
+            loc = max(0.0, min(1.0, fft * 1.6 - i * 0.6 / max(1, len(objs["fffurn"]))))
+            ob.hide_render = (not ffon) or loc <= 0.001
+            ob.location.z = (1 - loc) ** 3 * 0.9 + off
+        for ob in objs["ffpeople"]:
+            ob.hide_render = not (ffon and st.get("people", 0)); ob.location.z = off
         for ob in objs["floors"]: ob.hide_render = not st.get("floors", 1)
         for ob in objs["slab"]: ob.hide_render = not st.get("slab", 1)
         cam.data.ortho_scale = float(os.environ.get("REEL_ORTHO", "33")) / st.get("scale", 1.0)
