@@ -43,3 +43,19 @@
 - 2026-12-10 07:40 IST · db08 boost v1 done (new id 461760121); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, no hook text at 0.0 s; brief existed
 - 2026-12-10 07:40 IST · NOTE caption already boost-format at creation, no update needed, video NOT yet checked (next run: video pass only): vs01 461537722, promo01 461537740, vs02 461538936, b3002 461473206, p3d02 461481741, vs03 461538953, q07b trial 461538973, mf04 461538990, mf05 461539015
 - 2026-12-10 07:40 IST · NOTE q09/q11/q13 (Dec 16/18/20 14:00) are Metricool DRAFTS with old captions/handle: left untouched
+- 2026-12-10 13:45 IST · p3d03 boost v1 done (new id 462002540); caption already boost-format (kept); video FIXED: peak +0.2 dBFS -> -2.3 (-14.7 LUFS), raw @8fc9413; hook f1 ok
+- 2026-12-10 13:45 IST · b3004 boost v1 done (new id 462002699); caption already boost-format (kept); video FIXED: peak -0.2 -> -2.0 dBFS (-14.6 LUFS), raw @8fc9413; hook f1 ok
+- 2026-12-10 13:45 IST · b3003 boost v1 done (no update needed: caption/title/tags already boost-format); video pass (hook f1, -13.7 LUFS, -3.0 dBFS)
+- 2026-12-10 13:45 IST · mf08 boost v1 done (new id 462003078); value line, primary CTA first, topic hashtags (#windowsize #ventilation), shorter YT title; video pass (hook f1, -14.9 LUFS)
+- 2026-12-10 13:45 IST · mf09 boost v1 done (new id 462003583); value line, primary CTA first, #roomsize #houseplan; video pass (hook f1, -15.0 LUFS)
+- 2026-12-10 13:45 IST · mf10 boost v1 done (new id 462003595); value line, primary CTA first, #msand; keyword-first YT title; video pass (hook f1, -15.0 LUFS)
+- 2026-12-10 13:45 IST · mf11 boost v1 done (new id 462003606); value line, primary CTA first, #architectsact, tags end 'the arch studio'; video pass (hook f1, -14.9 LUFS)
+- 2026-12-10 13:45 IST · ae08 boost v1 done (new id 462004608); full rewrite (value lines, SEND first, shop line, 5 hashtags, YT 'Deewar Mein Neeche Seelan Kyun?', 13 tags); video BLOCKED: voiced final only on Metricool/EL (gen not on flow Olj3bTSnUzhivNfzvIKX); master ae08_silent shows white frame at 0.0 s + end card FOLLOW @strugglingarchistudent -> main lane: fetch final, tools/fix_endcard.py ae08, then quality swaps media; brief + research written
+- 2026-12-10 13:45 IST · q16 boost v1 done (new id 462004867); value line, YT 'Brutalism, Gothic Ya Art Deco?', 15 tags; video pass (hook f1, -14.3 LUFS, facts re-checked); brief written
+- 2026-12-10 13:45 IST · dd10 boost v1 done (new id 462004878); value line, shop line, #cavitywall, keyword YT title + 14 tags; video pass (v2 cold open hook f1, -14.7 LUFS); brief written
+- 2026-12-10 13:45 IST · db09 boost v1 done (new id 462005174); value lines, SAVE first, #siteplan; video BLOCKED (partial): final mp4 only on Metricool, no overlay in repo; brief existed
+- 2026-12-10 13:45 IST · dd08 boost v1 done (new id 462017265); video FIXED: old v1 (grey partial title at 0.0 s) re-rendered with v2 cold open (hook 'Zameen ke paas ye beam kyun daalte hain?' frame 1), labels above end card, -15.2 LUFS -2.8 dBFS, raw @477d237; thumbnail kept; brief written
+- 2026-12-10 13:45 IST · dd09 boost v1 done (new id 462017277); video FIXED: same v1 -> v2 cold open re-render (hook frame 1), -14.9 LUFS -2.7 dBFS, raw @477d237; thumbnail kept; brief written
+- 2026-12-10 13:45 IST · video-only pass on earlier boost-format posts: vs01 vs02 vs03 promo01 q07b b3002 p3d02 mf04 mf05 PASS (hook f1, handle ok, -14.7..-15.3 LUFS)
+- 2026-12-10 13:45 IST · NOTE pp01 (Dec 13 19:00), gn01 trial (Dec 16), es01 (Dec 20): studio format; frame 0.0 s shows the model/0-6 counter only, hook text lands at ~0.5 s ('30x40 East.', 'Naksha matlab', 'Ek plan.') -> studio lane: put the hook line on frame 1; captions already boost-format (not changed); audio ok (-14.0..-14.2 LUFS)
+- 2026-12-10 13:45 IST · NEXT: db10 (461748289 Dec 23 17:00), db11 (461749657 Dec 24 17:00), then Dec 25+ posts; drafts q09/q11/q13/q15/q17 untouched
