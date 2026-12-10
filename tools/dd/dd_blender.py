@@ -39,7 +39,7 @@ def brickmat():
     nt.links.new(t.outputs["Fac"], bump.inputs["Height"]); nt.links.new(bump.outputs[0], b.inputs["Normal"])
     return m
 if WB:
-    for k in ("brick", "concrete", "concrete_dark", "concrete_light", "floor", "dpc", "soil", "glass", "steel", "rebar", "brick_plain", "tile_white", "granite", "wood"): M[k] = texmat(k)
+    for k in ("brick", "concrete", "concrete_dark", "concrete_light", "floor", "dpc", "soil", "glass", "steel", "rebar", "brick_plain", "tile_white", "granite", "wood", "chem"): M[k] = texmat(k)
 else:
     M["brick"] = brickmat()
     M["dpc"] = L.mat("dpc", (0.08, 0.10, 0.14), 0.35, noise=0.2, scale=40, emit=((1.0, 0.62, 0.10), 0.0))
@@ -47,6 +47,7 @@ else:
     M["tile_white"] = L.mat("tile_white", (0.50, 0.74, 0.92), 0.18, noise=0.04, scale=20)   # glazed wall tile (dd13)
     M["granite"] = L.mat("granite", (0.66, 0.44, 0.26), 0.25, noise=0.35, scale=60)        # dark skirting (dd13)
     M["wood"] = L.mat("wood", (0.50, 0.30, 0.15), 0.5, noise=0.3, scale=30)                 # timber frame (dd16)
+    M["chem"] = L.mat("chem", (0.10, 0.62, 0.48), 0.45, noise=0.25, scale=40)               # chemically treated soil barrier (dd17)
     L.plane(40, 40, L.mat("bg", (0.035, 0.04, 0.05), 0.9), z=-1.01)
 # ground line: thin translucent-looking strip at ground level behind the section
 

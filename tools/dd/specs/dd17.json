@@ -1,0 +1,368 @@
+{
+ "id": "dd17",
+ "ep": 17,
+ "title": [
+  "ANTI-TERMITE:",
+  "NEEV MEIN DEEMAK KA TAALA"
+ ],
+ "hook": "Darwaze mein deemak? Raasta neeche se hai",
+ "end": [
+  "Neeche se upar tak lagatar barrier,",
+  "treated mitti ko todo mat"
+ ],
+ "next": "Kal: Expansion joint",
+ "comment": "Tumhare ghar ki neev mein anti-termite hua tha? Haan / Na / Pata nahi likho 👇",
+ "len_x": 1.6,
+ "ground_z": 0.0,
+ "layers": [
+  {
+   "name": "trench",
+   "label": "1 · Trench: neeche + sides (~30 cm)",
+   "parts": [
+    [
+     -0.8,
+     0.8,
+     -0.5,
+     0.5,
+     -1.035,
+     -1.0
+    ],
+    [
+     -0.8,
+     0.8,
+     -0.5,
+     -0.46499999999999997,
+     -1.0,
+     -0.7
+    ],
+    [
+     -0.8,
+     0.8,
+     0.46499999999999997,
+     0.5,
+     -1.0,
+     -0.7
+    ]
+   ],
+   "y": [
+    -0.5,
+    0.5
+   ],
+   "z": [
+    -1.035,
+    -0.7
+   ],
+   "mat": "chem",
+   "key": true
+  },
+  {
+   "name": "pcc",
+   "label": "PCC (dawa sookhne ke baad)",
+   "y": [
+    -0.45,
+    0.45
+   ],
+   "z": [
+    -1.0,
+    -0.9
+   ],
+   "mat": "concrete_dark"
+  },
+  {
+   "name": "f1",
+   "label": "Footing + plinth deewar",
+   "y": [
+    -0.345,
+    0.345
+   ],
+   "z": [
+    -0.9,
+    -0.6
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "f2",
+   "label": "",
+   "y": [
+    -0.23,
+    0.23
+   ],
+   "z": [
+    -0.6,
+    -0.3
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "plinth",
+   "label": "",
+   "y": [
+    -0.172,
+    0.172
+   ],
+   "z": [
+    -0.3,
+    0.45
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "film",
+   "label": "2 · Deewar se lagi mitti (dono taraf)",
+   "parts": [
+    [
+     -0.8,
+     0.8,
+     -0.38,
+     -0.345,
+     -0.9,
+     -0.6
+    ],
+    [
+     -0.8,
+     0.8,
+     0.345,
+     0.38,
+     -0.9,
+     -0.6
+    ],
+    [
+     -0.8,
+     0.8,
+     -0.265,
+     -0.23,
+     -0.6,
+     -0.3
+    ],
+    [
+     -0.8,
+     0.8,
+     0.23,
+     0.265,
+     -0.6,
+     -0.3
+    ],
+    [
+     -0.8,
+     0.8,
+     -0.207,
+     -0.172,
+     -0.3,
+     0.0
+    ],
+    [
+     -0.8,
+     0.8,
+     0.172,
+     0.207,
+     -0.3,
+     0.0
+    ]
+   ],
+   "y": [
+    -0.38,
+    0.38
+   ],
+   "z": [
+    -0.9,
+    0.0
+   ],
+   "mat": "chem",
+   "key": true
+  },
+  {
+   "name": "soil",
+   "label": "",
+   "parts": [
+    [
+     -0.8,
+     0.8,
+     -0.95,
+     -0.38,
+     -0.9,
+     -0.6
+    ],
+    [
+     -0.8,
+     0.8,
+     0.38,
+     0.95,
+     -0.9,
+     -0.6
+    ],
+    [
+     -0.8,
+     0.8,
+     -0.95,
+     -0.265,
+     -0.6,
+     -0.3
+    ],
+    [
+     -0.8,
+     0.8,
+     0.265,
+     0.95,
+     -0.6,
+     -0.3
+    ],
+    [
+     -0.8,
+     0.8,
+     -0.95,
+     -0.207,
+     -0.3,
+     0.0
+    ],
+    [
+     -0.8,
+     0.8,
+     0.207,
+     0.95,
+     -0.3,
+     0.0
+    ]
+   ],
+   "y": [
+    -0.95,
+    0.95
+   ],
+   "z": [
+    -0.9,
+    0.0
+   ],
+   "mat": "soil"
+  },
+  {
+   "name": "fill",
+   "label": "",
+   "y": [
+    0.172,
+    0.95
+   ],
+   "z": [
+    0.0,
+    0.25
+   ],
+   "mat": "soil"
+  },
+  {
+   "name": "ptop",
+   "label": "3 · Plinth filling ka top",
+   "y": [
+    0.172,
+    0.95
+   ],
+   "z": [
+    0.25,
+    0.28500000000000003
+   ],
+   "mat": "chem",
+   "key": true
+  },
+  {
+   "name": "floor",
+   "label": "Floor (barrier ke upar)",
+   "y": [
+    0.172,
+    0.95
+   ],
+   "z": [
+    0.28500000000000003,
+    0.45
+   ],
+   "mat": "floor"
+  },
+  {
+   "name": "wall",
+   "label": "",
+   "y": [
+    -0.115,
+    0.115
+   ],
+   "z": [
+    0.45,
+    1.5
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "perim",
+   "label": "4 · Bahar perimeter (ghar banne ke baad)",
+   "parts": [
+    [
+     -0.712,
+     -0.688,
+     -0.3,
+     -0.276,
+     -0.3,
+     0.0
+    ],
+    [
+     -0.43199999999999994,
+     -0.4079999999999999,
+     -0.3,
+     -0.276,
+     -0.3,
+     0.0
+    ],
+    [
+     -0.1519999999999999,
+     -0.1279999999999999,
+     -0.3,
+     -0.276,
+     -0.3,
+     0.0
+    ],
+    [
+     0.1280000000000001,
+     0.15200000000000014,
+     -0.3,
+     -0.276,
+     -0.3,
+     0.0
+    ],
+    [
+     0.40800000000000014,
+     0.43200000000000016,
+     -0.3,
+     -0.276,
+     -0.3,
+     0.0
+    ],
+    [
+     0.6880000000000002,
+     0.7120000000000002,
+     -0.3,
+     -0.276,
+     -0.3,
+     0.0
+    ],
+    [
+     -0.8,
+     0.8,
+     -0.95,
+     -0.207,
+     -0.06,
+     0.0
+    ]
+   ],
+   "y": [
+    -0.95,
+    -0.172
+   ],
+   "z": [
+    -0.3,
+    0.0
+   ],
+   "mat": "chem",
+   "key": true
+  }
+ ],
+ "sources": [
+  "IS 6313 (Part 2):2001 Anti-termite measures in buildings, pre-constructional chemical treatment: Cl 6.1 barrier complete and continuous under the whole structure; 6.2 start when trenches are ready for mass concrete, lay concrete only after the chemical has soaked in and the surface is dry, not in rain or wet soil; 6.3 treated barrier not to be disturbed, restore immediately if disturbed; 7.2.1 bottom and sides of excavation (sides up to ~300 mm); 7.2.2 backfill in contact with the foundation walls, both sides; 7.4 top surface of consolidated plinth filling before the sub-grade; 7.6 soil along the external perimeter after the building is complete (current edition IS 6313-2:2022, chemicals and dilutions as per that edition / CIB-registered label)",
+  "brainkart.com 'Specification and tenders: antitermite treatment': same stages (trench bottom + sides 300 mm, backfill rodded at 150 mm, plinth top before sub-base with holes at 150 mm, wall-floor junction channel), barrier not to be disturbed",
+  "infralens.in IS 6313 (Part 2) summary: objective is a continuous chemical barrier around and under the building"
+ ]
+}
