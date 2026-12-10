@@ -1,6 +1,8 @@
 """Extra b30 massing models (added to scenes.SCENES by b30_blender.py). All are simplified 3D illustrations.
 gandhibhawan: Gandhi Bhawan, Panjab University (Pierre Jeanneret with B.P. Mathur): three wings (library, seminar room,
-lecture hall) in a pinwheel around a skylit centre, sharp up-swept roofs read as petals, set in a reflecting pool."""
+lecture hall) in a pinwheel around a skylit centre, sharp up-swept roofs read as petals, set in a reflecting pool.
+govtmuseum: Government Museum and Art Gallery, Chandigarh (Le Corbusier, opened 1968): ~165 ft (50 m) square brick-clad
+block on concrete pilotis, 8 sawtooth roof light shafts, gargoyles front and rear spilling into pools, off-centre SW balcony."""
 import math, bpy, bmesh
 from lib import box, plane, tree, cyl, add, mat
 from scenes import ground, hills
@@ -53,4 +55,42 @@ def gandhibhawan(M):
     return {"hero": ((40, -60, 8), (0, 0, 8), 30)}
 
 
-SCENES = {"gandhibhawan": gandhibhawan}
+def govtmuseum(M):
+    ground(M)
+    C, D, B, G = M["concrete"], M["concrete_dark"], M["brick"], M["glass"]
+    plane(140, 140, M["paving"], z=0.03)
+    S = 50.0; z0, z1 = 4.6, 14.0
+    # ground floor: pilotis grid + recessed glazed / walled core (free circulation under the block)
+    for i in range(5):
+        for j in range(5):
+            x = -20 + 10 * i; y = -20 + 10 * j
+            if abs(x) < 15 and abs(y) < 15: continue
+            cyl(x, y, 0, 0.55, z0, C, verts=24)
+    box(0, 2, 0, 30, 26, z0, G); box(-6, 2, 0, 12, 26.4, z0, D)          # glazed foyer + solid service core
+    box(0, 0, z0 - 0.5, S + 0.6, S + 0.6, 0.5, C)                        # first-floor slab edge
+    box(0, 0, z0, S, S, z1 - z0, B)                                      # brick-tile clad gallery block
+    for k in range(4):                                                   # one large window per elevation + slim aerators
+        a = k * math.pi / 2; ca, sa = round(math.cos(a)), round(math.sin(a))
+        cx, cy = 25.05 * ca, 25.05 * sa
+        box(cx - 6 * sa, cy + 6 * ca, 7.0, 0.3 + 9.7 * abs(sa), 0.3 + 9.7 * abs(ca), 4.2, G)
+        for t in (-18, -15, 13, 16, 19):
+            box(cx + t * sa, cy + t * ca, z0 + 0.8, 0.3 + 0.5 * abs(sa), 0.3 + 0.5 * abs(ca), z1 - z0 - 2.0, D)
+    box(-14, -25.3, 8.6, 9, 1.4, 3.2, D); box(-14, -26.2, 8.4, 10, 2.4, 0.35, C)   # off-centre balcony (south-west face)
+    box(0, 0, z1, S + 0.8, S + 0.8, 0.5, C)                              # roof parapet / slab
+    # 8 sawtooth light shafts across the roof (glazed vertical face, sloped concrete back)
+    for n in range(8):
+        y0 = -24.5 + n * 6.2; y1 = y0 + 5.0
+        prism(f"saw{n}", [(-23.5, y0), (23.5, y0), (23.5, y1), (-23.5, y1)], z1 + 0.5, [z1 + 0.5, z1 + 0.5, z1 + 3.4, z1 + 3.4], C)
+        box(0, y1 + 0.12, z1 + 0.5, 46.6, 0.24, 2.8, G)
+    # rainwater troughs + sculptural gargoyles front and rear, spilling into pools
+    for sgn in (-1, 1):
+        box(8, sgn * 29.5, z1 - 1.8, 3.6, 9.0, 1.8, C)                    # trough projecting ~4.5 m
+        prism(f"garg{sgn}", [(6.2, sgn * 33.2), (9.8, sgn * 33.2), (9.8, sgn * 34.4), (6.2, sgn * 34.4)], z1 - 6.0, [z1 - 0.1] * 4, C)
+        box(8, sgn * 36.0, 0, 16, 8, 0.5, D); box(8, sgn * 36.0, 0, 14.6, 6.6, 0.6, M["water"])
+    for i in range(9):                                                   # trees behind (camera orbits the south side)
+        ang = math.radians(60 + i * 8); tree(75 * math.cos(ang) - 10, 75 * math.sin(ang), 11, 4.5, M["tree"], D)
+    hills(M, y=1800)
+    return {"hero": ((60, -90, 10), (0, 0, 9), 30)}
+
+
+SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum}

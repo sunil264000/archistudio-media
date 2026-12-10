@@ -1,0 +1,57 @@
+{
+ "id": "b3007",
+ "ep": 7,
+ "scene": "govtmuseum",
+ "dur": 26,
+ "name": "Govt Museum & Art Gallery",
+ "place": "Sector 10, Chandigarh · Le Corbusier",
+ "orbit": {
+  "target": [
+   0,
+   0,
+   -3
+  ],
+  "r": 128,
+  "r1": 0.88,
+  "h0": 12,
+  "h1": 62,
+  "a0": -125,
+  "a1": -45,
+  "lens0": 30,
+  "lens1": 32
+ },
+ "hook": [
+  "Museum ka bhi batwara hua!",
+  "1948: Lahore se 40% India"
+ ],
+ "facts": [
+  {
+   "big": "1968",
+   "line": "6 May 1968 ko khula: Dr M.S. Randhawa ki pehal par",
+   "src": "C20 Society · chdmuseum.gov.in (Govt Museum)"
+  },
+  {
+   "big": "165 FT",
+   "line": "Lagbhag 165 x 165 ft ka block, concrete pilotis par utha hua",
+   "src": "C20 Society · Getty Conservation Institute"
+  },
+  {
+   "big": "8 SHAFTS",
+   "line": "Chhat mein 8 sawtooth light shafts: galleries mein naram roshni",
+   "src": "C20 Society · Getty Conservation Institute"
+  },
+  {
+   "big": "GARGOYLE",
+   "line": "Baarish ka paani gargoyles se aage-peeche ke pools mein girta hai",
+   "src": "C20 Society (Bagga & Gera)"
+  },
+  {
+   "big": "40%",
+   "line": "1948: Lahore Central Museum ka ~40% collection India ke hisse aaya",
+   "src": "chdmuseum.gov.in (Govt Museum, Chandigarh)"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Laurie Baker"
+}

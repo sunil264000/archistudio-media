@@ -207,7 +207,7 @@ p3d02,Plan to 3D,2,3BHK 2 toilets 10.8 x 11.7 m (1360 sq ft),"attached + common 
 p3d03,Plan to 3D,3,1BHK 6.3 x 8.4 m (570 sq ft),"~550 sq ft, kitchen min width 1.8 m, ventilation",scheduled,no,2026-12-12 15:30,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/814ee5ac918a5a68b0c2f01245c81ac04349642d/v/p3d03.mp4,MBBL 2016 Table 4.2 + Cl 4.5.1 (advocatetanmoy.com); NBC 2016 via infralens.in,newseries lane; metricool 461955004; -14.7 LUFS; metricool 462002540
 p3d04,Plan to 3D,4,2BHK on 30x40 ft plot,"setbacks + plan on a typical 30x40 site, east entry",scheduled,no,2026-12-13 15:30,Metricool,,,newseries lane; metricool 462362330
 p3d05,Plan to 3D,5,1RK studio 5.1 x 7.2 m (395 sq ft),"one room + kitchen, NBC single room 9.5 m2",scheduled,no,2026-12-14 15:30,Metricool,https://raw.githubusercontent.com/sunil264000/archistudio-media/16905cf/v/p3d05.mp4,MBBL 2016 Table 4.2 (advocatetanmoy); infralens.in NBC 2016; theconstructor.org; pmaymis.gov.in PMAY-U 2.0 FAQ,newseries lane; metricool 462701678; -14.8 LUFS / -1.1 dBTP
-p3d06,Plan to 3D,6,Row house 20x50 ft,"narrow plot, staircase + light well",idea,no,,,,,newseries lane
+p3d06,Plan to 3D,6,Row house 20x50 ft,"narrow plot, staircase + light well",scheduled,no,2026-12-15 15:30,Metricool,,,newseries lane; metricool 463032454
 p3d07,Plan to 3D,7,3BHK duplex ground floor,"stair position, living double height",idea,no,,,,,newseries lane
 p3d08,Plan to 3D,8,Courtyard house (nalukettu style),"central courtyard, verandahs, cross ventilation",idea,no,,,,,newseries lane
 p3d09,Plan to 3D,9,4BHK villa,zoning: public / private / service,idea,no,,,,,newseries lane
