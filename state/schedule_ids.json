@@ -872,7 +872,6 @@
   "Metricool",
   462689233
  ],
-<<<<<<< HEAD
  "b3006": [
   "2026-12-15 10:30",
   "Metricool",
@@ -882,7 +881,7 @@
   "2026-12-14 15:30",
   "Metricool",
   462701678
-=======
+ ],
  "cd27": [
   "2027-01-11 09:00",
   "Metricool",
@@ -892,6 +891,5 @@
   "2026-12-29 17:00",
   "Metricool",
   462713052
->>>>>>> 2982366 (ae15 IIM Ahmedabad: research, brief, script, voice, plates, spec, overlay, pack; cd27 + db16 scheduled)
  ]
 }
