@@ -87,3 +87,17 @@
 - 2026-12-10 23:25 IST · pp02 (462682523 Dec 27 19:00) caption/title/tags already boost-format at creation: boost v1 done (no update); video pass (frame 0 shows model + 880 SQ FT, hook text '20x30.' lands ~0.5 s -> studio lane, same as pp01; -14.1 LUFS)
 - 2026-12-10 23:25 IST · dd15 (461973917 Dec 29 12:00) already boost-format at creation: boost v1 done (no update); video pass (hook f1, -15.0 LUFS)
 - 2026-12-10 23:25 IST · NEXT: Dec 30+ posts (cd15, dd16, q23, ae11, db17, ...); drafts q09/q11/q13/q15/q17 untouched
+- 2026-12-11 03:22 IST · p3d04 boost v1 done (new id 463102978); CTA reordered SAVE -> DXF shop -> SEND (goal SAVES+LEADS); video pass (hook f1, handle ok, -15.0 LUFS); brief exists
+- 2026-12-11 03:22 IST · q08b boost v1 done (no update: trial caption already boost-format, score CTA first, shop line, #architecturequotes); video pass (hook f1, -15.1 LUFS)
+- 2026-12-11 03:22 IST · vs04 boost v1 done (no update: already boost-format, SEND first, 13 tags); video pass (hook f1, handle ok, -14.8 LUFS)
+- 2026-12-11 03:22 IST · b3005 boost v1 done (new id 463103605); YT title 94 -> 85 chars; video pass (hook f1, -14.8 LUFS)
+- 2026-12-11 03:22 IST · p3d05 boost v1 done (no update: SAVE first, shop line, 12 tags); video pass (hook f1, -14.8 LUFS, room 4.87x4.33 carpet = caption 21 m2)
+- 2026-12-11 03:22 IST · q09b boost v1 done (new id 463104054, trial); value line (Built-up = Plot x FAR, Floors = FAR / coverage), shop line, #buildingbylaws; video FIXED: -15.6 -> -14.1 LUFS (raw @4320dad); maths re-checked; minor: all 6 answers are option B; brief q09 written
+- 2026-12-11 03:22 IST · vs05 boost v1 done (no update: already boost-format); video pass (hook f1, handle ok, -14.7 LUFS); brief written
+- 2026-12-11 03:22 IST · b3006 boost v1 done (no update: already boost-format, 12 tags); video pass (hook f1, -14.7 LUFS)
+- 2026-12-11 03:22 IST · promo02 boost v1 done (new id 463103593); primary LEADS line (free sample link in bio) moved first, FC easy pick 1/2/3BHK, YT '| Starter Bundle', 10 -> 14 tags; video pass (hook f1, handle ok, -15.0 LUFS); brief written
+- 2026-12-11 03:22 IST · p3d06 boost v1 done (new id 463104174); 11 -> 13 tags; video pass (hook f1, -14.7 LUFS); brief written
+- 2026-12-11 03:22 IST · q10b boost v1 done (new id 463104160, trial; caption already boost-format); video FIXED: -15.8 -> -14.7 LUFS, peak -1.2 dBFS (raw @d46b9eb); minor: Q4 curing diagram stray 'Ly' label (same as q10)
+- 2026-12-11 03:22 IST · vs06 boost v1 done (new id 463103613); SEND first (goal SHARES), #kailasatemple, YT keyword title '| Ghar Ka Sach Ep 06', 10 -> 14 tags ending 'the arch studio'; video pass (hook f1, truck count-up ends 20,000 = caption, -14.7 LUFS)
+- 2026-12-11 03:22 IST · pp01 / gn01: counted as boost v1 done (captions boost-format at creation, video checked 2026-12-10 13:45; hook-at-0.5 s note stays with studio lane)
+- 2026-12-11 03:22 IST · NEXT: vs07 (463002065 Dec 16 21:00), b3007 (463037619 Dec 16 10:30), then Dec 17+ creation-time posts (vs08, promo03, p3d07?, cd/db/ae/mf new ones) and Dec 30+ (cd15, dd16, q23, ae11, db17 ...); drafts q09/q11/q13/q15/q17 untouched
