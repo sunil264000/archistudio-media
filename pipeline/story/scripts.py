@@ -545,6 +545,17 @@ S["cd26"] = dict(series="CHANDIGARH DECODED", ep=26, title="Neelam theatre: awaa
  ("Matlab building khud bata rahi hai: ye awaaz ka ghar hai.", "[excited] मतलब building खुद बता रही है: ये आवाज़ का घर है।", ["awaaz"]),
  ("Comment karo: Neelam mein kabhi film dekhi hai?", "[warm] Comment करो: Neelam में कभी film देखी है?", ["film"]),
 ])
+S["cd27"] = dict(series="CHANDIGARH DECODED", ep=27, title="Government Museum: partition ka khazana", lines=[
+ ("1948. Lahore museum ka khazana do hisson mein baanta gaya: 60% Pakistan, 40% India.", "[intrigued] उन्नीस सौ अड़तालीस। Lahore museum का ख़ज़ाना दो हिस्सों में बाँटा गया: साठ percent Pakistan, चालीस India।", ["1948.", "khazana"]),
+ ("India ke hisse ki 627 Gandhara murtiyan aakhir Chandigarh pahunchi.", "India के हिस्से की छह सौ सत्ताईस Gandhara मूर्तियाँ आख़िर Chandigarh पहुँचीं।", ["627", "Gandhara"]),
+ ("Par pehle Amritsar, phir Shimla... lagbhag 20 saal tak koi pakka ghar nahi.", "पर पहले Amritsar, फिर Shimla... लगभग बीस साल तक कोई पक्का घर नहीं।", ["20", "ghar"]),
+ ("1968 mein mila: Government Museum, Sector 10. Design Le Corbusier ka, unke sirf teen museums mein se ek.", "उन्नीस सौ अड़सठ में मिला: Government Museum, Sector दस। Design Le Corbusier का, उनके सिर्फ़ तीन museums में से एक।", ["1968", "teen"]),
+ ("Building patle pillars pe uthi hai, neeche khuli jagah.", "Building पतले pillars पे उठी है, नीचे खुली जगह।", ["pillars", "khuli"]),
+ ("Floors ko jodta hai ek lamba ramp: chalte chalte ek floor se doosre floor.", "Floors को जोड़ता है एक लंबा ramp: चलते चलते एक floor से दूसरे floor।", ["ramp:", "chalte"]),
+ ("Roshni chhat ke paas se aati hai, louvers ke saath, taaki murtiyon pe seedhi dhoop na pade.", "रोशनी छत के पास से आती है, louvers के साथ, ताकि मूर्तियों पे सीधी धूप न पड़े।", ["Roshni", "dhoop"]),
+ ("Matlab partition se bacha khazana, aur uske liye Corbusier ka banaya ghar.", "[excited] मतलब partition से बचा ख़ज़ाना, और उसके लिए Corbusier का बनाया घर।", ["khazana,", "ghar."]),
+ ("Comment karo: Sector 10 ka museum dekha hai?", "[warm] Comment करो: Sector दस का museum देखा है?", ["dekha"]),
+])
 S["db15"] = dict(series="DRAWING BASICS", ep=15, title="Bubble diagram se design", lines=[
  ("Plan seedha draw mat karo. Pehle gol gol bubbles banao.", "[intrigued] Plan सीधा draw मत करो। पहले गोल गोल bubbles बनाओ।", ["mat", "bubbles"]),
  ("Ise kehte hain bubble diagram: har room ek circle, bina scale ke.", "इसे कहते हैं bubble diagram: हर room एक circle, बिना scale के।", ["bubble", "scale"]),
@@ -554,6 +565,17 @@ S["db15"] = dict(series="DRAWING BASICS", ep=15, title="Bubble diagram se design
  ("Aur arrows se raasta: entrance se kaun kahan jaayega.", "और arrows से रास्ता: entrance से कौन कहाँ जाएगा।", ["arrows", "entrance"]),
  ("Bubbles sahi baith gaye? Ab unhe rooms mein badlo... plan apne aap banne lagta hai.", "[excited] Bubbles सही बैठ गए? अब उन्हें rooms में बदलो... plan अपने आप बनने लगता है।", ["rooms", "plan"]),
  ("Save karo... agla episode: north arrow aur orientation.", "[warm] Save करो... अगला episode: north arrow और orientation।", ["Save", "north"]),
+])
+S["db16"] = dict(series="DRAWING BASICS", ep=16, title="North arrow: ek chhota arrow, badi baat", lines=[
+ ("Plan sundar bana... par north arrow nahi? Toh plan adhoora hai.", "[intrigued] Plan सुंदर बना... पर north arrow नहीं? तो plan अधूरा है।", ["north", "adhoora"]),
+ ("North arrow batata hai: site pe asli north kis taraf hai.", "North arrow बताता है: site पे असली north किस तरफ है।", ["asli", "north"]),
+ ("Har plan pe lagao: floor plan, site plan, roof plan. Aur ho sake toh north sheet ke upar ki taraf.", "हर plan पे लगाओ: floor plan, site plan, roof plan। और हो सके तो north sheet के ऊपर की तरफ।", ["Har", "upar"]),
+ ("Building tedhi ho toh do north: plan north drawing ke liye, true north asli disha.", "Building टेढ़ी हो तो दो north: plan north drawing के लिए, true north असली दिशा।", ["plan", "true"]),
+ ("Kyun zaroori? Isi se pata chalta hai dhoop kis deewar pe padegi.", "क्यों ज़रूरी? इसी से पता चलता है धूप किस दीवार पे पड़ेगी।", ["dhoop", "deewar"]),
+ ("India mein north wall pe seedhi dhoop lagbhag nahi aati: soft, thandi roshni.", "India में north wall पे सीधी धूप लगभग नहीं आती: soft, ठंडी रोशनी।", ["north", "thandi"]),
+ ("East aur west pe sabse zyada dhoop: wahan chhoti khidkiyan aur shading.", "East और west पे सबसे ज़्यादा धूप: वहाँ छोटी खिड़कियाँ और shading।", ["East", "west"]),
+ ("Ek chhota sa arrow... aur poore ghar ki garmi ka faisla.", "[excited] एक छोटा सा arrow... और पूरे घर की गर्मी का फ़ैसला।", ["arrow...", "garmi"]),
+ ("Save karo... agla episode: roof plan aur terrace slope.", "[warm] Save करो... अगला episode: roof plan और terrace slope।", ["Save", "roof"]),
 ])
 S["ae14"] = dict(series="ARCHITECTURE EXPLAINED", ep=14, title="Aangan: ghar ka natural AC", lines=[
  ("Aangan ke upar sheet daal di... aur ghar pehle se zyada garam ho gaya?", "[intrigued] आँगन के ऊपर sheet डाल दी... और घर पहले से ज़्यादा गरम हो गया?", ["sheet", "garam"]),

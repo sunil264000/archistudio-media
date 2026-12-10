@@ -1,0 +1,72 @@
+{
+ "dur": 50.76,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 47.36,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 8.08,
+   "img": "ig_cd27_split",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 8.08,
+   "t1": 12.68,
+   "img": "ig_cd27_627",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.68,
+   "t1": 18.2,
+   "img": "ig_cd27_journey",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 18.2,
+   "t1": 26.36,
+   "img": "ig_cd27_museum",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.36,
+   "t1": 29.6,
+   "img": "ig_cd27_pilotis",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 29.6,
+   "t1": 34.64,
+   "img": "ig_cd27_ramp",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 34.64,
+   "t1": 39.93,
+   "img": "ig_cd27_light",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 39.93,
+   "t1": 44.85,
+   "img": "ig_cd27_home",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 44.85,
+   "t1": 50.76,
+   "img": "ig_cd27_ask",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": null
+}

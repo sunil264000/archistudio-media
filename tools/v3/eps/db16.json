@@ -1,0 +1,189 @@
+{
+ "series": "Drawing Basics",
+ "ep": 16,
+ "voice_dur": 43.92,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 5.6,
+   "roman": "Plan sundar bana... par north arrow nahi? Toh plan adhoora hai."
+  },
+  {
+   "t0": 5.64,
+   "t1": 9.360000000000001,
+   "roman": "North arrow batata hai: site pe asli north kis taraf hai."
+  },
+  {
+   "t0": 9.4,
+   "t1": 16.12,
+   "roman": "Har plan pe lagao: floor plan, site plan, roof plan. Aur ho sake toh north sheet ke upar ki taraf."
+  },
+  {
+   "t0": 16.16,
+   "t1": 21.740000000000002,
+   "roman": "Building tedhi ho toh do north: plan north drawing ke liye, true north asli disha."
+  },
+  {
+   "t0": 21.78,
+   "t1": 25.96,
+   "roman": "Kyun zaroori? Isi se pata chalta hai dhoop kis deewar pe padegi."
+  },
+  {
+   "t0": 26.0,
+   "t1": 31.48,
+   "roman": "India mein north wall pe seedhi dhoop lagbhag nahi aati: soft, thandi roshni."
+  },
+  {
+   "t0": 31.52,
+   "t1": 36.050000000000004,
+   "roman": "East aur west pe sabse zyada dhoop: wahan chhoti khidkiyan aur shading."
+  },
+  {
+   "t0": 36.09,
+   "t1": 40.06,
+   "roman": "Ek chhota sa arrow... aur poore ghar ki garmi ka faisla."
+  },
+  {
+   "t0": 40.1,
+   "t1": 43.88,
+   "roman": "Save karo... agla episode: roof plan aur terrace slope."
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.59,
+   "head": "NORTH ARROW|BHOOLE?",
+   "size": 110,
+   "y": 300,
+   "ink": true
+  },
+  {
+   "t0": 5.659999999999999,
+   "t1": 9.35,
+   "head": "ASLI NORTH",
+   "sub": "site pe kis taraf?",
+   "size": 160
+  },
+  {
+   "t0": 9.42,
+   "t1": 16.11,
+   "head": "HAR PLAN PE",
+   "sub": "floor · site · roof",
+   "size": 150
+  },
+  {
+   "t0": 16.18,
+   "t1": 21.73,
+   "head": "DO NORTH",
+   "sub": "plan north vs true north",
+   "size": 170
+  },
+  {
+   "t0": 21.8,
+   "t1": 25.95,
+   "head": "DHOOP KAHAN?",
+   "sub": "arrow se pata chalta hai",
+   "size": 150
+  },
+  {
+   "t0": 26.02,
+   "t1": 31.47,
+   "head": "NORTH = SOFT",
+   "sub": "seedhi dhoop lagbhag nahi",
+   "size": 150
+  },
+  {
+   "t0": 31.54,
+   "t1": 36.040000000000006,
+   "head": "EAST · WEST",
+   "sub": "sabse zyada dhoop: shading",
+   "size": 150
+  },
+  {
+   "t0": 36.11000000000001,
+   "t1": 40.050000000000004,
+   "head": "1 ARROW =|GARMI KA FAISLA",
+   "size": 110
+  },
+  {
+   "t0": 40.120000000000005,
+   "t1": 43.870000000000005,
+   "head": "SAVE KARO",
+   "sub": "next: roof plan",
+   "size": 170
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.64,
+   "img": "ig_db16_hook",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 5.64,
+   "t1": 9.4,
+   "img": "ig_db16_true",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 9.4,
+   "t1": 16.16,
+   "img": "ig_db16_every",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 16.16,
+   "t1": 21.78,
+   "img": "ig_db16_two",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 21.78,
+   "t1": 26.0,
+   "img": "ig_db16_sun",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.0,
+   "t1": 31.52,
+   "img": "ig_db16_north",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 31.52,
+   "t1": 36.09,
+   "img": "ig_db16_ew",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 36.09,
+   "t1": 40.1,
+   "img": "ig_db16_pay",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 40.1,
+   "t1": 47.32,
+   "img": "ig_db16_save",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "DB 17",
+  "next_sub": "Roof plan aur terrace slope",
+  "ask": "Plan pe north arrow lagate ho?"
+ }
+}

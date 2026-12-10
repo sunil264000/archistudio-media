@@ -420,6 +420,31 @@ PLANS.update({
    end=dict(next_head="EP 15", next_sub="IIM Ahmedabad: Kahn ki eent", ask="Ghar mein aangan hai?")),
 })
 
+PLANS.update({
+ "cd27": dict(plan=[
+   ("ig_cd27_split", "in_fast", "1948: KHAZANA|BAANTA GAYA", C(size=100, y=300)),
+   ("ig_cd27_627", "in", "# MURTIYAN", C(count=[0, 627], sub="Gandhara, India ke hisse ki", size=150)),
+   ("ig_cd27_journey", "in_slow", "~20 SAAL", C(sub="koi pakka ghar nahi", size=180)),
+   ("ig_cd27_museum", "in", "1968 · SECTOR 10", C(sub="Corbusier ke sirf 3 museums mein se 1", size=120)),
+   ("ig_cd27_pilotis", "in", "PILLARS PE", C(sub="neeche khuli jagah", size=160)),
+   ("ig_cd27_ramp", "in_slow", "RAMP", C(sub="chalte chalte upar", size=200)),
+   ("ig_cd27_light", "in", "UPAR SE ROSHNI", C(sub="louvers: seedhi dhoop nahi", size=120)),
+   ("ig_cd27_home", "in_slow", "KHAZANE KA|GHAR", C(size=140)),
+   ("ig_cd27_ask", "in", "MUSEUM|DEKHA HAI?", C(size=140))],
+   end=dict(next_head="EP 28", next_sub="College of Art: Corbusier ki building", ask="Sector 10 museum dekha hai?")),
+ "db16": dict(plan=[
+   ("ig_db16_hook", "in_fast", "NORTH ARROW|BHOOLE?", C(size=110, y=300, ink=True)),
+   ("ig_db16_true", "in", "ASLI NORTH", C(sub="site pe kis taraf?", size=160)),
+   ("ig_db16_every", "in", "HAR PLAN PE", C(sub="floor · site · roof", size=150)),
+   ("ig_db16_two", "in_slow", "DO NORTH", C(sub="plan north vs true north", size=170)),
+   ("ig_db16_sun", "in", "DHOOP KAHAN?", C(sub="arrow se pata chalta hai", size=150)),
+   ("ig_db16_north", "in", "NORTH = SOFT", C(sub="seedhi dhoop lagbhag nahi", size=150)),
+   ("ig_db16_ew", "in_slow", "EAST · WEST", C(sub="sabse zyada dhoop: shading", size=150)),
+   ("ig_db16_pay", "in", "1 ARROW =|GARMI KA FAISLA", C(size=110)),
+   ("ig_db16_save", "in", "SAVE KARO", C(sub="next: roof plan", size=170))],
+   end=dict(next_head="DB 17", next_sub="Roof plan aur terrace slope", ask="Plan pe north arrow lagate ho?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))

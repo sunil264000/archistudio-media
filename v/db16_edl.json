@@ -1,0 +1,72 @@
+{
+ "dur": 47.32,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 43.92,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 5.64,
+   "img": "ig_db16_hook",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 5.64,
+   "t1": 9.4,
+   "img": "ig_db16_true",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 9.4,
+   "t1": 16.16,
+   "img": "ig_db16_every",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 16.16,
+   "t1": 21.78,
+   "img": "ig_db16_two",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 21.78,
+   "t1": 26.0,
+   "img": "ig_db16_sun",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.0,
+   "t1": 31.52,
+   "img": "ig_db16_north",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 31.52,
+   "t1": 36.09,
+   "img": "ig_db16_ew",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 36.09,
+   "t1": 40.1,
+   "img": "ig_db16_pay",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 40.1,
+   "t1": 47.32,
+   "img": "ig_db16_save",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": null
+}

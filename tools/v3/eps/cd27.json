@@ -1,0 +1,191 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 27,
+ "voice_dur": 47.36,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 8.040000000000001,
+   "roman": "1948. Lahore museum ka khazana do hisson mein baanta gaya: 60% Pakistan, 40% India."
+  },
+  {
+   "t0": 8.08,
+   "t1": 12.64,
+   "roman": "India ke hisse ki 627 Gandhara murtiyan aakhir Chandigarh pahunchi."
+  },
+  {
+   "t0": 12.68,
+   "t1": 18.16,
+   "roman": "Par pehle Amritsar, phir Shimla... lagbhag 20 saal tak koi pakka ghar nahi."
+  },
+  {
+   "t0": 18.2,
+   "t1": 26.32,
+   "roman": "1968 mein mila: Government Museum, Sector 10. Design Le Corbusier ka, unke sirf teen museums mein se ek."
+  },
+  {
+   "t0": 26.36,
+   "t1": 29.560000000000002,
+   "roman": "Building patle pillars pe uthi hai, neeche khuli jagah."
+  },
+  {
+   "t0": 29.6,
+   "t1": 34.6,
+   "roman": "Floors ko jodta hai ek lamba ramp: chalte chalte ek floor se doosre floor."
+  },
+  {
+   "t0": 34.64,
+   "t1": 39.89,
+   "roman": "Roshni chhat ke paas se aati hai, louvers ke saath, taaki murtiyon pe seedhi dhoop na pade."
+  },
+  {
+   "t0": 39.93,
+   "t1": 44.81,
+   "roman": "Matlab partition se bacha khazana, aur uske liye Corbusier ka banaya ghar."
+  },
+  {
+   "t0": 44.85,
+   "t1": 47.32,
+   "roman": "Comment karo: Sector 10 ka museum dekha hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 8.03,
+   "head": "1948: KHAZANA|BAANTA GAYA",
+   "size": 100,
+   "y": 300
+  },
+  {
+   "t0": 8.1,
+   "t1": 12.629999999999999,
+   "head": "# MURTIYAN",
+   "count": [
+    0,
+    627
+   ],
+   "sub": "Gandhara, India ke hisse ki",
+   "size": 150
+  },
+  {
+   "t0": 12.7,
+   "t1": 18.15,
+   "head": "~20 SAAL",
+   "sub": "koi pakka ghar nahi",
+   "size": 180
+  },
+  {
+   "t0": 18.22,
+   "t1": 26.31,
+   "head": "1968 · SECTOR 10",
+   "sub": "Corbusier ke sirf 3 museums mein se 1",
+   "size": 120
+  },
+  {
+   "t0": 26.38,
+   "t1": 29.55,
+   "head": "PILLARS PE",
+   "sub": "neeche khuli jagah",
+   "size": 160
+  },
+  {
+   "t0": 29.62,
+   "t1": 34.59,
+   "head": "RAMP",
+   "sub": "chalte chalte upar",
+   "size": 200
+  },
+  {
+   "t0": 34.660000000000004,
+   "t1": 39.88,
+   "head": "UPAR SE ROSHNI",
+   "sub": "louvers: seedhi dhoop nahi",
+   "size": 120
+  },
+  {
+   "t0": 39.95,
+   "t1": 44.800000000000004,
+   "head": "KHAZANE KA|GHAR",
+   "size": 140
+  },
+  {
+   "t0": 44.870000000000005,
+   "t1": 47.31,
+   "head": "MUSEUM|DEKHA HAI?",
+   "size": 140
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 8.08,
+   "img": "ig_cd27_split",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 8.08,
+   "t1": 12.68,
+   "img": "ig_cd27_627",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 12.68,
+   "t1": 18.2,
+   "img": "ig_cd27_journey",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 18.2,
+   "t1": 26.36,
+   "img": "ig_cd27_museum",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 26.36,
+   "t1": 29.6,
+   "img": "ig_cd27_pilotis",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 29.6,
+   "t1": 34.64,
+   "img": "ig_cd27_ramp",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 34.64,
+   "t1": 39.93,
+   "img": "ig_cd27_light",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 39.93,
+   "t1": 44.85,
+   "img": "ig_cd27_home",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 44.85,
+   "t1": 50.76,
+   "img": "ig_cd27_ask",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "EP 28",
+  "next_sub": "College of Art: Corbusier ki building",
+  "ask": "Sector 10 museum dekha hai?"
+ }
+}
