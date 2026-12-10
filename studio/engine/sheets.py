@@ -116,12 +116,14 @@ def draw_rooms_text(sh, b, T, k=1.0, area=True):
     s = sh.ph
     for r in b.rooms:
         if r.kind == "pooja": nm = "POOJA"
+        elif r.kind == "stair" and b.extras.get("stair", {}).get("treads"): continue
         else: nm = r.name
         c = r.poly.representative_point() if r.key != "LIV" else Point(r.poly.bounds[0] + 1700, r.poly.bounds[1] + 1500)
         sh.text(*T((c.x, c.y + 150)), nm, s(2.8 if r.kind not in ("pooja", "store") else 1.9) * (1 if k == 1 else 0.75), align="BC", bold=True)
-        if area and r.kind not in ("pooja",):
+        if area and r.kind not in ("pooja", "stair") and not (r.kind == "circ" and b.carpet(r) < 2.5):
             w, d = b.clear_dims(r); a = b.carpet(r)
             sub = f"{w:.2f} x {d:.2f} m · {a:.1f} m²" if r.kind not in ("open", "porch", "store") else f"{w:.2f} x {d:.2f} m"
+            if w < 1.9 and "·" in sub: sub = sub.replace(" · ", "\n")
             sh.text(*T((c.x, c.y - 150)), sub, s(2.0) * (1 if k == 1 else 0.75), align="TC", color="#5E5850")
 
 
@@ -168,11 +170,39 @@ def draw_extras(sh, b, T, k=1.0, labels=True):
     if "vgate" in ex:
         g0, g1 = ex["vgate"]; sh.line(T((g0, -100)), T((g1, -100)), "A-DOOR"); sh.line(T((g0, 100)), T((g1, 100)), "A-DOOR")
         if labels: sh.text(*T(((g0 + g1) / 2, -350)), "SLIDING GATE", s(1.9) * f, align="TC")
+    for bk in ex.get("bikes", []):
+        x0, y0, x1, y1 = bk; sh.rect(*T((x0, y0)), *T((x1, y1)), "A-PARK")
+        sh.circle(T((x0 + 330, (y0 + y1) / 2)), 300 * k, "A-PARK"); sh.circle(T((x1 - 330, (y0 + y1) / 2)), 300 * k, "A-PARK")
+        if labels: sh.text(*T(((x0 + x1) / 2, (y0 + y1) / 2)), "BIKE", s(1.7) * f, "A-PARK", align="MC")
     if "stair" in ex and ex["stair"].get("future"):
         x0, y0, x1, y1 = ex["stair"]["box"]; sh.rect(*T((x0, y0)), *T((x1, y1)), "A-OVHD")
         n = 17
         for i in range(1, n): sh.line(T((x0 + (x1 - x0) * i / n, y0)), T((x0 + (x1 - x0) * i / n, y1)), "A-OVHD")
         if labels: sh.text(*T(((x0 + x1) / 2, y1 + 120)), "FUTURE EXTERNAL STAIR (18R x 175, 900 w)", s(1.9) * f, "A-OVHD", align="BC")
+
+
+def draw_stair(sh, b, T, level=0, k=1.0):
+    """Dog-leg / straight stair in plan: treads, walking line with arrow, UP/DN note. Level 0 = going up."""
+    st = b.extras.get("stair")
+    if not st or st.get("future") or "treads" not in st: return
+    s = sh.ph; tr = st["treads"]
+    for t in tr: sh.rect(*T(t[:2]), *T(t[2:]), "A-STAIR")
+    if st["kind"] == "dogleg":
+        f1 = st["risers"] // 2 - 1
+        a = tr[0]; L = tr[f1]; b2 = tr[-1]
+        xa = (a[0] + a[2]) / 2; xb = (b2[0] + b2[2]) / 2; yl = (L[1] + L[3]) / 2
+        pts = [(xa, a[1] + 120), (xa, yl), (xb, yl), (xb, b2[1] + 60)]
+        sh.poly([T(p) for p in pts], "A-STAIR", closed=False)
+        tip = pts[-1]; sh.poly([T((tip[0] - 120, tip[1] + 220)), T(tip), T((tip[0] + 120, tip[1] + 220))], "A-STAIR", closed=False)
+        sh.circle(T(pts[0]), 60 * k, "A-STAIR")
+        lab = f"UP {st['risers']}R x {st['riser']:.0f}" if level == 0 else "DN"
+        sh.text(*T((xa, a[1] - 60)), lab, s(1.8), "A-STAIR", align="TC", bold=True)
+        if level == 0:   # cut line at 1200 on flight 2 (drawn as a break line)
+            yc = b2[1] + 1300
+            sh.line(T((b2[0] - 50, yc)), T((b2[2] + 50, yc + 250)), "A-STAIR")
+        else:
+            sh.text(*T(((L[0] + L[2]) / 2, L[1] + 80)), "MID LANDING +1575", s(1.6), "A-STAIR", align="BC", color="#5E5850")
+            sh.text(*T((xb, b2[1] - 60)), "SAFETY GATE", s(1.6), "A-STAIR", align="TC", color="#C8553D")
 
 
 def plan_dims(sh, b, T, k=1.0):
@@ -191,9 +221,10 @@ def plan_dims(sh, b, T, k=1.0):
         return out
     xs, ys = merge(xs), merge(ys)
     fx0, fy0, fx1, fy1 = b.footprint().bounds
-    yb = fy0 - 1400
+    # x chain goes above the plot (rear side) so it never sits on the parking / sump in the front setback
+    yb = b.plot.D + 700
     for a, c in zip(xs, xs[1:]): sh.dim(T((a, yb)), T((c, yb)), 0)
-    sh.dim(T((fx0 - EXT / 2, yb - 700)), T((fx1 + EXT / 2, yb - 700)), 0, txt=f"{fx1 - fx0 + EXT:.0f} (outer)")
+    sh.dim(T((fx0 - EXT / 2, yb + 700)), T((fx1 + EXT / 2, yb + 700)), 0, txt=f"{fx1 - fx0 + EXT:.0f} (outer)")
     xl = fx1 + 1500
     for a, c in zip(ys, ys[1:]): sh.dim(T((xl, a)), T((xl, c)), 0)
     sh.dim(T((xl + 700, fy0 - EXT / 2)), T((xl + 700, fy1 + EXT / 2)), 0, txt=f"{fy1 - fy0 + EXT:.0f} (outer)")
@@ -213,62 +244,102 @@ def vastu_overlay(sh, b, T, k=1.0):
 
 
 # ============================================================= sections + elevations
-def section_x(sh, b, c, T, k=1.0):
-    """Section cut along local y at x = c (looking towards +x). Horizontal axis = y, vertical = z (FFL 0 at plinth top)."""
-    s = sh.ph; Pl = b.plinth; top = Pl + b.ftf
+def section_x(sh, b, c, T, k=1.0, stair_cut=True, footnote=True):
+    """Section cut along local y at x = c (looking towards +x), all levels. Horizontal = y, vertical = z (GL 0)."""
+    s = sh.ph; Pl = b.plinth; lv = b.stack(); n = len(lv); top = Pl + n * b.ftf
     fy0, fy1 = b.footprint().bounds[1], b.footprint().bounds[3]
     sh.line(T((-1000, 0)), T((b.plot.D + 300, 0)), "A-SECT")
     sh.text(*T((-900, 120)), "GL ±0", s(2.0), align="BL")
-    walls = [(s_, t) for s_, t in b.wall_segments() if abs(s_.coords[0][1] - s_.coords[-1][1]) < 1
-             and min(s_.coords[0][0], s_.coords[-1][0]) - 1 <= c <= max(s_.coords[0][0], s_.coords[-1][0]) + 1]
-    ys = [s_.coords[0][1] for s_, t in walls]
     encl = b.footprint()
     cutln = LineString([(c, -1), (c, b.plot.D + 1)]).intersection(encl)
     y_lo, y_hi = (cutln.bounds[1] + EXT / 2, cutln.bounds[3] - EXT / 2) if not cutln.is_empty else (fy0, fy1)
-    # plinth + floor slab
     sh.rect(*T((y_lo - EXT / 2, 0)), *T((y_hi + EXT / 2, Pl)), "A-SECT-PATT", fill="#D3CBBE")
     sh.rect(*T((y_lo - EXT / 2, 0)), *T((y_hi + EXT / 2, Pl)), "A-SECT")
-    # roof slab
-    sh.rect(*T((y_lo - EXT / 2 - 300, top - b.slab)), *T((y_hi + EXT / 2 + 300, top)), "A-SECT", fill=WALLFILL)
-    for s_, t in walls:
-        y = s_.coords[0][1]
-        cut_ops = [o for o in b.openings if abs(o.a[1] - y) < 2 and abs(o.b[1] - y) < 2 and min(o.a[0], o.b[0]) <= c <= max(o.a[0], o.b[0])]
-        z_spans = [(Pl, top - b.slab)]
-        for o in cut_ops:
-            nz = []
+    st = b.extras.get("stair") if stair_cut else None
+    if st and (st.get("future") or "treads" not in st): st = None
+    col = None
+    if st:
+        tr = st["treads"]; f1 = st["risers"] // 2
+        c1 = (tr[0][0], tr[0][2]); c2 = (tr[-1][0], tr[-1][2])
+        col = 1 if c1[0] <= c <= c1[1] else (2 if c2[0] <= c <= c2[1] else None)
+        Y0 = tr[0][1]; Ly0, Ly1 = tr[f1 - 1][1], tr[f1 - 1][3]
+    gf_walls = []
+    for i, bl in lv:
+        zb = Pl + i * b.ftf; zt = zb + b.ftf
+        walls = [(s_, t) for s_, t in bl.wall_segments() if abs(s_.coords[0][1] - s_.coords[-1][1]) < 1
+                 and min(s_.coords[0][0], s_.coords[-1][0]) - 1 <= c <= max(s_.coords[0][0], s_.coords[-1][0]) + 1]
+        if i == 0: gf_walls = walls
+        # slab over this level (roof on the top level), with the stairwell void cut on intermediate floors
+        ov = 300 if i == n - 1 else 0
+        spans = [(y_lo - EXT / 2 - ov, y_hi + EXT / 2 + ov)]
+        if col and i < n - 1:
+            v0 = Y0 + 1000 if col == 1 else Y0
+            spans = [(a, min(e, v0)) for a, e in spans] + [(max(a, Ly1), e) for a, e in spans]
+            spans = [(a, e) for a, e in spans if e - a > 10]
+        for a, e in spans: sh.rect(*T((a, zt - b.slab)), *T((e, zt)), "A-SECT", fill=WALLFILL)
+        for s_, t in walls:
+            y = s_.coords[0][1]
+            cut_ops = [o for o in bl.openings if abs(o.a[1] - y) < 2 and abs(o.b[1] - y) < 2 and min(o.a[0], o.b[0]) <= c <= max(o.a[0], o.b[0])]
+            z_spans = [(zb, zt - b.slab)]
+            for o in cut_ops:
+                nz = []
+                for z0, z1 in z_spans:
+                    a, bb = zb + o.sill, zb + o.head
+                    if bb <= z0 or a >= z1: nz.append((z0, z1)); continue
+                    if a > z0: nz.append((z0, a))
+                    if bb < z1: nz.append((bb, z1))
+                z_spans = nz
+                if o.kind in ("window", "vent"): sh.line(T((y, zb + o.sill)), T((y, zb + o.head)), "A-GLAZ")
             for z0, z1 in z_spans:
-                a, bb = Pl + o.sill, Pl + o.head
-                if bb <= z0 or a >= z1: nz.append((z0, z1)); continue
-                if a > z0: nz.append((z0, a))
-                if bb < z1: nz.append((bb, z1))
-            z_spans = nz
-            if o.kind in ("window", "vent"): sh.line(T((y, Pl + o.sill)), T((y, Pl + o.head)), "A-GLAZ")
-        for z0, z1 in z_spans:
-            sh.rect(*T((y - t / 2, z0)), *T((y + t / 2, z1)), "A-SECT", fill=WALLFILL)
-        # parapet on outer walls
-        pass
+                sh.rect(*T((y - t / 2, z0)), *T((y + t / 2, z1)), "A-SECT", fill=WALLFILL)
+        for r in bl.rooms:
+            if r.kind == "stair" and col: continue
+            seg = LineString([(c, -1), (c, b.plot.D + 1)]).intersection(r.poly)
+            if seg.is_empty or seg.length < 900: continue
+            m = seg.interpolate(0.5, normalized=True)
+            sh.text(*T((m.y, zb + 1100)), r.name, s(2.2), align="MC")
+        # stair profile (cut flight solid, the flight beyond dashed)
+        if col and i < n - 1:
+            r = st["riser"]; tw = st["tread"]; zl = zb + f1 * r
+            p1 = [(Y0, zb)]
+            for j in range(f1):
+                y = Y0 + j * tw; p1 += [(y, zb + (j + 1) * r), (min(y + tw, Ly0) if j < f1 - 1 else Ly0, zb + (j + 1) * r)]
+            p2 = [(Ly0, zl)]
+            for j in range(1, st["risers"] - f1 + 1):
+                y = Ly0 - (j - 1) * tw; p2 += [(y, zl + j * r), (y - tw, zl + j * r)]
+            p2[-1] = (Y0 - 100, zb + b.ftf)
+            for pts, mine in ((p1, col == 1), (p2, col == 2)):
+                sh.poly([T(p) for p in pts], "A-STAIR" if mine else "A-OVHD", closed=False)
+            sh.rect(*T((Ly0, zl - 150)), *T((Ly1, zl)), "A-SECT", fill=WALLFILL)
+            sh.line(T((Y0 + 150, zb)), T((Ly0, zl - 150)), "A-STAIR" if col == 1 else "A-OVHD")
+            sh.text(*T(((Y0 + Ly0) / 2 + 600, zb + 2500)), f"STAIR {st['risers']}R x {st['riser']:.0f}, T {st['tread']}", s(1.9), "A-STAIR", align="TC")
     for yy in (y_lo, y_hi):
         sh.rect(*T((yy - EXT / 2, top)), *T((yy + EXT / 2, top + b.parapet)), "A-SECT", fill=WALLFILL)
-    for s_, t in walls:
+    if "mumty" in b.extras and st:
+        x0, my0, x1, my1 = b.extras["mumty"]
+        if x0 <= c <= x1:
+            sh.rect(*T((my0 - EXT / 2, top)), *T((my0 + EXT / 2, top + 2400)), "A-SECT", fill=WALLFILL)
+            sh.rect(*T((my1 - EXT / 2, top)), *T((my1 + EXT / 2, top + 2400)), "A-SECT", fill=WALLFILL)
+            sh.rect(*T((my0 - EXT / 2 - 300, top + 2400)), *T((my1 + EXT / 2 + 300, top + 2550)), "A-SECT", fill=WALLFILL)
+            sh.text(*T(((my0 + my1) / 2, top + 1200)), "STAIR HEAD ROOM", s(2.0), align="MC")
+            if "oht" in b.extras:
+                sh.rect(*T((my0 + 700, top + 2550)), *T((my1 - 300, top + 3750)), "P-OHT", fill="#DCE8F7")
+                sh.text(*T(((my0 + my1) / 2 + 200, top + 3150)), "OHT", s(1.9), "P-OHT", align="MC")
+    for s_, t in gf_walls:
         y = s_.coords[0][1]
-        # indicative footing
         sh.rect(*T((y - 600, -1500)), *T((y + 600, -1200)), "S-FOOT")
         sh.line(T((y - 115, -1200)), T((y - 115, 0)), "S-FOOT"); sh.line(T((y + 115, -1200)), T((y + 115, 0)), "S-FOOT")
-    # room names between walls
-    for r in b.rooms:
-        seg = LineString([(c, -1), (c, b.plot.D + 1)]).intersection(r.poly)
-        if seg.is_empty or seg.length < 900: continue
-        m = seg.interpolate(0.5, normalized=True)
-        sh.text(*T((m.y, Pl + 1100)), r.name, s(2.2), align="MC")
-    for z, lab in ((Pl, f"FFL +{Pl}"), (top, f"ROOF +{top}"), (top + b.parapet, f"PARAPET +{top + b.parapet}")):
+    marks = [(Pl, f"FFL +{Pl}")] + [(Pl + i * b.ftf, f"FF{i} +{Pl + i * b.ftf}" if n > 2 else f"FF +{Pl + i * b.ftf}") for i in range(1, n)]
+    marks += [(top, f"ROOF +{top}"), (top + b.parapet, f"PARAPET +{top + b.parapet}")]
+    for z, lab in marks:
         sh.line(T((y_hi + 900, z)), T((y_hi + 2200, z)), "A-ANNO-DIMS")
         sh.text(*T((y_hi + 2300, z)), lab, s(2.0), align="ML")
-    sh.text(*T((y_lo, -1900)), "Footings shown dashed are INDICATIVE only - design & stamp by our licensed structural engineer.", s(1.9), "S-FOOT", align="TL")
+    if footnote: sh.text(*T((y_lo, -1900)), "Footings shown dashed are INDICATIVE only - design & stamp by our licensed structural engineer.", s(1.9), "S-FOOT", align="TL")
 
 
 def elevation(sh, b, T, face="front", style="modern-glass", k=1.0):
     """Front (road side, horizontal = x) or side (right side, horizontal = y) elevation in a style kit."""
-    s = sh.ph; Pl = b.plinth; top = Pl + b.ftf; par = top + b.parapet
+    s = sh.ph; Pl = b.plinth; nl = b.n_levels(); top = Pl + nl * b.ftf; par = top + b.parapet; gtop = Pl + b.ftf
     fp = b.footprint().buffer(EXT / 2, join_style=2); x0, y0, x1, y1 = fp.bounds
     if face == "front": h0, h1 = x0, x1
     else: h0, h1 = y0, y1
@@ -278,26 +349,55 @@ def elevation(sh, b, T, face="front", style="modern-glass", k=1.0):
     sh.rect(*T((h0, Pl)), *T((h1, par)), "A-ELEV", fill="#FBF9F5")
     # windows on this face
     wins = []
-    for o in b.openings:
-        if face == "front" and abs(o.a[1] - o.b[1]) < 2 and abs(o.a[1] - (y0 + EXT / 2)) < 50: wins.append((min(o.a[0], o.b[0]), max(o.a[0], o.b[0]), o))
-        if face == "side" and abs(o.a[0] - o.b[0]) < 2 and abs(o.a[0] - (x1 - EXT / 2)) < 50: wins.append((min(o.a[1], o.b[1]), max(o.a[1], o.b[1]), o))
+    for lvl, bl in b.stack():
+        zo = lvl * b.ftf
+        for o in bl.openings:
+            if face == "front" and abs(o.a[1] - o.b[1]) < 2 and abs(o.a[1] - (y0 + EXT / 2)) < 50: wins.append((min(o.a[0], o.b[0]), max(o.a[0], o.b[0]), o, zo))
+            if face == "side" and abs(o.a[0] - o.b[0]) < 2 and abs(o.a[0] - (x1 - EXT / 2)) < 50: wins.append((min(o.a[1], o.b[1]), max(o.a[1], o.b[1]), o, zo))
+    # floor bands between storeys
+    for lvl in range(1, nl):
+        zf = Pl + lvl * b.ftf
+        sh.rect(*T((h0 - 60, zf - b.slab)), *T((h1 + 60, zf)), "A-ELEV", fill="#E6E0D6")
+    # glass-box: a white frame around any glass bay that runs through 2+ storeys
+    if style == "glass-box" and nl > 1:
+        gl = sorted([(a, c) for a, c, o, zo in wins if o.kind == "window"])
+        bays = []
+        for a, c in gl:
+            ov = (min(c, bays[-1][1]) - max(a, bays[-1][0])) if bays else 0
+            if bays and ov > 0.7 * max(c - a, bays[-1][1] - bays[-1][0]): bays[-1] = [min(a, bays[-1][0]), max(c, bays[-1][1]), bays[-1][2] + 1]
+            else: bays.append([a, c, 1])
+        for a, c, cnt in bays:
+            if cnt < 2: continue
+            sh.rect(*T((a - 350, Pl)), *T((c + 350, top + 100)), "A-ELEV", fill="#FBF9F5")
+            sh.rect(*T((a - 60, Pl + 150)), *T((c + 60, top - b.slab - 100)), "A-ELEV-GLAS", fill="#BFD6DA")
+            sh.rect(*T((a - 60, Pl + 150)), *T((c + 60, top - b.slab - 100)), "A-ELEV")
+            m = max(2, round((c - a) / 600))
+            for i_ in range(1, m): sh.line(T((a - 60 + (c - a + 120) * i_ / m, Pl + 150)), T((a - 60 + (c - a + 120) * i_ / m, top - b.slab - 100)), "A-ELEV")
+            for lvl in range(1, nl):
+                zf = Pl + lvl * b.ftf
+                sh.rect(*T((a - 60, zf - b.slab - 100)), *T((c + 60, zf + 100)), "A-ELEV-CLAD", fill="#2B2824")
+        wins = [w for w in wins if not any(w[0] >= a - 1 and w[1] <= c + 1 and cnt >= 2 for a, c, cnt in bays)]
     porch = next((r for r in b.rooms if r.kind == "porch"), None)
     ent = next((r for r in b.rooms if r.key == "ENT"), None)
     if face == "front":
         if porch is not None:
             px0, _, px1, _ = porch.poly.bounds
-            sh.rect(*T((px0 - EXT / 2, Pl)), *T((px1, top - b.slab)), "A-ELEV", fill="#E6E0D6")
-            for cx in (px0, px1 - 230): sh.rect(*T((cx - 115 if cx == px0 else cx, 0)), *T((cx + 115 if cx == px0 else cx + 230, top - b.slab)), "A-ELEV", fill="#FBF9F5")
+            sh.rect(*T((px0 - EXT / 2, Pl)), *T((px1, gtop - b.slab)), "A-ELEV", fill="#E6E0D6")
+            for cx in (px0, px1 - 230): sh.rect(*T((cx - 115 if cx == px0 else cx, 0)), *T((cx + 115 if cx == px0 else cx + 230, gtop - b.slab)), "A-ELEV", fill="#FBF9F5")
             sh.text(*T(((px0 + px1) / 2, Pl + 600)), "CAR PORCH", s(2.0), align="MC", color="#8C857A")
         if ent is not None:
             ex0, _, ex1, _ = ent.poly.bounds
             sh.rect(*T((ex0, Pl)), *T((ex1, Pl + 2400)), "A-ELEV", fill="#B9B0A3")
             sh.rect(*T((ex0 + 250, Pl)), *T((ex1 - 250, Pl + 2100)), "A-ELEV", fill="#8F6E52")
             sh.text(*T(((ex0 + ex1) / 2, Pl + 2600)), "ENTRY", s(2.0), align="MC", color="#5E5850")
-    for a, c, o in wins:
+    for a, c, o, zo in wins:
+        if o.kind == "door" and ent is None and face == "front":
+            sh.rect(*T((a, Pl + zo)), *T((c, Pl + zo + o.head)), "A-ELEV", fill="#8F6E52")
+            sh.rect(*T((a - 150, Pl + zo + o.head)), *T((c + 150, Pl + zo + o.head + 150)), "A-ELEV", fill="#2B2824")
+            continue
         if o.kind not in ("window", "vent"): continue
-        z0, z1 = Pl + o.sill, Pl + o.head
-        if style == "glass-box": z0, z1 = Pl + 150, top - b.slab - 100
+        z0, z1 = Pl + zo + o.sill, Pl + zo + o.head
+        if style == "glass-box" and o.kind == "window": z0, z1 = Pl + zo + 150, Pl + zo + b.ftf - b.slab - 100
         sh.rect(*T((a, z0)), *T((c, z1)), "A-ELEV-GLAS", fill="#BFD6DA")
         sh.rect(*T((a, z0)), *T((c, z1)), "A-ELEV")
         n = max(1, round((c - a) / 700))
@@ -333,7 +433,12 @@ def elevation(sh, b, T, face="front", style="modern-glass", k=1.0):
     if face == "front" and "ramp" in b.extras:
         r0, _, r1, _ = b.extras["ramp"]["box"]
         sh.line(T((r0, Pl + 900)), T((r1, Pl + 900)), "A-ELEV"); sh.line(T((r0, Pl + 700)), T((r1, Pl + 700)), "A-ELEV")
-    for z, lab in ((0, "GL ±0"), (Pl, f"FFL +{Pl}"), (top, f"ROOF +{top}"), (par, f"TOP +{par}")):
+    if face == "front" and "gate" in b.extras:
+        g0, g1 = b.extras["gate"]
+        sh.rect(*T((h0 - 1500, 0)), *T((g0, 1200)), "L-CWAL", fill="#E6E0D6"); sh.rect(*T((g1, 0)), *T((h1 + 1500, 1200)), "L-CWAL", fill="#E6E0D6")
+        sh.text(*T(((g0 + g1) / 2, 1350)), "GATE", s(1.8), align="BC", color="#8C857A")
+    marks = [(0, "GL ±0"), (Pl, f"FFL +{Pl}")] + [(Pl + i * b.ftf, f"FF +{Pl + i * b.ftf}") for i in range(1, nl)] + [(top, f"ROOF +{top}"), (par, f"TOP +{par}")]
+    for z, lab in marks:
         sh.line(T((h1 + 400, z)), T((h1 + 1600, z)), "A-ANNO-DIMS"); sh.text(*T((h1 + 1700, z)), lab, s(2.0), align="ML")
 
 
@@ -380,6 +485,7 @@ def build_sheets(b, meta):
     sh = base("PP-02", "GROUND FLOOR WORKING PLAN")
     draw_plot_base(sh, b, T, road=True)
     draw_walls(sh, b, T); draw_openings(sh, b, T); draw_columns(sh, b, T); draw_rooms_text(sh, b, T); draw_extras(sh, b, T, labels=True)
+    draw_stair(sh, b, T, 0)
     plan_dims(sh, b, T)
     for (a, c, lab) in meta.get("sections", []):
         sh.line(T(a), T(c), "A-SECT"); sh.text(*T(a), lab, sh.ph(3.2), align="MC", bold=True); sh.text(*T(c), lab, sh.ph(3.2), align="MC", bold=True)
@@ -388,17 +494,29 @@ def build_sheets(b, meta):
     sh.frame(sub)
 
     # PP-03 first floor / future provision
-    sh = base("PP-03", "FIRST FLOOR" if b.levels > 1 else "FUTURE FIRST FLOOR PROVISION (G+1 READY)")
+    sh = base("PP-03", "FIRST FLOOR WORKING PLAN" if b.upper is not None else "FUTURE FIRST FLOOR PROVISION (G+1 READY)")
     draw_plot_base(sh, b, T)
     fp_ = b.footprint().buffer(EXT / 2, join_style=2)
-    for p in polys(fp_): sh.poly([T(c) for c in p.exterior.coords[:-1]], "A-OVHD")
-    draw_columns(sh, b, T); draw_extras(sh, b, T)
-    cols = b.columns()
-    for x in sorted(set(round(c[0]) for c in cols)): sh.line(T((x, -300)), T((x, P.D + 300)), "A-GRID")
-    for y_ in sorted(set(round(c[1]) for c in cols)): sh.line(T((-300, y_)), T((P.W + 300, y_)), "A-GRID")
-    sh.north(OX + P.W + 2700, OY + P.D + 600, north)
-    notes(sh, 17500, 18800, "FIRST FLOOR PROVISION", meta["ff_notes"], width_chars=62)
-    sh.frame(sub)
+    if b.upper is not None:
+        u = b.upper
+        for p in polys(fp_): sh.poly([T(c) for c in p.exterior.coords[:-1]], "A-OVHD")
+        draw_walls(sh, u, T); draw_openings(sh, u, T); draw_columns(sh, b, T); draw_rooms_text(sh, u, T)
+        draw_stair(sh, u, T, 1)
+        plan_dims(sh, u, T)
+        for (a, c, lab) in meta.get("sections", []):
+            sh.line(T(a), T(c), "A-SECT"); sh.text(*T(a), lab, sh.ph(3.2), align="MC", bold=True); sh.text(*T(c), lab, sh.ph(3.2), align="MC", bold=True)
+        sh.north(OX + P.W + 2700, OY + P.D + 600, north); sh.scalebar(OX, OY - 6200)
+        notes(sh, 17500, 18800, "FIRST FLOOR NOTES  (FFL +%d)" % (b.plinth + b.ftf), meta["ff_notes"], width_chars=62)
+        sh.frame(sub)
+    else:
+        for p in polys(fp_): sh.poly([T(c) for c in p.exterior.coords[:-1]], "A-OVHD")
+        draw_columns(sh, b, T); draw_extras(sh, b, T)
+        cols = b.columns()
+        for x in sorted(set(round(c[0]) for c in cols)): sh.line(T((x, -300)), T((x, P.D + 300)), "A-GRID")
+        for y_ in sorted(set(round(c[1]) for c in cols)): sh.line(T((-300, y_)), T((P.W + 300, y_)), "A-GRID")
+        sh.north(OX + P.W + 2700, OY + P.D + 600, north)
+        notes(sh, 17500, 18800, "FIRST FLOOR PROVISION", meta["ff_notes"], width_chars=62)
+        sh.frame(sub)
 
     # PP-04 terrace
     sh = base("PP-04", "TERRACE PLAN")
@@ -408,9 +526,18 @@ def build_sheets(b, meta):
         inner = p.buffer(-EXT, join_style=2)
         for q in polys(inner): sh.poly([T(c) for c in q.exterior.coords[:-1]], "A-ROOF")
     ex = b.extras
+    if "mumty" in ex:
+        x0, y0, x1, y1 = ex["mumty"]
+        ob_, ib_ = box(x0, y0, x1, y1).buffer(EXT / 2, join_style=2), box(x0, y0, x1, y1).buffer(-EXT / 2, join_style=2)
+        sh.poly([T(c_) for c_ in ob_.exterior.coords[:-1]], "A-WALL", fill=WALLFILL)
+        sh.poly([T(c_) for c_ in ib_.exterior.coords[:-1]], "A-WALL", fill="#FFFFFF")
+        sh.text(*T(((x0 + x1) / 2, y0 + 500)), "STAIR HEAD ROOM", sh.ph(2.0), align="MC", bold=True)
+        sh.line(T((x0 + 300, y0)), T((x0 + 1200, y0)), "A-DOOR")
+        sh.text(*T((x0 + 750, y0 - 250)), "DOOR TO TERRACE", sh.ph(1.7), align="TC")
     if "oht" in ex:
         x0, y0, x1, y1 = ex["oht"]; sh.rect(*T((x0, y0)), *T((x1, y1)), "P-OHT", fill="#DCE8F7")
-        sh.text(*T(((x0 + x1) / 2, (y0 + y1) / 2)), "OHT 1000 L\n(SW, on columns)", sh.ph(2.0), "P-OHT", align="MC")
+        lab = "OHT 1000 L\n(SW, on head room)" if "mumty" in ex else "OHT 1000 L\n(SW, on columns)"
+        sh.text(*T(((x0 + x1) / 2, (y0 + y1) / 2)), lab, sh.ph(1.6 if "mumty" in ex else 2.0), "P-OHT", align="MC")
     if "solar" in ex:
         x0, y0, x1, y1 = ex["solar"]; n = 6
         for i in range(n):
@@ -420,64 +547,89 @@ def build_sheets(b, meta):
     fx0, fy0, fx1, fy1 = fp_.bounds
     for (x, y) in ((fx0 + 500, fy0 + 500), (fx1 - 500, fy0 + 500), (fx0 + 500, fy1 - 500), (fx1 - 500, fy1 - 500)):
         sh.circle(T((x, y)), 90, "A-ROOF"); sh.text(*T((x, y + 250)), "RWP", sh.ph(1.8), align="BC")
-    sh.text(*T(((fx0 + fx1) / 2, (fy0 + fy1) / 2)), "ROOF SLAB · slope 1:100 to RWPs · terrace waterproofing + heat-reflective tiles", sh.ph(2.0), align="MC")
+    rx = (fx0 + ex["mumty"][0]) / 2 if "mumty" in ex else (fx0 + fx1) / 2
+    sh.text(*T((rx, (fy0 + fy1) / 2 + 800)), "ROOF SLAB · slope 1:100 to RWPs\nwaterproofing + heat-reflective tiles", sh.ph(2.0), align="MC")
     sh.north(OX + P.W + 2700, OY + P.D + 600, north)
     notes(sh, 17500, 18800, "TERRACE NOTES", meta["terrace_notes"], width_chars=62)
     sh.frame(sub)
 
     # PP-05 furniture + area statement
     sh = base("PP-05", "FURNITURE LAYOUT + AREA STATEMENT")
-    draw_plot_base(sh, b, T, road=False)
-    draw_walls(sh, b, T); draw_openings(sh, b, T, tags=False); draw_rooms_text(sh, b, T, area=False)
-    for (L, item) in meta["furniture"]:
-        if item[0] == "rect":
-            sh.rect(*T(item[1][:2]), *T(item[1][2:]), "A-FURN")
-            if len(item) > 2: sh.text(*T(((item[1][0] + item[1][2]) / 2, (item[1][1] + item[1][3]) / 2)), item[2], sh.ph(1.7), "A-FURN", align="MC")
-        elif item[0] == "circle":
-            sh.circle(T(item[1]), item[2], "A-FURN")
-            if len(item) > 3: sh.text(*T(item[1]), item[3], sh.ph(1.6), "A-FURN", align="MC")
+    two = b.upper is not None and P.W <= 7000
+    plans = [(b, T, meta["furniture"])]
+    if two:
+        T0 = lambda p: (1500 + p[0], OY + p[1]); T1 = lambda p: (9300 + p[0], OY + p[1])
+        plans = [(b, T0, meta["furniture"]), (b.upper, T1, meta.get("furniture_ff", []))]
+    for bl, TT, furn in plans:
+        draw_plot_base(sh, b, TT, road=False)
+        draw_walls(sh, bl, TT); draw_openings(sh, bl, TT, tags=False); draw_rooms_text(sh, bl, TT, area=False)
+        draw_stair(sh, bl, TT, 0 if bl is b else 1)
+        for (L, item) in furn:
+            if item[0] == "rect":
+                sh.rect(*TT(item[1][:2]), *TT(item[1][2:]), "A-FURN")
+                if len(item) > 2: sh.text(*TT(((item[1][0] + item[1][2]) / 2, (item[1][1] + item[1][3]) / 2)), item[2], sh.ph(1.7), "A-FURN", align="MC")
+            elif item[0] == "circle":
+                sh.circle(TT(item[1]), item[2], "A-FURN")
+                if len(item) > 3: sh.text(*TT(item[1]), item[3], sh.ph(1.6), "A-FURN", align="MC")
+        if two: sh.text(*TT((P.W / 2, -900)), "GROUND FLOOR" if bl is b else "FIRST FLOOR", sh.ph(3.2), align="TC", bold=True)
     rows = [("ROOM", "CLEAR SIZE (m)", "CARPET m²", "sq ft")]
     tot = 0
-    for r in b.rooms:
-        if r.kind in ("open", "porch"): continue
-        w, d = b.clear_dims(r); a = b.carpet(r); tot += a
-        rows.append((r.name, f"{w:.2f} x {d:.2f}", f"{a:.1f}", f"{a * 10.764:.0f}"))
+    for lvl, bl in b.stack():
+        for r in bl.rooms:
+            if r.kind in ("open", "porch"): continue
+            w, d = bl.clear_dims(r); a = bl.carpet(r); tot += a
+            rows.append(((("FF " if lvl == 1 else f"L{lvl} ") if lvl else "") + r.name, f"{w:.2f} x {d:.2f}", f"{a:.1f}", f"{a * 10.764:.0f}"))
     rows.append(("TOTAL CARPET", "", f"{tot:.1f}", f"{tot * 10.764:.0f}"))
     y = table(sh, 17500, 18800, rows, [48, 34, 22, 18], h=2.4)
     st = meta["area"]
-    rows2 = [("AREA STATEMENT", "sq ft"), ("Plot", st["plot_sqft"]), ("Ground coverage (outer face)", f"{st['covered_sqft']} ({st['coverage_pct']}%)"),
-             ("Built-up, enclosed", st["builtup_enclosed_sqft"]), ("Carpet (approx.)", st["carpet_sqft"])]
+    rows2 = [("AREA STATEMENT", "sq ft"), ("Plot", st["plot_sqft"]), ("Ground coverage (outer face)", f"{st['covered_sqft']} ({st['coverage_pct']}%)")]
+    if len(st.get("levels", [])) > 1:
+        for l in st["levels"]: rows2.append((("Ground floor" if l["level"] == 0 else "First floor" if l["level"] == 1 else f"Level {l['level']}") + " built-up", l["builtup_sqft"]))
+        rows2.append(("FAR (generic, check bye-laws)", st["far"]))
+    rows2 += [("Built-up, enclosed (total)", st["builtup_enclosed_sqft"]), ("Carpet (approx.)", st["carpet_sqft"])]
     table(sh, 17500, y - sh.ph(8), rows2, [70, 52], h=2.4)
-    sh.north(OX + P.W + 2700, OY + P.D + 600, north)
+    if two: sh.north(9300 + P.W / 2, OY + P.D + 2200, north)
+    else: sh.north(OX + P.W + 2700, OY + P.D + 600, north)
     sh.frame(sub)
 
     # PP-06 sections
     sh = base("PP-06", "SECTIONS A-A AND B-B")
-    TA = lambda p: (2500 + p[0], 12500 + p[1])
+    multi = b.n_levels() > 1
+    TA = (lambda p: (2500 + p[0], 5500 + p[1])) if multi else (lambda p: (2500 + p[0], 12500 + p[1]))
     section_x(sh, b, meta["section_x"], TA)
-    sh.text(2500, 18500, f"SECTION A-A (cut at x = {meta['section_x']} through entry, living, lobby, bed 2)", sh.ph(3.2), bold=True)
+    sh.text(2500, 19000 if multi else 18500, "SECTION A-A (" + meta.get("section_a_label", f"cut at x = {meta['section_x']} through entry, living, lobby, bed 2") + ")", sh.ph(3.2), bold=True)
     # B-B: reuse the x-section engine on a transposed building view
     bt = _transposed(b)
-    TB = lambda p: (2500 + p[0], 3600 + p[1])
-    section_x(sh, bt, meta["section_y"], TB)
-    sh.text(2500, 9300, f"SECTION B-B (cut at y = {meta['section_y']} through master bed + bed 2)", sh.ph(3.2), bold=True)
+    bx0 = max(17000, 2500 + P.D + 5500)
+    TB = (lambda p: (bx0 + p[0], 5500 + p[1])) if multi else (lambda p: (2500 + p[0], 3600 + p[1]))
+    section_x(sh, bt, meta["section_y"], TB, stair_cut=False, footnote=not multi)
+    sh.text(bx0 if multi else 2500, 17800 if multi else 9300, "SECTION B-B (" + meta.get("section_b_label", f"cut at y = {meta['section_y']} through master bed + bed 2") + ")", sh.ph(3.2) * (0.8 if multi else 1), bold=True)
     sh.frame(sub)
 
     # PP-07 elevations
     sh = base("PP-07", "FRONT + SIDE ELEVATION")
-    TF = lambda p: (2000 + p[0], 12000 + p[1])
-    elevation(sh, b, TF, "front", meta["style"])
-    sh.text(2000, 19000, "FRONT ELEVATION (road side)", sh.ph(3.2), bold=True)
-    TS = lambda p: (2000 + p[0] - 1500, 3500 + p[1])
-    elevation(sh, b, TS, "side", meta["style"])
-    sh.text(2000, 10200, "SIDE ELEVATION (right side, seen from the side setback)", sh.ph(3.2), bold=True)
+    if b.n_levels() > 1:
+        TF = lambda p: (2500 + p[0], 5500 + p[1])
+        elevation(sh, b, TF, "front", meta["style"])
+        sh.text(2500, 16500, "FRONT ELEVATION (road side)", sh.ph(3.2), bold=True)
+        sx = 2500 + P.W + 6500
+        TS = lambda p: (sx + p[0] - b.footprint().bounds[1], 5500 + p[1])
+        elevation(sh, b, TS, "side", meta["style"])
+        sh.text(sx - 1500, 16500, "SIDE ELEVATION (right side, party wall)", sh.ph(3.2), bold=True)
+    else:
+        TF = lambda p: (2000 + p[0], 12000 + p[1])
+        elevation(sh, b, TF, "front", meta["style"])
+        sh.text(2000, 19000, "FRONT ELEVATION (road side)", sh.ph(3.2), bold=True)
+        TS = lambda p: (2000 + p[0] - 1500, 3500 + p[1])
+        elevation(sh, b, TS, "side", meta["style"])
+        sh.text(2000, 10200, "SIDE ELEVATION (right side, seen from the side setback)", sh.ph(3.2), bold=True)
     notes(sh, 17500, 18800, "ELEVATION NOTES", meta["elev_notes"], width_chars=62)
     sh.frame(sub)
 
     # PP-08 schedules + notes + Vastu card + checks
     sh = base("PP-08", "SCHEDULES · NOTES · VASTU CARD")
     agg = {}
-    for o in b.openings:
+    for o in [o for _, bl in b.stack() for o in bl.openings]:
         if not o.tag or o.tag == "-": continue
         w = round(math.dist(o.a, o.b))
         k_ = (o.tag, o.kind, w, o.sill, o.head)
@@ -522,7 +674,8 @@ def _transposed(b):
     rooms = [Room(r.key, r.name, [sw(rc) for rc in r.rects], r.kind, r.cut, r.vastu) for r in b.rooms]
     ops = [Opening(o.kind, (o.a[1], o.a[0]), (o.b[1], o.b[0]), o.tag, o.sill, o.head) for o in b.openings]
     oe = [((a[1], a[0]), (c[1], c[0])) for a, c in b.open_edges]
-    return Building(P2, rooms, ops, oe, b.plinth, b.ftf, b.slab, b.parapet, b.levels, b.title)
+    up = _transposed(b.upper) if b.upper is not None else None
+    return Building(P2, rooms, ops, oe, b.plinth, b.ftf, b.slab, b.parapet, b.levels, b.title, upper=up)
 
 
 # ============================================================= cover page (PDF only)
@@ -542,7 +695,7 @@ def cover_fn(b, meta, still=None):
         rows, met, n = b.vastu(); st = meta["area"]
         ax.text(30, 120, f"{st['plot_sqft']} sq ft plot · {st['builtup_enclosed_sqft']} sq ft built-up · {st['coverage_pct']}% coverage", fontsize=13, family=F, color=INK)
         ax.text(30, 104, f"Vastu score {met}/{n} (honest - see PP-08) · NBC room sizes + daylight checked", fontsize=13, family=F, color=INK)
-        ax.text(30, 80, "Sheets: PP-01 site + Vastu · PP-02 working plan · PP-03 future floor · PP-04 terrace\nPP-05 furniture + areas · PP-06 sections · PP-07 elevations · PP-08 schedules + Vastu card", fontsize=11, family=F, color="#5E5850", linespacing=1.5)
+        ax.text(30, 80, "Sheets: PP-01 site + Vastu · PP-02 GF working plan · " + ("PP-03 FF working plan" if b.upper is not None else "PP-03 future floor") + " · PP-04 terrace\nPP-05 furniture + areas · PP-06 sections · PP-07 elevations · PP-08 schedules + Vastu card", fontsize=11, family=F, color="#5E5850", linespacing=1.5)
         ax.text(30, 40, "CONCEPT – NOT FOR CONSTRUCTION OR SANCTION. Structure, sanction drawings and site-specific bye-laws need our licensed partners.", fontsize=10.5, family=F, color=TERRA)
         ax.text(30, 26, "Custom naksha for your plot, details + price: DM @the.arch_studio_ on Instagram", fontsize=11, family=F, color=INK)
         if still and os.path.exists(still):
@@ -565,21 +718,37 @@ def cover_fn(b, meta, still=None):
 def export_json(b, path, meta):
     def pl(g): return [{"ext": [list(map(round, c)) for c in p.exterior.coords[:-1]], "holes": [[list(map(round, c)) for c in h.coords[:-1]] for h in p.interiors]} for p in polys(g)]
     wall_top = b.ftf - b.slab
-    zs = sorted(set([0, wall_top] + [o.sill for o in b.openings if 0 < o.sill < wall_top] + [o.head for o in b.openings if 0 < o.head < wall_top]))
-    bands = []
-    for z0, z1 in zip(zs, zs[1:]):
-        bands.append({"z0": z0, "z1": z1, "polys": pl(b.wall_solid(z0, z1))})
+    bands, rooms, ops, floor_slabs = [], [], [], []
+    for lvl, bl in b.stack():
+        zo = lvl * b.ftf
+        zs = sorted(set([0, wall_top] + [o.sill for o in bl.openings if 0 < o.sill < wall_top] + [o.head for o in bl.openings if 0 < o.head < wall_top]))
+        for z0, z1 in zip(zs, zs[1:]):
+            bands.append({"z0": z0 + zo, "z1": z1 + zo, "level": lvl, "polys": pl(bl.wall_solid(z0, z1))})
+        rooms += [{"key": r.key, "name": r.name, "kind": r.kind, "level": lvl, "poly": pl(r.poly), "zone": b.plot.zone(r.poly.centroid.x, r.poly.centroid.y)} for r in bl.rooms]
+        ops += [{"kind": o.kind, "a": o.a, "b": o.b, "sill": o.sill + zo, "head": o.head + zo, "tag": o.tag, "level": lvl} for o in bl.openings]
+        if lvl > 0:
+            fl = bl.footprint().buffer(EXT / 2, join_style=2)
+            st = b.extras.get("stair")
+            if st and not st.get("future") and "treads" in st:
+                tr = st["treads"]; f1 = st["risers"] // 2
+                void = unary_union([box(tr[0][0], tr[0][1] + 1000, tr[0][2], tr[f1 - 1][3]), box(tr[-1][0], tr[-1][1], tr[-1][2], tr[f1 - 1][3])])
+                fl = fl.difference(void)
+            floor_slabs.append({"z": zo - b.slab, "t": b.slab, "level": lvl, "polys": pl(fl)})
+    n = b.n_levels()
     data = {
         "id": b.title, "plot": {"W": b.plot.W, "D": b.plot.D, "facing": b.plot.facing, "setbacks": b.plot.sb, "north_deg": FACING[b.plot.facing]["north_deg"]},
-        "plinth": b.plinth, "ftf": b.ftf, "slab": b.slab, "parapet": b.parapet, "levels": b.levels, "style": meta["style"],
+        "plinth": b.plinth, "ftf": b.ftf, "slab": b.slab, "parapet": b.parapet, "levels": n, "style": meta["style"],
+        "roof_z": n * b.ftf - b.slab,       # underside of the roof slab above the plinth top (z 0 = GF FFL)
         "wall_bands": bands,
+        "floor_slabs": floor_slabs,
         "slab": pl(b.footprint().buffer(EXT / 2, join_style=2)),
         "enclosed": pl(b.enclosed_poly().buffer(EXT / 2, join_style=2)),
-        "rooms": [{"key": r.key, "name": r.name, "kind": r.kind, "poly": pl(r.poly), "zone": b.plot.zone(r.poly.centroid.x, r.poly.centroid.y)} for r in b.rooms],
-        "openings": [{"kind": o.kind, "a": o.a, "b": o.b, "sill": o.sill, "head": o.head, "tag": o.tag} for o in b.openings],
+        "rooms": rooms,
+        "openings": ops,
         "columns": b.columns(),
         "extras": {k: v for k, v in b.extras.items() if not isinstance(v, str)},
         "furniture": meta["furniture"],
+        "furniture_ff": meta.get("furniture_ff", []),
         "vastu": {"rows": b.vastu()[0], "met": b.vastu()[1], "n": b.vastu()[2]},
         "area": meta["area"],
     }

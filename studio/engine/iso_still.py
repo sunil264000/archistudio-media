@@ -48,32 +48,54 @@ def solid(name, pg, z0, z1, col=None):
             if g.geom_type == "Polygon" and g.area > 1:
                 obs.append(extrude(name, {"ext": list(g.exterior.coords)[:-1], "holes": []}, z0, z1, col))
     return obs
-Pl = J["plinth"]
-for pg in J["slab"]: solid("plinth", pg, 0, Pl)
+Pl = J["plinth"]; NL = J.get("levels", 1); FTF = J["ftf"]
+W, D = J["plot"]["W"], J["plot"]["D"]
+GAP = W + 2500
+import os
+CUT = float(os.environ.get("CUT", 1500 if NL > 1 else 99999))   # cutaway height (G+1 plans read better cut at 1.5 m)                      # G+1: floors shown side by side as cutaways (GF left, FF right)
+def off(pg, lvl):
+    dx = lvl * GAP
+    return {"ext": [(x + dx, y) for x, y in pg["ext"]], "holes": [[(x + dx, y) for x, y in h] for h in pg.get("holes", [])]}
+for lvl in range(NL):
+    for pg in J["slab"]: solid("plinth", off(pg, lvl), 0, Pl)
 for band in J["wall_bands"]:
-    for pg in band["polys"]: solid("wall", pg, Pl + band["z0"], Pl + band["z1"])
+    lvl = band.get("level", 0); dz = lvl * FTF
+    z0, z1 = band["z0"] - dz, min(band["z1"] - dz, CUT)
+    if z1 <= z0: continue
+    for pg in band["polys"]: solid("wall", off(pg, lvl), Pl + z0, Pl + z1)
 # roof: cutaway (no roof) so the plan reads; floor accent for rooms
-FL = {"hab": "#EFE9DF", "kitchen": "#E9E2D6", "bath": "#E3E6E6", "circ": "#F3EFE8", "pooja": "#E8B4A6", "open": "#F3EFE8", "porch": "#E6E0D6", "store": "#EDE7DD"}
+FL = {"hab": "#EFE9DF", "kitchen": "#E9E2D6", "bath": "#E3E6E6", "circ": "#F3EFE8", "pooja": "#E8B4A6", "open": "#F3EFE8", "porch": "#E6E0D6", "store": "#EDE7DD", "stair": "#E6E0D6"}
 for r in J["rooms"]:
-    for pg in r["poly"]: solid("floor", pg, Pl, Pl + 10, hx(FL.get(r["kind"], "#F3EFE8")))
-for f in J["furniture"]:
+    for pg in r["poly"]: solid("floor", off(pg, r.get("level", 0)), Pl, Pl + 10, hx(FL.get(r["kind"], "#F3EFE8")))
+st = J["extras"].get("stair")
+if st and not st.get("future") and st.get("treads"):
+    tr = st["treads"]; f1 = st["risers"] // 2; R = st["riser"]
+    for lvl in range(NL - 1):
+        for i, t in enumerate(tr):
+            z = (i + 1) * R if i < f1 else (f1 * R if i == f1 - 1 else (i + 1) * R)
+            pg = off({"ext": [(t[0], t[1]), (t[2], t[1]), (t[2], t[3]), (t[0], t[3])], "holes": []}, lvl)
+            extrude("step", pg, Pl, Pl + min(z, FTF - 200), hx("#D3CBBE"))
+for key, lvl in (("furniture", 0), ("furniture_ff", 1)):
+  for f in J.get(key, []):
     it = f[1]
     if it[0] == "rect":
-        x0, y0, x1, y1 = it[1]; h = 750 if "BED" in str(it[2:3]) or "DOUBLE" in str(it[2:3]) else (2100 if "WARDROBE" in str(it[2:3]) else 850 if "COUNTER" in str(it[2:3]) else 450)
+        x0, y0, x1, y1 = it[1]; x0 += lvl * GAP; x1 += lvl * GAP
+        h = 750 if "BED" in str(it[2:3]) or "DOUBLE" in str(it[2:3]) or "QUEEN" in str(it[2:3]) else (2100 if "WARDROBE" in str(it[2:3]) else 850 if "COUNTER" in str(it[2:3]) else 450)
         extrude("furn", {"ext": [(x0 + 30, y0 + 30), (x1 - 30, y0 + 30), (x1 - 30, y1 - 30), (x0 + 30, y1 - 30)], "holes": []}, Pl, Pl + h)
 # plot ground
-W, D = J["plot"]["W"], J["plot"]["D"]
-g = extrude("ground", {"ext": [(-400, -400), (W + 400, -400), (W + 400, D + 400), (-400, D + 400)], "holes": []}, -60, 0, hx("#E9E3D8") if not night else hx("#141920"))
+g = extrude("ground", {"ext": [(-400, -400), (W + 400 + (NL - 1) * GAP, -400), (W + 400 + (NL - 1) * GAP, D + 400), (-400, D + 400)], "holes": []}, -60, 0, hx("#E9E3D8") if not night else hx("#141920"))
 ramp = J["extras"].get("ramp")
 if ramp:
     x0, y0, x1, y1 = ramp["box"]; extrude("ramp", {"ext": [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], "holes": []}, 0, 75)
 car = J["extras"].get("car")
 if car:
     x0, y0, x1, y1 = car; extrude("car", {"ext": [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], "holes": []}, 0, 1100, hx("#C8553D"))
+for bk in J["extras"].get("bikes", []):
+    x0, y0, x1, y1 = bk; extrude("bike", {"ext": [(x0 + 200, y0 + 150), (x1 - 200, y0 + 150), (x1 - 200, y1 - 150), (x0 + 200, y1 - 150)], "holes": []}, 0, 900, hx("#C8553D"))
 cam_d = bpy.data.cameras.new("cam"); cam = bpy.data.objects.new("cam", cam_d); sc.collection.objects.link(cam); sc.camera = cam
-cam_d.type = 'ORTHO'; cam_d.ortho_scale = 15.5
+cam_d.type = 'ORTHO'; cam_d.ortho_scale = 15.5 if NL == 1 else 17.0
 cam.rotation_euler = (math.radians(55), 0, math.radians(-135 + 180))
-tgt = mathutils.Vector((W / 2 * M, D / 2 * M, 0.6)); d = mathutils.Vector((0, 0, 1)); d.rotate(cam.rotation_euler)
+tgt = mathutils.Vector(((W + (NL - 1) * GAP) / 2 * M, D / 2 * M, 0.6)); d = mathutils.Vector((0, 0, 1)); d.rotate(cam.rotation_euler)
 cam.location = tgt + d * 40
 sc.render.engine = 'BLENDER_WORKBENCH'
 sh = sc.display.shading; sh.light = 'FLAT'; sh.color_type = 'VERTEX'

@@ -56,28 +56,40 @@ def build(J, sc, style, night):
     K = dict(KIT[style]); S = SITE[night]
     if night: K.update({k: v for k, v in NIGHT.items() if k != "accent"}); K["accent"] = NIGHT["accent"] if style != "contemporary" else "#5A3A30"
     W, D = J["plot"]["W"], J["plot"]["D"]; Pl = J["plinth"]
-    ftf = J["ftf"]; RS = 150; roof0 = Pl + 3000; roof1 = roof0 + RS; par = J["parapet"]
+    ftf = J["ftf"]; RS = 150; roof0 = Pl + J.get("roof_z", 3000); roof1 = roof0 + RS; par = J["parapet"]
     fp = Polygon(J["slab"][0]["ext"]); fx0, fy0, fx1, fy1 = fp.bounds          # outer faces of walls
     top_band = unary_union([Polygon(p["ext"], p["holes"]).buffer(0) for p in J["wall_bands"][-1]["polys"]])
     add = lambda name, P, z0, z1, col, glass=False: (lambda bm: (prism(bm, P, z0, z1), obj(sc, name, bm, col, glass)))(bmesh.new())
     # --- site
     add("ground", box(-1500, -4600, W + 1500, D + 1500), -80, 0, S["ground"])
     add("road", box(-1500, -4300, W + 1500, -600), 0, 20, S["road"])
-    lawn = box(150, 150, W - 150, D - 150).difference(fp.buffer(600, join_style=2)).difference(box(*J["extras"]["ramp"]["box"]).buffer(400)) \
-        .difference(box(J["extras"]["vgate"][0] - 200, 0, J["extras"]["vgate"][1] + 200, fy0 + 10))
-    add("lawn", lawn, 0, 15, S["lawn"])
+    EXJ = J["extras"]
+    lawn = box(150, 150, W - 150, D - 150).difference(fp.buffer(600, join_style=2))
+    if "ramp" in EXJ: lawn = lawn.difference(box(*EXJ["ramp"]["box"]).buffer(400))
+    if "vgate" in EXJ: lawn = lawn.difference(box(EXJ["vgate"][0] - 200, 0, EXJ["vgate"][1] + 200, fy0 + 10))
+    if "gate" in EXJ: lawn = lawn.difference(box(EXJ["gate"][0] - 100, 0, EXJ["gate"][1] + 100, fy0 + 10))
+    for bk in EXJ.get("bikes", []): lawn = lawn.difference(box(*bk).buffer(200))
+    if not lawn.is_empty: add("lawn", lawn, 0, 15, S["lawn"])
     # compound wall 1.2 m (front 0.9 m) with gate gaps
-    g0, g1 = J["extras"]["gate"]; v0, v1 = J["extras"]["vgate"]
+    g0, g1 = EXJ["gate"]; v0, v1 = EXJ.get("vgate", EXJ.get("bike_gate", (g0, g1)))
     cw = box(0, 0, W, D).difference(box(115, 115, W - 115, D - 115))
     front = cw.intersection(box(-10, -10, W + 10, 115)).difference(box(g0, -20, g1, 200)).difference(box(v0, -20, v1, 200))
     add("cwall_f", front, 0, 900, S["cwall"])
-    add("cwall", cw.difference(box(-10, -10, W + 10, 115)), 0, 1500, S["cwall"])
-    # --- plinth + ramp
+    add("cwall", cw.difference(box(-10, -10, W + 10, 115)).difference(fp.buffer(5)), 0, 1500, S["cwall"])
+    # --- plinth + ramp (or entry steps)
     add("plinth", fp.buffer(60, join_style=2), 0, Pl, S["plinth"] if style != "classical" else ("#C9B48F" if not night else S["plinth"]))
-    x0, y0, x1, y1 = J["extras"]["ramp"]["box"]
-    bm = bmesh.new(); v = [bm.verts.new((x * M, y * M, z * M)) for x, y, z in [(x0, y0, 0), (x1, y0, 0), (x1, y1, 0), (x0, y1, 0), (x1, y1, Pl), (x0, y1, Pl)]]
-    for f_ in [(0, 1, 4, 5), (0, 5, 3), (1, 2, 4), (2, 3, 5, 4)]: bm.faces.new([v[i] for i in f_])
-    obj(sc, "ramp", bm, S["plinth"])
+    if "ramp" in EXJ:
+        x0, y0, x1, y1 = EXJ["ramp"]["box"]
+        bm = bmesh.new(); v = [bm.verts.new((x * M, y * M, z * M)) for x, y, z in [(x0, y0, 0), (x1, y0, 0), (x1, y1, 0), (x0, y1, 0), (x1, y1, Pl), (x0, y1, Pl)]]
+        for f_ in [(0, 1, 4, 5), (0, 5, 3), (1, 2, 4), (2, 3, 5, 4)]: bm.faces.new([v[i] for i in f_])
+        obj(sc, "ramp", bm, S["plinth"])
+    else:
+        md = EXJ.get("main_door", (g0, g1)); ns = max(1, round(Pl / 150))
+        for i in range(ns):
+            add(f"step{i}", box(md[0] - 150, fy0 - 300 * (ns - i), md[1] + 150, fy0), 0, Pl * (i + 1) / ns, S["plinth"])
+    for bk in EXJ.get("bikes", []):
+        x0, y0, x1, y1 = bk
+        add("bike", box(x0 + 200, y0 + 200, x1 - 200, y1 - 200), 250, 900, S["car"])
     # --- walls full height (all bands) + lintel band to roof
     bm = bmesh.new()
     for band in J["wall_bands"]:

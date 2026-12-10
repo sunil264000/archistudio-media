@@ -120,6 +120,7 @@ class Building:
     household: str = ""
     style: str = ""
     extras: dict = field(default_factory=dict)       # ramp, sump, septic, oht, car, gate, stair_future...
+    upper: "Building" = None                         # first floor (G+1): a Building on the same plot, FFL = plinth + ftf
 
     def __post_init__(self):
         byk = {}
@@ -133,6 +134,15 @@ class Building:
         self._walls = None
 
     def room(self, key): return next(r for r in self.rooms if r.key == key)
+    def stack(self):
+        """[(level_index, Building)] ground first."""
+        out, b, i = [], self, 0
+        while b is not None:
+            out.append((i, b)); b = b.upper; i += 1
+        return out
+    def n_levels(self): return len(self.stack())
+    def all_rooms(self):
+        return [r for _, b in self.stack() for r in b.rooms]
     def enclosed(self): return [r for r in self.rooms if r.kind not in ("open", "porch")]
     def footprint(self):
         return unary_union([r.poly for r in self.rooms])
@@ -191,9 +201,18 @@ class Building:
         """Columns 230x380 at wall corners/junctions, intermediates where a wall run exceeds max_span."""
         pts = {}
         segs = self.wall_segments()
+        inc = {}
         for s, t in segs:
-            for c in (s.coords[0], s.coords[-1]):
-                pts[(round(c[0]), round(c[1]))] = 1
+            for c, o in ((s.coords[0], s.coords[-1]), (s.coords[-1], s.coords[0])):
+                k = (round(c[0]), round(c[1]))
+                inc.setdefault(k, []).append(((o[0] - c[0]) / s.length, (o[1] - c[1]) / s.length, t, s.length))
+        for k, ds in inc.items():
+            # a frame column only where MAJOR walls (external, or internal >= 1500) meet at an angle / tee;
+            # short partitions (pooja niche, shelves) get none
+            major = [d for d in ds if d[2] == EXT or d[3] >= 1500]
+            angled = any(abs(a[0] * b_[1] - a[1] * b_[0]) > 0.5 for i, a in enumerate(major) for b_ in major[i + 1:])
+            if angled or len(major) >= 3 or len(ds) == 1:
+                pts[k] = 1
         # porch outer corners carry the roof slab too
         for r in self.rooms:
             if r.kind == "porch":
@@ -240,16 +259,32 @@ class Building:
         return (x1 - x0 - INT) / 1000, (y1 - y0 - INT) / 1000
 
     def checks(self):
-        """Light/vent/coverage/NBC size checks. Returns list of (item, ok, detail)."""
+        """Light/vent/coverage/NBC size checks over all levels. Returns list of (item, ok, detail)."""
+        out = self._checks(ground=True)
+        if self.upper is not None:
+            out += [("FF " + a, ok, d) for a, ok, d in self.upper._checks(ground=False)]
+        st = self.extras.get("stair")
+        if st and not st.get("future") and "risers" in st:
+            ok = st["riser"] <= 190 and st["tread"] >= 250 and st["width"] >= 900
+            out.append(("Stair (NBC residential)", ok, f"{st['risers']} risers x {st['riser']:.0f}, tread {st['tread']}, width {st['width']} (max riser 190, min tread 250, min width 900)"))
+        return out
+
+    def _checks(self, ground=True):
         P = self.plot; out = []
+        if not ground:
+            return self._room_checks(out)
         fp = self.footprint()
         # coverage from the outer face of walls
         outer = fp.buffer(EXT / 2, join_style=2)
         cov = outer.area / P.outline().area * 100
-        out.append(("Ground coverage", cov <= 65, f"{cov:.0f}% of plot (generic cap 65%, check local bye-laws)"))
+        cap = 75 if P.outline().area <= 100e6 else 65   # small plots (<= 100 m2) usually get a higher cap
+        out.append(("Ground coverage", cov <= cap, f"{cov:.0f}% of plot (generic cap {cap}%{' for plots <= 100 m2' if cap == 75 else ''}, check local bye-laws)"))
         bb = P.buildable()
         breach = outer.difference(bb.buffer(1)).area
         out.append(("Setbacks respected", breach < 1e4, "built mass inside setback lines" if breach < 1e4 else f"{breach/1e6:.2f} m2 over setback"))
+        return self._room_checks(out)
+
+    def _room_checks(self, out):
         win = {}
         for o in self.openings:
             if o.kind in ("window", "vent"):
@@ -291,7 +326,7 @@ class Building:
             g = ex["gate"]; k, nm, good = P.pada_name((g[0] + g[1]) / 2)
             rows.append(("Pedestrian gate in a good pada", good, f"{P.facing}{k} {nm}"))
         roles = {}
-        for r in self.rooms:
+        for r in self.all_rooms():
             if r.vastu: roles.setdefault(r.vastu, []).append(r)
         if "pooja" in roles:
             z = P.zone(*c(roles["pooja"][0])); rows.append(("Pooja in NE", z == "NE", f"pooja zone {z}"))
@@ -306,7 +341,7 @@ class Building:
         # Brahmasthan: centre cell free of toilets/stairs/columns
         cx0, cy0, cx1, cy1 = P.W / 3, P.D / 3, 2 * P.W / 3, 2 * P.D / 3
         cell = box(cx0, cy0, cx1, cy1)
-        bad = [r.name for r in self.rooms if r.vastu in ("toilet",) and r.poly.intersection(cell).area > 0.05 * cell.area]
+        bad = [r.name for r in self.all_rooms() if r.vastu in ("toilet",) and r.poly.intersection(cell).area > 0.05 * cell.area]
         if "stair" in ex and not ex["stair"].get("future") and box(*ex["stair"]["box"]).intersection(cell).area > 0.05 * cell.area: bad.append("stair")
         bad += ["column" for (x, y, a, b) in self.columns() if cell.contains(Point(x, y))][:1]
         rows.append(("Centre (Brahmasthan) kept free", not bad, "open: " + ("no toilet/stair/column" if not bad else ", ".join(bad) + " inside")))
@@ -325,14 +360,20 @@ class Building:
 
     def area_statement(self):
         fp = self.footprint().buffer(EXT / 2, join_style=2)
-        encl = self.enclosed_poly().buffer(EXT / 2, join_style=2)
         P = self.plot
+        lv = []
+        for i, b in self.stack():
+            encl = b.enclosed_poly().buffer(EXT / 2, join_style=2)
+            lv.append({"level": i, "builtup_sqft": round(encl.area / 1e6 * 10.7639),
+                       "carpet_sqft": round(sum(b.carpet(r) for r in b.enclosed()) * 10.7639)})
         return {
             "plot_sqft": round(P.w_ft * P.d_ft),
             "covered_sqft": round(fp.area / 1e6 * 10.7639),
-            "builtup_enclosed_sqft": round(encl.area / 1e6 * 10.7639),
-            "carpet_sqft": round(sum(self.carpet(r) for r in self.enclosed()) * 10.7639),
+            "builtup_enclosed_sqft": sum(l["builtup_sqft"] for l in lv),
+            "carpet_sqft": sum(l["carpet_sqft"] for l in lv),
             "coverage_pct": round(fp.area / P.outline().area * 100, 1),
+            "levels": lv,
+            "far": round(sum(l["builtup_sqft"] for l in lv) / (P.w_ft * P.d_ft), 2),
         }
 
 

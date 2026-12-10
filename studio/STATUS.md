@@ -3,6 +3,26 @@
 ## Owner-set catalogue prices
 (none yet: store shows "DM for price" until the owner writes prices here)
 
+## Run 2026-12-10 ~17:45 IST (run 4)
+DONE
+- ENGINE G+1 (multi-level): core.Building.upper = first-floor Building on the same plot (stack(), n_levels(), all_rooms()); checks() covers all floors ("FF ..." rows) + NBC stair check (riser <=190, tread >=250, width >=900); vastu() reads rooms of all floors; area_statement() per level + total built-up + FAR; coverage cap 75% for plots <= 100 m2 (else 65%); room kind "stair"; columns now only where MAJOR walls meet (ext, or internal >= 1500) or at free wall ends, so pooja niches / short partitions no longer get columns.
+- sheets.py: draw_stair (treads, walking line + arrow, UP 18R / DN, mid-landing, safety gate, 1200 cut line); PP-03 = real FF working plan when upper exists; PP-04 stair head room (mumty) + OHT on it; PP-05 GF + FF furniture side by side (furniture_ff in meta) + per-floor area rows + FAR; PP-06 multi-storey sections (floor slabs with stairwell void, stair profile cut/beyond, mid landing, mumty + OHT, FF level marks), A-A and B-B side by side for G+1; PP-07 multi-storey elevations (floor bands, doors, compound wall + gate, glass-box 2-storey glass bay frame); PP-08 D/W schedule over all floors; x dim chain moved ABOVE the plot (no more dims on parking/sump in the front setback); bikes in draw_extras; stair/small lobby labels decluttered.
+- JSON export: wall_bands of all levels at absolute z (+ level), floor_slabs (with stair void), roof_z, rooms/openings with level, furniture_ff. iso_still.py: G+1 = GF + FF cutaways side by side (CUT=1500), stair steps, bikes. reel_es_blender.py: roof at roof_z, works without ramp/vgate (entry steps, bikes) -> tested glass-box day+night on the 20x30 N house: renders a real 2-storey glass box (camera framing still tuned for 30x40: house sits top-left, needs auto-fit to the G+1 bounds).
+- PLAN 2/36: studio/plans/pp_20x30_N.py = PP-20x30-N, young couple + toddler, tight budget, G+1 2BHK (GF bed 2 guest + FF master), living+dining+open kitchen one L (toddler in view of the hob), pooja NE beside the N5 door, internal dog-leg 18R x 175 x 900 in SW landing into a FF family lounge/play (future bed 2), stacked toilets (S), utility+drying over the kitchen, 2 bikes on the septic slab (NW), sump NE, OHT on the mumty (SW). 440 sft/floor, 880 sft built-up, 745 carpet, coverage 73%, FAR 1.47. All NBC/daylight/vent/stair checks MET. Vastu 9/11 honest: master on FF east-front (SW carries the stair); frame columns at the dining corners touch the centre.
+- DXF audited (ezdxf recover + audit 0 errors, 8 sheets, watermark x16, title block x8, no owner name/prices). PDF 9 pages; PP-02/03/05/06/07/08 + cover + PP-01/PP-04 checked with Read.
+- Drive (folder 1tNGDU8kPyU3nZLCN-sf1_S9YFMevR1Te): PP-20x30-N.pdf 1WnGX2OdwURQok0YnJFKjCqlY-tSF9k8g, PP-20x30-N.dxf 1T3Ob_FyvGZPnZpy9IVFCWEcsirty5Iox.
+- Previews: studio/previews/PP-20x30-N_{PP-02,PP-03,iso}.jpg.
+- PP-30x40-E rebuilds fine with the new engine (dims now above the plot, fewer columns: 20) - NOT re-uploaded yet (Drive update_file cannot replace content: upload as a new file "PP-30x40-E.pdf" and trash the old one only after the polish list is done).
+
+NEXT (in order)
+1. pp01 measure: 24h Mon 2026-12-14 19:00, 72h Wed 12-16 19:00 -> state/pp_kpi.csv; gn01 trial 24h/72h.
+2. pp02 reel (20x30 N, Sun 2026-12-27 19:00 slot; brief pipeline/briefs/pp02.md): reel_blender.py needs levels -> build the GF story, then "lift" the FF (FF bands from JSON level 1 rise above the GF, stair connects), chapter STAIR (dog-leg walk line), Vastu 9/11 card; DM keyword e.g. "20x30". reel_es_blender: auto-fit camera ortho/shift to the building bounds (G+1 is taller).
+3. gn02 "5 things to send before ordering" (TRIAL reel, Wed 2026-12-23 19:00) with the reel_gn proof pipeline (PP-20x30-N sheets at DPI=150 for zooms).
+4. Plan 3: 40x60 W (clinic household, ARCHITECT.md) -> pp03.
+5. PP-30x40-E sheet polish list (run 1) + re-upload.
+BLOCKERS
+- none.
+
 ## Run 2026-12-10 11:45 IST (run 3)
 DONE
 - es pipeline: studio/engine/reel_es_blender.py = FULL-HEIGHT 3D house from engine JSON (all wall bands + roof slab + parapet, glass + mullions + sills, free porch columns, compound wall + gates, lawn, trees, car, people, roof OHT + solar from extras) with 3D elevation KITS: modern-glass (450 overhang, lintel fins, wood HPL strips), contemporary (brick skin piers + brick parapet, vertical fins 230 c/c, jaali at entry porch), classical (stepped cornice, chajjas + window surrounds, round pillars w/ base+capital, balusters, string band), glass-box (projecting white frame + wood lining, full-height curtain glass, glass rail, boxed side windows); + night version. ~2.5 s per style (Workbench AA16). studio/engine/reel_es.py = 15 s loop composer (night snap hook, wipe + terracotta scan line between styles, big serif numeral + kit line, 4-segment scale bar, 2x2 vote grid, own music -14 LUFS).
