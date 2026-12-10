@@ -30,3 +30,16 @@
 - 2026-12-10 01:35 IST · db04 boost v1 done (new id 461397334); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, no hook text at 0.0 s; brief written
 - 2026-12-10 01:35 IST · q10 boost v1 done (new id 461397352); video pass (hook f1, -14.4 LUFS; minor: Q4 curing diagram shows stray "Ly" label); brief written
 - 2026-12-10 01:35 IST · NOTE q09 (Metricool 458865580, Dec 16 14:00) is a Metricool DRAFT with the old caption/handle and tracker says scheduler Buffer: left untouched (draft/Buffer-held); duplicate quiz slot with nothing else on Dec 16 14:00 -> main/growth lane should decide
+- 2026-12-10 07:40 IST · mf06 boost v1 done (new id 461759111); video pass (hook f1, handle ok, -15.0 LUFS); brief written; primary CTA + topic hashtags (#waterproofing #roofleakage)
+- 2026-12-10 07:40 IST · mf07 boost v1 done (new id 461759312); video pass (hook f1, handle ok, -15.0 LUFS); brief written
+- 2026-12-10 07:40 IST · dd05 boost v1 done (new id 461764402); video FIXED: loudness -15.9 LUFS / +1.1 dBFS peak -> -14.9 / -1.8 (raw @968b37b); minor: last labels under end card; brief written
+- 2026-12-10 07:40 IST · db05 boost v1 done (new id 461759444); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, no hook text at 0.0 s; brief + research written (IS 962 scales)
+- 2026-12-10 07:40 IST · q12 boost v1 done (new id 461759627); video pass (hook f1, quiz v2, -14.4 LUFS; minor: 0/6 questions with diagram); brief written
+- 2026-12-10 07:40 IST · db06 boost v1 done (new id 461760089); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, no hook text at 0.0 s; brief written
+- 2026-12-10 07:40 IST · dd06 boost v1 done (new id 461764424); video FIXED: loudness -16.2 -> -14.8 LUFS (-2.2 dBFS) (raw @968b37b); end card 'Next: naya detail jald' (caption names next); brief written
+- 2026-12-10 07:40 IST · db07 boost v1 done (new id 461760102); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, no hook text at 0.0 s; brief written
+- 2026-12-10 07:40 IST · dd07 boost v1 done (new id 461764438); video FIXED: old v1 (grey title fading in at 0.0 s, no hook) re-rendered with v2 cold open (finished footing + hook frame 1), -14.8 LUFS, new cover (raw @968b37b); brief written
+- 2026-12-10 07:40 IST · q14 boost v1 done (new id 461760113); video pass (hook f1, quiz v2, -14.3 LUFS); Q1 maths re-checked; brief written
+- 2026-12-10 07:40 IST · db08 boost v1 done (new id 461760121); video BLOCKED (partial): final mp4 only on Metricool; overlay: handle ok, no hook text at 0.0 s; brief existed
+- 2026-12-10 07:40 IST · NOTE caption already boost-format at creation, no update needed, video NOT yet checked (next run: video pass only): vs01 461537722, promo01 461537740, vs02 461538936, b3002 461473206, p3d02 461481741, vs03 461538953, q07b trial 461538973, mf04 461538990, mf05 461539015
+- 2026-12-10 07:40 IST · NOTE q09/q11/q13 (Dec 16/18/20 14:00) are Metricool DRAFTS with old captions/handle: left untouched
