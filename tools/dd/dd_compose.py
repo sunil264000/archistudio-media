@@ -58,6 +58,14 @@ def frame(fi):
     # labels column
     anc = A["anchors"].get(str(min(fi, NF_SRC)), {})
     endfade = 1 - 0.55 * ease((t - END_T) / 0.4)
+    # pass 1 (2026-12-10): leader lines + dots first, so later lines never cross an earlier label's text
+    for i, l in labeled:
+        tl = land[l["name"]]
+        if t < tl or l["name"] not in anc: continue
+        a = ease((t - tl) / 0.3) * endfade; yy = sy(slot[l["name"]]); key = l.get("key")
+        x0 = COLX0 + (1 - ease((t - tl) / 0.35)) * 60; ax, ay = anc[l["name"]]; ax *= W; ay *= H
+        d.line([(x0, yy), (ax, ay)], fill=(GOLD if key else (230, 235, 245)) + (int(220 * a),), width=3)
+        d.ellipse([ax - 9, ay - 9, ax + 9, ay + 9], fill=(GOLD if key else WHITE) + (int(255 * a),), outline=(10, 12, 18, int(255 * a)), width=2)
     for i, l in labeled:
         tl = land[l["name"]]
         if t < tl: continue
@@ -65,13 +73,9 @@ def frame(fi):
         key = l.get("key"); fl = F(IB, 34 if not key else 36)
         lines = wrap(d, l["label"], fl, COLX1 - COLX0 - 40); hh = len(lines) * 42 + 22
         x0 = COLX0 + (1 - ease((t - tl) / 0.35)) * 60
-        bg = (GOLD + (int(240 * a),)) if key else ((12, 14, 20, int(215 * a)))
+        bg = (GOLD + (int(240 * a),)) if key else ((12, 14, 20, int(245 * a)))
         d.rounded_rectangle([x0, yy - hh / 2, COLX1, yy + hh / 2], 14, fill=bg, outline=(255, 255, 255, int(70 * a)), width=2)
         for j, ln in enumerate(lines): d.text((x0 + 20, yy - hh / 2 + 11 + j * 42), ln, font=fl, fill=(INK if key else WHITE) + (int(255 * a),))
-        if l["name"] in anc:
-            ax, ay = anc[l["name"]]; ax *= W; ay *= H
-            d.line([(x0, yy), (ax, ay)], fill=(GOLD if key else (230, 235, 245)) + (int(220 * a),), width=3)
-            d.ellipse([ax - 9, ay - 9, ax + 9, ay + 9], fill=(GOLD if key else WHITE) + (int(255 * a),))
     # end card
     if t > END_T:
         a = ease((t - END_T) / 0.4); fe = F(ANTON, 76)
