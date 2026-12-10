@@ -42,7 +42,7 @@ spec = {"ep": 7, "id": "mf07", "title": "Seedhi (staircase) ke 3 myths", "hue": 
         "end": ["Kaunsa myth", "tum maante the?"], "ask": "Comment mein number likho: 1, 2 ya 3", "next": "Next: Khidki aur hawa ke 3 myths",
         "comment": "Apne ghar ki seedhi naapo: riser kitne inch ki hai? Likho 📏👇",
         "sources": ["Model Building Bye-Laws 2016 (MoHUA/TCPO), Cl 4.17.3, 4.17.4.1, 4.17.4.2 (mohua.gov.in)",
-                    "MBBL 2016 Cl 5.4.3 (high-rise: riser 0.19 m, tread 0.25 m residential, 15 risers per flight)", "NBC 2016 Part 4 (same residential riser/tread limits)"],
+                    "MBBL 2016 Cl 5.4.3 (high-rise: riser 0.19 m, tread 0.25 m residential, 15 risers per flight)"],
         "yt_title": "Seedhi Ki Riser Kitni Oonchi? Staircase Ke 3 Myths | Myth vs Fact Ep 07 #shorts",
         "tags": ["staircase", "staircase design", "riser and tread", "stair riser height", "tread width", "landing", "headroom", "building bye laws",
                  "house construction tips", "civil engineering", "architecture student", "hinglish", "myth vs fact", "the arch studio"]}
