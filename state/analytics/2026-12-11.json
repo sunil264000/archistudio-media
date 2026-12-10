@@ -1,0 +1,210 @@
+{
+ "pulled": "2026-12-11 02:15 IST",
+ "note": "Metricool returns 8 values per reel; mapping per earlier pulls (likes/comments/saves/shares). vs01 only ~5 h old.",
+ "ig_reels": [
+  {
+   "id": "vs01",
+   "posted_ist": "2026-12-10 21:01",
+   "views": 677,
+   "reach": 532,
+   "likes": 2,
+   "comments": 1,
+   "saves": 2,
+   "shares": 4,
+   "avg_watch_s": 6.448,
+   "skip_3s_pct": 44.2
+  },
+  {
+   "id": "ae03",
+   "posted_ist": "2026-12-10 20:01",
+   "views": 2077,
+   "reach": 1801,
+   "likes": 35,
+   "comments": 1,
+   "saves": 23,
+   "shares": 10,
+   "avg_watch_s": 8.475,
+   "skip_3s_pct": 54.4
+  },
+  {
+   "id": "q05b trial",
+   "posted_ist": "2026-12-10 18:37",
+   "views": 134,
+   "reach": 116,
+   "likes": 0,
+   "comments": 1,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 3.318,
+   "skip_3s_pct": 85.7
+  },
+  {
+   "id": "mf01",
+   "posted_ist": "2026-12-10 18:01",
+   "views": 184,
+   "reach": 143,
+   "likes": 0,
+   "comments": 1,
+   "saves": 1,
+   "shares": 0,
+   "avg_watch_s": 3.282,
+   "skip_3s_pct": 80.8
+  },
+  {
+   "id": "db01",
+   "posted_ist": "2026-12-10 17:02",
+   "views": 343,
+   "reach": 279,
+   "likes": 1,
+   "comments": 1,
+   "saves": 2,
+   "shares": 0,
+   "avg_watch_s": 7.072,
+   "skip_3s_pct": 59.3
+  },
+  {
+   "id": "p3d01",
+   "posted_ist": "2026-12-10 15:34",
+   "views": 321,
+   "reach": 255,
+   "likes": 3,
+   "comments": 1,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 4.064,
+   "skip_3s_pct": 76.7
+  },
+  {
+   "id": "q03",
+   "posted_ist": "2026-12-10 14:02",
+   "views": 302,
+   "reach": 246,
+   "likes": 1,
+   "comments": 1,
+   "saves": 2,
+   "shares": 0,
+   "avg_watch_s": 4.598,
+   "skip_3s_pct": 82.5
+  },
+  {
+   "id": "dd01",
+   "posted_ist": "2026-12-10 12:02",
+   "views": 262,
+   "reach": 205,
+   "likes": 0,
+   "comments": 1,
+   "saves": 1,
+   "shares": 2,
+   "avg_watch_s": 4.991,
+   "skip_3s_pct": 67.6
+  },
+  {
+   "id": "b3001",
+   "posted_ist": "2026-12-10 10:32",
+   "views": 212,
+   "reach": 178,
+   "likes": 1,
+   "comments": 1,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 2.967,
+   "skip_3s_pct": 74.3
+  },
+  {
+   "id": "cd03",
+   "posted_ist": "2026-12-10 09:01",
+   "views": 341,
+   "reach": 280,
+   "likes": 2,
+   "comments": 1,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 9.638,
+   "skip_3s_pct": 48.6
+  },
+  {
+   "id": "ae02",
+   "posted_ist": "2026-12-09 20:01",
+   "views": 1706,
+   "reach": 1455,
+   "likes": 40,
+   "comments": 1,
+   "saves": 36,
+   "shares": 14,
+   "avg_watch_s": 8.889,
+   "skip_3s_pct": 56.7
+  },
+  {
+   "id": "q02",
+   "posted_ist": "2026-12-09 14:01",
+   "views": 258,
+   "reach": 213,
+   "likes": 2,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avg_watch_s": 4.752,
+   "skip_3s_pct": 77.2
+  },
+  {
+   "id": "cd02",
+   "posted_ist": "2026-12-09 09:01",
+   "views": 1546,
+   "reach": 1384,
+   "likes": 17,
+   "comments": 0,
+   "saves": 3,
+   "shares": 3,
+   "avg_watch_s": 11.946,
+   "skip_3s_pct": 40.7
+  },
+  {
+   "id": "ae01",
+   "posted_ist": "2026-12-08 20:01",
+   "views": 1224,
+   "reach": 1054,
+   "likes": 24,
+   "comments": 0,
+   "saves": 16,
+   "shares": 9,
+   "avg_watch_s": 5.909,
+   "skip_3s_pct": 70.9
+  },
+  {
+   "id": "q01",
+   "posted_ist": "2026-12-08 14:01",
+   "views": 357,
+   "reach": 281,
+   "likes": 3,
+   "comments": 0,
+   "saves": 2,
+   "shares": 0,
+   "avg_watch_s": 8.405,
+   "skip_3s_pct": 72.2
+  },
+  {
+   "id": "cd01",
+   "posted_ist": "2026-12-08 12:33",
+   "views": 1431,
+   "reach": 1187,
+   "likes": 23,
+   "comments": 0,
+   "saves": 3,
+   "shares": 5,
+   "avg_watch_s": 19.143,
+   "skip_3s_pct": 49.2
+  }
+ ],
+ "ig_followers": {
+  "2026-12-06": 2051,
+  "2026-12-07": 2052,
+  "2026-12-08": 2061,
+  "2026-12-09": 2080
+ },
+ "yt_subs": 57,
+ "yt_views_daily_recent": {
+  "2026-12-05": 37,
+  "2026-12-06": 39,
+  "2026-12-07": 116
+ }
+}
