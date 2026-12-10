@@ -411,5 +411,12 @@
   "hosted": "metricool",
   "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-5866529732743549795.mp4",
   "note": "scheduled by crashed 08:22 run; recompose 2026-12-10 reel_node nXlehcifXlwr9iMEK6qG unused"
+ },
+ "cd25": {
+  "voice_gen": "oxvNwK0DbeKzv9iXxvie",
+  "voice_flow": "Olj3bTSnUzhivNfzvIKX",
+  "voice_node": "1U5dDUC6oNroT5CWhF1Y",
+  "style": "v3",
+  "credits": 592
  }
 }

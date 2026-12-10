@@ -1,0 +1,188 @@
+{
+ "series": "Chandigarh Decoded",
+ "ep": 25,
+ "voice_dur": 41.44,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 6.0,
+   "roman": "Chandigarh ke bilkul beech ek bazaar hai... jahan car le jaana mana hai."
+  },
+  {
+   "t0": 6.04,
+   "t1": 13.360000000000001,
+   "roman": "Sector 17, City Centre. Plan mein ise ek bada pedestrian plaza banaya gaya, Europe ke piazza jaisa."
+  },
+  {
+   "t0": 13.4,
+   "t1": 17.76,
+   "roman": "Gaadiyan bahar, parking kinaare par... aur beech mein sirf log."
+  },
+  {
+   "t0": 17.8,
+   "t1": 22.95,
+   "roman": "Chaaron taraf concrete ki buildings: neeche dukaanein, upar offices aur banks."
+  },
+  {
+   "t0": 22.99,
+   "t1": 28.28,
+   "roman": "Dukaanon ke aage chhaya wala arcade: dhoop ho ya baarish, shopping chalti rahe."
+  },
+  {
+   "t0": 28.32,
+   "t1": 33.33,
+   "roman": "Beech mein pedon ke jhund aur fountain... shaam ko poora sheher yahin milta hai."
+  },
+  {
+   "t0": 33.37,
+   "t1": 37.89,
+   "roman": "Lesson: sheher ka dil gaadiyon ke liye nahi, logon ke liye design karo."
+  },
+  {
+   "t0": 37.93,
+   "t1": 41.4,
+   "roman": "Comment karo: Sector 17 mein tumhari favourite jagah kaunsi?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 5.99,
+   "head": "CAR MANA HAI|SHEHER KE BEECH",
+   "size": 100,
+   "y": 300
+  },
+  {
+   "t0": 6.06,
+   "t1": 13.35,
+   "head": "SECTOR 17",
+   "sub": "City Centre · piazza",
+   "size": 180
+  },
+  {
+   "t0": 13.42,
+   "t1": 17.75,
+   "head": "GAADIYAN BAHAR",
+   "sub": "parking kinaare",
+   "size": 140
+  },
+  {
+   "t0": 17.82,
+   "t1": 22.939999999999998,
+   "head": "NEECHE DUKAAN|UPAR OFFICE",
+   "size": 120
+  },
+  {
+   "t0": 23.009999999999998,
+   "t1": 28.27,
+   "head": "ARCADE",
+   "sub": "dhoop + baarish se bachav",
+   "size": 180
+  },
+  {
+   "t0": 28.34,
+   "t1": 33.32,
+   "head": "PED + FOUNTAIN",
+   "sub": "shaam ka adda",
+   "size": 140
+  },
+  {
+   "t0": 33.39,
+   "t1": 37.88,
+   "head": "LOGON KE LIYE",
+   "sub": "gaadiyon ke liye nahi",
+   "size": 150
+  },
+  {
+   "t0": 37.95,
+   "t1": 41.39,
+   "head": "FAVOURITE|JAGAH?",
+   "size": 150
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.04,
+   "img": "r3_sector_aerial",
+   "move": "in_fast",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 6.04,
+   "t1": 13.4,
+   "img": "ig_cd25_piazza",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 13.4,
+   "t1": 17.8,
+   "img": "ig_cd25_cars",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 17.8,
+   "t1": 22.99,
+   "img": "ig_cd25_blocks",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 22.99,
+   "t1": 28.32,
+   "img": "ig_cd25_arcade",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 28.32,
+   "t1": 33.37,
+   "img": "ig_cd25_fountain",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 33.37,
+   "t1": 37.93,
+   "img": "ig_cd25_lesson",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 37.93,
+   "t1": 44.839999999999996,
+   "img": "ig_cd25_piazza",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "EP 26",
+  "next_sub": "Neelam theatre ka raaz",
+  "ask": "Sector 17 mein favourite jagah?"
+ },
+ "map": {
+  "center": [
+   30.7405,
+   76.78
+  ],
+  "z0": 1.0,
+  "z1": 1.6,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.7398,
+     76.783
+    ],
+    "label": "SECTOR 17 PLAZA"
+   }
+  ],
+  "t0": 0.0,
+  "t1": 6.04
+ }
+}

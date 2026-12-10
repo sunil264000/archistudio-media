@@ -356,6 +356,20 @@ PLANS.update({
    end=dict(next_head="DB 14", next_sub="Plan se 3D sochna", ask="Tumhari sheet A1 ya A2?")),
 })
 
+PLANS.update({
+ "cd25": dict(plan=[
+   ("r3_sector_aerial", "in_fast", "CAR MANA HAI|SHEHER KE BEECH", C(size=100, y=300)),
+   ("ig_cd25_piazza", "in", "SECTOR 17", C(sub="City Centre · piazza", size=180)),
+   ("ig_cd25_cars", "in", "GAADIYAN BAHAR", C(sub="parking kinaare", size=140)),
+   ("ig_cd25_blocks", "in_slow", "NEECHE DUKAAN|UPAR OFFICE", C(size=120)),
+   ("ig_cd25_arcade", "in", "ARCADE", C(sub="dhoop + baarish se bachav", size=180)),
+   ("ig_cd25_fountain", "in_slow", "PED + FOUNTAIN", C(sub="shaam ka adda", size=140)),
+   ("ig_cd25_lesson", "in", "LOGON KE LIYE", C(sub="gaadiyon ke liye nahi", size=150)),
+   ("ig_cd25_piazza", "in", "FAVOURITE|JAGAH?", C(size=150))],
+   end=dict(next_head="EP 26", next_sub="Neelam theatre ka raaz", ask="Sector 17 mein favourite jagah?"),
+   map_beat=dict(line=0, center=[30.7405, 76.7800], z0=1.0, z1=1.6, zones=[], pins=[{"at": [30.7398, 76.7830], "label": "SECTOR 17 PLAZA"}])),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))
