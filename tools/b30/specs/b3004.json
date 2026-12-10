@@ -1,0 +1,57 @@
+{
+ "id": "b3004",
+ "ep": 4,
+ "scene": "openhand",
+ "dur": 26,
+ "name": "Open Hand",
+ "place": "Chandigarh · Le Corbusier",
+ "orbit": {
+  "target": [
+   0,
+   10,
+   17
+  ],
+  "r": 30,
+  "r1": 1.6,
+  "h0": 3,
+  "h1": 26,
+  "a0": -160,
+  "a1": -75,
+  "lens0": 22,
+  "lens1": 28
+ },
+ "hook": [
+  "50 ton ka haath.",
+  "Hawa se ghoomta hai!"
+ ],
+ "facts": [
+  {
+   "big": "26 M",
+   "line": "Poora monument ~26 m (85 ft) ooncha. Metal ka haath, wazan ~50 ton",
+   "src": "Wikipedia · wikiwand · Incredible India · storytrails.in"
+  },
+  {
+   "big": "GHOOMTA HAI",
+   "line": "Steel shaft par bearing: haath weather-vane ki tarah hawa ke saath ghoomta hai",
+   "src": "Wikipedia · Incredible India · studiomatrx.org"
+  },
+  {
+   "big": "1985",
+   "line": "Le Corbusier ki maut (1965) ke 20 saal baad bana. Design 1964 ka sketch",
+   "src": "Wikipedia · studiomatrx.org"
+  },
+  {
+   "big": "OPEN TO GIVE",
+   "line": "'Dene ke liye khula, lene ke liye khula': Le Corbusier ka shanti aur len-den ka nishaan",
+   "src": "wikiwand (Capitol Complex) · Wikipedia · studiomatrx.org"
+  },
+  {
+   "big": "CITY EMBLEM",
+   "line": "Yahi haath Chandigarh ka official emblem hai: sarkari logo se city signs tak",
+   "src": "Wikipedia · wikiwand (Capitol Complex) · storytrails.in"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Tower of Shadows"
+}
