@@ -32,7 +32,7 @@ BRI, CON = float(spec.get("bright", 1.45)), float(spec.get("contrast", 1.12))
 def lift(im):  # workbench renders come out dim: brighten the model, keep the alpha (sky stays ours)
     a = im.getchannel("A"); rgb = ImageEnhance.Contrast(ImageEnhance.Brightness(im.convert("RGB")).enhance(BRI)).enhance(CON)
     rgb.putalpha(a); return rgb
-def tc(d, x, y, s, f, col): w = d.textlength(s, font=f); d.text((x - w / 2, y), s, font=f, fill=col)
+def tc(d, x, y, s, f, col, sw=0): w = d.textlength(s, font=f); d.text((x - w / 2, y), s, font=f, fill=col, stroke_width=sw, stroke_fill=(10, 14, 22, col[3] if len(col) > 3 else 255))
 def wrap(d, s, f, mw):
     o, cur = [], ""
     for wd in s.split():
@@ -67,7 +67,7 @@ def frame(fi):
         for k, ln in enumerate(spec["hook"]):
             f = fit(d, ln.upper(), ANTON, 130, 940); tc(d, W / 2, 300 + k * 150, ln.upper(), f, (WHITE if k == 0 else GOLD) + (int(255 * a),))
         f2 = F(IB, 40); s = spec["name"] + "  ·  " + spec["place"]; f2 = fit(d, s, IB, 40, 940)
-        tc(d, W / 2, 620, s, f2, (230, 236, 245, int(235 * a)))
+        tc(d, W / 2, 620, s, f2, (230, 236, 245, int(235 * a)), 4)
     else:                                             # building name stays on top
         a = ease((t - HOOK_END) / 0.4)
         f = fit(d, spec["name"].upper(), ANTON, 84, 940); tc(d, W / 2, 292, spec["name"].upper(), f, WHITE + (int(255 * a),))

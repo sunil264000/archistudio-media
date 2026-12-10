@@ -1,0 +1,57 @@
+{
+ "id": "b3005",
+ "ep": 5,
+ "scene": "shadows",
+ "dur": 26,
+ "name": "Tower of Shadows",
+ "place": "Chandigarh · Le Corbusier",
+ "orbit": {
+  "target": [
+   0,
+   0,
+   7.5
+  ],
+  "r": 40,
+  "r1": 1.2,
+  "h0": 4,
+  "h1": 30,
+  "a0": 95,
+  "a1": 250,
+  "lens0": 22,
+  "lens1": 28
+ },
+ "hook": [
+  "Ek side poori khuli.",
+  "Phir bhi dhoop nahi!"
+ ],
+ "facts": [
+  {
+   "big": "UTTAR KHULA",
+   "line": "North face poori khuli chhodi: is disha se seedhi dhoop nahi aati",
+   "src": "Wikipedia (Capitol Complex) · The Tribune · CultureNOW"
+  },
+  {
+   "big": "3 SIDES",
+   "line": "Baaki 3 taraf brise-soleil: concrete ke sun-breakers dhoop rokte hain",
+   "src": "The Tribune · CultureNOW · Zentrum Paul Klee guide"
+  },
+  {
+   "big": "ZERO DHOOP",
+   "line": "Design aisa ki kisi bhi angle se seedhi dhoop andar na pahunche",
+   "src": "Wikipedia (Capitol Complex) · The Tribune"
+  },
+  {
+   "big": "N-S AXIS",
+   "line": "Poora tower North-South axis par, chaaron dishaon se aligned",
+   "src": "CultureNOW · The Tribune"
+  },
+  {
+   "big": "4 MONUMENTS",
+   "line": "Capitol ke 4 monuments mein se ek: Open Hand, Geometric Hill, Martyrs Memorial ke saath",
+   "src": "Incredible India (Govt) · Wikipedia"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Gandhi Bhawan"
+}

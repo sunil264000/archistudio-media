@@ -38,7 +38,8 @@ for f in range(1, NF + 1, 4):
     a = math.radians(ob["a0"] + (ob["a1"] - ob["a0"]) * u); h = ob["h0"] + (ob["h1"] - ob["h0"]) * u
     r = ob["r"] * (1 + (ob.get("r1", 1.0) - 1) * u)
     cam.location = (tgt.x + r * math.cos(a), tgt.y + r * math.sin(a), h)
-    cam.rotation_euler = (tgt - Vector(cam.location)).to_track_quat("-Z", "Y").to_euler()
+    _e = (tgt - Vector(cam.location)).to_track_quat("-Z", "Y").to_euler("XYZ", cam.rotation_euler) if f > 1 else (tgt - Vector(cam.location)).to_track_quat("-Z", "Y").to_euler()
+    cam.rotation_euler = _e   # compatible euler: no +-180 yaw flip between keys
     cam.data.lens = ob.get("lens0", 30) + (ob.get("lens1", ob.get("lens0", 30)) - ob.get("lens0", 30)) * u
     cam.keyframe_insert("location", frame=f); cam.keyframe_insert("rotation_euler", frame=f); cam.data.keyframe_insert("lens", frame=f)
 cam.data.clip_start = 0.5; cam.data.clip_end = 20000
