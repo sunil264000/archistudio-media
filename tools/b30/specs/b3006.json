@@ -1,0 +1,57 @@
+{
+ "id": "b3006",
+ "ep": 6,
+ "scene": "gandhibhawan",
+ "dur": 26,
+ "name": "Gandhi Bhawan",
+ "place": "Panjab University, Chandigarh · Pierre Jeanneret",
+ "orbit": {
+  "target": [
+   0,
+   0,
+   8
+  ],
+  "r": 100,
+  "r1": 0.8,
+  "h0": 6,
+  "h1": 60,
+  "a0": -100,
+  "a1": 40,
+  "lens0": 30,
+  "lens1": 32
+ },
+ "hook": [
+  "Concrete ka kamal.",
+  "Paani pe tairta hua!"
+ ],
+ "facts": [
+  {
+   "big": "KAMAL",
+   "line": "Cast concrete se ek abstract kamal: jaise paani par tairta phool",
+   "src": "Getty Foundation (Keeping It Modern) · Chandigarh Tourism (Govt)"
+  },
+  {
+   "big": "3 WINGS",
+   "line": "Library, seminar room aur lecture hall: teen alag wings",
+   "src": "MIT Kidder Smith collection · Wikipedia"
+  },
+  {
+   "big": "PHIRKI",
+   "line": "Teeno wings beech ke skylit hall se pinwheel (phirki) jaise ghoomte hain",
+   "src": "MIT Kidder Smith collection · Wikipedia · Mapin (2018)"
+  },
+  {
+   "big": "1960",
+   "line": "Is saal proposal aaya: har university mein ek Gandhi Centre ho",
+   "src": "Getty Foundation · Dwell"
+  },
+  {
+   "big": "$130,000",
+   "line": "2015 mein Getty ne iske conservation plan ke liye grant diya",
+   "src": "Getty Foundation (India grant list, 2015)"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Govt Museum"
+}
