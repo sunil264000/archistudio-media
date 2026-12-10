@@ -3,6 +3,22 @@
 ## Owner-set catalogue prices
 (none yet: store shows "DM for price" until the owner writes prices here)
 
+## Run 2026-12-10 ~21:00 IST (run 5)
+DONE
+- reel_blender.py is now multi-level: FF walls (cut at FFL+REEL_WALLTOP, own 6 strips), FF floors + FF slab with stair void, FF glass (opening sill/head are ABSOLUTE above plinth), FF furniture (furniture_ff, QUEEN = bed), FF people, GF stair steps (18R from extras.stair.treads), bikes; state keys ff / ffoff (exploded lift, mm) / ffwalls / fffurn / stair. Camera target z via REEL_TZ.
+- reel_pp.py: optional "ff" spec + chapter "FIRST FLOOR" (timeline key "first floor"): FF walls rise on the GF, then the whole floor lifts to the exploded view (60 frames), ff_tags [x,y,z,label], life_z, cam_env {REEL_ORTHO, REEL_TZ} passed to Blender; generic facing-aware Vastu zone placement (works for N/E/W/S); G+1 elevation cards cropped/scaled to fit above the style list. reel_elev.py: card height covers all storeys. pp01 spec still compatible.
+- pp02 (20x30 N G+1, 41.5 s, -14.1 LUFS): spec studio/reels/pp02.json (ortho 29, TZ 4.0, ffoff 2600), brief pipeline/briefs/pp02.md, v/pp02.mp4 + cover, preview studio/previews/pp02_frames.jpg; 20 frames checked with Read (preview stills + final mp4).
+- SCHEDULED pp02 Sun 2026-12-27 19:00 IST IG REEL + YT Short (EDUCATION), Metricool 462682523, DM "PEHLAGHAR", first comment filled; record.py + tracker row done.
+
+NEXT (in order)
+1. pp01 measure: 24h Mon 2026-12-14 19:00, 72h Wed 12-16 19:00 -> state/pp_kpi.csv; gn01 trial 24h/72h (Thu 12-17 / Sat 12-19).
+2. gn02 "5 things to send before ordering" (TRIAL reel, Wed 2026-12-23 19:00) with reel_gn proof pipeline (PP-20x30-N sheets at DPI=150 for zooms).
+3. Plan 3: 40x60 W (ARCHITECT.md household) -> pp03 (next Sunday slot after Dec 27 = Sun 2027-01-03 19:00).
+4. es reel camera auto-fit for G+1 (reel_es_blender) -> es02 classical vs glass box.
+5. PP-30x40-E sheet polish list (run 1) + re-upload to Drive (new file, then trash old).
+BLOCKERS
+- none. (Note: pip OpenEXR is needed by reel_post.py; install it in setup if missing.)
+
 ## Run 2026-12-10 ~17:45 IST (run 4)
 DONE
 - ENGINE G+1 (multi-level): core.Building.upper = first-floor Building on the same plot (stack(), n_levels(), all_rooms()); checks() covers all floors ("FF ..." rows) + NBC stair check (riser <=190, tread >=250, width >=900); vastu() reads rooms of all floors; area_statement() per level + total built-up + FAR; coverage cap 75% for plots <= 100 m2 (else 65%); room kind "stair"; columns now only where MAJOR walls meet (ext, or internal >= 1500) or at free wall ends, so pooja niches / short partitions no longer get columns.
