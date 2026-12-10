@@ -73,3 +73,4 @@
 - 2026-12-10 21:35 IST · visual [visual] · visual: made mf16 Chhat ki oonchai (MBBL 2016 Cl 4.3.1.1/4.6.1-4.6.2 + advocatetanmoy/KMBR/infralens; QA 10 stills + end frame, fixed title-over-slab + hidden labels, -15.0 LUFS, 27.6 s), scheduled mf16 Dec 25 18:00 (462643947); dd17 framing fixed + test frames OK, full render next run; feed synced; runway dd 20d / mf 15d
 - 2026-12-10 21:35 IST · visual [visual] · made mf16, scheduled mf16 Dec 25 18:00; dd17 framing fixed (render next run); runway dd 20d / mf 15d
 - 2026-12-10 21:59 IST · studio [studio] · studio run 5: engine reel pipeline now G+1 (exploded first-floor lift, FF walls/furniture/glass, stair steps, facing-aware Vastu tags); made pp02 20x30 North G+1 (41.5 s, -14.1 LUFS, 20 frames checked), scheduled Sun Dec 27 19:00 IG+YT (462682523, DM PEHLAGHAR). Next: pp01 KPIs, gn02 trial Dec 23, plan 3 40x60 W
+- 2026-12-10 21:59 IST · studio [studio] · studio run 5: G+1 reel pipeline + pp02 scheduled Dec 27
