@@ -525,3 +525,13 @@ S["cd25"] = dict(series="CHANDIGARH DECODED", ep=25, title="Sector 17: sheher ka
  ("Lesson: sheher ka dil gaadiyon ke liye nahi, logon ke liye design karo.", "[excited] Lesson: शहर का दिल गाड़ियों के लिए नहीं, लोगों के लिए design करो।", ["gaadiyon", "logon"]),
  ("Comment karo: Sector 17 mein tumhari favourite jagah kaunsi?", "[warm] Comment करो: Sector सत्रह में तुम्हारी favourite जगह कौनसी?", ["favourite"]),
 ])
+S["db14"] = dict(series="DRAWING BASICS", ep=14, title="Plan se 3D sochna", lines=[
+ ("Plan dekh ke ghar imagine nahi hota? Kyunki plan mein oonchai hoti hi nahi.", "[intrigued] Plan देख के घर imagine नहीं होता? क्योंकि plan में ऊँचाई होती ही नहीं।", ["imagine", "oonchai"]),
+ ("Plan ek horizontal cut hai: floor se lagbhag 4 feet upar ghar ko kaato, aur upar se dekho.", "Plan एक horizontal cut है: floor से लगभग चार feet ऊपर घर को काटो, और ऊपर से देखो।", ["horizontal", "4"]),
+ ("Isliye plan sirf lambai aur chaudai batata hai.", "इसीलिए plan सिर्फ लंबाई और चौड़ाई बताता है।", ["lambai", "chaudai"]),
+ ("Oonchai chahiye? Section dekho: ghar ko khade cut se kaato.", "ऊँचाई चाहिए? Section देखो: घर को खड़े cut से काटो।", ["Section", "khade"]),
+ ("Aur elevation: bahar se ek taraf ka seedha chehra.", "और elevation: बाहर से एक तरफ का सीधा चेहरा।", ["elevation:", "chehra."]),
+ ("Teeno ko jodo: plan se lambai-chaudai, section se oonchai... aur dimaag mein 3D ban jaata hai.", "[excited] तीनों को जोड़ो: plan से लंबाई-चौड़ाई, section से ऊँचाई... और दिमाग में 3D बन जाता है।", ["jodo:", "3D"]),
+ ("Rule: ek hi cheez ki oonchai section aur elevation mein same honi chahiye.", "Rule: एक ही चीज़ की ऊँचाई section और elevation में same होनी चाहिए।", ["Rule:", "same"]),
+ ("Save karo... agla episode: bubble diagram se design shuru.", "[warm] Save करो... अगला episode: bubble diagram से design शुरू।", ["Save", "bubble"]),
+])
