@@ -1,0 +1,212 @@
+"""Ghar Ka Naksha (gn) money reel: "what a proper naksha must contain" -> proof-first (real sheet zooms from the
+engine's DXF/PDF set) + X-ray isometric (columns/beams rising, electrical + plumbing lines) + checklist CTA.
+python3 studio/engine/reel_gn.py studio/reels/gn01.json <workdir> <out.mp4>   (PREVIEW=t1,t2 -> stills)
+Needs: plan json (build_plan.py), sheet PNGs at DPI 150 (spec sheets_dir), reel_blender plates walls/nwalls/nfull."""
+import sys, os, json, subprocess, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+sys.path.insert(0, os.path.dirname(__file__))
+import reel_post
+from reel_pp import F, INTER, INTER_SB, SERIF, MONO, DJV, PAPER, NIGHT, INK, INK_N, MUTED, MUTED_N, ACC, ACC_N, clamp, ease, eio, \
+    caption_words, draw_caption, music, W, H, FPS, ROOT, rgb
+
+ELEC, PLUMB, DRAIN, STRUCT = rgb("#F2B233"), rgb("#2F7DE1"), rgb("#8C6A4F"), rgb("#B5523B")
+
+
+def plates(spec, wd):
+    pd = os.path.join(wd, "plates")
+    if not os.path.exists(os.path.join(pd, "nfull.exr")):
+        sp = os.path.join(wd, "states.json")
+        json.dump([{"name": "walls", "walls": 1, "furn": 0}, {"name": "nwalls", "walls": 1, "furn": 0, "night": 1, "lit": 0},
+                   {"name": "nfull", "walls": 1, "furn": 1, "people": 0, "night": 1, "lit": 1}], open(sp, "w"))
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "reel_blender.py"), spec["plan_json"], sp, pd], check=True, stdout=subprocess.DEVNULL)
+    P = {}
+    for n in ["walls", "nwalls", "nfull"]:
+        night = n.startswith("n")
+        P[n] = Image.fromarray(reel_post.frame(os.path.join(pd, n + ".exr"), ink=(0xC9, 0xCE, 0xD6) if night else (0x2B, 0x28, 0x24), ink_a=0.35 if night else 0.62))
+    if spec.get("hook_exr") and os.path.exists(spec["hook_exr"]):
+        P["hook"] = Image.fromarray(reel_post.frame(spec["hook_exr"], ink=(0xC9, 0xCE, 0xD6), ink_a=0.35))
+    return P, json.load(open(os.path.join(pd, "cam.json")))
+
+
+def card(sheet, c, w, size=(960, 820)):
+    """crop sheet around centre c with width w (sheet px), aspect of size -> RGB card with thin frame."""
+    cw, ch = size; h = w * ch / cw; x0, y0 = c[0] - w / 2, c[1] - h / 2
+    x0 = max(0, min(sheet.size[0] - w, x0)); y0 = max(0, min(sheet.size[1] - h, y0))
+    im = sheet.resize(size, Image.LANCZOS, box=(x0, y0, x0 + w, y0 + h))
+    d = ImageDraw.Draw(im); d.rectangle([0, 0, cw - 1, ch - 1], outline=INK, width=2)
+    return im
+
+
+def compose(spec, wd, out):
+    J = json.load(open(spec["plan_json"])); Pl = J["plinth"]
+    P, cj = plates(spec, wd)
+    o, ax, ay, az = cj["o"], cj["ax"], cj["ay"], cj["az"]; PW, PH = cj["res"]; sc = W / PW
+    def cam(x, y, z=0):  # world mm -> output px (plate is shown full-frame, scaled)
+        return ((o[0] + x * ax[0] + y * ay[0] + z * az[0]) * sc, (o[1] + x * ax[1] + y * ay[1] + z * az[1]) * sc)
+    SH = {k: Image.open(os.path.join(spec["sheets_dir"], k + ".png")).convert("RGB") for k in ["PP-01", "PP-02", "PP-06", "PP-07", "PP-08"]}
+    T = spec["timeline"]; dur = T["dur"]; N = int(round(dur * FPS)); hook = T["hook"]; per = T["per"]; ch = spec["chapters"]; t_cta = hook + per * len(ch)
+    CW = caption_words(spec["captions"])
+    PREV = [float(x) for x in os.environ.get("PREVIEW", "").split(",") if x]
+    ff = None if PREV else subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", os.path.join(wd, "video.mp4")], stdin=subprocess.PIPE)
+    sfx = [(0.0, "tink")] + [(hook + k * per, "scratch") for k in range(len(ch))] + [(t_cta, "sweep")]
+    # geometry for X-ray
+    cols = J["columns"]
+    beams = []
+    for i, a in enumerate(cols):
+        for b in cols[i + 1:]:
+            if (abs(a[0] - b[0]) < 5 and 0 < abs(a[1] - b[1]) <= 4600) or (abs(a[1] - b[1]) < 5 and 0 < abs(a[0] - b[0]) <= 4600): beams.append((a, b))
+    rooms = {r["key"]: r for r in J["rooms"]}
+    from shapely.geometry import Polygon
+    cen = {k: Polygon(r["poly"][0]["ext"]).representative_point().coords[0] for k, r in rooms.items()}
+    md = J["extras"]["main_door"]; db = (md[0] - 300, 3444 + 300)
+    oht = J["extras"]["oht"]; ohc = ((oht[0] + oht[2]) / 2, (oht[1] + oht[3]) / 2); sep = J["extras"]["septic"]; sepc = ((sep[0] + sep[2]) / 2, (sep[1] + sep[3]) / 2)
+    ELROOMS = [k for k in ["LIV", "ENT", "KIT", "LOBBY", "MBR", "BR2", "BATH", "POOJA"] if k in cen]
+    WET = [k for k in ["KIT", "BATH"] if k in cen]
+    thumbs = []
+    for k in ["PP-01", "PP-02", "PP-06", "PP-07", "PP-08"]:
+        th = SH[k].resize((228, 161), Image.LANCZOS); ImageDraw.Draw(th).rectangle([0, 0, 227, 160], outline=INK, width=2); thumbs.append(th)
+    for fi in ([int(x * FPS) for x in PREV] if PREV else range(N)):
+        t = fi / FPS; night = False
+        k = int((t - hook) // per) if hook <= t < t_cta else (-1 if t < hook else 99)
+        lt = (t - hook - k * per) if 0 <= k < 99 else 0; u = clamp(lt / per)
+        frame = Image.new("RGB", (W, H), PAPER); d0 = ImageDraw.Draw(frame)
+        if k == -1:
+            hp = P.get("hook")
+            frame = (hp if hp is not None else P["nfull"]).resize((W, H), Image.LANCZOS); night = True
+            if t < 2 / FPS: frame = Image.blend(frame, Image.new("RGB", (W, H), (255, 255, 255)), 0.3)
+        elif 0 <= k < 99:
+            kind = ch[k]["kind"]
+            if kind == "sheet" or kind == "sheet2":
+                kfs = ch[k]["kf"]
+                if kind == "sheet2" and u >= 0.5: kf = kfs[1]; uu = (u - 0.5) * 2
+                else: kf = kfs[0]; uu = u * (2 if kind == "sheet2" else 1)
+                c = [kf["c0"][i] + (kf["c1"][i] - kf["c0"][i]) * eio(uu) for i in (0, 1)]; w = kf["w0"] + (kf["w1"] - kf["w0"]) * eio(uu)
+                cd = card(SH[kf["sheet"]], c, w)
+                sh_ = Image.new("RGBA", (980, 840), (0, 0, 0, 0)); ImageDraw.Draw(sh_).rectangle([10, 10, 970, 830], fill=(0, 0, 0, 40)); sh_ = sh_.filter(ImageFilter.GaussianBlur(10))
+                frame.paste(sh_, (60 + 4, 260 + 8), sh_); frame.paste(cd, (60, 260))
+                d0.text((72, 1300), f"SHEET {kf['sheet']} · REAL DRAWING, ZOOMED", font=F(MONO, 22, b"Medium"), fill=MUTED)
+            elif kind == "struct":
+                base = P["walls"].resize((W, H), Image.LANCZOS)
+                frame = Image.blend(base, Image.new("RGB", (W, H), PAPER), 0.55)
+                d = ImageDraw.Draw(frame, "RGBA")
+                for i, (cx, cy, cw_, chh) in enumerate(cols):
+                    hh = 3000 * ease((lt - 0.2 - i * 0.04) / 0.6)
+                    if hh <= 1: continue
+                    x0, x1, y0, y1 = cx - cw_ / 2, cx + cw_ / 2, cy - chh / 2, cy + chh / 2; z0, z1 = Pl, Pl + hh
+                    d.polygon([cam(x0, y0, z0), cam(x1, y0, z0), cam(x1, y0, z1), cam(x0, y0, z1)], fill=STRUCT + (255,))           # front (y-)
+                    d.polygon([cam(x1, y0, z0), cam(x1, y1, z0), cam(x1, y1, z1), cam(x1, y0, z1)], fill=tuple(int(c * 0.8) for c in STRUCT) + (255,))
+                    d.polygon([cam(x0, y0, z1), cam(x1, y0, z1), cam(x1, y1, z1), cam(x0, y1, z1)], fill=tuple(min(255, int(c * 1.2)) for c in STRUCT) + (255,))
+                    # footing below (dashed outline)
+                    if lt > 0.5:
+                        fx = [cam(cx - 600, cy - 600, -1200), cam(cx + 600, cy - 600, -1200), cam(cx + 600, cy + 600, -1200), cam(cx - 600, cy + 600, -1200)]
+                        d.polygon(fx, outline=STRUCT + (int(160 * ease((lt - 0.5) / 0.4)),), width=2)
+                bf = ease((lt - 1.0) / 0.8)
+                for (a, b) in beams:
+                    if bf <= 0: break
+                    pa, pb = cam(a[0], a[1], Pl + 3000), cam(a[0] + (b[0] - a[0]) * bf, a[1] + (b[1] - a[1]) * bf, Pl + 3000)
+                    d.line([pa, pb], fill=STRUCT + (230,), width=7)
+                if lt > 0.6:
+                    s = "COLUMN + BEAM LAYOUT · DESIGNED & STAMPED BY OUR LICENSED STRUCTURAL ENGINEERS"
+                    d.text((72, 1300), s, font=F(MONO, 19, b"Medium"), fill=STRUCT + (255,))
+            elif kind == "services":
+                night = True
+                frame = P["nwalls"].resize((W, H), Image.LANCZOS)
+                d = ImageDraw.Draw(frame, "RGBA")
+                z = Pl + 2900; fr = ease((lt - 0.1) / 1.4)
+                for i, rk in enumerate(ELROOMS):
+                    f = clamp(fr * len(ELROOMS) - i * 0.6)
+                    if f <= 0: continue
+                    cx, cy = cen[rk]; pts = [(db[0], db[1]), (cx, db[1]), (cx, cy)]
+                    L = abs(cx - db[0]) + abs(cy - db[1]); s = f * L; seg = []
+                    l1 = abs(cx - db[0])
+                    seg = [cam(db[0], db[1], z), cam(db[0] + (cx - db[0]) * min(1, s / max(1, l1)), db[1], z)]
+                    if s > l1: seg.append(cam(cx, db[1] + (cy - db[1]) * min(1, (s - l1) / max(1, abs(cy - db[1]))), z))
+                    for p, q in zip(seg, seg[1:]):
+                        n_ = max(1, int(math.hypot(q[0] - p[0], q[1] - p[1]) / 16))
+                        for j in range(0, n_, 2):
+                            d.line([(p[0] + (q[0] - p[0]) * j / n_, p[1] + (q[1] - p[1]) * j / n_), (p[0] + (q[0] - p[0]) * (j + 1) / n_, p[1] + (q[1] - p[1]) * (j + 1) / n_)], fill=ELEC + (255,), width=4)
+                    if f >= 1:
+                        cxy = cam(cx, cy, z); d.ellipse([cxy[0] - 9, cxy[1] - 9, cxy[0] + 9, cxy[1] + 9], fill=ELEC + (255,))
+                        d.ellipse([cxy[0] - 22, cxy[1] - 22, cxy[0] + 22, cxy[1] + 22], outline=ELEC + (90,), width=3)
+                dbp = cam(db[0], db[1], z); d.rectangle([dbp[0] - 14, dbp[1] - 18, dbp[0] + 14, dbp[1] + 18], fill=ELEC + (255,))
+                pf = ease((lt - 1.0) / 1.2)
+                if pf > 0:
+                    for rk in WET:
+                        cx, cy = cen[rk]
+                        pts = [cam(ohc[0], ohc[1], Pl + 4200), cam(ohc[0], ohc[1], Pl + 2950), cam(cx, ohc[1], Pl + 2950), cam(cx, cy, Pl + 2950), cam(cx, cy, Pl + 900)]
+                        n = len(pts) - 1; m = pf * n
+                        for j in range(n):
+                            if m <= j: break
+                            q = pts[j + 1] if m >= j + 1 else (pts[j][0] + (pts[j + 1][0] - pts[j][0]) * (m - j), pts[j][1] + (pts[j + 1][1] - pts[j][1]) * (m - j))
+                            d.line([pts[j], q], fill=PLUMB + (255,), width=6)
+                        dr = [cam(cx, cy, Pl), cam(cx, sepc[1], Pl - 300), cam(sepc[0], sepc[1], -300)]
+                        if pf > 0.5:
+                            g = (pf - 0.5) * 2 * 2
+                            for j in range(2):
+                                if g <= j: break
+                                q = dr[j + 1] if g >= j + 1 else (dr[j][0] + (dr[j + 1][0] - dr[j][0]) * (g - j), dr[j][1] + (dr[j + 1][1] - dr[j][1]) * (g - j))
+                                d.line([dr[j], q], fill=DRAIN + (255,), width=6)
+                    lg = [("ELECTRICAL", ELEC), ("WATER SUPPLY", PLUMB), ("DRAINAGE", DRAIN)]
+                    for i, (s, c) in enumerate(lg):
+                        d.rectangle([72 + i * 300, 1294, 96 + i * 300, 1306], fill=c + (255,)); d.text((106 + i * 300, 1300), s, font=F(MONO, 20, b"Medium"), fill=INK_N + (255,), anchor="lm")
+        else:  # CTA
+            a = lambda dt: int(255 * ease((t - t_cta - dt) / 0.35))
+            for i, th in enumerate(thumbs):
+                al = a(i * 0.08)
+                if al <= 0: continue
+                x = 72 + (i % 3) * 318; y = 240 + (i // 3) * 190 + int((255 - al) / 255 * 20)
+                tt = th.copy(); tt.putalpha(al); frame.paste(tt, (x, y), tt)
+            d0 = ImageDraw.Draw(frame, "RGBA")
+            d0.text((72 + 2 * 318, 240 + 190 + 60), "+3 MORE", font=F(MONO, 30, b"Bold"), fill=INK + (a(0.4),))
+            d0.text((72 + 2 * 318, 240 + 190 + 100), "8 SHEETS · DXF + PDF", font=F(MONO, 22, b"Medium"), fill=MUTED + (a(0.5),))
+            y = 700
+            for i, it in enumerate(spec["checklist"]):
+                al = a(0.5 + i * 0.18)
+                d0.text((72, y + i * 58), "✓", font=F(DJV, 34), fill=ACC + (al,), anchor="ls")
+                d0.text((120, y + i * 58), it, font=F(INTER, 36), fill=INK + (al,), anchor="ls")
+                if abs(t - (t_cta + 0.5 + i * 0.18)) < 0.5 / FPS: sfx.append((t, "tink"))
+            y2 = y + len(spec["checklist"]) * 58 + 40
+            d0.text((72, y2 + 10), spec["cta_pre"], font=F(INTER, 46), fill=INK + (a(1.8),), anchor="ls")
+            d0.text((72, y2 + 120), spec["cta_kw"], font=F(SERIF, 120), fill=ACC + (a(2.0),), anchor="ls")
+            d0.text((72, y2 + 190), spec["cta_post"], font=F(MONO, 32, b"Bold"), fill=INK + (a(2.2),), anchor="ls")
+        ui = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ui)
+        ink = INK_N if night else INK; mut = MUTED_N if night else MUTED; acc = ACC_N if night else ACC
+        if t < t_cta and (k == -1 or ch[k]["kind"] in ("struct", "services")):
+            bgc = NIGHT if night else PAPER
+            for yy in range(1040, 1120, 4): d.rectangle([0, yy, W, yy + 4], fill=bgc + (int(225 * (yy - 1040) / 80),))
+            d.rectangle([0, 1120, W, 1285], fill=bgc + (225,))
+        d.text((72, 140), "THE ARCH STUDIO", font=F(MONO, 26, b"Medium"), fill=ink + (255,), anchor="ls")
+        d.text((72, 176), f"GHAR KA NAKSHA Nº{spec['no']:02d}", font=F(MONO, 26, b"Medium"), fill=mut + (255,), anchor="ls")
+        d.text((1008, 140), "A PROPER SET HAS", font=F(MONO, 26, b"Medium"), fill=mut + (255,), anchor="rs")
+        nshow = 0 if k == -1 else (k + 1 if k < 99 else len(ch))
+        d.text((1008, 192), f"{nshow}/{len(ch)} LAYERS", font=F(MONO, 44, b"Medium"), fill=ink + (255,), anchor="rs")
+        if t < t_cta:
+            if k >= 0: d.text((72, 1400), f"{k + 1:02d} — {ch[k]['name']}", font=F(MONO, 30, b"Medium"), fill=acc + (255,), anchor="ls")
+            x0, x1, y = 72, 1008, 1440; n = len(ch); sw = (x1 - x0) / n
+            for i in range(n):
+                a_, b_ = x0 + i * sw, x0 + (i + 1) * sw
+                d.rectangle([a_, y, b_, y + 12], outline=ink + (200,), width=2)
+                if i < k: d.rectangle([a_, y, b_, y + 12], fill=ink + (230,))
+                elif i == k: d.rectangle([a_, y, a_ + (b_ - a_) * u, y + 12], fill=acc + (255,))
+                d.text((a_ + sw / 2, y + 38), str(i + 1), font=F(MONO, 20, b"Regular"), fill=mut + (255,), anchor="ms")
+            d.text((540, 1560), "SAMPLE: CONCEPT SET PP-30x40-E · NOT A CLIENT PROJECT", font=F(MONO, 20, b"Regular"), fill=mut + (170,), anchor="ms")
+            draw_caption(ui, d, t, CW, night, t_cta - 0.05)
+        frame = Image.alpha_composite(frame.convert("RGBA"), ui).convert("RGB")
+        if PREV: frame.save(os.path.join(wd, "prev_%05.2f.png" % t)); continue
+        ff.stdin.write(frame.tobytes())
+    if PREV: return None
+    ff.stdin.close(); ff.wait()
+    for (t0, ws, te) in CW:
+        for (tw_, w_, kk) in ws: sfx.append((tw_, "tick"))
+    music(spec, wd, dur, sfx)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(wd, "video.mp4"), "-i", os.path.join(wd, "audio.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-shortest", "-movflags", "+faststart", out], check=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "loud.py"), out], check=True)
+    return out
+
+
+if __name__ == "__main__":
+    spec = json.load(open(sys.argv[1])); wd = sys.argv[2]; os.makedirs(wd, exist_ok=True)
+    compose(spec, wd, sys.argv[3])

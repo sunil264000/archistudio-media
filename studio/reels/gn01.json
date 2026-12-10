@@ -1,0 +1,29 @@
+{
+ "id": "gn01", "no": 1,
+ "plan_json": "/tmp/studio_out/PP-30x40-E.json",
+ "sheets_dir": "/tmp/gn01_sheets/png",
+ "hook_exr": "/tmp/es01/plates/modern-glass_n.exr",
+ "keyword": "NAKSHA",
+ "timeline": {"hook": 2.4, "per": 2.9, "dur": 25.8},
+ "chapters": [
+  {"name": "PLAN + DIMENSIONS", "kind": "sheet", "kf": [{"sheet": "PP-02", "c0": [1150, 1150], "w0": 2300, "c1": [790, 860], "w1": 950}]},
+  {"name": "STRUCTURE LAYOUT", "kind": "struct"},
+  {"name": "DOOR + WINDOW SIZES", "kind": "sheet", "kf": [{"sheet": "PP-08", "c0": [680, 450], "w0": 1150, "c1": [520, 380], "w1": 760}]},
+  {"name": "SECTIONS + ELEVATIONS", "kind": "sheet2", "kf": [{"sheet": "PP-06", "c0": [980, 760], "w0": 1800, "c1": [930, 720], "w1": 1450},
+                                                          {"sheet": "PP-07", "c0": [860, 800], "w0": 1450, "c1": [860, 780], "w1": 1250}]},
+  {"name": "VASTU + AREA", "kind": "sheet", "kf": [{"sheet": "PP-01", "c0": [1000, 920], "w0": 1700, "c1": [900, 900], "w1": 1150}]},
+  {"name": "ELECTRICAL + PLUMBING", "kind": "services"}
+ ],
+ "captions": [
+  [0.1, "Naksha matlab sirf rooms? Adhoora hai.", "Adhoora"],
+  [2.5, "1. Har kamre ka size, har dimension.", "dimension"],
+  [5.4, "2. Columns aur beams ka layout.", "beams"],
+  [8.3, "3. Har door, window ka size.", "window"],
+  [11.2, "4. Section aur elevation.", "elevation"],
+  [14.1, "5. Vastu card, area statement.", "Vastu"],
+  [17.0, "6. Bijli aur plumbing ki lines.", "plumbing"]
+ ],
+ "checklist": ["Plans with every dimension", "Column + beam layout (our licensed engineers)", "Door + window schedule", "Sections + elevations",
+               "Vastu card + area statement", "Electrical + plumbing layouts"],
+ "cta_pre": "Price + details:", "cta_kw": "DM “NAKSHA”", "cta_post": "on Instagram · @the.arch_studio_"
+}
