@@ -520,6 +520,8 @@ Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lan
 - Feed: captions without "<series> Ep NN" are matched by prefix in state/feed_hooks.json (add each new vs/promo caption + YT title prefix). Feed series vs (#ffb000) / promo (#1f4e79) added.
 - YouTube long-form lf-cd-01: postponed. Only cd01-cd07 have voiced mp4s in v/ (~5 min, < 8 min) and later eps are unaired; make it after cd01-cd12 are posted (~Dec 26), pulling final mp4s from state/feed_media.json if the proxy allows static.metricool.com.
 - Comment replies: no comment connector in session (searched); skipped.
+- 2026-12-10 ~22:00 run: made vs06 Kailasa Ellora 'banaya nahi, 1 chattan se kaata gaya' (Dec 15 21:00, 462678708; Guinness/Britannica/LiveHistoryIndia; top-down carving animation, 17.4 s, -14.7 LUFS), promo03 1BHK section + planning guide (Fri Dec 18 13:00, 462689233), trial q09b (Dec 14 18:30, 462687867; loudnorm+alimiter 0.66 -> -15.6 LUFS / -2.1 dBTP). vs06 scene: temple silhouette layer revealed by a mask as the cut line moves down (reusable for any 'kaata gaya' rock-cut topic: Ajanta, Mahabalipuram rathas).
+- Next: vs07 Dec 16 21:00 (ideas: Mahabalipuram Pancha Rathas (verify), Jaisalmer jaali (verify temp claim), builder ki 3 baatein, Bhakra/Sardar Sarovar numbers), promo04 Tue Dec 22 13:00, trial q10b Dec 15 18:30 (main q10 Dec 17). 48-h swing check: vs01 from Dec 12 21:00.
 
 ## Status 2026-12-10 worker run (~02:30 IST, main/voice lane)
 - Made + scheduled (Metricool): db08 Staircase plan (Dec 21 17:00), db09 Site plan vs floor plan (Dec 22 17:00), cd22 Sector 800x1200 (Jan 6 09:00). Plates in tools/v3/infog2.py (sector, stair, site functions).
