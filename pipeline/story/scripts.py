@@ -455,3 +455,33 @@ S["db09"] = dict(series="DRAWING BASICS", ep=9, title="Site plan vs floor plan",
  ("Ek line mein: floor plan andar ka, site plan bahar ka.", "[excited] एक line में: floor plan अंदर का, site plan बाहर का।", ["andar", "bahar"]),
  ("Save karo... pehli submission mein kaam aayega.", "[warm] Save करो... पहली submission में काम आएगा।", ["Save"]),
 ])
+S["cd23"] = dict(series="CHANDIGARH DECODED", ep=23, title="Sector 22: sabse pehla sector", lines=[
+ ("Chandigarh mein sabse pehle bana sector... 1 nahi, 17 nahi... Sector 22.", "[intrigued] Chandigarh में सबसे पहले बना sector... एक नहीं, सत्रह नहीं... Sector बाईस।", ["pehle", "22."]),
+ ("Jab naya sheher banna shuru hua, sabse pehle yahi hissa khada hua.", "जब नया शहर बनना शुरू हुआ, सबसे पहले यही हिस्सा खड़ा हुआ।", ["pehle"]),
+ ("Iska design kiya Jane Drew ne... Le Corbusier ki team ki British architect.", "इसका design किया Jane Drew ने... Le Corbusier की team की British architect।", ["Jane", "Drew"]),
+ ("Aur yahan ke ghar design kiye unke saathi, Maxwell Fry ne.", "और यहाँ के घर design किए उनके साथी, Maxwell Fry ने।", ["Maxwell", "Fry"]),
+ ("Isi sector mein bana sheher ka pehla cinema: Kiran. Kaam shuru hua 1950s ki shuruaat mein.", "इसी sector में बना शहर का पहला cinema: Kiran। काम शुरू हुआ उन्नीस सौ पचास के दशक की शुरुआत में।", ["Kiran.", "1950s"]),
+ ("Aaj usse tod kar multiplex banane ki maang aayi... par heritage committee ne mana kar diya.", "आज उसे तोड़ कर multiplex बनाने की माँग आई... पर heritage committee ने मना कर दिया।", ["heritage"]),
+ ("Matlab Chandigarh ka pehla din dekhna ho... to Sector 22 jao.", "[excited] मतलब Chandigarh का पहला दिन देखना हो... तो Sector बाईस जाओ।", ["pehla", "din"]),
+ ("Comment karo: Sector 22 ki kaunsi jagah tumhe yaad hai?", "[warm] Comment करो: Sector बाईस की कौनसी जगह तुम्हें याद है?", ["22"]),
+])
+S["db10"] = dict(series="DRAWING BASICS", ep=10, title="Detailing kya hota hai?", lines=[
+ ("Mistri poochhta hai: ye khidki lagegi kaise? Plan mein iska jawab hai hi nahi.", "[intrigued] मिस्त्री पूछता है: ये खिड़की लगेगी कैसे? Plan में इसका जवाब है ही नहीं।", ["kaise?", "nahi."]),
+ ("Jawab hai detail drawing: ek chhote hisse ka bada, zoom kiya hua drawing.", "जवाब है detail drawing: एक छोटे हिस्से का बड़ा, zoom किया हुआ drawing।", ["detail", "zoom"]),
+ ("Plan banta hai 1:100 ya 1:50 pe. Detail 1:10, 1:5... kabhi 1:1 bhi.", "Plan बनता है एक बटा सौ, या एक बटा पचास पे। Detail... एक बटा दस, एक बटा पाँच... कभी एक बटा एक भी।", ["1:5...", "1:1"]),
+ ("1:5 ka matlab: 1:100 wale plan se poora bees guna bada.", "एक बटा पाँच का मतलब: एक बटा सौ वाले plan से पूरा बीस गुना बड़ा।", ["bees", "guna"]),
+ ("Detail batata hai: kaunsa material, kitna mota, aur do cheezein aapas mein kaise judti hain.", "Detail बताता है: कौनसा material, कितना मोटा, और दो चीज़ें आपस में कैसे जुड़ती हैं।", ["material,", "judti"]),
+ ("Plan pe ek chhota circle aur number... batata hai detail kis sheet pe hai.", "Plan पे एक छोटा circle और number... बताता है detail किस sheet पे है।", ["circle", "sheet"]),
+ ("Yaad rakho: plan batata hai kya... detail batata hai kaise.", "[excited] याद रखो: plan बताता है क्या... detail बताता है कैसे।", ["kya...", "kaise."]),
+ ("Save karo... agla episode: wall section padhna.", "[warm] Save करो... अगला episode: wall section पढ़ना।", ["Save"]),
+])
+S["db11"] = dict(series="DRAWING BASICS", ep=11, title="Wall section kaise padhein", lines=[
+ ("Ek deewar ko upar se neeche tak kaato... poore ghar ki kahani dikh jaati hai.", "[intrigued] एक दीवार को ऊपर से नीचे तक काटो... पूरे घर की कहानी दिख जाती है।", ["kaato...", "kahani"]),
+ ("Ye hai wall section: neev se parapet tak, ek hi drawing mein.", "ये है wall section: नींव से parapet तक, एक ही drawing में।", ["wall", "section:"]),
+ ("Sabse neeche footing: building ka load mitti par failata hai.", "सबसे नीचे footing: building का load मिट्टी पर फैलाता है।", ["footing:"]),
+ ("Phir plinth: model bye-laws ke hisaab se, sadak ke level se kam se kam 45 centimeter upar.", "फिर plinth: model bye-laws के हिसाब से, सड़क के level से कम से कम पैंतालीस centimeter ऊपर।", ["plinth:", "45"]),
+ ("Plinth pe DPC: ek patli waterproof layer, jo zameen ki seelan ko deewar mein chadhne nahi deti.", "Plinth पे DPC: एक पतली waterproof layer, जो ज़मीन की सीलन को दीवार में चढ़ने नहीं देती।", ["DPC:", "seelan"]),
+ ("Khidki ke neeche sill, upar lintel... aur bahar chhajja, jo dhoop aur baarish rokta hai.", "खिड़की के नीचे sill, ऊपर lintel... और बाहर छज्जा, जो धूप और बारिश रोकता है।", ["lintel...", "chhajja,"]),
+ ("Sabse upar slab... aur chalne wali chhat pe lagbhag ek meter ka parapet.", "सबसे ऊपर slab... और चलने वाली छत पे लगभग एक meter का parapet।", ["slab...", "parapet."]),
+ ("Save karo... agli sheet pe kaam aayega.", "[warm] Save करो... अगली sheet पे काम आएगा।", ["Save"]),
+])
