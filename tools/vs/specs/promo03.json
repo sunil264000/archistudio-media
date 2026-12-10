@@ -1,0 +1,9 @@
+{"seed": 11, "hook": ["PLAN BANA LIYA. SECTION?", "1BHK KA POORA SECTION, 1:50"],
+ "shots": [
+  {"img": "store/img/1bhk-section.jpg", "dur": 3.5, "crop": [0.0, 0.0, 1.0, 0.8], "zoom": [1.0, 1.15], "cap": "Footing se parapet tak, har level dimensioned"},
+  {"img": "store/img/guide-process.jpg", "dur": 3.0, "crop": [0.0, 0.0, 1.0, 0.8], "zoom": [1.0, 1.12], "top": "PLANNING GUIDE", "sub": "Plot se naksha: step by step"},
+  {"img": "store/img/3bhk-working.jpg", "dur": 3.0, "crop": [0.0, 0.0, 1.0, 0.85], "zoom": [1.02, 1.16], "top": "WORKING DRAWINGS", "sub": "1/2/3 BHK sets, DXF + PDF"},
+  {"img": "store/img/blocks.jpg", "dur": 2.5, "crop": [0.0, 0.0, 1.0, 1.0], "zoom": [1.0, 1.12], "top": "60 CAD BLOCKS", "sub": "Standard sizes, ready to use"},
+  {"img": "store/img/course-cover.jpg", "dur": 2.5, "crop": [0.0, 0.0, 1.0, 0.9], "zoom": [1.0, 1.1], "top": "+ AUTOCAD COURSE", "sub": "12 modules, office jaisa workflow"}
+ ],
+ "end": ["SECTION + SETS + COURSE", "DXF + PDF · FREE SAMPLE"]}
