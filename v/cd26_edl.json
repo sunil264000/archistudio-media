@@ -1,0 +1,84 @@
+{
+ "dur": 43.72,
+ "cover_t": 1.8,
+ "ncov": 6,
+ "voice_dur": 40.32,
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 7.68,
+   "img": "ig_cd26_waves",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 7.68,
+   "t1": 12.76,
+   "img": "r3_sector_aerial",
+   "move": "in",
+   "credit": "3D illustration (simplified): The Arch Studio"
+  },
+  {
+   "t0": 12.76,
+   "t1": 18.52,
+   "img": "ig_cd26_team",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 18.52,
+   "t1": 23.44,
+   "img": "ig_cd26_box",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 23.44,
+   "t1": 28.6,
+   "img": "ig_cd26_curve",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 28.6,
+   "t1": 34.0,
+   "img": "ig_cd26_metal",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 34.0,
+   "t1": 37.907,
+   "img": "ig_cd26_home",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 37.907,
+   "t1": 43.72,
+   "img": "ig_cd26_ask",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "map": {
+  "center": [
+   30.7405,
+   76.78
+  ],
+  "z0": 1.0,
+  "z1": 1.6,
+  "zones": [],
+  "pins": [
+   {
+    "at": [
+     30.7398,
+     76.783
+    ],
+    "label": "SECTOR 17"
+   }
+  ],
+  "t0": 7.68,
+  "t1": 12.76
+ }
+}

@@ -383,6 +383,30 @@ PLANS.update({
    end=dict(next_head="DB 15", next_sub="Bubble diagram se design", ask="Plan se 3D imagine hota hai?")),
 })
 
+PLANS.update({
+ "cd26": dict(plan=[
+   ("ig_cd26_waves", "in_fast", "DEEWAR PE|AWAAZ KI LEHREIN?", C(size=100, y=300)),
+   ("r3_sector_aerial", "in", "NEELAM", C(sub="sheher ke pehle 3 cinema mein se", size=180)),
+   ("ig_cd26_team", "in", "ADITYA PRAKASH", C(sub="Corbusier-Jeanneret team", size=130)),
+   ("ig_cd26_box", "in_slow", "BRICK KA DABBA", C(sub="bina khidki ki deewarein", size=130)),
+   ("ig_cd26_curve", "in", "CURVE = ACOUSTIC", C(sub="andar ki curve, bahar tak", size=120)),
+   ("ig_cd26_metal", "in_slow", "METAL SOUND WAVES", C(sub="+ tiles ki dhaariyan", size=110)),
+   ("ig_cd26_home", "in", "AWAAZ KA GHAR", C(size=150)),
+   ("ig_cd26_ask", "in", "FILM DEKHI|HAI?", C(size=150))],
+   end=dict(next_head="EP 27", next_sub="Government Museum ka raaz", ask="Neelam mein film dekhi hai?"),
+   map_beat=dict(line=1, center=[30.7405, 76.7800], z0=1.0, z1=1.6, zones=[], pins=[{"at": [30.7398, 76.7830], "label": "SECTOR 17"}])),
+ "db15": dict(plan=[
+   ("ig_db15_hook", "in_fast", "PLAN SEEDHA|MAT BANAO", C(size=110, y=300, ink=True)),
+   ("ig_db15_circles", "in", "BUBBLE DIAGRAM", C(sub="har room = ek circle", size=130)),
+   ("ig_db15_size", "in", "BADA ROOM", C(sub="bada bubble", size=160)),
+   ("ig_db15_zones", "in_slow", "3 ZONES", C(sub="public · private · service", size=170)),
+   ("ig_db15_links", "in", "MOTI LINE", C(sub="= saath hona chahiye", size=160)),
+   ("ig_db15_flow", "in", "ARROW = RAASTA", C(sub="entrance se kahan?", size=130)),
+   ("ig_db15_rooms", "in_slow", "BUBBLE > ROOM", C(sub="plan ban gaya", size=140)),
+   ("ig_db15_rooms", "in", "SAVE KARO", C(sub="next: north arrow", size=170))],
+   end=dict(next_head="DB 16", next_sub="North arrow aur orientation", ask="Bubble diagram banaya hai?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))

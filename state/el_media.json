@@ -437,5 +437,19 @@
   "metricool_post": 461954348,
   "hosted": "metricool",
   "hosted_url": "https://static.metricool.com/planner/202612/8653064-file-5790139838792654461.mp4"
+ },
+ "cd26": {
+  "voice_gen": "qBfkM5MyEjjmoLcUim8q",
+  "voice_flow": "Olj3bTSnUzhivNfzvIKX",
+  "voice_node": "gm2AT6oj3LUpnnZZQntU",
+  "style": "v3",
+  "credits": 301
+ },
+ "db15": {
+  "voice_gen": "DxWh0IifJ6WMlt3SThPv",
+  "voice_flow": "Olj3bTSnUzhivNfzvIKX",
+  "voice_node": "0QemIcb6VSvUOCSYPGte",
+  "style": "v3",
+  "credits": 262
  }
 }

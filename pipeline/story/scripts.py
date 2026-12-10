@@ -535,3 +535,23 @@ S["db14"] = dict(series="DRAWING BASICS", ep=14, title="Plan se 3D sochna", line
  ("Rule: ek hi cheez ki oonchai section aur elevation mein same honi chahiye.", "Rule: एक ही चीज़ की ऊँचाई section और elevation में same होनी चाहिए।", ["Rule:", "same"]),
  ("Save karo... agla episode: bubble diagram se design shuru.", "[warm] Save करो... अगला episode: bubble diagram से design शुरू।", ["Save", "bubble"]),
 ])
+S["cd26"] = dict(series="CHANDIGARH DECODED", ep=26, title="Neelam theatre: awaaz ka ghar", lines=[
+ ("1950s. Sector 17. Ek cinema jiski deewaron pe awaaz ki lehrein bani hain.", "[intrigued] उन्नीस सौ पचास का दशक। Sector सत्रह। एक cinema, जिसकी दीवारों पे आवाज़ की लहरें बनी हैं।", ["1950s.", "lehrein"]),
+ ("Ye hai Neelam theatre: naye Chandigarh ke pehle teen cinema halls mein se ek.", "ये है Neelam theatre: नए Chandigarh के पहले तीन cinema halls में से एक।", ["Neelam", "teen"]),
+ ("Design kiya Aditya Prakash ne, Le Corbusier aur Pierre Jeanneret ki team ke Indian architect.", "Design किया Aditya Prakash ने, Le Corbusier और Pierre Jeanneret की team के Indian architect।", ["Aditya", "Prakash"]),
+ ("Bahar se ek seedha brick ka dabba: do badi deewarein, bina khidki ke.", "बाहर से एक सीधा brick का डब्बा: दो बड़ी दीवारें, बिना खिड़की के।", ["brick", "khidki"]),
+ ("Upar ek curve... jo andar hall ki acoustic curve ko hi bahar tak le aata hai.", "ऊपर एक curve... जो अंदर hall की acoustic curve को ही बाहर तक ले आता है।", ["curve...", "acoustic"]),
+ ("Andar deewaron pe metal ke bade tukde, sound waves ki shape mein, aur tiles ki dhaariyan.", "अंदर दीवारों पे metal के बड़े टुकड़े, sound waves की shape में, और tiles की धारियाँ।", ["metal", "waves"]),
+ ("Matlab building khud bata rahi hai: ye awaaz ka ghar hai.", "[excited] मतलब building खुद बता रही है: ये आवाज़ का घर है।", ["awaaz"]),
+ ("Comment karo: Neelam mein kabhi film dekhi hai?", "[warm] Comment करो: Neelam में कभी film देखी है?", ["film"]),
+])
+S["db15"] = dict(series="DRAWING BASICS", ep=15, title="Bubble diagram se design", lines=[
+ ("Plan seedha draw mat karo. Pehle gol gol bubbles banao.", "[intrigued] Plan सीधा draw मत करो। पहले गोल गोल bubbles बनाओ।", ["mat", "bubbles"]),
+ ("Ise kehte hain bubble diagram: har room ek circle, bina scale ke.", "इसे कहते हैं bubble diagram: हर room एक circle, बिना scale के।", ["bubble", "scale"]),
+ ("Bada room, bada bubble. Store ya toilet, chhota bubble.", "बड़ा room, बड़ा bubble। Store या toilet, छोटा bubble।", ["bada", "chhota"]),
+ ("Phir zones: public, private aur service. Living ek taraf, bedrooms doosri taraf.", "फिर zones: public, private और service। Living एक तरफ, bedrooms दूसरी तरफ।", ["zones:", "private"]),
+ ("Jo rooms saath chahiye, unhe moti line se jodo, jaise kitchen aur dining.", "जो rooms साथ चाहिए, उन्हें मोटी line से जोड़ो, जैसे kitchen और dining।", ["moti", "kitchen"]),
+ ("Aur arrows se raasta: entrance se kaun kahan jaayega.", "और arrows से रास्ता: entrance से कौन कहाँ जाएगा।", ["arrows", "entrance"]),
+ ("Bubbles sahi baith gaye? Ab unhe rooms mein badlo... plan apne aap banne lagta hai.", "[excited] Bubbles सही बैठ गए? अब उन्हें rooms में बदलो... plan अपने आप बनने लगता है।", ["rooms", "plan"]),
+ ("Save karo... agla episode: north arrow aur orientation.", "[warm] Save करो... अगला episode: north arrow और orientation।", ["Save", "north"]),
+])
