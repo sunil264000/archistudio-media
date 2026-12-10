@@ -478,13 +478,13 @@
   [
    15.0,
    [
-    2.0,
-    -6.0,
-    11.0
+    0.5,
+    -9.5,
+    15.5
    ],
    [
     3.75,
-    5.5,
+    4.6,
     0.0
    ],
    27
@@ -555,9 +555,9 @@
   },
   {
    "t": 13.6,
-   "big": "SETBACK ✓",
+   "big": "SETBACK OK",
    "line": "Bengaluru (≤150 m² plot): front 0.9 m, side 0.7 m. Yahan front 1.5, side 0.82, rear 1.09 m",
-   "src": "Bengaluru RMP 2015 amendment, Deccan Herald + Oneindia · apna local bye-law check karo"
+   "src": "Bengaluru RMP 2015 amendment · Deccan Herald · Oneindia"
   },
   {
    "t": 17.2,
