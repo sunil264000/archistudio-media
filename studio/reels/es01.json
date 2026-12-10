@@ -1,0 +1,21 @@
+{
+ "id": "es01", "no": 1,
+ "plan_py": "studio/plans/pp_30x40_E.py",
+ "plan_json": "/tmp/studio_out/PP-30x40-E.json",
+ "keyword": "CHEHRE",
+ "plan_label": "SAME PLAN · PP-30x40-E", "plot_label": "30×40 EAST", "vastu_label": "VASTU 9/11 (HONEST)",
+ "timeline": {"per": 3.1, "night_hook": 0.6, "dur": 15.0},
+ "styles": [
+  {"name": "MODERN GLASS", "kit": "PLASTER · FINS · WOOD STRIP · ALU GLAZING"},
+  {"name": "CONTEMPORARY", "kit": "EXPOSED BRICK · VERTICAL FINS · JAALI"},
+  {"name": "CLASSICAL", "kit": "CORNICE · CHAJJAS · PILLARS · BALUSTERS"},
+  {"name": "GLASS BOX", "kit": "WHITE FRAME · CURTAIN GLASS · GLASS RAIL"}
+ ],
+ "captions": [
+  [0.1, "Ek plan. 4 chehre.", "chehre"],
+  [3.3, "Brick aur fins: kam dhoop.", "fins"],
+  [6.4, "Classical: chajja har khidki pe.", "chajja"],
+  [9.5, "Glass box: poora front glass.", "glass"],
+  [12.6, "Kaunsa? Comment 1-4.", "Comment"]
+ ]
+}
