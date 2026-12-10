@@ -515,3 +515,13 @@ S["db13"] = dict(series="DRAWING BASICS", ep=13, title="Title block aur sheet la
  ("Fold karne ke baad bhi title block upar dikhta hai... ek nazar mein pata, kaunsi sheet hai.", "[excited] Fold करने के बाद भी title block ऊपर दिखता है... एक नज़र में पता, कौनसी sheet है।", ["Fold", "nazar"]),
  ("Save karo... agla episode: plan se 3D sochna.", "[warm] Save करो... अगला episode: plan से 3D सोचना।", ["Save"]),
 ])
+S["cd25"] = dict(series="CHANDIGARH DECODED", ep=25, title="Sector 17: sheher ka dil, bina car", lines=[
+ ("Chandigarh ke bilkul beech ek bazaar hai... jahan car le jaana mana hai.", "[intrigued] Chandigarh के बिल्कुल बीच एक बाज़ार है... जहाँ car ले जाना मना है।", ["beech", "mana"]),
+ ("Sector 17, City Centre. Plan mein ise ek bada pedestrian plaza banaya gaya, Europe ke piazza jaisa.", "Sector सत्रह, City Centre। Plan में इसे एक बड़ा pedestrian plaza बनाया गया, Europe के piazza जैसा।", ["17,", "piazza"]),
+ ("Gaadiyan bahar, parking kinaare par... aur beech mein sirf log.", "गाड़ियाँ बाहर, parking किनारे पर... और बीच में सिर्फ लोग।", ["bahar,", "log."]),
+ ("Chaaron taraf concrete ki buildings: neeche dukaanein, upar offices aur banks.", "चारों तरफ concrete की buildings: नीचे दुकानें, ऊपर offices और banks।", ["dukaanein,", "offices"]),
+ ("Dukaanon ke aage chhaya wala arcade: dhoop ho ya baarish, shopping chalti rahe.", "दुकानों के आगे छाया वाला arcade: धूप हो या बारिश, shopping चलती रहे।", ["arcade:", "baarish,"]),
+ ("Beech mein pedon ke jhund aur fountain... shaam ko poora sheher yahin milta hai.", "बीच में पेड़ों के झुंड और fountain... शाम को पूरा शहर यहीं मिलता है।", ["fountain...", "sheher"]),
+ ("Lesson: sheher ka dil gaadiyon ke liye nahi, logon ke liye design karo.", "[excited] Lesson: शहर का दिल गाड़ियों के लिए नहीं, लोगों के लिए design करो।", ["gaadiyon", "logon"]),
+ ("Comment karo: Sector 17 mein tumhari favourite jagah kaunsi?", "[warm] Comment करो: Sector सत्रह में तुम्हारी favourite जगह कौनसी?", ["favourite"]),
+])
