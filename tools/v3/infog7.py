@@ -275,6 +275,87 @@ def ig_db16_save():
     narrow(d, 540, 1430, 50)
     save(im, "ig_db16_save")
 
+# ---------------- ae15 IIM Ahmedabad: brick arch + concrete tie (blueprint style) ----------------
+def brick_wall_arch(d, x0, x1, y0, gy, ax0, ax1, rise, tie=True, thrust=False, bcol=BRICK):
+    """Brick wall elevation (x0..x1, top y0, ground gy) with a segmental arch opening between ax0..ax1."""
+    d.rectangle([x0, y0, x1, gy], fill=bcol, outline=WH, width=3)
+    for y in range(int(y0) + 14, int(gy), 14): d.line([(x0 + 3, y), (x1 - 3, y)], fill=(130, 66, 46), width=1)
+    spring = gy - 70 if tie else gy - 40
+    cx = (ax0 + ax1) / 2; half = (ax1 - ax0) / 2
+    pts = [(cx + half * math.cos(math.pi * t / 40), spring - rise * math.sin(math.pi * t / 40)) for t in range(41)]
+    d.polygon(pts + [(ax0, gy), (ax1, gy)], fill=(10, 18, 34))
+    for k in range(0, 41, 3):   # voussoirs
+        a = math.pi * k / 40; d.line([(cx + half * math.cos(a), spring - rise * math.sin(a)), (cx + (half + 26) * math.cos(a), spring - (rise + 26) * math.sin(a))], fill=(240, 200, 170), width=2)
+    if tie:
+        d.rectangle([ax0 - 20, spring, ax1 + 20, spring + 18], fill=CONC, outline=WH, width=2)
+    if thrust:
+        arrow(d, (ax0 - 10, spring + 6), (ax0 - 90, spring + 6), RED, 7, 22); arrow(d, (ax1 + 10, spring + 6), (ax1 + 90, spring + 6), RED, 7, 22)
+    return spring
+
+def ig_ae15_hook():
+    im, d = base()
+    brick_wall_arch(d, 200, 880, 880, 1055, 400, 680, 70, tie=False)
+    # lower band: single brick + speech bubble
+    d.rectangle([330, 1400, 520, 1460], fill=BRICK, outline=WH, width=3)
+    d.rounded_rectangle([600, 1360, 830, 1440], radius=20, outline=GOLD, width=4)
+    d.polygon([(610, 1430), (560, 1460), (640, 1438)], fill=GOLD)
+    d.text((715, 1400), "ARCH!", font=F(ANTON, 44), fill=GOLD, anchor="mm")
+    save(im, "ig_ae15_hook")
+
+def ig_ae15_campus():
+    im, d = base()
+    for k in range(3): brick_wall_arch(d, 160 + k * 260, 400 + k * 260, 900, 1055, 210 + k * 260, 350 + k * 260, 40, tie=True)
+    for x in range(180, 900, 70): d.rectangle([x, 1385, x + 60, 1410], fill=BRICK, outline=WH, width=1)
+    for x in range(215, 880, 70): d.rectangle([x, 1415, x + 60, 1440], fill=BRICK, outline=WH, width=1)
+    label(d, (540, 1480), "LOCAL LAAL EENT · 1962+", GOLD, 28, IB, "mm")
+    save(im, "ig_ae15_campus")
+
+def ig_ae15_thrust():
+    im, d = base()
+    brick_wall_arch(d, 220, 860, 885, 1055, 380, 700, 80, tie=False, thrust=True)
+    # lower band: force diagram: load down, push out
+    arrow(d, (540, 1350), (540, 1420), GOLD, 7, 22)
+    d.arc([400, 1400, 680, 1560], 180, 360, fill=WH, width=8)
+    arrow(d, (395, 1480), (290, 1480), RED, 7, 22); arrow(d, (685, 1480), (790, 1480), RED, 7, 22)
+    label(d, (230, 1440), "DHAKKA", RED, 26, ANTON, "mm"); label(d, (850, 1440), "DHAKKA", RED, 26, ANTON, "mm")
+    save(im, "ig_ae15_thrust")
+
+def ig_ae15_tie():
+    im, d = base()
+    brick_wall_arch(d, 220, 860, 885, 1055, 380, 700, 80, tie=True)
+    arrow(d, (360, 1060), (430, 1060), CY, 5, 16); arrow(d, (720, 1060), (650, 1060), CY, 5, 16)
+    # lower band: compression vs tension legend
+    d.rectangle([230, 1370, 500, 1440], fill=BRICK, outline=WH, width=3)
+    arrow(d, (250, 1470), (330, 1470), GOLD, 5, 16); arrow(d, (480, 1470), (400, 1470), GOLD, 5, 16)
+    label(d, (365, 1405), "DABAAV", WH, 30, ANTON, "mm")
+    d.rectangle([580, 1385, 850, 1425], fill=CONC, outline=WH, width=3)
+    arrow(d, (680, 1470), (600, 1470), CY, 5, 16); arrow(d, (750, 1470), (830, 1470), CY, 5, 16)
+    d.text((715, 1405), "KHINCHAAV", font=F(ANTON, 30), fill=NAVY, anchor="mm")
+    save(im, "ig_ae15_tie")
+
+def ig_ae15_shade():
+    im, d = base()
+    # upper band: section: thick wall with deep opening, sun blocked, shade inside
+    gy = 1055
+    d.line([(150, gy), (930, gy)], fill=DIM, width=4)
+    d.rectangle([380, 885, 470, gy], fill=BRICK, outline=WH, width=3)
+    d.rectangle([380, 960, 470, 1010], fill=(10, 18, 34))
+    for k in range(3): arrow(d, (200 + k * 40, 880 + k * 10), (370, 950 + k * 15), GOLD, 5, 16)
+    d.polygon([(470, 960), (470, 1010), (760, 1055), (620, 1055)], fill=(30, 50, 80))
+    for y in (980, 1000): arrow(d, (480, y), (620, y), CY, 3, 12)
+    human(d, 700, gy, 80, WH)
+    # lower band: courtyard plan with shaded arches
+    d.rectangle([260, 1360, 820, 1490], outline=WH, width=3)
+    for x in range(290, 800, 60): d.arc([x, 1440, x + 50, 1490], 180, 360, fill=GOLD, width=4)
+    label(d, (540, 1400), "CHHAON + HAWA", CY, 30, ANTON, "mm")
+    save(im, "ig_ae15_shade")
+
+def ig_ae15_ask():
+    im, d = base()
+    brick_wall_arch(d, 200, 880, 880, 1055, 400, 680, 70, tie=True)
+    for k in range(3): brick_wall_arch(d, 230 + k * 210, 400 + k * 210, 1380, 1495, 270 + k * 210, 360 + k * 210, 25, tie=True)
+    save(im, "ig_ae15_ask")
+
 if __name__ == "__main__":
     which = sys.argv[1:] or ["cd27", "db16"]
     for k, f in list(globals().items()):

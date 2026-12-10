@@ -1,0 +1,131 @@
+{
+ "series": "Architecture Explained",
+ "ep": 15,
+ "voice_dur": 32.64,
+ "bpm": 100,
+ "cover_t": 1.8,
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 6.36,
+   "roman": "Louis Kahn ne eent se poocha: tum kya banna chahti ho? Jawab mila: arch."
+  },
+  {
+   "t0": 6.4,
+   "t1": 13.200000000000001,
+   "roman": "IIM Ahmedabad: 1962 se kaam shuru, poora campus local laal eent ka."
+  },
+  {
+   "t0": 13.24,
+   "t1": 16.560000000000002,
+   "roman": "Par arch neeche se bahar ki taraf dhakka deta hai."
+  },
+  {
+   "t0": 16.6,
+   "t1": 24.36,
+   "roman": "Isliye Kahn ne arch ke neeche concrete ki patti daali: tie beam. Eent dabaav sambhalti hai, concrete khinchaav."
+  },
+  {
+   "t0": 24.4,
+   "t1": 29.98,
+   "roman": "Aur moti deewarein, gehre openings: dhoop bahar, andar chhaon aur hawa."
+  },
+  {
+   "t0": 30.02,
+   "t1": 32.6,
+   "roman": "Comment karo: tumhare college mein arch hai?"
+  }
+ ],
+ "beats": [
+  {
+   "t0": 0.02,
+   "t1": 6.3500000000000005,
+   "head": "EENT SE|POOCHHA?",
+   "size": 130,
+   "y": 300
+  },
+  {
+   "t0": 6.42,
+   "t1": 13.19,
+   "head": "IIM AHMEDABAD",
+   "sub": "1962 se · local laal eent",
+   "size": 120
+  },
+  {
+   "t0": 13.26,
+   "t1": 16.55,
+   "head": "ARCH KA DHAKKA",
+   "sub": "neeche se bahar ki taraf",
+   "size": 120
+  },
+  {
+   "t0": 16.62,
+   "t1": 24.349999999999998,
+   "head": "TIE BEAM",
+   "sub": "eent: dabaav · concrete: khinchaav",
+   "size": 170
+  },
+  {
+   "t0": 24.419999999999998,
+   "t1": 29.97,
+   "head": "MOTI DEEWAR",
+   "sub": "dhoop bahar, andar chhaon",
+   "size": 150
+  },
+  {
+   "t0": 30.04,
+   "t1": 32.59,
+   "head": "COLLEGE MEIN|ARCH HAI?",
+   "size": 130
+  }
+ ],
+ "plates": [
+  {
+   "t0": 0.0,
+   "t1": 6.4,
+   "img": "ig_ae15_hook",
+   "move": "in_fast",
+   "credit": ""
+  },
+  {
+   "t0": 6.4,
+   "t1": 13.24,
+   "img": "ig_ae15_campus",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 13.24,
+   "t1": 16.6,
+   "img": "ig_ae15_thrust",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 16.6,
+   "t1": 24.4,
+   "img": "ig_ae15_tie",
+   "move": "in_slow",
+   "credit": ""
+  },
+  {
+   "t0": 24.4,
+   "t1": 30.02,
+   "img": "ig_ae15_shade",
+   "move": "in",
+   "credit": ""
+  },
+  {
+   "t0": 30.02,
+   "t1": 36.04,
+   "img": "ig_ae15_ask",
+   "move": "in",
+   "credit": ""
+  }
+ ],
+ "end": {
+  "next_head": "EP 16",
+  "next_sub": "Lotus Temple: petals ka structure",
+  "ask": "College mein arch hai?"
+ }
+}

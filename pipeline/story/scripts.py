@@ -577,6 +577,14 @@ S["db16"] = dict(series="DRAWING BASICS", ep=16, title="North arrow: ek chhota a
  ("Ek chhota sa arrow... aur poore ghar ki garmi ka faisla.", "[excited] एक छोटा सा arrow... और पूरे घर की गर्मी का फ़ैसला।", ["arrow...", "garmi"]),
  ("Save karo... agla episode: roof plan aur terrace slope.", "[warm] Save करो... अगला episode: roof plan और terrace slope।", ["Save", "roof"]),
 ])
+S["ae15"] = dict(series="ARCHITECTURE EXPLAINED", ep=15, title="IIM Ahmedabad: eent ko arch chahiye", lines=[
+ ("Louis Kahn ne eent se poocha: tum kya banna chahti ho? Jawab mila: arch.", "[intrigued] Louis Kahn ने ईंट से पूछा: तुम क्या बनना चाहती हो? जवाब मिला: arch।", ["eent", "arch."]),
+ ("IIM Ahmedabad: 1962 se kaam shuru, poora campus local laal eent ka.", "IIM Ahmedabad: उन्नीस सौ बासठ से काम शुरू, पूरा campus local लाल ईंट का।", ["1962", "laal"]),
+ ("Par arch neeche se bahar ki taraf dhakka deta hai.", "पर arch नीचे से बाहर की तरफ धक्का देता है।", ["dhakka"]),
+ ("Isliye Kahn ne arch ke neeche concrete ki patti daali: tie beam. Eent dabaav sambhalti hai, concrete khinchaav.", "इसलिए Kahn ने arch के नीचे concrete की पट्टी डाली: tie beam। ईंट दबाव संभालती है, concrete खिंचाव।", ["tie", "khinchaav."]),
+ ("Aur moti deewarein, gehre openings: dhoop bahar, andar chhaon aur hawa.", "और मोटी दीवारें, गहरे openings: धूप बाहर, अंदर छाँव और हवा।", ["chhaon", "hawa."]),
+ ("Comment karo: tumhare college mein arch hai?", "[warm] Comment करो: तुम्हारे college में arch है?", ["arch"]),
+])
 S["ae14"] = dict(series="ARCHITECTURE EXPLAINED", ep=14, title="Aangan: ghar ka natural AC", lines=[
  ("Aangan ke upar sheet daal di... aur ghar pehle se zyada garam ho gaya?", "[intrigued] आँगन के ऊपर sheet डाल दी... और घर पहले से ज़्यादा गरम हो गया?", ["sheet", "garam"]),
  ("Kyunki aangan sirf khuli jagah nahi, ghar ka natural AC hai.", "क्योंकि आँगन सिर्फ खुली जगह नहीं, घर का natural AC है।", ["natural", "AC"]),

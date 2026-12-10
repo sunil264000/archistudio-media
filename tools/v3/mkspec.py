@@ -445,6 +445,17 @@ PLANS.update({
    end=dict(next_head="DB 17", next_sub="Roof plan aur terrace slope", ask="Plan pe north arrow lagate ho?")),
 })
 
+PLANS.update({
+ "ae15": dict(plan=[
+   ("ig_ae15_hook", "in_fast", "EENT SE|POOCHHA?", C(size=130, y=300)),
+   ("ig_ae15_campus", "in", "IIM AHMEDABAD", C(sub="1962 se · local laal eent", size=120)),
+   ("ig_ae15_thrust", "in", "ARCH KA DHAKKA", C(sub="neeche se bahar ki taraf", size=120)),
+   ("ig_ae15_tie", "in_slow", "TIE BEAM", C(sub="eent: dabaav · concrete: khinchaav", size=170)),
+   ("ig_ae15_shade", "in", "MOTI DEEWAR", C(sub="dhoop bahar, andar chhaon", size=150)),
+   ("ig_ae15_ask", "in", "COLLEGE MEIN|ARCH HAI?", C(size=130))],
+   end=dict(next_head="EP 16", next_sub="Lotus Temple: petals ka structure", ask="College mein arch hai?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or PLANS):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))
