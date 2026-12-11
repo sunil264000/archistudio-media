@@ -11,11 +11,11 @@ dd20 = dict(id="dd20", ep=20, title=["INSPECTION CHAMBER:", "DRAINAGE KA DARWAZA
  hook="Naali jaam? Ye dabba na ho toh floor todna padega",
  end=["Har mod, dhalaan ya pipe size", "badle: wahan ek chamber"],
  next="Kal: Septic tank", comment="Tumhare ghar ke bahar ye dhakkan hai? Haan / Na likho 👇",
- len_x=lx, ground_z=0.0, cam_z=0.15, cam_r=3.7, lens=34, shift_x=0.22, shift_y=0.0, cam_a=[-32, -10], cam_h=[2.2, 2.7],
+ len_x=lx, ground_z=0.0, cam_z=0.15, cam_r=3.7, lens=34, shift_x=0.15, shift_y=0.0, cam_a=[-32, -10], cam_h=[2.2, 2.7],
  layers=[
   dict(name="bed", label="Concrete bed (neeche)", y=[-0.1, 1.36], z=[-0.15, 0.0], x=[-0.75, X1], mat="concrete_dark"),
   dict(name="walls", label="Eent ki deewar: kam se kam 1 eent", parts=walls, y=[0.0, 1.26], z=[0.0, H], x=[-0.63, 0.40], ay=0.12, az=0.45, mat="brick"),
-  dict(name="inlet", label="Ghar se aata pipe", y=[0.57, 0.69], z=[0.0, 0.12], x=[-1.15, -0.40], ax=-0.9, mat="pvc"),
+  dict(name="inlet", label="Ghar se aata pipe", y=[0.57, 0.69], z=[0.0, 0.12], x=[-1.15, -0.30], ax=-0.34, mat="pvc"),
   dict(name="channel", label="Channel: aadha gol, pipe jitna", y=[0.57, 0.69], z=[0.0, 0.03], x=[-0.40, 0.40], ax=0.30, mat="concrete", key=True),
   dict(name="bench", label="Benching: channel ki taraf dhalaan", parts=bench, y=[0.23, 1.03], z=[0.0, 0.16], x=[-0.40, 0.40], ax=0.35, ay=0.34, az=0.16, mat="concrete", key=True),
   dict(name="outlet", label="Aage sewer ki taraf", y=[0.57, 0.69], z=[0.0, 0.12], x=[0.40, X1], ax=X1, mat="pvc"),
