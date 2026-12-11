@@ -11,6 +11,7 @@ from reel_pp import F, INTER, INTER_SB, SERIF, MONO, DJV, PAPER, NIGHT, INK, INK
     caption_words, draw_caption, music, W, H, FPS, ROOT, rgb
 
 ELEC, PLUMB, DRAIN, STRUCT = rgb("#F2B233"), rgb("#2F7DE1"), rgb("#8C6A4F"), rgb("#B5523B")
+HVAC = rgb("#3FB7B0")
 
 
 def plates(spec, wd):
@@ -67,6 +68,11 @@ def compose(spec, wd, out):
     oht = J["extras"]["oht"]; ohc = ((oht[0] + oht[2]) / 2, (oht[1] + oht[3]) / 2); sep = J["extras"]["septic"]; sepc = ((sep[0] + sep[2]) / 2, (sep[1] + sep[3]) / 2)
     ELROOMS = [k for k in ["LIV", "ENT", "KIT", "LOBBY", "MBR", "BR2", "BED2", "BATH", "TLT", "POOJA"] if k in cen]
     WET = [k for k in ["KIT", "BATH", "TLT"] if k in cen]
+    ACROOMS = [k for k in spec.get("ac_rooms", ["LIV", "MBR", "BR2", "BED2"]) if k in cen]
+    ACWALL = {k: tuple(v) for k, v in spec.get("ac_wall", {}).items()}
+    AREA = {k: Polygon(r["poly"][0]["ext"]).area / 1e6 for k, r in rooms.items()}
+    from shapely.ops import unary_union
+    FOOT = unary_union([Polygon(r["poly"][0]["ext"]) for r in rooms.values() if r.get("level", 0) == 0]).bounds
     thumbs = []
     for k in ["PP-01", "PP-02", "PP-06", "PP-07", "PP-08"]:
         th = SH[k].resize((228, 161), Image.LANCZOS); ImageDraw.Draw(th).rectangle([0, 0, 227, 160], outline=INK, width=2); thumbs.append(th)
@@ -171,7 +177,8 @@ def compose(spec, wd, out):
                 frame = P["nwalls"].resize((W, H), Image.LANCZOS)
                 d = ImageDraw.Draw(frame, "RGBA")
                 z = Pl + 2900; fr = ease((lt - 0.1) / 1.4)
-                for i, rk in enumerate(ELROOMS):
+                lay = ch[k].get("layers", ["elec", "plumb", "drain"])
+                for i, rk in enumerate(ELROOMS if "elec" in lay else []):
                     f = clamp(fr * len(ELROOMS) - i * 0.6)
                     if f <= 0: continue
                     cx, cy = cen[rk]; pts = [(db[0], db[1]), (cx, db[1]), (cx, cy)]
@@ -186,27 +193,52 @@ def compose(spec, wd, out):
                     if f >= 1:
                         cxy = cam(cx, cy, z); d.ellipse([cxy[0] - 9, cxy[1] - 9, cxy[0] + 9, cxy[1] + 9], fill=ELEC + (255,))
                         d.ellipse([cxy[0] - 22, cxy[1] - 22, cxy[0] + 22, cxy[1] + 22], outline=ELEC + (90,), width=3)
-                dbp = cam(db[0], db[1], z); d.rectangle([dbp[0] - 14, dbp[1] - 18, dbp[0] + 14, dbp[1] + 18], fill=ELEC + (255,))
-                pf = ease((lt - 1.0) / 1.2)
-                if pf > 0:
+                if "elec" in lay:
+                    dbp = cam(db[0], db[1], z); d.rectangle([dbp[0] - 14, dbp[1] - 18, dbp[0] + 14, dbp[1] + 18], fill=ELEC + (255,))
+                pf = ease((lt - (1.0 if "elec" in lay else 0.1)) / 1.2)
+                if pf > 0 and ("plumb" in lay or "drain" in lay):
                     for rk in WET:
                         cx, cy = cen[rk]
                         pts = [cam(ohc[0], ohc[1], Pl + 4200), cam(ohc[0], ohc[1], Pl + 2950), cam(cx, ohc[1], Pl + 2950), cam(cx, cy, Pl + 2950), cam(cx, cy, Pl + 900)]
-                        n = len(pts) - 1; m = pf * n
+                        n = len(pts) - 1; m = pf * n if "plumb" in lay else 0
                         for j in range(n):
                             if m <= j: break
                             q = pts[j + 1] if m >= j + 1 else (pts[j][0] + (pts[j + 1][0] - pts[j][0]) * (m - j), pts[j][1] + (pts[j + 1][1] - pts[j][1]) * (m - j))
                             d.line([pts[j], q], fill=PLUMB + (255,), width=6)
                         dr = [cam(cx, cy, Pl), cam(cx, sepc[1], Pl - 300), cam(sepc[0], sepc[1], -300)]
-                        if pf > 0.5:
-                            g = (pf - 0.5) * 2 * 2
+                        if "drain" in lay and (pf > 0.5 or "plumb" not in lay):
+                            g = (pf - 0.5) * 2 * 2 if "plumb" in lay else pf * 2
                             for j in range(2):
                                 if g <= j: break
                                 q = dr[j + 1] if g >= j + 1 else (dr[j][0] + (dr[j + 1][0] - dr[j][0]) * (g - j), dr[j][1] + (dr[j + 1][1] - dr[j][1]) * (g - j))
                                 d.line([dr[j], q], fill=DRAIN + (255,), width=6)
-                    lg = [("ELECTRICAL", ELEC), ("WATER SUPPLY", PLUMB), ("DRAINAGE", DRAIN)]
+                if "hvac" in lay:
+                    hf = ease((lt - (2.0 if len(lay) > 1 else 0.2)) / 1.2)
+                    if hf > 0:
+                        fx0, fy0, fx1, fy1 = FOOT
+                        for i, rk in enumerate([r for r in ACROOMS if r in cen]):
+                            f = clamp(hf * len(ACROOMS) - i * 0.5)
+                            if f <= 0: continue
+                            cx, cy = cen[rk]
+                            dists = [(cx - fx0, (fx0, cy)), (fx1 - cx, (fx1, cy)), (cy - fy0, (cx, fy0)), (fy1 - cy, (cx, fy1))]
+                            _, wp = min(dists, key=lambda e: e[0]) if rk not in ACWALL else (0, ACWALL[rk])
+                            iu = cam(cx, cy, Pl + 2500); ow = cam(wp[0], wp[1], Pl + 2500); od = cam(wp[0], wp[1], Pl + 700)
+                            for (p_, q_) in ((iu, ow), (ow, od)):
+                                q2 = (p_[0] + (q_[0] - p_[0]) * f, p_[1] + (q_[1] - p_[1]) * f)
+                                n_ = max(1, int(math.hypot(q2[0] - p_[0], q2[1] - p_[1]) / 14))
+                                for j in range(0, n_, 2):
+                                    d.line([(p_[0] + (q2[0] - p_[0]) * j / n_, p_[1] + (q2[1] - p_[1]) * j / n_), (p_[0] + (q2[0] - p_[0]) * (j + 1) / n_, p_[1] + (q2[1] - p_[1]) * (j + 1) / n_)], fill=HVAC + (255,), width=4)
+                            d.rounded_rectangle([iu[0] - 30, iu[1] - 11, iu[0] + 30, iu[1] + 11], 5, fill=HVAC + (255,))
+                            if f >= 1:
+                                d.rectangle([od[0] - 20, od[1] - 16, od[0] + 20, od[1] + 16], fill=HVAC + (255,), outline=INK_N + (255,), width=2)
+                                tr = max(1.0, round(AREA[rk] * 10.7639 / 130 * 2) / 2)
+                                lab_ = f"{tr:g} TR"; tw = d.textlength(lab_, font=F(MONO, 22, b"Bold"))
+                                d.rounded_rectangle([iu[0] - tw / 2 - 10, iu[1] - 52, iu[0] + tw / 2 + 10, iu[1] - 20], 6, fill=NIGHT + (230,))
+                                d.text((iu[0], iu[1] - 36), lab_, font=F(MONO, 22, b"Bold"), fill=HVAC + (255,), anchor="mm")
+                if True:
+                    lg = [(n_, c_) for key_, n_, c_ in (("elec", "ELECTRICAL", ELEC), ("plumb", "WATER SUPPLY", PLUMB), ("drain", "DRAINAGE", DRAIN), ("hvac", "AC + DRAIN", HVAC)) if key_ in lay]
                     for i, (s, c) in enumerate(lg):
-                        d.rectangle([72 + i * 300, 1294, 96 + i * 300, 1306], fill=c + (255,)); d.text((106 + i * 300, 1300), s, font=F(MONO, 20, b"Medium"), fill=INK_N + (255,), anchor="lm")
+                        sp_ = 300 if len(lg) < 4 else 236; d.rectangle([72 + i * sp_, 1294, 96 + i * sp_, 1306], fill=c + (255,)); d.text((106 + i * sp_, 1300), s, font=F(MONO, 20, b"Medium"), fill=INK_N + (255,), anchor="lm")
             elif kind == "options":
                 ops = ch[k]["options"]; cwid, chei, gap = 300, 420, 36; x00 = (W - 3 * cwid - 2 * gap) // 2; y00 = 300
                 d = ImageDraw.Draw(frame, "RGBA"); scl = min((cwid - 40) / PW_, (chei - 60) / PD_)

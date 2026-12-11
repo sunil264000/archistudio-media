@@ -1,0 +1,31 @@
+{
+ "id": "gn04", "no": 4,
+ "plan_json": "/tmp/gn04_sheets/PP-30x40-E.json",
+ "sheets_dir": "/tmp/gn04_sheets/png",
+ "keyword": "XRAY",
+ "timeline": {"hook": 2.4, "per": 3.0, "dur": 26.4},
+ "counter_top": "INSIDE THE WALLS", "counter_unit": "LAYERS",
+ "ac_rooms": ["LIV", "MBR", "BR2"],
+ "chapters": [
+  {"name": "STRUCTURE", "kind": "struct"},
+  {"name": "ELECTRICAL POINTS", "kind": "services", "layers": ["elec"]},
+  {"name": "WATER SUPPLY", "kind": "services", "layers": ["plumb"]},
+  {"name": "DRAINAGE", "kind": "services", "layers": ["drain"]},
+  {"name": "AC + DUCT POINTS", "kind": "services", "layers": ["hvac"]},
+  {"name": "ALL LAYERS · NO CLASH", "kind": "services", "layers": ["elec", "plumb", "drain", "hvac"]}
+ ],
+ "captions": [
+  [0.1, "Deewar ke andar kya hai? Jo dikhta nahi.", "dikhta"],
+  [2.5, "1. Columns aur beams: hamare licensed engineers.", "engineers"],
+  [5.5, "2. Har switch, socket, fan point, DB se.", "DB"],
+  [8.5, "3. Tanki se har nal tak paani ki line.", "paani"],
+  [11.5, "4. Drainage: slope ke saath septic tak.", "slope"],
+  [14.5, "5. AC points: room ke size se tonnage.", "tonnage"],
+  [17.5, "Sab ek set mein, bina takraaye.", "takraaye"]
+ ],
+ "checklist": ["Column + beam layout (our licensed engineers)", "Electrical point layout + DB", "Water supply: sump, tank, every tap",
+               "Drainage with slopes to septic / sewer", "AC + drain points, tonnage per room", "All layers checked against each other"],
+ "thumb_l1": "5 SERVICE LAYERS", "thumb_l2": "ONE COORDINATED SET",
+ "sample_line": "SAMPLE: CONCEPT SET PP-30x40-E · NOT A CLIENT PROJECT",
+ "cta_pre": "Price + details:", "cta_kw": "DM “XRAY”", "cta_post": "on Instagram · @the.arch_studio_"
+}
