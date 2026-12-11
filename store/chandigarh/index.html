@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Chandigarh · Read online · The Arch Studio</title>
+<meta name="description" content="Master Chandigarh: the complete study book of Chandigarh's history, planning, architecture and heritage. Read online at The Arch Studio.">
+<meta name="robots" content="noimageindex, noarchive">
+<meta property="og:title" content="Master Chandigarh · The Arch Studio"><meta property="og:image" content="https://sunil264000.github.io/archistudio-media/store/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1c20;--bar:#121316;--ink:#f2efe9;--mut:#9c968c;--acc:#c8553d}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+header{position:sticky;top:0;z-index:20;background:var(--bar);border-bottom:1px solid #2a2b31;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+header a.back{color:var(--mut);text-decoration:none;font-size:14px}
+header h1{font-size:15px;font-weight:600;flex:1;min-width:140px}
+header h1 span{color:var(--mut);font-weight:400}
+.ctl{display:flex;align-items:center;gap:6px}
+.ctl button,.ctl select,.ctl input{background:#24252b;color:var(--ink);border:1px solid #33343b;border-radius:8px;height:34px;padding:0 10px;font:500 14px Inter}
+.ctl button{width:34px;padding:0;cursor:pointer}.ctl button:hover{background:#2e2f36}
+.ctl input{width:58px;text-align:center}
+.ctl select{max-width:220px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--mut)}
+#pages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:24px 12px 80px}
+.pg{position:relative;width:var(--w);max-width:100%;background:#fff;box-shadow:0 10px 40px -10px rgba(0,0,0,.6);border-radius:3px;overflow:hidden}
+.pg::before{content:"";display:block;padding-top:calc(var(--r) * 100%)}
+.pg canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.pg .n{position:absolute;inset:0;display:grid;place-items:center;color:#bbb;font:500 13px 'JetBrains Mono'}
+.pg .shield{position:absolute;inset:0;z-index:2}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
+footer a{color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#000;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.3s;z-index:50;pointer-events:none}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#hide{position:fixed;inset:0;background:var(--bg);z-index:40;display:none;place-items:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
+@media(max-width:640px){header{gap:8px;padding:8px 10px}header h1 span,header a.back{display:none}header h1{font-size:14px;min-width:0}.ctl{width:100%}.ctl select{flex:1;max-width:none;min-width:0}.ctl input{width:48px}#pages{padding:14px 6px 60px;gap:10px}}
+@media print{html,body{display:none!important}}
+</style></head>
+<body oncontextmenu="return false">
+<header>
+ <a class="back" href="../">← The Arch Studio</a>
+ <h1>Master Chandigarh <span>· read online</span></h1>
+ <div class="ctl">
+  <select id="toc" aria-label="Chapters"><option value="">Chapters</option></select>
+  <input id="pn" inputmode="numeric" aria-label="Page"><span class="mono">/ <b id="tot"></b></span>
+  <button id="zo" title="Zoom out">−</button><button id="zi" title="Zoom in">+</button>
+ </div>
+</header>
+<main id="pages"></main>
+<footer>Read-only edition. Printing, downloading and copying are disabled. © 2026 The Arch Studio · <a href="https://ig.me/m/the.arch_studio_" target="_blank" rel="noopener">@the.arch_studio_</a></footer>
+<div id="toast"></div><div id="hide">Content hidden.<br>Click here to continue reading.</div>
+<script>
+(()=>{
+const M = {"w": 1075, "h": 1521, "pages": ["526abba20fba", "138cf2a33d5d", "8959bdae3af0", "b6027a159961", "6c7c435fb22d", "94754882cdb3", "8b93a2278b70", "677985fd5978", "1223c769f893", "3546a8474aca", "2d39e1f87f1c", "04115478e8d2", "1b967f981c44", "beef5ca7b568", "880706673154", "80ab750162f1", "a9a15f1bd9c9", "3fc2c57b5f5c", "1f9463ad36e1", "21be5d49387a", "a0753c086348", "873459a5e45e", "d7d0e070fcc5", "53d75a5400a8", "3a254c762fde", "a608ac37a220", "2d8197792ca0", "7b9c7d025af3", "b9b2c6478b31", "3b02201b102c", "158fd1269585", "9d983f5a6406", "b02398b85ac8", "3b96907cb792", "af5907aaba22", "47a4e116d2c8", "5358cb61e33d", "137f37af8a7c", "a7d3eda52eeb", "2c2c2473b973", "98d731753f02", "a71174c515e3", "796a788baaa4", "67ad0c8f0e67", "7531c06255c4", "a08cf23b0ddf", "5371307f2cf7", "71e31bd4cc69", "d3e63b912560", "f9ba8998eb10", "886d1c7a53ca", "a5b4511bacbb", "b5a03eb4fcdf", "080b05de2700", "c8bdea107948", "591bd8912cbd", "82fcd3f673e8", "c54033b913e5", "eab88384e2ef", "f053aac2f6e4", "acfa2b89c448", "13e7adee2005", "3c1dd68f7e72", "2f395e18d2c5", "6f7cf0c3ab7f", "c0d551a6437f", "707217859b70", "c09dcdcf12c3", "93f0cb7dbaa3", "47de30466de3", "d09a24fd291a", "7816fd3722e4", "17faea19aa4f", "a0da9b279597", "88d80615bec7", "a51a2ef1e507", "9eb4d88f84fd", "c1ea2795ce6b", "af212ba70510", "223c92aed370", "540404790121", "bf898cd55a4e", "4ebc256d5e05", "a1f8b48aa8ee", "2ad98b9aadf1", "a59996e0c712", "8fb11331e716", "c2fd771fbab1", "3b367dae8500", "068664821f9f", "43435aaf89dc", "9972e7ad7a32", "6c384fd5b7d9", "f23382e90a8c", "f491b330571a", "96e9ac66536e", "a51025f62c1a", "0fa836965228", "9bbdceb9b7e3", "068b7c4f6b9b", "b57f15775f66", "d482912843f2", "48feae843518", "d8f628a89239", "ec6f2b7fe9f2", "9264d89081be", "df0ef6742727", "1a191d9b3a6c", "fc0af85ebe85", "3974a9c47ce2", "7da25c5774b5", "09bc5f9de959", "8e163a3f5cd9", "9296f94560ad", "e566fe2d6eca", "77f278a046a7", "1bffb00bf4b0", "28a3458ecd08", "37f61fc85de1", "c449377a5185", "a612f63acaab", "22a26171282b", "4d606d375b48", "cfcf2482be43", "f594b714448b", "5a5527e5a407", "ca6fb193098b", "76a9a013bac5", "00bfdb59f98e", "3f3fdc613b1f", "783442c410ed", "6a6d8c4ea0ee", "7e7df3162c8b", "293b0a187b3b", "e58bf3d35cd6", "6729b5354c53", "ca2e960e8466", "497df04790ca", "20bf60c8e3b8", "6057744cbf9f", "d127f21e5cd2", "b64ae326e9dd", "62bc836566d9", "52729f147746", "d87ea9e1a820", "969da89d51a6", "b427b5fb9997", "094f561eb102", "496c7f58164a", "5274156c645c", "03b27d67f453", "5ee4aeb23b9c", "453972a0a9f5", "0055bdfe2812", "c34db8d7cc3a", "f6a629c270e4", "b716c810edcc", "8269037d2535", "197e89fab8bc", "8419065fccc3", "e99c8c2f0a26", "ecd6b3cf5dcb", "42f7bd709885", "0b52ba772a3d", "10b98d9a229a", "d62bd7df81af", "88abfffd3f6b", "eb14d9893b4f", "01537d42d0e5", "ff513a606ced", "5da49f6b2d50", "ee646e8f7cd8", "c1ceb765ac9d", "48f8cbcd27e0", "30f531bbde66", "fb8cbcc14f77", "928a812b0f6e", "7bdad859499a", "7ec666e98278", "18aebaa21f5d", "2c9a6a838509", "cc8cd9e4e8d5", "03a2729c5598", "5f7f80aa33cb", "5bb40cd8182e", "85cf0035ba40", "75bc4e45b7d7", "c3fd401100a9", "07d609455e79", "ce6515b693f4", "631f9c0b8c47", "f5f2cdda0106", "0671860dc8fd", "1a4869e91110", "f1ee80c679db", "043f08d076c9", "1f80deccf01f", "6cab4c5799b9", "e17be412dc8e", "1cc1a0316fc6", "d141f8182cc7", "d1dcec917c71", "a00614d775c1", "a02c33f8bde4", "dfd974089250", "6aaef5ccc4a8", "fbaaed89e9a3", "e1430fa8c01c", "46ab8113671f", "bb766c2827fa", "011c32aabb78", "f295f9eb814c", "453745b3f2fc", "ad8e618c2b32", "343a3897e888", "65d1c25c0015", "408aa9cb4bbb", "28737fa23db5", "12aaa8ee02a0", "fc5e62cce634", "80527b1dbf51", "14c5df1210bc", "52d9630aef9c", "5f6396354bb5", "5af878d049c7", "e8daeeaedb7e", "2612486af2e4", "8b13a92cc335", "f6e36f403d97", "7c9abb6ad43f", "6cba25818f80", "652dd97dfc2c", "4b7bfdbb7a36", "22b1c88b1ffa", "877cc20bd0ce", "7598d60cd0d2", "c526c3f1508c", "2f567b47fbe2", "a2b5435047d5", "7de5eba87aa5", "46b8aad1318e", "fc0683072f4b", "ba579977aaf1", "c0a746a9ea4a", "a65977fa0519", "6e29f86267e7", "ea37cef6cd7d", "e314f902435f", "9d95d712b42a", "b2a655b9ff60", "aae65a2bb054"]}, TOC = [[0, "Preface", 4], [0, "How to use this book", 5], [1, "How the book is organised", 5], [1, "The boxes", 5], [1, "Fact labels", 6], [1, "Three speeds", 6], [1, "The quiz", 6], [0, "Contents", 7], [0, "Chandigarh in 10 minutes", 10], [0, "Part One: The Loss and the Land", 13], [1, "Partition: why Punjab needed a new capital", 14], [1, "The land before the city", 17], [1, "What was here before the grid?", 22], [1, "Choosing the site", 26], [0, "Part Two: The Makers", 28], [1, "The planning team", 29], [1, "Le Corbusier: the man, the ideas, the method", 35], [1, "Mayer's plan vs Le Corbusier's plan", 43], [0, "Part Three: Drawing the City", 46], [1, "The big idea", 47], [1, "The sector system and the numbering", 52], [1, "Sizes, plots, densities and zoning", 58], [1, "The road hierarchy", 62], [1, "The hierarchies of Chandigarh", 68], [1, "Sun, wind and orientation", 70], [1, "Sector atlas", 75], [1, "Which sector is famous for what?", 79], [0, "Part Four: Building the City", 82], [1, "How Chandigarh was built", 83], [1, "Materials, technology, roads and bye-laws", 87], [1, "Housing and the house types", 91], [1, "Climate-responsive architecture", 97], [1, "The Modulor", 100], [1, "The Capitol Complex", 103], [1, "Major buildings, museums and Panjab University", 108], [1, "Who planned the institutes", 112], [1, "Sector 17 and the markets", 115], [0, "Part Five: The Green City", 118], [1, "The planted city: trees and landscape planning", 119], [1, "The Rock Garden", 122], [1, "Sukhna Lake", 125], [1, "Leisure Valley, the Rose Garden and the green system", 128], [0, "Part Six: The Living City", 133], [1, "Governance: Chandigarh, Punjab and Haryana", 134], [1, "Population", 137], [1, "Planned versus real: how Chandigarh changed", 140], [1, "Institutions: education and healthcare", 142], [1, "Industry and land use", 144], [1, "Expansion and the Tricity", 147], [1, "Transport, cycling and parking", 150], [1, "Water and environment", 152], [0, "Part Seven: The Legacy", 154], [1, "Heritage and UNESCO", 155], [1, "Chandigarh furniture", 158], [1, "What style is Chandigarh?", 160], [1, "Reading the city: urban morphology", 162], [1, "\"The City Beautiful\": a critical look", 165], [1, "100 things only experts know", 167], [0, "Part Eight: The Study Kit", 172], [1, "How to analyse any Chandigarh building", 173], [1, "Field study guide", 176], [1, "Master tables", 178], [1, "Numbers you must know", 180], [1, "Master timeline", 182], [1, "Things students often get wrong", 184], [1, "Revision sheets", 185], [1, "Exam notes", 187], [1, "How the quiz works", 189], [1, "Level 1: Beginner", 191], [1, "Level 2: Intermediate", 195], [1, "Level 3: Advanced", 199], [1, "Level 4: Architecture Specialist", 205], [1, "Level 5: Chandigarh Master", 211], [1, "Answers and explanations: Levels 1\u20135", 220], [1, "Your scorecard: Levels 1\u20135", 231], [1, "The Chandigarh Master Exam", 232], [1, "Master Exam: answer key and explanations", 240], [1, "Final scorecard", 243], [1, "Glossary", 244], [1, "Bibliography and sources", 246], [1, "Verification notes", 249]];
+const BASE = "p/";
+const N = M.pages.length, R = M.h / M.w;
+const root = document.getElementById('pages');
+let W = Math.min(900, window.innerWidth - 24);
+const toast = t => { const d = document.getElementById('toast'); d.textContent = t; d.classList.add('on'); clearTimeout(d._t); d._t = setTimeout(() => d.classList.remove('on'), 2200); };
+document.documentElement.style.setProperty('--r', R);
+function setW(w){ W = Math.max(320, Math.min(1500, w)); document.documentElement.style.setProperty('--w', W + 'px'); }
+setW(W);
+document.getElementById('tot').textContent = N;
+const els = [];
+for (let i = 0; i < N; i++) {
+  const d = document.createElement('div'); d.className = 'pg'; d.dataset.i = i;
+  d.innerHTML = '<div class="n">' + (i + 1) + '</div><div class="shield"></div>';
+  root.appendChild(d); els.push(d);
+}
+const cache = new Map();
+async function bitmap(i){
+  if (cache.has(i)) return cache.get(i);
+  const p = fetch(BASE + M.pages[i] + '.webp', {cache: 'force-cache'}).then(r => r.blob()).then(b => createImageBitmap(b));
+  cache.set(i, p); return p;
+}
+async function draw(i){
+  const el = els[i]; if (el._c) return;
+  const c = document.createElement('canvas'); el._c = c;
+  const bm = await bitmap(i);
+  if (el._c !== c) return;
+  c.width = bm.width; c.height = bm.height;
+  c.getContext('2d').drawImage(bm, 0, 0);
+  el.insertBefore(c, el.firstChild);
+}
+function drop(i){ const el = els[i]; if (el._c) { el._c.remove(); el._c = null; } }
+let cur = 0;
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { const i = +e.target.dataset.i; if (e.isIntersecting) { for (let k = Math.max(0, i - 2); k <= Math.min(N - 1, i + 3); k++) draw(k); } });
+  const vis = els.filter(el => { const r = el.getBoundingClientRect(); return r.bottom > 80 && r.top < innerHeight; });
+  if (vis.length) { cur = +vis[0].dataset.i; pn.value = cur + 1; }
+  els.forEach((el, k) => { if (Math.abs(k - cur) > 10) drop(k); });
+  if (cache.size > 30) for (const k of [...cache.keys()]) if (Math.abs(k - cur) > 12) cache.delete(k);
+}, {rootMargin: '600px 0px'});
+els.forEach(el => io.observe(el));
+const pn = document.getElementById('pn');
+const go = n => { n = Math.max(1, Math.min(N, n | 0)); els[n - 1].scrollIntoView({block: 'start'}); window.scrollBy(0, -64); };
+pn.addEventListener('change', () => go(+pn.value));
+const sel = document.getElementById('toc');
+TOC.forEach(([l, t, p]) => { const o = document.createElement('option'); o.value = p; o.textContent = (l ? '   · ' : '') + t + '  (' + p + ')'; sel.appendChild(o); });
+sel.addEventListener('change', () => { if (sel.value) go(+sel.value); sel.value = ''; });
+document.getElementById('zi').onclick = () => { const p = cur; setW(W * 1.15); go(p + 1); };
+document.getElementById('zo').onclick = () => { const p = cur; setW(W / 1.15); go(p + 1); };
+// ---- read-only protections ----
+const block = e => { e.preventDefault(); e.stopPropagation(); return false; };
+['contextmenu','copy','cut','paste','dragstart','selectstart','drop'].forEach(t => document.addEventListener(t, block, true));
+document.addEventListener('keydown', e => {
+  const k = (e.key || '').toLowerCase(), mod = e.ctrlKey || e.metaKey;
+  if ((mod && ['p','s','c','x','a','u','o'].includes(k)) || (mod && e.shiftKey && ['i','j','c','s'].includes(k)) || k === 'f12' || k === 'printscreen') {
+    block(e); toast(k === 'p' ? 'Printing is disabled' : k === 's' ? 'Download is disabled' : 'This book is read-only');
+    if (k === 'printscreen') hide();
+  }
+}, true);
+document.addEventListener('keyup', e => { if ((e.key || '').toLowerCase() === 'printscreen') { try { navigator.clipboard.writeText(''); } catch (_) {} hide(); } }, true);
+window.addEventListener('beforeprint', () => { document.body.innerHTML = ''; });
+const hideEl = document.getElementById('hide');
+function hide(){ hideEl.style.display = 'grid'; }
+hideEl.onclick = () => hideEl.style.display = 'none';
+go(1); window.scrollTo(0, 0);
+})();
+</script>
+</body></html>
