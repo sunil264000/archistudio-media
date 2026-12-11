@@ -15,13 +15,13 @@
  "len_x": 2.4,
  "ground_z": 0.0,
  "cam_z": 0.7,
- "cam_r": 4.0,
+ "cam_r": 7.5,
  "lens": 34,
- "shift_x": 0.06,
+ "shift_x": 0.11,
  "shift_y": 0.0,
  "cam_a": [
-  -86,
-  -68
+  -80,
+  -66
  ],
  "cam_h": [
   2.3,
@@ -30,7 +30,7 @@
  "layers": [
   {
    "name": "base",
-   "label": "Concrete base (kam se kam M15)",
+   "label": "M15 concrete base",
    "y": [
     -0.05,
     0.98
@@ -48,7 +48,7 @@
   },
   {
    "name": "walls",
-   "label": "Andar chaudai kam se kam 750 mm",
+   "label": "Andar chaudai 750 mm+",
    "parts": [
     [
      -1.03,
@@ -94,7 +94,7 @@
   },
   {
    "name": "part",
-   "label": "2 chamber: pehla, doosre ka 2 guna",
+   "label": "Pehla chamber = 2x",
    "parts": [
     [
      0.2,
@@ -133,7 +133,7 @@
   },
   {
    "name": "sludge",
-   "label": "Sludge neeche baithta hai",
+   "label": "Sludge neeche baithta",
    "parts": [
     [
      -0.8,
@@ -171,7 +171,7 @@
   },
   {
    "name": "water",
-   "label": "Paani kam se kam 1 m gehra",
+   "label": "Paani: kam se kam 1 m",
    "parts": [
     [
      -0.8,
@@ -209,7 +209,7 @@
   },
   {
    "name": "inlet",
-   "label": "Inlet T-pipe: ~300 mm paani mein",
+   "label": "Inlet T: ~300 mm dip",
    "parts": [
     [
      -1.55,
@@ -247,7 +247,7 @@
   },
   {
    "name": "outlet",
-   "label": "Outlet T: neeche, saaf paani bahar",
+   "label": "Outlet T: saaf paani",
    "parts": [
     [
      0.68,
@@ -284,7 +284,7 @@
   },
   {
    "name": "cover",
-   "label": "Upar 300 mm khaali + dhakkan",
+   "label": "Upar 300 mm khaali",
    "parts": [
     [
      -1.03,
@@ -314,7 +314,7 @@
   },
   {
    "name": "vent",
-   "label": "Vent pipe: gas bahar (jaali ke saath)",
+   "label": "Vent pipe: gas bahar",
    "parts": [
     [
      -0.45,
