@@ -213,4 +213,57 @@ def iima(M):
     return {"hero": ((60, -120, 30), (10, -10, 5), 30)}
 
 
-SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum, "cds": cds, "iima": iima}
+def _vault(name, cx, cy, span, L, zb, rise, m, endm=None, seg=24):
+    """barrel vault along y: half-ellipse section (span x rise) springing at zb, closed ends (endm = dark glazed end)"""
+    me = bpy.data.meshes.new(name); bm = bmesh.new()
+    prof = [(cx - span / 2 * math.cos(math.pi * i / seg), zb + rise * math.sin(math.pi * i / seg)) for i in range(seg + 1)]
+    a = [bm.verts.new((x, cy - L / 2, z)) for x, z in prof]; b = [bm.verts.new((x, cy + L / 2, z)) for x, z in prof]
+    for i in range(seg): bm.faces.new((a[i], a[i + 1], b[i + 1], b[i]))
+    bm.faces.new(a[::-1]); bm.faces.new(b)
+    bm.normal_update(); bm.to_mesh(me); bm.free()
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o); add(o, m)
+    if endm is not None:   # recessed dark glazing at both ends (slightly inset, full section)
+        for sy in (-1, 1):
+            box(cx, cy + sy * (L / 2 + 0.02), zb - 1.6, span * 0.8, 0.06, 1.6 + rise * 0.75, endm)
+    return o
+
+
+def sangath(M):
+    """Sangath, Ahmedabad (B.V. Doshi's own studio, 1979-81): long barrel vaults of different lengths and heights finished
+    in white broken-china mosaic, the studio partly sunk into the ground so some vaults rise only to eye level, flat terraces,
+    a chain of water channels and pools with stepped grass seating (amphitheatre), all inside a walled rectangular site."""
+    ground(M)
+    W = mat("mosaic", (0.95, 0.95, 0.92), 0.45)
+    C, D, G = M["concrete"], M["concrete_dark"], M["glass"]
+    Wt, Gr = M["water"], M["grass"]
+    lawn = mat("lawn", (0.20, 0.36, 0.12), 0.95, noise=0.4, scale=40)
+    plane(80, 52, lawn, z=0.04)                                          # walled site lawn (~2,400 m2 site)
+    for x, y, sx, sy in ((0, 26, 80, 0.4), (0, -26, 80, 0.4), (-40, 0, 0.4, 52), (40, 0, 0.4, 52)):
+        box(x, y, 0, sx, sy, 1.6, C)                                     # compound wall
+    # vault cluster (north half). Walls under the vaults are low: the floor is sunk below ground.
+    V = [(-16, 9, 6.0, 24, 1.2, 2.4), (-9.5, 11, 6.0, 18, 1.8, 2.6), (-3, 8, 6.0, 28, 0.9, 2.3),
+         (3.5, 13, 5.4, 13, 4.2, 2.4), (9.5, 13, 5.4, 13, 4.2, 2.4), (16, 10, 5.4, 18, 1.4, 2.1)]
+    for i, (x, y, s, L, zb, r) in enumerate(V):
+        box(x, y, 0, s, L, zb, C)                                        # low wall / plinth under the vault
+        _vault(f"v{i}", x, y, s, L, zb, r, W, G)
+    box(6.5, 13, 0, 12.4, 13, 4.2, C)                                    # the two triple-height vaulted units
+    box(6.5, 4.6, 0, 12.4, 3.6, 3.0, W)                                  # flat terrace in front (white)
+    box(-12.5, -3.5, 0, 10, 4, 0.9, W)                                   # low flat roof by the court
+    # water chain: channel from the vaults down terraced steps into pools
+    for k in range(5):
+        box(0.5, -4 - k * 3.2, 0, 1.4, 3.2, 0.9 - k * 0.18, C)          # stepped channel walls
+        box(0.5, -4 - k * 3.2, 0.9 - k * 0.18, 0.9, 3.0, 0.03, Wt)
+    box(0.5, -21, 0, 7, 5, 0.12, D); box(0.5, -21, 0.12, 6.4, 4.4, 0.03, Wt)   # lower pool
+    box(-6, -4, 0, 4, 4, 0.25, D); box(-6, -4, 0.25, 3.5, 3.5, 0.03, Wt)        # split-level pool by the court
+    # stepped grass seating (amphitheatre) on the west side facing the water
+    for k in range(5):
+        box(-14 - k * 2.0, -15, 0, 2.0, 16 - k * 1.0, 0.35 + k * 0.35, Gr)
+        box(-14 - k * 2.0 + 0.95, -15, 0.35 + k * 0.35, 0.12, 16 - k * 1.0, 0.03, C)
+    # trees: behind the vaults and along the east wall (camera orbits the south)
+    for i, (x, y) in enumerate([(-30, 20), (-22, 22), (-34, 6), (24, 20), (32, 14), (34, 2), (30, -10), (-34, -8), (26, 24)]):
+        tree(x, y, 9 + (i % 3), 4.0, M["tree"], D)
+    hills(M, y=1800)
+    return {"hero": ((40, -60, 20), (0, 0, 3), 30)}
+
+
+SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum, "cds": cds, "iima": iima, "sangath": sangath}

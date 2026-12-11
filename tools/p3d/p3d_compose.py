@@ -109,7 +109,7 @@ def frame(fi):
         e2 = spec.get("end2", "apna ghar plan karte waqt kaam aayega"); tc(d, W / 2, y0 + 118, e2, fit(d, e2, ANTON, 64, 920), GOLD + (int(255 * a),))
         tc(d, W / 2, y0 + 236, spec["next"], fit(d, spec["next"], IB, 42, 920), WHITE + (int(240 * a),))
         tc(d, W / 2, y0 + 316, "Follow @the.arch_studio_", F(IK, 44), GOLD + (int(255 * a),))
-    tc(d, W / 2, 1535, "3D illustration: The Arch Studio · sizes centre-line", F(IS, 24), (225, 230, 238, 170))
+    tc(d, W / 2, 1535, spec.get("credit", "3D illustration: The Arch Studio · sizes centre-line"), F(IS, 24), (225, 230, 238, 170))
     fr.alpha_composite(lay); return fr.convert("RGB")
 
 NC = int((COLD + REW) * FPS)

@@ -1,0 +1,58 @@
+{
+ "id": "b3010",
+ "ep": 10,
+ "scene": "sangath",
+ "dur": 26,
+ "name": "Sangath",
+ "place": "Ahmedabad · B.V. Doshi",
+ "orbit": {
+  "target": [
+   0,
+   2,
+   -5
+  ],
+  "r": 62,
+  "r1": 0.95,
+  "h0": 24,
+  "h1": 40,
+  "a0": -128,
+  "a1": -62,
+  "lens0": 30,
+  "lens1": 32
+ },
+ "hook": [
+  "Iski chhat tooti",
+  "chini se bani hai."
+ ],
+ "facts": [
+  {
+   "big": "1981",
+   "line": "B.V. Doshi ka apna studio; 1979 se 1981 mein bana",
+   "src": "ArchDaily · ArchEyes"
+  },
+  {
+   "big": "CHINA",
+   "line": "Vaults par tooti chini ki safed mosaic: dhoop lautati hai",
+   "src": "ArchEyes · Archnet"
+  },
+  {
+   "big": "ZAMEEN MEIN",
+   "line": "Studio aadha zameen mein: kuch vault sirf aankh ki height tak",
+   "src": "Archnet · ArchEyes"
+  },
+  {
+   "big": "473 m²",
+   "line": "Sirf 473 m² built-up; baaki lawn, pani ki naali, seedhiyan",
+   "src": "Archnet · ArchEyes"
+  },
+  {
+   "big": "PRITZKER",
+   "line": "2018: Doshi bane Pritzker jeetne wale pehle Indian architect",
+   "src": "pritzkerprize.com · Dezeen"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Kanchanjunga (Correa)",
+ "bright": 1.4
+}
