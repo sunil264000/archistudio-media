@@ -1,0 +1,9 @@
+{"seed": 17, "hook": ["BLOCK GALAT SIZE KA?", "POORA PLAN GALAT DIKHEGA"],
+ "shots": [
+  {"img": "store/img/blocks.jpg", "dur": 3.5, "crop": [0.0, 0.0, 1.0, 1.0], "zoom": [1.0, 1.18], "cap": "60 blocks, standard sizes: bed, sofa, WC, car"},
+  {"img": "store/img/2bhk-furniture.jpg", "dur": 3.0, "crop": [0.0, 0.0, 0.86, 0.9], "zoom": [1.04, 1.18], "top": "FURNITURE PLAN", "sub": "Blocks lagao, room ka size check"},
+  {"img": "store/img/layers.jpg", "dur": 3.0, "crop": [0.0, 0.0, 1.0, 0.8], "zoom": [1.0, 1.12], "top": "37 LAYERS TEMPLATE", "sub": "Lineweights set, plot seedha"},
+  {"img": "store/img/3bhk-working.jpg", "dur": 2.5, "crop": [0.0, 0.0, 0.58, 0.72], "zoom": [1.0, 1.15], "top": "1/2/3 BHK SETS", "sub": "Working drawings, DXF + PDF"},
+  {"img": "store/img/course-module.jpg", "dur": 2.5, "crop": [0.0, 0.05, 1.0, 0.75], "zoom": [1.0, 1.1], "top": "+ AUTOCAD COURSE", "sub": "12 modules + practice DXF"}
+ ],
+ "end": ["BLOCKS + SETS + COURSE", "DXF + PDF · FREE SAMPLE"]}

@@ -83,6 +83,22 @@ Suggested: Windsor.ai for Social Media (reads and replies to IG/YT comments). Ru
 
 Series averages (for the 48-h swing check, vs01 from Dec 12 21:00): views ~880, skip ~62%, shares ~4/reel, saves ~6/reel. A swing "wins 3x" at ~2,600 views or ~12 shares.
 Update 2026-12-10 (6 reels): CD holds best (40-49% skip, story/"who really" hooks); AE gets the saves and sends (AE02: 1 share per 88 reach, 1 save per 44 reach: "why X" + diagram is saveable); quiz is weakest and the "Sirf 10% log" challenge hook did WORSE than Q01 (81% skip) -> keep quiz frozen, trials test hook_b shapes (stakes/surprise) before any quiz restart. Followers 2061 (+9/-6 Dec 2-8), YT 57 subs: nothing moves followers yet; vs01-vs04 (Dec 10-13) are the first general-public test.
+Update 2026-12-11 17:50 IST (growth lane, 16 reels Dec 8-10, state/analytics/2026-12-11.json; Metricool had not ingested Dec 11 posts yet; Dec 10 reels are < 1 day old, so they are low on views):
+| Reel | Views | Saves | Shares | 3-s skip |
+|---|---|---|---|---|
+| AE03 Cantilever steel | **2077** | 23 | 10 | 54.4% |
+| AE02 Beam gehra kyun (2 days) | 1706 | **36** | **14** | 56.7% |
+| CD02 Pehla plan | 1546 | 3 | 3 | **40.7%** |
+| vs01 1000 L tanki (5 h) | 677 | 2 | 4 | 44.2% |
+| CD03 Sheher = shareer | 341 | 0 | 0 | 48.6% |
+| DB01 Floor plan | 343 | 2 | 0 | 59.3% |
+| dd01 / p3d01 / b3001 / mf01 | 184-321 | 0-1 | 0-2 | 68-81% |
+| q03 / q05b trial | 134-302 | 0-2 | 0 | 82-86% |
+New averages (16 reels): views ~710, saves ~5.7, shares ~2.9, skip ~65%. The 48-h swing "3x win" bar is now ~2,100 views or ~9 shares.
+- AE is the save+send engine: AE02/AE03 = 1 save per 40-80 reach and 1 share per 100-180 reach, 4-10x every other series. Shape that works: a failure the viewer can picture ("steel neeche daala... crack") + a "why" diagram. Copy this shape into vs and mf hooks (failure -> why -> fix).
+- Hold (3-s skip) ranking: CD (41-49%) > vs01 (44%) > AE (54-57%) > DB (59%) > dd (68%) > b30/p3d (74-77%) > mf (81%) > quiz (82-86%). Music-only text-led openings (mf, quiz, b30) lose 3 of 4 viewers in 3 s: their frame 1 must show the striking picture (the cut, the crack, the building) with at most 6 words, not a title/text card.
+- vs01 (first swing) had the best non-CD hold: the general-public stake hook ("1000 L = 1 TON") works; real 48-h check Dec 12 21:00.
+- Quiz trial q05b (hook_b) 85.7% skip: hook_b shapes so far do not rescue quiz; keep quiz FROZEN (pace.py unchanged). No pace.py change today: AE/CD/DB are voiced and ElevenLabs has 885 chars until Jan 8, so the lever this week is hooks/frame 1 in music-only series, not more volume.
 
 What it says (3 reels only, re-check after 2 weeks):
 - Story + stakes hook wins: "1947. Lahore Pakistan chala gaya. Ab kya?" held half the viewers. Generic question hooks ("Building khadi kaise rehti hai?") and title-card starts lose ~70% in 3 s. Every new hook needs a year/number/place, a failure, or a surprise.
