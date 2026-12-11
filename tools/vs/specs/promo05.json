@@ -1,0 +1,9 @@
+{"seed": 23, "hook": ["BEDROOM KAM SE KAM KITNA BADA?", "NBC SIZES · 1 PAGE CHEAT SHEET"],
+ "shots": [
+  {"img": "store/img/guide-standards.jpg", "dur": 3.5, "crop": [0.0, 0.05, 1.0, 0.5], "zoom": [1.0, 1.15], "cap": "Room sizes: NBC minimum + comfortable size"},
+  {"img": "store/img/guide-standards.jpg", "dur": 3.0, "crop": [0.0, 0.45, 1.0, 0.78], "zoom": [1.02, 1.14], "top": "DOOR, KHIDKI, SEEDHI", "sub": "Riser, tread, lintel: sab ek jagah"},
+  {"img": "store/img/guide-process.jpg", "dur": 3.0, "crop": [0.0, 0.0, 1.0, 0.8], "zoom": [1.0, 1.12], "top": "PLANNING GUIDE", "sub": "Brief se naksha: 8 steps"},
+  {"img": "store/img/2bhk-furniture.jpg", "dur": 2.5, "crop": [0.0, 0.0, 0.86, 0.9], "zoom": [1.04, 1.16], "top": "1/2/3 BHK SETS", "sub": "Furniture + working drawings, DXF"},
+  {"img": "store/img/course-cover.jpg", "dur": 2.5, "crop": [0.0, 0.0, 1.0, 0.9], "zoom": [1.0, 1.1], "top": "+ AUTOCAD COURSE", "sub": "12 modules + practice DXF"}
+ ],
+ "end": ["GUIDE + SETS + COURSE", "DXF + PDF · FREE SAMPLE"]}
