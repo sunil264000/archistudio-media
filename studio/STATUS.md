@@ -3,6 +3,25 @@
 ## Owner-set catalogue prices
 (none yet: store shows "DM for price" until the owner writes prices here)
 
+## Run 2026-12-11 ~17:40 IST (run 9)
+DONE
+- Run 8 (13:50 IST) had built plan 4 PP-20x30-E (Drive: PP-20x30-E.pdf 1aH4TNw4DlhKPEsFy84gAH1189U7Nxnsp, .dxf 1RxaaOvl5vlTtgUwt2qT-krxdtf6Gvgqb) + gn03 and scheduled gn03 (Metricool 463568137, Wed 2026-12-30 19:00 IST, IG TRIAL_REEL + YT Short, DM OPTIONS) but ended before recording -> now recorded (tracker row + record.py).
+- ENGINE/RENDER: reel_es_blender.py ES_FIT=1 camera auto-fit (projects all site meshes except ground/road into camera space -> ortho_scale + shift so the house fills the band above the caption scrim; ES_BAND / ES_UP); car mesh rebuilt (gap between parked cars, wheels, shorter cabin, windshield; orientation from the long side). reel_es.py: spec keys "key"/"night"/"cam_env", new mode "vs" (2 styles: split hook -> style 1 -> style 2 -> style 2 night -> slider sweep -> vote, loops) via compose_vs.
+- es02 classical vs glass box on PP-40x60-W (16 s, -14.2 LUFS): spec studio/reels/es02.json, brief pipeline/briefs/es02.md, v/es02.mp4 + cover, preview studio/previews/es02_frames.jpg (13 stills/frames checked; fixed label overlap + clipped CLASSICAL label + 2-line night caption).
+- SCHEDULED es02 Sun 2027-01-10 19:00 IST IG REEL + YT Short (EDUCATION), Metricool 463836096, DM "FACADE", first comment filled; record.py + tracker row.
+- PLAN 5/36: studio/plans/pp_20x30_W.py = PP-20x30-W, young couple + toddler on a HOT west road: stair (SW) + 900 FF jaali balcony as the west buffers, guest bed GF NW, entry passage from the W4 Pushpadanta door into living + dining at the cool east rear, kitchen SE with east window, pooja NE, stacked toilets east-middle, FF master (front, behind jaali) + kids NE + study SE. Stair mirrored so its foot faces the rear (mirror_stair helper in the plan file). 880 sft built-up, coverage 73%, FAR 1.47. All NBC/daylight/vent/stair checks MET. Vastu 9/11 honest (master not SW, centre column). Style contemporary.
+- DXF audited (recover + audit 0 errors, watermark x32 texts, title block, 41 layers, no owner name / prices). PDF 9 pages; PP-02, PP-03, PP-07 + iso checked with Read.
+- Drive: PP-20x30-W.pdf 1Hc7NJHlbNu47HSp5tA187GNPfEq8Wqm7, PP-20x30-W.dxf 1g9oiKk41meyGWbVfwwcP4oPlWamDCrH-. Previews studio/previews/PP-20x30-W_{PP-02,PP-03,iso}.jpg.
+
+NEXT (in order)
+1. pp01 measure: 24h Mon 2026-12-14 19:00, 72h Wed 12-16 19:00 -> state/pp_kpi.csv (+ gn01 trial 24h Thu 12-17 / 72h Sat 12-19); apply ANALYSER rule at each 72 h mark.
+2. Next reels per cadence (Sundays only until 4 pp reels have 72 h data): queue is pp01 12-13, es01 12-20, pp02 12-27, pp03 01-03, es02 01-10 (+ gn trials 12-16, 12-23, 12-30). Next: pp04 = 20x30 W "hot west front" (Sun 2027-01-17) and gn04 trial (Wed 2027-01-06) e.g. X-ray services (electrical/plumbing/AC) money reel.
+3. Plans 6..: 20x30 S, then 30x40 N/W/S, 40x60 E/N/S, then 20x40, 25x40, 25x50, 30x50, 30x60, 50x80 (12 plans -> store catalogue).
+4. Engine polish: FF "open" balcony + jaali not drawn on PP-07 elevation / not in the 3D JSON (add balcony slab + jaali screen to sheets + reel_es_blender); PP-30x40-E sheet polish list (run 1) + re-upload (new file, then trash old); pp03 road label vs 40'-0" dim.
+5. setup: `pip install --break-system-packages OpenEXR` still needed every run (reel_post).
+BLOCKERS
+- none.
+
 ## Run 2026-12-11 ~11:40 IST (run 7)
 DONE
 - gn02 (made in run 6, 03:52 IST, which ended before recording): verified 6 mp4 frames with Read; it WAS already scheduled (Metricool 463137236, Wed 2026-12-23 19:00 IST, IG TRIAL_REEL + YT Short, DM SHURU) -> now recorded (record.py + tracker row).
