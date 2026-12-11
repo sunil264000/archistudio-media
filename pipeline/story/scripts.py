@@ -629,3 +629,39 @@ S["ae16"] = dict(series="ARCHITECTURE EXPLAINED", ep=16, title="Lotus Temple: 27
  ("Matlab phool ki shape sirf sundar nahi: curve se taakat, khulepan se hawa.", "[excited] मतलब फूल की shape सिर्फ़ सुंदर नहीं: curve से ताकत, खुलेपन से हवा।", ["taakat,", "hawa."]),
  ("Comment karo: Lotus Temple andar se dekha hai?", "[warm] Comment करो: Lotus Temple अंदर से देखा है?", ["andar"]),
 ])
+# --- prepared 2026-12-11 (worker run 2), NOT voiced yet (EL reserve until ~2027-01-08) ---
+S["cd29"] = dict(series="CHANDIGARH DECODED", ep=29, title="Le Corbusier Centre: jahan sheher bana", lines=[
+ ("Poora Chandigarh ek chhote se daftar mein design hua tha... aur wo daftar aaj bhi khada hai.", "[intrigued] पूरा Chandigarh एक छोटे से दफ़्तर में design हुआ था... और वो दफ़्तर आज भी खड़ा है।", ["daftar", "khada"]),
+ ("Sector 19 ka Old Architects' Office: yahin Le Corbusier aur unki team ne sheher ke plan banaye.", "Sector उन्नीस का Old Architects' Office: यहीं Le Corbusier और उनकी team ने शहर के plan बनाए।", ["19", "plan"]),
+ ("1965 tak yahi kaam chala, phir planning department Sector 9 ke Secretariat chala gaya.", "उन्नीस सौ पैंसठ तक यही काम चला, फिर planning department Sector नौ के Secretariat चला गया।", ["1965", "Secretariat"]),
+ ("Building Pierre Jeanneret ki design: porch pe concrete ka khula shell, dhalwaan chhat pe pehle se bane beam.", "Building Pierre Jeanneret की design: porch पे concrete का खुला shell, ढलवाँ छत पे पहले से बने beam।", ["shell,", "beam."]),
+ ("Farsh pe brick tiles, darwazon pe jute ke panel: sasta, local, naya experiment.", "फ़र्श पे brick tiles, दरवाज़ों पे jute के panel: सस्ता, local, नया experiment।", ["jute", "sasta,"]),
+ ("Aur bina machine ke aaram: tez dhoop bahar, naram roshni andar, hawa aar paar.", "और बिना machine के आराम: तेज़ धूप बाहर, नरम रोशनी अंदर, हवा आर पार।", ["dhoop", "hawa"]),
+ ("6 October 2008, Corbusier ke janamdin pe, ye ban gaya Le Corbusier Centre: sketches, photos, aur unki apni table aur kursi.", "छह October दो हज़ार आठ, Corbusier के जन्मदिन पे, ये बन गया Le Corbusier Centre: sketches, photos, और उनकी अपनी table और कुर्सी।", ["janamdin", "kursi."]),
+ ("Jis office se ek poora sheher nikla... wahan entry aaj bhi free hai.", "[excited] जिस office से एक पूरा शहर निकला... वहाँ entry आज भी free है।", ["sheher", "free"]),
+ ("Comment karo: Le Corbusier Centre gaye ho?", "[warm] Comment करो: Le Corbusier Centre गए हो?", ["gaye"]),
+])
+S["db18"] = dict(series="DRAWING BASICS", ep=18, title="Levels: +0.00 ka matlab", lines=[
+ ("Drawing pe plus zero zero likha hai... par ye zameen nahi hai.", "[intrigued] Drawing पे plus zero zero लिखा है... पर ये ज़मीन नहीं है।", ["zero", "zameen"]),
+ ("Building ki har height ek hi reference se naapte hain. Ise kehte hain datum.", "Building की हर height एक ही reference से नापते हैं। इसे कहते हैं datum।", ["reference", "datum."]),
+ ("Aksar ground floor ka finished floor level, yaani FFL, hi plus zero zero hota hai.", "अक्सर ground floor का finished floor level, यानी FFL, ही plus zero zero होता है।", ["FFL,", "zero"]),
+ ("Toh bahar ki road minus mein aati hai: jaise minus 0.45, yaani 45 centimetre neeche.", "तो बाहर की road minus में आती है: जैसे minus zero point four five, यानी पैंतालीस centimetre नीचे।", ["minus", "45"]),
+ ("Model bye-laws mein plinth kam se kam 45 centimetre: taaki baarish ka paani ghar mein na ghuse.", "Model bye-laws में plinth कम से कम पैंतालीस centimetre: ताकि बारिश का पानी घर में न घुसे।", ["45", "paani"]),
+ ("Dhyan do: FFL tiles ke upar hai. Slab uske thoda neeche, beech mein tiles aur masala.", "ध्यान दो: FFL tiles के ऊपर है। Slab उसके थोड़ा नीचे, बीच में tiles और मसाला।", ["tiles", "neeche,"]),
+ ("Upar ki manzil? Floor to floor height jodo: jaise plus 3.30.", "ऊपर की मंज़िल? Floor to floor height जोड़ो: जैसे plus three point three zero।", ["manzil?", "3.30."]),
+ ("Section mein level ek chhote nishan ke saath, plan mein ek box mein likhte hain.", "Section में level एक छोटे निशान के साथ, plan में एक box में लिखते हैं।", ["nishan", "box"]),
+ ("Ek reference, saari heights usi se... site pe koi confusion nahi.", "[excited] एक reference, सारी heights उसी से... site पे कोई confusion नहीं।", ["Ek", "confusion"]),
+ ("Save karo... agla episode: furniture plan, sahi size.", "[warm] Save करो... अगला episode: furniture plan, सही size।", ["Save", "furniture"]),
+])
+S["ae17"] = dict(series="ARCHITECTURE EXPLAINED", ep=17, title="Aranya: adhoora ghar, poora idea", lines=[
+ ("Is architect ne jaan boojh ke poora ghar nahi banaya... aur isi kaam ko duniya bhar mein inaam mila.", "[intrigued] इस architect ने जान बूझ के पूरा घर नहीं बनाया... और इसी काम को दुनिया भर में इनाम मिला।", ["nahi", "inaam"]),
+ ("Indore, 1980s: B.V. Doshi ka Aranya, garib aur middle class parivaron ke liye.", "Indore, उन्नीस सौ अस्सी का दशक: B.V. Doshi का Aranya, गरीब और middle class परिवारों के लिए।", ["Indore,", "Aranya,"]),
+ ("Sabse garib parivaar ko mila: ek plot, ek pakka plinth, toilet wala service core, aur bas ek kamra.", "सबसे गरीब परिवार को मिला: एक plot, एक पक्का plinth, toilet वाला service core, और बस एक कमरा।", ["plinth,", "kamra."]),
+ ("Baaki ghar? Parivaar khud banaye, jab paisa aaye. Kamra, phir doosra, phir upar ki manzil.", "बाकी घर? परिवार खुद बनाए, जब पैसा आए। कमरा, फिर दूसरा, फिर ऊपर की मंज़िल।", ["khud", "manzil."]),
+ ("Plinth aur core pehle se sahi, toh ghar kitna bhi badhe, paani aur drainage theek rahe.", "Plinth और core पहले से सही, तो घर कितना भी बढ़े, पानी और drainage ठीक रहे।", ["sahi,", "badhe,"]),
+ ("Gharon ke beech aangan aur patli galiyan: bachche khelein, padosi milein.", "घरों के बीच आँगन और पतली गलियाँ: बच्चे खेलें, पड़ोसी मिलें।", ["aangan", "galiyan:"]),
+ ("Aaj 6,500 se zyada ghar, aur 80,000 se zyada log.", "आज साढ़े छह हज़ार से ज़्यादा घर, और अस्सी हज़ार से ज़्यादा लोग।", ["6,500", "80,000"]),
+ ("Aga Khan Award mila, aur 2018 mein Doshi bane Pritzker jeetne wale pehle Indian.", "Aga Khan Award मिला, और दो हज़ार अठारह में Doshi बने Pritzker जीतने वाले पहले Indian।", ["Pritzker", "pehle"]),
+ ("Design ghar nahi tha... design tha ghar ke badhne ka tareeka.", "[excited] Design घर नहीं था... design था घर के बढ़ने का तरीका।", ["badhne", "tareeka."]),
+ ("Comment karo: tumhara ghar bhi dheere dheere bana?", "[warm] Comment करो: तुम्हारा घर भी धीरे धीरे बना?", ["dheere"]),
+])

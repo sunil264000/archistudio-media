@@ -493,6 +493,45 @@ PLANS.update({
    end=dict(next_head="EP 17", next_sub="B.V. Doshi: Aranya housing", ask="Lotus Temple andar se dekha hai?")),
 })
 
+# prepared 2026-12-11 (worker run 2): plates tools/v3/infog9.py; run only after voicing (needs state/voice_times.json entries)
+PLANS.update({
+ "cd29": dict(plan=[
+   ("ig_cd29_hook", "in_fast", "POORA SHEHER|EK OFFICE SE?", C(size=100, y=300)),
+   ("ig_cd29_office", "in", "SECTOR 19", C(sub="Old Architects' Office", size=150)),
+   ("ig_cd29_1965", "in", "1965 TAK", C(sub="phir Secretariat, Sector 9", size=160)),
+   ("ig_cd29_shell", "in_slow", "CONCRETE SHELL", C(sub="Pierre Jeanneret · precast beam", size=120)),
+   ("ig_cd29_material", "in", "BRICK + JUTE", C(sub="sasta · local · experiment", size=140)),
+   ("ig_cd29_climate", "in", "BINA MACHINE", C(sub="dhoop bahar · roshni andar · hawa", size=140)),
+   ("ig_cd29_centre", "in", "6 OCT 2008", C(sub="Corbusier ka janamdin", size=140)),
+   ("ig_cd29_free", "in_slow", "SHEHER YAHAN BANA", C(sub="entry aaj bhi free", size=110)),
+   ("ig_cd29_ask", "in", "TUM GAYE HO?", C(size=130))],
+   end=dict(next_head="EP 30", next_sub="Pierre Jeanneret House Museum", ask="Le Corbusier Centre gaye ho?")),
+ "db18": dict(plan=[
+   ("ig_db18_hook", "in_fast", "+0.00 =|ZAMEEN NAHI!", C(size=120, y=300, ink=True)),
+   ("ig_db18_datum", "in", "DATUM", C(sub="ek hi reference", size=180)),
+   ("ig_db18_ffl", "in", "+0.00 = FFL", C(sub="ground floor ka finished floor", size=140)),
+   ("ig_db18_minus", "in", "ROAD: -0.45", C(sub="45 cm neeche", size=140)),
+   ("ig_db18_plinth", "in_slow", "MIN 45 cm", C(sub="plinth · model bye-laws", size=160)),
+   ("ig_db18_slab", "in", "FFL vs SLAB", C(sub="beech mein tiles + masala", size=140)),
+   ("ig_db18_upper", "in", "+3.30", C(sub="floor to floor jodo (example)", size=180)),
+   ("ig_db18_symbol", "in", "NISHAN + BOX", C(sub="section · plan", size=140)),
+   ("ig_db18_pay", "in_slow", "EK REFERENCE", C(sub="site pe confusion nahi", size=140)),
+   ("ig_db18_save", "in", "SAVE KARO", C(sub="next: furniture plan", size=170))],
+   end=dict(next_head="DB 19", next_sub="Furniture plan: sahi size", ask="Tumhare plan mein +0.00 kahan hai?")),
+ "ae17": dict(plan=[
+   ("ig_ae17_hook", "in_fast", "ADHOORA GHAR,|PHIR BHI INAAM?", C(size=100, y=300)),
+   ("ig_ae17_indore", "in", "ARANYA · INDORE", C(sub="B.V. Doshi · 1980s", size=120)),
+   ("ig_ae17_kit", "in", "PLOT + PLINTH|+ CORE + 1 KAMRA", C(size=100)),
+   ("ig_ae17_grow", "in_slow", "BAAKI KHUD", C(sub="jab paisa aaye", size=160)),
+   ("ig_ae17_core", "in", "CORE PEHLE SE", C(sub="paani · drainage theek", size=130)),
+   ("ig_ae17_court", "in", "AANGAN + GALI", C(sub="bachche · padosi", size=130)),
+   ("ig_ae17_numbers", "in", "# LOG", C(count=[0, 80000], sub="6,500+ ghar", size=140)),
+   ("ig_ae17_award", "in", "PRITZKER 2018", C(sub="pehle Indian · Aga Khan Award", size=120)),
+   ("ig_ae17_pay", "in_slow", "BADHNE KA|TAREEKA", C(size=130)),
+   ("ig_ae17_ask", "in", "GHAR DHEERE|DHEERE BANA?", C(size=120))],
+   end=dict(next_head="EP 18", next_sub="Hawa Mahal: 953 jharokhe kyun", ask="Tumhara ghar bhi dheere dheere bana?")),
+})
+
 if __name__ == "__main__":
     for k in (sys.argv[1:] or [k for k in PLANS if k in TIMES]):
         p = dict(PLANS[k]); build(k, p.pop("plan"), p.pop("end"), p.pop("map_beat", None))
