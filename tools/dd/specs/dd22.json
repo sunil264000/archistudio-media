@@ -1,0 +1,246 @@
+{
+ "id": "dd22",
+ "ep": 22,
+ "title": [
+  "SUNKEN SLAB:",
+  "BATHROOM KA CHHUPA GADDHA"
+ ],
+ "hook": "Bathroom ke neeche ek chhupa gaddha",
+ "end": [
+  "Pehle waterproofing,",
+  "phir filling, phir tiles"
+ ],
+ "next": "Next: Shear wall",
+ "comment": "Tumhare ghar mein bathroom ke neeche wali chhat pe kabhi seelan aayi? Haan / Nahi likho 👇",
+ "len_x": 2.6,
+ "ground_z": -0.42,
+ "cam_z": -0.2,
+ "cam_r": 5.2,
+ "lens": 34,
+ "shift_x": 0.09,
+ "shift_y": 0.0,
+ "cam_a": [
+  -78,
+  -62
+ ],
+ "cam_h": [
+  1.5,
+  1.9
+ ],
+ "layers": [
+  {
+   "name": "slab",
+   "label": "Slab ~200-300 mm neeche",
+   "key": true,
+   "mat": "concrete",
+   "parts": [
+    [
+     -1.3,
+     -0.8,
+     0,
+     1,
+     -0.15,
+     0
+    ],
+    [
+     0.8,
+     1.3,
+     0,
+     1,
+     -0.15,
+     0
+    ],
+    [
+     -0.8,
+     -0.68,
+     0,
+     1,
+     -0.42,
+     0
+    ],
+    [
+     0.68,
+     0.8,
+     0,
+     1,
+     -0.42,
+     0
+    ],
+    [
+     -0.68,
+     0.68,
+     0,
+     1,
+     -0.42,
+     -0.3
+    ]
+   ],
+   "x": [
+    -1.3,
+    1.3
+   ],
+   "y": [
+    0,
+    1
+   ],
+   "z": [
+    -0.42,
+    0
+   ],
+   "ax": 0.8,
+   "ay": 0.0,
+   "az": -0.36
+  },
+  {
+   "name": "wp",
+   "label": "Waterproof coat + kone",
+   "key": true,
+   "mat": "chem",
+   "parts": [
+    [
+     -0.68,
+     0.68,
+     0,
+     1,
+     -0.3,
+     -0.265
+    ],
+    [
+     -0.68,
+     -0.645,
+     0,
+     1,
+     -0.265,
+     0.0
+    ],
+    [
+     0.645,
+     0.68,
+     0,
+     1,
+     -0.265,
+     0.0
+    ]
+   ],
+   "x": [
+    -0.68,
+    0.68
+   ],
+   "y": [
+    0,
+    1
+   ],
+   "z": [
+    -0.3,
+    0
+   ],
+   "ax": -0.66,
+   "ay": 0.0,
+   "az": -0.1
+  },
+  {
+   "name": "pipe",
+   "label": "Pipes yahan chhupte",
+   "mat": "pvc",
+   "parts": [
+    [
+     -0.6,
+     0.42,
+     0.22,
+     0.32,
+     -0.25,
+     -0.15
+    ],
+    [
+     0.32,
+     0.42,
+     0.22,
+     0.32,
+     -0.25,
+     0.04
+    ]
+   ],
+   "x": [
+    -0.6,
+    0.42
+   ],
+   "y": [
+    0.22,
+    0.32
+   ],
+   "z": [
+    -0.26,
+    0.04
+   ],
+   "ax": -0.2,
+   "ay": 0.22,
+   "az": -0.21
+  },
+  {
+   "name": "fill",
+   "label": "Halka filling: brick bat",
+   "mat": "brick_plain",
+   "x": [
+    -0.645,
+    0.645
+   ],
+   "y": [
+    0.4,
+    1
+   ],
+   "z": [
+    -0.265,
+    -0.07
+   ],
+   "ax": 0.5,
+   "ay": 0.4,
+   "az": -0.15
+  },
+  {
+   "name": "screed",
+   "label": "Mortar ki parat",
+   "mat": "concrete_light",
+   "x": [
+    -0.645,
+    0.645
+   ],
+   "y": [
+    0.3,
+    1
+   ],
+   "z": [
+    -0.07,
+    -0.025
+   ],
+   "ax": -0.45,
+   "ay": 0.3,
+   "az": -0.05
+  },
+  {
+   "name": "tile",
+   "label": "Tiles: waterproof adhesive",
+   "key": true,
+   "mat": "tile_white",
+   "x": [
+    -0.645,
+    0.645
+   ],
+   "y": [
+    0.3,
+    1
+   ],
+   "z": [
+    -0.025,
+    0.0
+   ],
+   "ax": 0.3,
+   "ay": 0.3,
+   "az": 0.0
+  }
+ ],
+ "sources": [
+  "JK Cement, What is a sunken slab in construction: hides plumbing under bathrooms and keeps floor level uniform; residential bathrooms usually 200-300 mm deep (final depth by structural engineer); fill with brick bats, fly ash, lightweight or foam concrete, cinder; waterproof coat over the whole sunken area with extra treatment at wall-floor junctions, protective cement-sand screed, ponding test before filling",
+  "Brick&Bolt, Sunken slab guide: about 30 cm (12 in) lower than the normal floor; lightweight fill (broken CLC/AAC blocks, cinder, brick bats); waterproofing spray + cement mortar, tiles in waterproof anti-shrink adhesive, sanitary pipe joints sealed",
+  "TheConstructor, Sunken slab construction and Waterproofing of toilets: slab around 30 cm / a foot below; cement + waterproofing coat, mortar layer, tiles with non-shrink waterproof adhesive; tape and silicone at corners before membrane coats"
+ ]
+}
