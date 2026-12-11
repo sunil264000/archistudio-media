@@ -80,9 +80,10 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
 #scare{position:fixed;inset:0;z-index:99;display:none;place-items:center;text-align:center;background:#000;overflow:hidden;cursor:pointer}
 #scare.on{display:grid;animation:shk .09s infinite}
 #scare::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(160,0,0,.55),#000 65%);animation:flk .13s steps(2) infinite}
-#tv{position:absolute;inset:0;width:100%;height:100%;opacity:.28;mix-blend-mode:screen}
-#scare .fx{position:relative;animation:gl .25s steps(3) infinite}
-#scare svg{position:relative;height:min(58vh,560px);max-width:86vw;width:auto;filter:drop-shadow(0 0 30px #900) drop-shadow(-6px 0 0 rgba(255,0,0,.5)) drop-shadow(6px 0 0 rgba(0,255,255,.25));animation:zm .22s cubic-bezier(.2,2.4,.3,1)}
+#tv{position:absolute;inset:0;width:100%;height:100%;opacity:.22;mix-blend-mode:screen;z-index:1}
+#sf{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:contrast(1.25) brightness(1.05) saturate(.85) drop-shadow(-8px 0 0 rgba(255,0,0,.35)) drop-shadow(8px 0 0 rgba(0,255,255,.18));animation:zm .18s cubic-bezier(.2,2.4,.3,1),gl .3s steps(3) .2s infinite}
+#scare .fx{position:absolute;left:0;right:0;bottom:6vh;z-index:3;padding:0 16px}
+#scare::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 35%,rgba(0,0,0,.85) 100%),repeating-linear-gradient(0deg,rgba(0,0,0,.25) 0 2px,transparent 2px 4px)}
 @keyframes gl{0%{transform:none;clip-path:inset(0)}33%{transform:translate(-8px,2px) skewX(4deg);clip-path:inset(10% 0 30% 0)}66%{transform:translate(6px,-3px);clip-path:inset(0)}}
 #scare h2::after{content:attr(data-t);position:absolute;left:3px;top:0;right:0;color:#0ff;opacity:.35;clip-path:inset(40% 0 20% 0)}
 #scare h2{position:relative;color:#ff2a2a;font:900 clamp(26px,5vw,54px)/1.1 Inter;text-transform:uppercase;letter-spacing:.02em;text-shadow:0 0 18px #f00,3px 3px 0 #300;margin-top:10px}
@@ -117,7 +118,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
 </div>
 <button class="nav" id="prev" title="Previous page (←)">‹</button><button class="nav" id="next" title="Next page (→)">›</button>
 <div id="keys"><b>← →</b>Previous / next page<br><b>Home End</b>First / last page<br><b>+ −</b>Zoom<br><b>W</b>Fit to width<br><b>D</b>Two-page spread<br><b>C</b>Chapters panel<br><b>F</b>Fullscreen</div>
-<div id="scare"><canvas id="tv"></canvas><div class="fx"><svg viewBox="0 0 200 240"><defs><filter id="wr"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7"><animate attributeName="seed" values="1;9;3;7" dur=".4s" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="9"/></filter><filter id="skin"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" values="0 0 0 0 .1  0 0 0 0 .08  0 0 0 0 .07  0 0 0 .55 0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="d"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="d"/></feMerge></filter><radialGradient id="fg" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#d9d3c7"/><stop offset=".65" stop-color="#8f877c"/><stop offset="1" stop-color="#1a1512"/></radialGradient><radialGradient id="ey"><stop offset="0" stop-color="#fff"/><stop offset=".15" stop-color="#ff1a1a"/><stop offset=".4" stop-color="#300"/><stop offset="1" stop-color="#000"/></radialGradient></defs><g filter="url(#wr)"><path d="M100 6C40 6 16 60 22 118c5 52 30 104 78 116 48-12 73-64 78-116C184 60 160 6 100 6z" fill="url(#fg)" filter="url(#skin)"/><path d="M30 70c20-30 120-30 140 0" fill="none" stroke="#3a302a" stroke-width="2" opacity=".6"/><path d="M36 100c8-26 50-28 58 2-6 30-50 32-58-2zM106 102c8-30 50-28 58-2-8 34-52 32-58 2z" fill="#000"/><circle cx="66" cy="104" r="9" fill="url(#ey)"><animate attributeName="r" values="9;5;9;11;9" dur=".7s" repeatCount="indefinite"/></circle><circle cx="135" cy="104" r="9" fill="url(#ey)"><animate attributeName="r" values="9;11;6;9" dur=".6s" repeatCount="indefinite"/></circle><path d="M62 126c-2 20 1 44-3 70M70 128c1 16-1 30 2 48M138 126c3 22-2 46 2 72M131 128c-1 14 2 26-1 40" stroke="#5a0000" stroke-width="3" fill="none" opacity=".9"/><path d="M94 122l6 26 6-26" fill="#1a0d0a"/><path d="M58 166c18-10 66-10 84 0-4 50-80 50-84 0z" fill="#000"><animate attributeName="d" values="M58 166c18-10 66-10 84 0-4 50-80 50-84 0z;M54 162c20-12 72-12 92 0-4 64-88 64-92 0z;M58 166c18-10 66-10 84 0-4 50-80 50-84 0z" dur=".5s" repeatCount="indefinite"/></path><path d="M64 168l5 12 5-13 6 15 5-15 6 16 5-16 6 15 5-15 6 13 5-12" fill="none" stroke="#c9bfae" stroke-width="2.5"/><path d="M40 60l14 20M160 58l-12 22M100 20v22" stroke="#2a201b" stroke-width="1.5"/></g></svg><h2 id="sh">Abee download karne ki soch raha hai kya?</h2><p>Padh le chup chaap. 👀 Yeh book sirf online padhne ke liye hai.</p><small>Click karke wapas padho</small></div></div><div id="toast"></div><div id="hide">Content hidden.<br>Click here to continue reading.</div>
+<div id="scare"><canvas id="tv"></canvas><img id="sf" alt=""><div class="fx"><h2 id="sh">Abee download karne ki soch raha hai kya?</h2><p>Padh le chup chaap. 👀 Yeh book sirf online padhne ke liye hai.</p><small>Click karke wapas padho</small></div></div><div id="toast"></div><div id="hide">Content hidden.<br>Click here to continue reading.</div>
 <script>
 (async()=>{
 const BASE = "https://sunil264000.github.io/archistudio-media/store/mc7/";
@@ -243,9 +244,12 @@ document.addEventListener('keyup', e => { if ((e.key || '').toLowerCase() === 'p
 window.addEventListener('beforeprint', () => scare('Print karega? Abee padh le chup chaap!'));
 
 // ---- jumpscare on download / right-click / print attempts ----
-const scareEl = $('scare'); let actx, lastScare = 0;
+const scareEl = $('scare'); let actx, lastScare = 0, lastImg = -1;
+const SCARES = [1, 2, 3, 4].map(n => 'https://cdn.jsdelivr.net/gh/sunil264000/archistudio-media@a1b1875/store/mc7/s/' + n + '.webp');
+SCARES.forEach(u => { const i = new Image(); i.src = u; });
 function scare(msg){
   if (Date.now() - lastScare < 1200) return; lastScare = Date.now();
+  let r; do { r = Math.random() * SCARES.length | 0; } while (r === lastImg && SCARES.length > 1); lastImg = r; const sf = $('sf'); sf.src = SCARES[r]; sf.style.animation = 'none'; void sf.offsetWidth; sf.style.animation = '';
   $('sh').textContent = msg; $('sh').dataset.t = msg; scareEl.classList.add('on'); tvStart();
   try {
     actx = actx || new (window.AudioContext || window.webkitAudioContext)();
