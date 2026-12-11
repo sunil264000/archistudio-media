@@ -70,7 +70,7 @@ def cold(k):
     s = spec["name"]; tc(d, W / 2, 600, s, fit(d, s, IB, 42, 940), (230, 236, 245, int(235 * a)))
     fr.alpha_composite(lay); return fr.convert("RGB")
 
-STEPS = [(T["draw0"], "STEP 1 · PLAN DRAW HOTA HAI"), (T["ext0"], "STEP 2 · DEEWAREIN 3.0 m UTHI"), (T["furn"], "STEP 3 · FURNITURE + ANDAR CHALO")]
+STEPS = [(T["draw0"], "STEP 1 · PLAN DRAW HOTA HAI"), (T["ext0"], spec.get("step2", "STEP 2 · DEEWAREIN %.1f m UTHI" % float(spec.get("wall_h", 3.0)))), (T["furn"], "STEP 3 · FURNITURE + ANDAR CHALO")]
 def frame(fi):
     src = min(fi, NF); t = fi / FPS
     z = 1.0 + (0.04 * (fi - NF) / max(1, NOUT)) if fi > NF else 1.0

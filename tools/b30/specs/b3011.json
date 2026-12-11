@@ -1,0 +1,21 @@
+{
+ "id": "b3011",
+ "ep": 11,
+ "scene": "kanchanjunga",
+ "dur": 26,
+ "name": "Kanchanjunga Apartments",
+ "place": "Mumbai · Charles Correa",
+ "orbit": {"target": [0, 0, 24], "r": 145, "r1": 0.97, "h0": 20, "h1": 34, "a0": -150, "a1": -70, "lens0": 30, "lens1": 30},
+ "hook": ["Is tower ke har ghar mein", "2 manzil ka aangan hai."],
+ "facts": [
+  {"big": "1983", "line": "Charles Correa: 1970 mein design, 1983 mein poora", "src": "ArchEyes · ArchDaily · Archnet"},
+  {"big": "84 m", "line": "Sirf 21 m chauda, 84 m ooncha: patla sa tower", "src": "ArchEyes · CTBUH Skyscraper Center"},
+  {"big": "32 FLATS", "line": "32 flats, 4 type: 3 se 6 bedroom tak", "src": "Archnet · ArchEyes · Floor Plan Manual"},
+  {"big": "AANGAN", "line": "Corner par double-height garden terrace, level badal-badal kar", "src": "ArchEyes · Floor Plan Manual (De Gruyter)"},
+  {"big": "2 TARAF", "line": "Flat poori gehrai mein: west mein samundar, east mein harbour", "src": "ArchEyes · Floor Plan Manual (De Gruyter)"}
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Gandhi Smarak (Correa)",
+ "bright": 1.4
+}

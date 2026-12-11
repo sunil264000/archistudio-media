@@ -65,13 +65,13 @@ def frame(fi):
     if t < HOOK_END:                                  # frame 1: hook fully visible (GROWTH 2), fades at the end
         a = 1 - ease((t - HOOK_END + 0.35) / 0.35)
         for k, ln in enumerate(spec["hook"]):
-            f = fit(d, ln.upper(), ANTON, 130, 940); tc(d, W / 2, 300 + k * 150, ln.upper(), f, (WHITE if k == 0 else GOLD) + (int(255 * a),))
+            f = fit(d, ln.upper(), ANTON, 130, 940); tc(d, W / 2, 300 + k * 150, ln.upper(), f, (WHITE if k == 0 else GOLD) + (int(255 * a),), 6)
         f2 = F(IB, 40); s = spec["name"] + "  ·  " + spec["place"]; f2 = fit(d, s, IB, 40, 940)
         tc(d, W / 2, 620, s, f2, (230, 236, 245, int(235 * a)), 4)
     else:                                             # building name stays on top
         a = ease((t - HOOK_END) / 0.4)
-        f = fit(d, spec["name"].upper(), ANTON, 84, 940); tc(d, W / 2, 292, spec["name"].upper(), f, WHITE + (int(255 * a),))
-        tc(d, W / 2, 400, spec["place"], F(IB, 36), GOLD + (int(240 * a),))
+        f = fit(d, spec["name"].upper(), ANTON, 84, 940); tc(d, W / 2, 292, spec["name"].upper(), f, WHITE + (int(255 * a),), 5)
+        tc(d, W / 2, 400, spec["place"], F(IB, 36), GOLD + (int(240 * a),), 4)
     tc(d, W / 2, 1530, spec.get("credit", "3D illustration (simplified): The Arch Studio"), F(IS, 24), (220, 225, 235, 170))
     k = int((t - HOOK_END) // FD)
     if 0 <= k < len(facts) and t < END_T:            # fact card

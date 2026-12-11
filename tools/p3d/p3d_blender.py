@@ -2,7 +2,7 @@
 to 3D (doors/windows with lintels and sills), furniture pops in, then the camera flies down and walks in.
 Usage: python3 tools/p3d/p3d_blender.py <spec.json> <outdir> [fps=24] [scale=0.75]
 Env: P3D_ONLY=1,100  P3D_FROM=n  P3D_TO=n
-Spec: walls [[x0,y0,x1,y1,thick,[[pos,width,type],...]]] (type door|window|vent|open), parapets [[x0,y0,x1,y1,t,h]],
+Spec: walls [[x0,y0,x1,y1,thick,[[pos,width,type],...]]] (type door|window|vent|open|glass), lift (m, house on stilts), parapets [[x0,y0,x1,y1,t,h]],
 rooms [{name,label,x0,y0,x1,y1}], furniture [[x,y,z,sx,sy,sz,colour]], cam [[t,[x,y,z],[tx,ty,tz],lens]],
 times {draw0, draw1, ext0, ext1, furn}, dur. Writes f_####.png (transparent sky) + anchors.json (room label anchors)."""
 import sys, os, json, math
@@ -22,7 +22,9 @@ def wm(name, col):
 INK, WALL = (0.06, 0.08, 0.12), tuple(spec.get("wall_col", (0.93, 0.91, 0.87)))
 paper = wm("paper", (0.90, 0.90, 0.87)); floor = wm("floor", tuple(spec.get("floor_col", (0.74, 0.66, 0.55))))
 wetfloor = wm("wet", (0.62, 0.70, 0.74)); glass = wm("glass", (0.35, 0.55, 0.65)); grass = wm("grass", (0.36, 0.48, 0.24))
-L.plane(400, 400, grass, z=-0.02)
+if "glass_alpha" in spec:                     # see-through glazing (glass box houses)
+    glass.diffuse_color = (0.55, 0.75, 0.85, float(spec["glass_alpha"])); glass.surface_render_method = "BLENDED"
+gp = L.plane(400, 400, grass, z=-0.02)
 pp = L.plane(spec["W"] + 40, spec["D"] + 40, paper, z=-0.01, x=spec["W"] / 2, y=spec["D"] / 2)
 def fr(t): return max(1, int(round(t * FPS)))
 wallmats = []
@@ -41,6 +43,7 @@ def make_wall(i, x0, y0, x1, y1, t, ops, h=HW, kind="wall"):
         if ty == "door": parts.append((pos, pos + w, 2.1, h))
         elif ty == "window": parts += [(pos, pos + w, 0, 0.9), (pos, pos + w, 2.1, h)]
         elif ty == "vent": parts += [(pos, pos + w, 0, 1.8), (pos, pos + w, 2.4, h)]
+        # "glass": full-height glazing, no wall above or below (glass box houses)
         s = pos + w
     parts.append((s, length, 0, h))
     # extend each end by t/2 so corners close
@@ -54,6 +57,9 @@ def make_wall(i, x0, y0, x1, y1, t, ops, h=HW, kind="wall"):
         if ty == "window":
             bpy.ops.mesh.primitive_cube_add(size=1, location=(pos + w / 2, 0, 1.5)); g = bpy.context.active_object
             g.scale = (w, 0.03, 1.2); bpy.ops.object.transform_apply(scale=True); g.data.materials.append(glass); objs.append(g)
+        elif ty == "glass":
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(pos + w / 2, 0, h / 2)); g = bpy.context.active_object
+            g.scale = (w, max(0.03, t * 0.6), h); bpy.ops.object.transform_apply(scale=True); g.data.materials.append(glass); objs.append(g)
     bpy.ops.object.select_all(action="DESELECT")
     for o in objs: o.select_set(True)
     bpy.context.view_layer.objects.active = objs[0]; bpy.ops.object.join(); o = bpy.context.active_object
@@ -88,6 +94,11 @@ for k, f in enumerate(spec.get("furniture", [])):
     tf = T["furn"] + 0.06 * k
     o.scale = (1, 1, 0.001); o.keyframe_insert("scale", frame=fr(tf)); o.scale = (1, 1, 1); o.keyframe_insert("scale", frame=fr(tf + 0.35))
     o.hide_render = True; o.keyframe_insert("hide_render", frame=1); o.hide_render = False; o.keyframe_insert("hide_render", frame=fr(tf))
+# lift: the whole house stands on stilts this high above the ground (furniture z < 0 reaches the ground)
+LIFT = float(spec.get("lift", 0.0))
+if LIFT:
+    for o in list(bpy.data.objects):
+        if o.type == "MESH" and o not in (gp, pp): o.location.z += LIFT
 # camera path
 cam = L.camera((0, -10, 30), (4, 4, 0), 30)
 cam.data.clip_start = 0.05; cam.data.clip_end = 2000
@@ -110,7 +121,7 @@ for f in range(1, NF + 1):
     sc.frame_set(f); row = {}
     for r in spec["rooms"]:
         if not r.get("label"): continue
-        c = world_to_camera_view(sc, cam, Vector(((r["x0"] + r["x1"]) / 2, (r["y0"] + r["y1"]) / 2, 0.05)))
+        c = world_to_camera_view(sc, cam, Vector(((r["x0"] + r["x1"]) / 2, (r["y0"] + r["y1"]) / 2, 0.05 + LIFT)))
         row[r["name"]] = [round(c.x, 4), round(1 - c.y, 4), round(c.z, 2)]
     anchors[f] = row
     if (only and f not in only) or f < a0 or f > a1: continue

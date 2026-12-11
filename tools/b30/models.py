@@ -266,4 +266,52 @@ def sangath(M):
     return {"hero": ((40, -60, 20), (0, 0, 3), 30)}
 
 
-SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum, "cds": cds, "iima": iima, "sangath": sangath}
+def kanchanjunga(M):
+    """Kanchanjunga Apartments, Mumbai (Charles Correa, 1970-83): slender RC tower ~21 m square and ~84 m high, 32 flats
+    interlocking in section around double-height garden terraces cut out of the corners at staggered levels, central
+    concrete core, white plastered walls. Simplified: 13 two-storey bands (6 m) on a recessed ground floor."""
+    ground(M)
+    W = mat("kwhite", (0.93, 0.92, 0.88), 0.6)
+    C, D, G = M["concrete"], M["concrete_dark"], M["glass"]
+    plane(70, 70, M["paving"], z=0.03)
+    box(0, 0, 0, 17, 17, 3.0, G); box(0, 0, 0, 7, 7, 3.0, D)               # recessed glazed lobby + core
+    for x in (-9.6, 9.6):
+        for y in (-9.6, 9.6): box(x, y, 0, 1.8, 1.8, 3.0, W)              # corner piers at ground
+    edges = [(-10.5, -2.5), (-2.5, 2.5), (2.5, 10.5)]
+    H = 6.0; nb = 13; z0 = 3.0
+    for b in range(nb):
+        z = z0 + b * H
+        # terraces: west side (x-) alternates south/north corner each band; east side (x+) the opposite corner
+        tw = (0, 0) if b % 2 == 0 else (0, 2)
+        te = (2, 2) if b % 2 == 0 else (2, 0)
+        for i, (xa, xb) in enumerate(edges):
+            for j, (ya, yb) in enumerate(edges):
+                cx, cy, sx, sy = (xa + xb) / 2, (ya + yb) / 2, xb - xa, yb - ya
+                if (i, j) in (tw, te):
+                    box(cx, cy, z, sx, sy, 0.45, W)                       # terrace floor slab
+                    ix = 1 if i == 0 else -1; iy = 1 if j == 0 else -1     # inner sides face the tower centre
+                    box(cx + ix * (sx / 2 - 0.9), cy, z + 0.45, 1.8, sy, H - 0.45, G)   # glazed living wall (deep)
+                    box(cx, cy + iy * (sy / 2 - 0.9), z + 0.45, sx, 1.8, H - 0.45, G)
+                    box(cx - ix * (sx / 2 - 0.4), cy - iy * 1.5, z + 0.45, 0.8, 4.5, 0.9, W)   # parapet planter
+                    box(cx - ix * 1.5, cy - iy * (sy / 2 - 0.4), z + 0.45, 4.5, 0.8, 0.9, W)
+                    for k in range(3):
+                        tree(cx - ix * (sx / 2 - 0.6), cy - iy * (k * 2.2 - 0.5), 2.2, 0.9, M["tree"], D)
+                else:
+                    box(cx, cy, z, sx, sy, H, W)
+                    box(cx, cy, z + 3.0, sx + 0.1, sy + 0.1, 0.12, D)       # floor line (thin dark groove)
+        for f in (0, 1):                                                  # small punched windows on the solid faces
+            for s in (-1, 1):
+                box(s * 10.52, 0, z + 1.0 + f * 3, 0.06, 3.2, 1.3, G)
+                box(0, s * 10.52, z + 1.0 + f * 3, 3.2, 0.06, 1.3, G)
+    zt = z0 + nb * H
+    box(0, 0, zt, 21, 21, 1.2, W); box(0, 0, zt + 1.2, 8, 8, 3.0, W)        # roof parapet + lift machine room
+    # Mumbai context: low neighbours + trees (kept off the orbit arc, camera orbits the south-west)
+    for x, y, sx, sy, h in ((40, 30, 22, 16, 18), (-42, 34, 18, 20, 24), (45, -10, 16, 24, 12), (-12, 48, 30, 14, 15)):
+        box(x, y, 0, sx, sy, h, C)
+    for i, (x, y) in enumerate([(24, 22), (-26, 22), (28, 2), (-6, 30), (14, 32), (-30, 4)]):
+        tree(x, y, 9 + (i % 3), 4.0, M["tree"], D)
+    hills(M, y=1800)
+    return {"hero": ((80, -90, 40), (0, 0, 40), 30)}
+
+
+SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum, "cds": cds, "iima": iima, "sangath": sangath, "kanchanjunga": kanchanjunga}
