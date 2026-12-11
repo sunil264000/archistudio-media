@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Chandigarh · The Complete Study Book</title>
+<meta name="description" content="Master Chandigarh: the complete study book of Chandigarh's history, planning, architecture and heritage.">
+<meta name="robots" content="noimageindex, noarchive">
+<meta property="og:title" content="Master Chandigarh · The Complete Study Book">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1c20;--bar:#121316;--ink:#f2efe9;--mut:#9c968c;--acc:#c8553d}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+header{position:sticky;top:0;z-index:20;background:var(--bar);border-bottom:1px solid #2a2b31;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+header a.back{color:var(--mut);text-decoration:none;font-size:14px}
+header h1{font-size:15px;font-weight:600;flex:1;min-width:140px}
+header h1 span{color:var(--mut);font-weight:400}
+.ctl{display:flex;align-items:center;gap:6px}
+.ctl button,.ctl select,.ctl input{background:#24252b;color:var(--ink);border:1px solid #33343b;border-radius:8px;height:34px;padding:0 10px;font:500 14px Inter}
+.ctl button{width:34px;padding:0;cursor:pointer}.ctl button:hover{background:#2e2f36}
+.ctl input{width:58px;text-align:center}
+.ctl select{max-width:220px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--mut)}
+#pages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:24px 12px 80px}
+.pg{position:relative;width:var(--w);max-width:100%;background:#fff;box-shadow:0 10px 40px -10px rgba(0,0,0,.6);border-radius:3px;overflow:hidden}
+.pg::before{content:"";display:block;padding-top:calc(var(--r) * 100%)}
+.pg canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.pg .n{position:absolute;inset:0;display:grid;place-items:center;color:#bbb;font:500 13px 'JetBrains Mono'}
+.pg .shield{position:absolute;inset:0;z-index:2}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
+footer a{color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#000;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.3s;z-index:50;pointer-events:none}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#hide{position:fixed;inset:0;background:var(--bg);z-index:40;display:none;place-items:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
+@media(max-width:640px){header{gap:8px;padding:8px 10px}header h1 span{display:none}header h1{font-size:14px;min-width:0}.ctl{width:100%}.ctl select{flex:1;max-width:none;min-width:0}.ctl input{width:48px}#pages{padding:14px 6px 60px;gap:10px}}
+@media print{html,body{display:none!important}}
+</style></head>
+<body oncontextmenu="return false">
+<header>
+ <h1>Master Chandigarh <span>· read online</span></h1>
+ <div class="ctl">
+  <select id="toc" aria-label="Chapters"><option value="">Chapters</option></select>
+  <input id="pn" inputmode="numeric" aria-label="Page"><span class="mono">/ <b id="tot"></b></span>
+  <button id="zo" title="Zoom out">−</button><button id="zi" title="Zoom in">+</button>
+ </div>
+</header>
+<main id="pages"></main>
+<footer>Read-only edition. Printing, downloading and copying are disabled. © 2026 Master Chandigarh. All rights reserved.</footer>
+<div id="toast"></div><div id="hide">Content hidden.<br>Click here to continue reading.</div>
+<script>
+(async()=>{
+const BASE = "https://sunil264000.github.io/archistudio-media/store/mc7/";
+const M = await (await fetch(BASE + "m.json")).json(), TOC = M.toc;
+const N = M.pages.length, R = M.h / M.w;
+const root = document.getElementById('pages');
+let W = Math.min(900, window.innerWidth - 24);
+const toast = t => { const d = document.getElementById('toast'); d.textContent = t; d.classList.add('on'); clearTimeout(d._t); d._t = setTimeout(() => d.classList.remove('on'), 2200); };
+document.documentElement.style.setProperty('--r', R);
+function setW(w){ W = Math.max(320, Math.min(1500, w)); document.documentElement.style.setProperty('--w', W + 'px'); }
+setW(W);
+document.getElementById('tot').textContent = N;
+const els = [];
+for (let i = 0; i < N; i++) {
+  const d = document.createElement('div'); d.className = 'pg'; d.dataset.i = i;
+  d.innerHTML = '<div class="n">' + (i + 1) + '</div><div class="shield"></div>';
+  root.appendChild(d); els.push(d);
+}
+const cache = new Map();
+async function bitmap(i){
+  if (cache.has(i)) return cache.get(i);
+  const p = fetch(BASE + 'p/' + M.pages[i] + '.webp', {cache: 'force-cache'}).then(r => r.blob()).then(b => createImageBitmap(b));
+  cache.set(i, p); return p;
+}
+async function draw(i){
+  const el = els[i]; if (el._c) return;
+  const c = document.createElement('canvas'); el._c = c;
+  const bm = await bitmap(i);
+  if (el._c !== c) return;
+  c.width = bm.width; c.height = bm.height;
+  c.getContext('2d').drawImage(bm, 0, 0);
+  el.insertBefore(c, el.firstChild);
+}
+function drop(i){ const el = els[i]; if (el._c) { el._c.remove(); el._c = null; } }
+let cur = 0;
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { const i = +e.target.dataset.i; if (e.isIntersecting) { for (let k = Math.max(0, i - 2); k <= Math.min(N - 1, i + 3); k++) draw(k); } });
+  const vis = els.filter(el => { const r = el.getBoundingClientRect(); return r.bottom > 80 && r.top < innerHeight; });
+  if (vis.length) { cur = +vis[0].dataset.i; pn.value = cur + 1; }
+  els.forEach((el, k) => { if (Math.abs(k - cur) > 10) drop(k); });
+  if (cache.size > 30) for (const k of [...cache.keys()]) if (Math.abs(k - cur) > 12) cache.delete(k);
+}, {rootMargin: '600px 0px'});
+els.forEach(el => io.observe(el));
+const pn = document.getElementById('pn');
+const go = n => { n = Math.max(1, Math.min(N, n | 0)); els[n - 1].scrollIntoView({block: 'start'}); window.scrollBy(0, -64); };
+pn.addEventListener('change', () => go(+pn.value));
+const sel = document.getElementById('toc');
+TOC.forEach(([l, t, p]) => { const o = document.createElement('option'); o.value = p; o.textContent = (l ? '   · ' : '') + t + '  (' + p + ')'; sel.appendChild(o); });
+sel.addEventListener('change', () => { if (sel.value) go(+sel.value); sel.value = ''; });
+document.getElementById('zi').onclick = () => { const p = cur; setW(W * 1.15); go(p + 1); };
+document.getElementById('zo').onclick = () => { const p = cur; setW(W / 1.15); go(p + 1); };
+// ---- read-only protections ----
+const block = e => { e.preventDefault(); e.stopPropagation(); return false; };
+['contextmenu','copy','cut','paste','dragstart','selectstart','drop'].forEach(t => document.addEventListener(t, block, true));
+document.addEventListener('keydown', e => {
+  const k = (e.key || '').toLowerCase(), mod = e.ctrlKey || e.metaKey;
+  if ((mod && ['p','s','c','x','a','u','o'].includes(k)) || (mod && e.shiftKey && ['i','j','c','s'].includes(k)) || k === 'f12' || k === 'printscreen') {
+    block(e); toast(k === 'p' ? 'Printing is disabled' : k === 's' ? 'Download is disabled' : 'This book is read-only');
+    if (k === 'printscreen') hide();
+  }
+}, true);
+document.addEventListener('keyup', e => { if ((e.key || '').toLowerCase() === 'printscreen') { try { navigator.clipboard.writeText(''); } catch (_) {} hide(); } }, true);
+window.addEventListener('beforeprint', () => { document.body.innerHTML = ''; });
+const hideEl = document.getElementById('hide');
+function hide(){ hideEl.style.display = 'grid'; }
+hideEl.onclick = () => hideEl.style.display = 'none';
+go(1); window.scrollTo(0, 0);
+})();
+</script>
+</body></html>
