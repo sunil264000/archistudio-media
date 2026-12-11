@@ -1,0 +1,350 @@
+{
+ "id": "dd21",
+ "ep": 21,
+ "title": [
+  "SEPTIC TANK:",
+  "2 CHAMBER KA RAAZ"
+ ],
+ "hook": "Septic tank sirf gaddha nahi: andar 2 kamre hain",
+ "end": [
+  "2 chamber + T-pipe + vent,",
+  "har 2 saal mein safai"
+ ],
+ "next": "Kal: Sunken slab",
+ "comment": "Tumhare ghar mein septic tank hai ya sewer line? Tank / Sewer likho 👇",
+ "len_x": 2.4,
+ "ground_z": 0.0,
+ "cam_z": 0.7,
+ "cam_r": 4.0,
+ "lens": 34,
+ "shift_x": 0.06,
+ "shift_y": 0.0,
+ "cam_a": [
+  -86,
+  -68
+ ],
+ "cam_h": [
+  2.3,
+  2.8
+ ],
+ "layers": [
+  {
+   "name": "base",
+   "label": "Concrete base (kam se kam M15)",
+   "y": [
+    -0.05,
+    0.98
+   ],
+   "z": [
+    -0.15,
+    0.0
+   ],
+   "x": [
+    -1.03,
+    1.045
+   ],
+   "ay": 0.0,
+   "mat": "concrete_dark"
+  },
+  {
+   "name": "walls",
+   "label": "Andar chaudai kam se kam 750 mm",
+   "parts": [
+    [
+     -1.03,
+     -0.8,
+     -0.05,
+     0.98,
+     0.0,
+     1.35
+    ],
+    [
+     0.815,
+     1.045,
+     -0.05,
+     0.98,
+     0.0,
+     1.35
+    ],
+    [
+     -1.03,
+     1.045,
+     0.75,
+     0.98,
+     0.0,
+     1.35
+    ]
+   ],
+   "y": [
+    -0.05,
+    0.98
+   ],
+   "z": [
+    0.0,
+    1.35
+   ],
+   "x": [
+    -1.03,
+    1.045
+   ],
+   "ax": 1.045,
+   "ay": 0.3,
+   "az": 0.5,
+   "mat": "brick"
+  },
+  {
+   "name": "part",
+   "label": "2 chamber: pehla, doosre ka 2 guna",
+   "parts": [
+    [
+     0.2,
+     0.315,
+     0.0,
+     0.75,
+     0.0,
+     0.55
+    ],
+    [
+     0.2,
+     0.315,
+     0.0,
+     0.75,
+     0.75,
+     1.35
+    ]
+   ],
+   "y": [
+    0.0,
+    0.75
+   ],
+   "z": [
+    0.0,
+    1.35
+   ],
+   "x": [
+    0.2,
+    0.315
+   ],
+   "ax": 0.26,
+   "ay": 0.0,
+   "az": 0.95,
+   "mat": "concrete",
+   "key": true
+  },
+  {
+   "name": "sludge",
+   "label": "Sludge neeche baithta hai",
+   "parts": [
+    [
+     -0.8,
+     0.2,
+     0.0,
+     0.75,
+     0.0,
+     0.24
+    ],
+    [
+     0.315,
+     0.815,
+     0.0,
+     0.75,
+     0.0,
+     0.08
+    ]
+   ],
+   "y": [
+    0.0,
+    0.75
+   ],
+   "z": [
+    0.0,
+    0.24
+   ],
+   "x": [
+    -0.8,
+    0.815
+   ],
+   "ax": -0.3,
+   "ay": 0.0,
+   "az": 0.12,
+   "mat": "soil"
+  },
+  {
+   "name": "water",
+   "label": "Paani kam se kam 1 m gehra",
+   "parts": [
+    [
+     -0.8,
+     0.2,
+     0.46,
+     0.75,
+     0.24,
+     1.05
+    ],
+    [
+     0.315,
+     0.815,
+     0.46,
+     0.75,
+     0.08,
+     1.05
+    ]
+   ],
+   "y": [
+    0.46,
+    0.75
+   ],
+   "z": [
+    0.08,
+    1.05
+   ],
+   "x": [
+    -0.8,
+    0.815
+   ],
+   "ax": -0.15,
+   "ay": 0.46,
+   "az": 1.05,
+   "mat": "glass"
+  },
+  {
+   "name": "inlet",
+   "label": "Inlet T-pipe: ~300 mm paani mein",
+   "parts": [
+    [
+     -1.55,
+     -0.62,
+     0.32,
+     0.43,
+     1.12,
+     1.23
+    ],
+    [
+     -0.73,
+     -0.62,
+     0.32,
+     0.43,
+     0.75,
+     1.3
+    ]
+   ],
+   "y": [
+    0.32,
+    0.43
+   ],
+   "z": [
+    0.75,
+    1.3
+   ],
+   "x": [
+    -1.55,
+    -0.62
+   ],
+   "ax": -1.2,
+   "az": 1.2,
+   "mat": "pvc",
+   "key": true
+  },
+  {
+   "name": "outlet",
+   "label": "Outlet T: neeche, saaf paani bahar",
+   "parts": [
+    [
+     0.68,
+     1.55,
+     0.32,
+     0.43,
+     1.07,
+     1.18
+    ],
+    [
+     0.68,
+     0.79,
+     0.32,
+     0.43,
+     0.7000000000000001,
+     1.25
+    ]
+   ],
+   "y": [
+    0.32,
+    0.43
+   ],
+   "z": [
+    0.7000000000000001,
+    1.25
+   ],
+   "x": [
+    0.68,
+    1.55
+   ],
+   "ax": 1.3,
+   "az": 1.15,
+   "mat": "pvc"
+  },
+  {
+   "name": "cover",
+   "label": "Upar 300 mm khaali + dhakkan",
+   "parts": [
+    [
+     -1.03,
+     1.045,
+     0.38,
+     0.98,
+     1.35,
+     1.4500000000000002
+    ]
+   ],
+   "y": [
+    0.38,
+    0.98
+   ],
+   "z": [
+    1.35,
+    1.4500000000000002
+   ],
+   "x": [
+    -1.03,
+    1.045
+   ],
+   "ax": 0.5,
+   "ay": 0.38,
+   "az": 1.4500000000000002,
+   "mat": "concrete"
+  },
+  {
+   "name": "vent",
+   "label": "Vent pipe: gas bahar (jaali ke saath)",
+   "parts": [
+    [
+     -0.45,
+     -0.39,
+     0.62,
+     0.68,
+     1.4500000000000002,
+     2.15
+    ]
+   ],
+   "y": [
+    0.62,
+    0.68
+   ],
+   "z": [
+    1.4500000000000002,
+    2.15
+   ],
+   "x": [
+    -0.45,
+    -0.39
+   ],
+   "ax": -0.42,
+   "az": 2.1,
+   "mat": "pvc",
+   "key": true
+  }
+ ],
+ "sources": [
+  "IS 2470 (Part 1):1985 Code of practice for installation of septic tanks, design criteria and construction: Cl 3.4.6 tanks over 2000 L in two chambers, first chamber twice the capacity of the second; Cl 3.4.5.1 minimum width 750 mm, minimum liquid depth 1 m; Cl 3.4.8 minimum free board 300 mm; Cl 3.4.5.4 inlet T dip-pipe about 300 mm below top water level; Cl 3.4.5.5 outlet dip-pipe to about 1/3 of liquid depth; Cl 3.4.10 ventilating pipe with mosquito-proof mesh; Cl 4.1.1 floor at least M15 concrete; Cl 5.1 desludging at least once in 2 years for small domestic tanks; Cl 3.1.3 no untreated effluent into open drains",
+  "Training programme on Faecal Sludge Management for engineers, Trichy Corporation, Module 3 (CPHEEO Manual + IS 2470 Parts 1 and 2): second compartment half of the first, minimum breadth 0.75 m, 300 mm free board, inlet T-pipe at least 300 mm below water level, outlet 50 mm below inlet, vent pipe for gases"
+ ]
+}
