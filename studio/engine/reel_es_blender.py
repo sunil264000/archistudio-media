@@ -216,9 +216,19 @@ def build(J, sc, style, night):
         for r_ in rows: add("solar_leg", unary_union([box(x, r_.bounds[1] + 100, x + 60, r_.bounds[1] + 160) for x in range(int(x0s) + 200, int(x1s), 1500)]), roof1, roof1 + 500, K["frame"])
     # --- car, trees, people
     for car in [J["extras"].get(k) for k in ("car", "car2") if J["extras"].get(k)]:
-        x0, y0, x1, y1 = car
-        add("car", box(x0, y0, x1, y1), 150, 800, S["car"]); add("car_top", box(x0 + 150, y0 + 900, x1 - 150, y1 - 900), 800, 1350, S["car"])
-        add("car_glass", box(x0 + 160, y0 + 880, x1 - 160, y0 + 920), 820, 1300, "#2B3A44", glass=True)
+        x0, y0, x1, y1 = car; x0 += 140; x1 -= 140; y0 += 150; y1 -= 150      # gap between parked cars
+        along_y = (y1 - y0) >= (x1 - x0)
+        if along_y:
+            body = box(x0, y0, x1, y1); cab = box(x0 + 120, y0 + 1300, x1 - 120, y1 - 1050)
+            wsh = box(x0 + 130, y0 + 1260, x1 - 130, y0 + 1310)
+            wheels = [box(x0 - 20, y, x0 + 220, y + 620) for y in (y0 + 500, y1 - 1120)] + [box(x1 - 220, y, x1 + 20, y + 620) for y in (y0 + 500, y1 - 1120)]
+        else:
+            body = box(x0, y0, x1, y1); cab = box(x0 + 1300, y0 + 120, x1 - 1050, y1 - 120)
+            wsh = box(x0 + 1260, y0 + 130, x0 + 1310, y1 - 130)
+            wheels = [box(x, y0 - 20, x + 620, y0 + 220) for x in (x0 + 500, x1 - 1120)] + [box(x, y1 - 220, x + 620, y1 + 20) for x in (x0 + 500, x1 - 1120)]
+        add("car_wheels", unary_union(wheels), 0, 380, "#2A2C2F" if not night else "#0C0E10")
+        add("car", body, 250, 820, S["car"]); add("car_top", cab, 820, 1380, S["car"])
+        add("car_glass", wsh, 840, 1340, "#2B3A44" if not night else "#F4B860", glass=True)
     for (tx, ty, r) in [(W - 700, D - 900, 650), (500, D - 1200, 550), (W - 600, 2300, 480)]:
         if fp.buffer(200).contains(Point(tx, ty)): continue
         add("trunk", circ(tx, ty, 90, 8), 0, 1800, S["trunk"])
@@ -244,6 +254,18 @@ def main():
         cam.rotation_euler = (math.radians(float(os.environ.get("ES_PITCH", "64"))), 0, math.radians(yaw + 180))
         tgt = mathutils.Vector((W / 2 * M, D / 2 * M - 1.0, 1.8)); d = mathutils.Vector((0, 0, 1)); d.rotate(cam.rotation_euler)
         cam.location = tgt + d * 80
+        if os.environ.get("ES_FIT") == "1":   # auto-fit: house + site (not ground/road) into the band above the caption scrim
+            bpy.context.view_layer.update()
+            inv = cam.matrix_world.inverted(); xs, ys = [], []
+            for ob in sc.objects:
+                if ob.type != 'MESH' or ob.name in ("ground", "road"): continue
+                for v in ob.data.vertices:
+                    p = inv @ (ob.matrix_world @ v.co); xs.append(p.x); ys.append(p.y)
+            wx, hy = max(xs) - min(xs), max(ys) - min(ys); cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+            band = float(os.environ.get("ES_BAND", "0.44")); up = float(os.environ.get("ES_UP", "0.19"))
+            osc = max(hy / band, wx / (0.92 * RX / RY))
+            cd.ortho_scale = osc; cd.shift_x = cx / osc; cd.shift_y = cy / osc - up
+            print("fit ortho %.2f shift %.3f %.3f" % (osc, cd.shift_x, cd.shift_y), flush=True)
         sc.render.engine = 'BLENDER_WORKBENCH'
         sh = sc.display.shading; sh.light = 'FLAT'; sh.color_type = 'VERTEX'
         sh.show_cavity = False; sh.show_object_outline = False; sh.show_shadows = False

@@ -1,0 +1,30 @@
+{
+ "id": "es02", "no": 2, "mode": "vs",
+ "plan_py": "studio/plans/pp_40x60_W.py",
+ "plan_json": "/tmp/studio_out/PP-40x60-W.json",
+ "keyword": "FACADE",
+ "night": "glass-box",
+ "cam_env": {"ES_FIT": "1", "ES_BAND": "0.42", "ES_UP": "0.20"},
+ "plan_label": "SAME PLAN · PP-40x60-W", "plot_label": "40×60 WEST", "vastu_label": "VASTU 10/11 (HONEST)",
+ "timeline": {"dur": 16.0},
+ "styles": [
+  {"key": "classical", "name": "CLASSICAL", "kit": "CORNICE · CHAJJAS · PILLARS · BALUSTERS"},
+  {"key": "glass-box", "name": "GLASS BOX", "kit": "WHITE FRAME · CURTAIN GLASS · GLASS RAIL"}
+ ],
+ "beats": [
+  {"t": 0.0, "kind": "split", "line": "SAME PLAN · SAME ROOMS", "sub": "G+1 · 4BHK + CLINIC · 2290 SFT"},
+  {"t": 1.8, "kind": "a", "sub": "CORNICE · CHAJJA ON EVERY WINDOW · ROUND PILLARS"},
+  {"t": 5.0, "kind": "b", "sub": "WHITE FRAME · FULL-HEIGHT GLASS · WOOD LINING"},
+  {"t": 8.2, "kind": "night"},
+  {"t": 10.2, "kind": "slider", "line": "ONLY THE FACE CHANGES", "sub": "PLAN · ROOMS · VASTU · STRUCTURE = SAME"},
+  {"t": 13.4, "kind": "vote"}
+ ],
+ "captions": [
+  [0.1, "Plan same. Look bilkul alag.", "alag."],
+  [2.0, "Classical: chajja har khidki pe.", "chajja"],
+  [5.2, "Glass box: poora front glass.", "glass."],
+  [8.3, "Raat ko glass chamakta hai.", "chamakta"],
+  [10.4, "Rooms, Vastu, structure: sab same.", "same."],
+  [13.5, "Aap kaunsa? Comment 1 ya 2.", "Comment"]
+ ]
+}
