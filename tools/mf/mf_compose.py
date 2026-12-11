@@ -17,7 +17,8 @@ ANTON, IK, IB = E.ANTON, E.IK, E.IB
 spec = json.load(open(sys.argv[1])); out = sys.argv[2]
 HOOK, BLOCK, ENDL = float(spec.get("hook_t", 2.4)), float(spec.get("block", 7.2)), float(spec.get("end_t", 3.6))
 MY = spec["myths"]; N = len(MY); DUR = HOOK + N * BLOCK + ENDL
-SER = "MYTH vs FACT"
+SER = spec.get("series", "MYTH vs FACT")  # Drawing Basics silent eps reuse this engine (series/lab_myth/lab_fact/stamp keys)
+LAB_M, LAB_F, STAMP = spec.get("lab_myth", "MYTH"), spec.get("lab_fact", "FACT"), spec.get("stamp", "GALAT!")
 
 def prims(x):
     if isinstance(x, dict): return E.DIAG[x["diag"]](x.get("dp", {}))
@@ -55,7 +56,7 @@ def myth_frame(fr, i, u):
     for k in range(N): d.ellipse([W - 60 - (N - k) * 34, 214, W - 60 - (N - k) * 34 + 20, 234], fill=(GOLD if k <= i else (90, 95, 110)) + (255,))
     # MYTH label + statement
     a = ease(u / 0.25); fm = F(ANTON, 84)
-    chip(d, 60, 300, "MYTH", F(IK, 34), (RED + (int(255 * a),)), WHITE + (int(255 * a),))
+    chip(d, 60, 300, LAB_M, F(IK, 34), (RED + (int(255 * a),)), WHITE + (int(255 * a),))
     ls = wrap(d, m["myth"], fm, 940); y0 = 380
     strike = ease((u - 2.8) / 0.25)
     dimm = 1 - 0.45 * strike
@@ -75,7 +76,7 @@ def myth_frame(fr, i, u):
         s = back((u - 2.8) / 0.22); al = 1 - ease((u - 3.3) / 0.3); fs = F(ANTON, int(150 * (0.6 + 0.4 * s)))
         stl = Image.new("RGBA", (700, 260), (0, 0, 0, 0)); dl = ImageDraw.Draw(stl)
         dl.rounded_rectangle([20, 20, 680, 240], 24, outline=RED + (int(255 * al),), width=12)
-        tc(dl, 350, 130 - fs.size * 0.62, "GALAT!", fs, RED + (int(255 * al),))
+        tc(dl, 350, 130 - fs.size * 0.62, STAMP, fs, RED + (int(255 * al),))
         stl = stl.rotate(-8, expand=True, resample=Image.BICUBIC); fr.alpha_composite(stl, (int(W / 2 - stl.width / 2), int(oy + 120)))
     # FACT block
     if u >= 3.2:
@@ -83,7 +84,7 @@ def myth_frame(fr, i, u):
         fl = wrap(d, m["fact"], ff, 900); fy = 1290 - max(0, len(fl) - 2) * 30
         hh = len(fl) * 66 + 96
         d.rounded_rectangle([50, fy - 20 + (1 - b) * 40, W - 50, fy + hh + (1 - b) * 40], 26, fill=(8, 30, 20, int(235 * b)), outline=GREEN + (int(255 * b),), width=4)
-        chip(d, 80, fy - 6 + (1 - b) * 40, "FACT", F(IK, 32), GREEN + (int(255 * b),), INK + (int(255 * b),))
+        chip(d, 80, fy - 6 + (1 - b) * 40, LAB_F, F(IK, 32), GREEN + (int(255 * b),), INK + (int(255 * b),))
         for j, s in enumerate(fl): tc(d, W / 2, fy + 66 + j * 66 + (1 - b) * 40, s, ff, WHITE + (int(255 * b),))
         if u >= 4.2:
             c = ease((u - 4.2) / 0.3); fsrc = F(IB, 32); s = "Source: " + m["src"]; w = d.textlength(s, font=fsrc)
