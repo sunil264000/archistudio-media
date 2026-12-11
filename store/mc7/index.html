@@ -5,60 +5,121 @@
 <meta name="description" content="Master Chandigarh: the complete study book of Chandigarh's history, planning, architecture and heritage.">
 <meta name="robots" content="noimageindex, noarchive">
 <meta property="og:title" content="Master Chandigarh · The Complete Study Book">
+<meta name="theme-color" content="#121316">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#1b1c20;--bar:#121316;--ink:#f2efe9;--mut:#9c968c;--acc:#c8553d}
+:root{--bg:#1b1c20;--bar:#121316;--panel:#16171b;--line:#2a2b31;--ink:#f2efe9;--mut:#9c968c;--acc:#c8553d;--side:300px;--hh:58px}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-header{position:sticky;top:0;z-index:20;background:var(--bar);border-bottom:1px solid #2a2b31;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
-header a.back{color:var(--mut);text-decoration:none;font-size:14px}
-header h1{font-size:15px;font-weight:600;flex:1;min-width:140px}
+button{font:inherit;color:inherit}
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--acc);width:0;z-index:30;transition:width .2s}
+header{position:sticky;top:0;z-index:20;height:var(--hh);background:rgba(18,19,22,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:0 16px}
+header h1{font-size:15px;font-weight:600;flex:1;min-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header h1 span{color:var(--mut);font-weight:400}
+#chap{color:var(--mut);font-size:13px;font-weight:400;margin-left:10px}
 .ctl{display:flex;align-items:center;gap:6px}
 .ctl button,.ctl select,.ctl input{background:#24252b;color:var(--ink);border:1px solid #33343b;border-radius:8px;height:34px;padding:0 10px;font:500 14px Inter}
-.ctl button{width:34px;padding:0;cursor:pointer}.ctl button:hover{background:#2e2f36}
+.ctl button{min-width:34px;padding:0 8px;cursor:pointer;transition:background .15s,border-color .15s}
+.ctl button:hover{background:#2e2f36}.ctl button.on{border-color:var(--acc);color:#fff;background:#3a2621}
 .ctl input{width:58px;text-align:center}
 .ctl select{max-width:220px}
+.sep{width:1px;height:22px;background:var(--line);margin:0 4px}
 .mono{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--mut)}
-#pages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:24px 12px 80px}
-.pg{position:relative;width:var(--w);max-width:100%;background:#fff;box-shadow:0 10px 40px -10px rgba(0,0,0,.6);border-radius:3px;overflow:hidden}
+#zl{min-width:46px;text-align:center}
+.wrap{display:flex}
+aside{position:sticky;top:var(--hh);height:calc(100vh - var(--hh));width:var(--side);flex:none;background:var(--panel);border-right:1px solid var(--line);overflow-y:auto;padding:14px 10px 40px;transition:margin .25s}
+body.noside aside{margin-left:calc(-1 * var(--side))}
+aside h2{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:4px 10px 10px}
+aside a{display:flex;gap:8px;justify-content:space-between;padding:7px 10px;border-radius:7px;color:#d8d3ca;text-decoration:none;font-size:13.5px;line-height:1.35;cursor:pointer}
+aside a.s{padding-left:24px;color:var(--mut);font-size:12.5px}
+aside a:hover{background:#22232a;color:#fff}
+aside a.act{background:#2b1f1b;color:#fff;box-shadow:inset 2px 0 0 var(--acc)}
+aside a i{font-style:normal;font-family:'JetBrains Mono';font-size:11.5px;color:#6f6a62;flex:none}
+main{flex:1;min-width:0}
+#pages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:28px 16px 90px}
+#pages.spread{display:grid;grid-template-columns:repeat(2,var(--w));justify-content:center;gap:28px 6px}
+#pages.spread .pg:first-child{grid-column:1/-1;justify-self:center}
+#pages.spread .pg:nth-child(even){border-radius:3px 0 0 3px}
+#pages.spread .pg:nth-child(odd):not(:first-child){border-radius:0 3px 3px 0}
+.pg{position:relative;width:var(--w);max-width:100%;background:#fff;box-shadow:0 14px 44px -12px rgba(0,0,0,.65);border-radius:3px;overflow:hidden}
 .pg::before{content:"";display:block;padding-top:calc(var(--r) * 100%)}
-.pg canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
-.pg .n{position:absolute;inset:0;display:grid;place-items:center;color:#bbb;font:500 13px 'JetBrains Mono'}
+.pg canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;animation:fi .35s ease}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.pg .n{position:absolute;inset:0;display:grid;place-items:center;color:#bbb;font:500 13px 'JetBrains Mono';background:linear-gradient(100deg,#fff 40%,#f3f3f3 50%,#fff 60%) 0 0/200% 100%;animation:sh 1.4s linear infinite}
+@keyframes sh{to{background-position:-200% 0}}
 .pg .shield{position:absolute;inset:0;z-index:2}
+.nav{position:fixed;top:50%;z-index:15;width:44px;height:64px;border:1px solid #33343b;background:rgba(36,37,43,.85);color:var(--ink);border-radius:10px;font-size:22px;cursor:pointer;opacity:.55;transition:opacity .2s}
+.nav:hover{opacity:1}#prev{left:calc(var(--sidew,0px) + 14px)}#next{right:14px}
 footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
-footer a{color:var(--ink)}
+#keys{position:fixed;right:18px;bottom:18px;z-index:16;background:#111215;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:13px;color:var(--mut);display:none;line-height:1.9}
+#keys b{color:var(--ink);font-family:'JetBrains Mono';font-size:12px;background:#24252b;padding:1px 6px;border-radius:5px;margin-right:6px}
+#keys.on{display:block}
 #toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#000;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.3s;z-index:50;pointer-events:none}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 #hide{position:fixed;inset:0;background:var(--bg);z-index:40;display:none;place-items:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
-@media(max-width:640px){header{gap:8px;padding:8px 10px}header h1 span{display:none}header h1{font-size:14px;min-width:0}.ctl{width:100%}.ctl select{flex:1;max-width:none;min-width:0}.ctl input{width:48px}#pages{padding:14px 6px 60px;gap:10px}}
+.dt{display:inline-flex}
+@media(max-width:1099px){aside{position:fixed;left:0;z-index:25;box-shadow:20px 0 60px rgba(0,0,0,.5)}body:not(.noside) aside{margin-left:0}.nav,#sp,#fw,#ky{display:none}}
+@media(max-width:640px){header{gap:8px;padding:6px 10px;height:auto;flex-wrap:wrap}:root{--hh:96px}header h1 span,#chap,.dt,.sep{display:none}header h1{font-size:14px;min-width:0}.ctl{width:100%}.ctl select{flex:1;max-width:none;min-width:0}.ctl input{width:48px}#pages{padding:14px 6px 60px;gap:10px}}
+@media(min-width:641px){#toc{display:none}}
 @media print{html,body{display:none!important}}
 </style></head>
 <body oncontextmenu="return false">
+<div id="prog"></div>
 <header>
- <h1>Master Chandigarh <span>· read online</span></h1>
+ <div class="ctl"><button id="sb" title="Chapters (C)">☰</button></div>
+ <h1>Master Chandigarh <span>· read online</span><span id="chap"></span></h1>
  <div class="ctl">
   <select id="toc" aria-label="Chapters"><option value="">Chapters</option></select>
   <input id="pn" inputmode="numeric" aria-label="Page"><span class="mono">/ <b id="tot"></b></span>
-  <button id="zo" title="Zoom out">−</button><button id="zi" title="Zoom in">+</button>
+  <span class="sep"></span>
+  <button id="zo" title="Zoom out (−)">−</button><span class="mono dt" id="zl">100%</span><button id="zi" title="Zoom in (+)">+</button>
+  <span class="sep"></span>
+  <button id="fw" title="Fit to width (W)">↔</button>
+  <button id="sp" title="Two-page spread (D)">▯▯</button>
+  <button id="fs" class="dt" title="Fullscreen (F)">⛶</button>
+  <button id="ky" title="Keyboard shortcuts (?)">?</button>
  </div>
 </header>
-<main id="pages"></main>
-<footer>Read-only edition. Printing, downloading and copying are disabled. © 2026 Master Chandigarh. All rights reserved.</footer>
+<div class="wrap">
+ <aside id="side"><h2>Contents</h2><nav id="list"></nav></aside>
+ <main><div id="pages"></div>
+ <footer>Read-only edition. Printing, downloading and copying are disabled. © 2026 Master Chandigarh. All rights reserved.</footer></main>
+</div>
+<button class="nav" id="prev" title="Previous page (←)">‹</button><button class="nav" id="next" title="Next page (→)">›</button>
+<div id="keys"><b>← →</b>Previous / next page<br><b>Home End</b>First / last page<br><b>+ −</b>Zoom<br><b>W</b>Fit to width<br><b>D</b>Two-page spread<br><b>C</b>Chapters panel<br><b>F</b>Fullscreen</div>
 <div id="toast"></div><div id="hide">Content hidden.<br>Click here to continue reading.</div>
 <script>
 (async()=>{
 const BASE = "https://sunil264000.github.io/archistudio-media/store/mc7/";
 const M = await (await fetch(BASE + "m.json")).json(), TOC = M.toc;
 const N = M.pages.length, R = M.h / M.w;
-const root = document.getElementById('pages');
-let W = Math.min(900, window.innerWidth - 24);
-const toast = t => { const d = document.getElementById('toast'); d.textContent = t; d.classList.add('on'); clearTimeout(d._t); d._t = setTimeout(() => d.classList.remove('on'), 2200); };
+const $ = id => document.getElementById(id);
+const root = $('pages'), body = document.body;
+const store = { get(k){ try { return localStorage.getItem('mc7.' + k); } catch (_) { return null; } }, set(k, v){ try { localStorage.setItem('mc7.' + k, v); } catch (_) {} } };
+const toast = t => { const d = $('toast'); d.textContent = t; d.classList.add('on'); clearTimeout(d._t); d._t = setTimeout(() => d.classList.remove('on'), 2200); };
+const desk = () => innerWidth >= 1100;
 document.documentElement.style.setProperty('--r', R);
-function setW(w){ W = Math.max(320, Math.min(1500, w)); document.documentElement.style.setProperty('--w', W + 'px'); }
-setW(W);
-document.getElementById('tot').textContent = N;
+
+// ---- layout: width, spread, sidebar ----
+let spread = desk() && store.get('spread') === '1';
+if (!desk() || store.get('side') === '0') body.classList.add('noside');
+const avail = () => innerWidth - (desk() && !body.classList.contains('noside') ? 300 : 0) - 120;
+const fitW = () => spread ? Math.min(760, (avail() - 6) / 2) : Math.min(1000, avail());
+let W = +store.get('w') || 0;
+function setW(w){
+  W = Math.max(innerWidth < 640 ? 280 : 320, Math.min(1500, w));
+  if (innerWidth < 1100) W = Math.min(W, innerWidth - 12);
+  document.documentElement.style.setProperty('--w', W + 'px');
+  $('zl').textContent = Math.round(W / fitW() * 100) + '%';
+  store.set('w', W);
+}
+function applySpread(){ root.classList.toggle('spread', spread); $('sp').classList.toggle('on', spread); store.set('spread', spread ? '1' : '0'); }
+function sideW(){ document.documentElement.style.setProperty('--sidew', desk() && !body.classList.contains('noside') ? '300px' : '0px'); }
+applySpread(); sideW(); setW(W || fitW());
+$('tot').textContent = N;
+
+// ---- pages ----
 const els = [];
 for (let i = 0; i < N; i++) {
   const d = document.createElement('div'); d.className = 'pg'; d.dataset.i = i;
@@ -81,23 +142,59 @@ async function draw(i){
   el.insertBefore(c, el.firstChild);
 }
 function drop(i){ const el = els[i]; if (el._c) { el._c.remove(); el._c = null; } }
-let cur = 0;
-const io = new IntersectionObserver(es => {
-  es.forEach(e => { const i = +e.target.dataset.i; if (e.isIntersecting) { for (let k = Math.max(0, i - 2); k <= Math.min(N - 1, i + 3); k++) draw(k); } });
-  const vis = els.filter(el => { const r = el.getBoundingClientRect(); return r.bottom > 80 && r.top < innerHeight; });
-  if (vis.length) { cur = +vis[0].dataset.i; pn.value = cur + 1; }
-  els.forEach((el, k) => { if (Math.abs(k - cur) > 10) drop(k); });
-  if (cache.size > 30) for (const k of [...cache.keys()]) if (Math.abs(k - cur) > 12) cache.delete(k);
-}, {rootMargin: '600px 0px'});
-els.forEach(el => io.observe(el));
-const pn = document.getElementById('pn');
-const go = n => { n = Math.max(1, Math.min(N, n | 0)); els[n - 1].scrollIntoView({block: 'start'}); window.scrollBy(0, -64); };
-pn.addEventListener('change', () => go(+pn.value));
-const sel = document.getElementById('toc');
-TOC.forEach(([l, t, p]) => { const o = document.createElement('option'); o.value = p; o.textContent = (l ? '   · ' : '') + t + '  (' + p + ')'; sel.appendChild(o); });
+
+// ---- table of contents ----
+const sel = $('toc'), list = $('list'), links = [];
+TOC.forEach(([l, t, p]) => {
+  const o = document.createElement('option'); o.value = p; o.textContent = (l ? '   · ' : '') + t + '  (' + p + ')'; sel.appendChild(o);
+  const a = document.createElement('a'); if (l) a.className = 's';
+  a.innerHTML = '<span></span><i>' + p + '</i>'; a.firstChild.textContent = t;
+  a.onclick = () => { go(p); if (!desk()) toggleSide(false); };
+  list.appendChild(a); links.push({a, l, t, p});
+});
 sel.addEventListener('change', () => { if (sel.value) go(+sel.value); sel.value = ''; });
-document.getElementById('zi').onclick = () => { const p = cur; setW(W * 1.15); go(p + 1); };
-document.getElementById('zo').onclick = () => { const p = cur; setW(W / 1.15); go(p + 1); };
+
+// ---- tracking ----
+let cur = 0;
+const pn = $('pn');
+function update(){
+  const vis = els.filter(el => { const r = el.getBoundingClientRect(); return r.bottom > 90 && r.top < innerHeight; });
+  if (vis.length) cur = +vis[0].dataset.i;
+  pn.value = cur + 1;
+  $('prog').style.width = ((cur + 1) / N * 100) + '%';
+  let act = null, top = null;
+  links.forEach(k => { if (k.p <= cur + 1) { act = k; if (!k.l) top = k; } });
+  links.forEach(k => k.a.classList.toggle('act', k === act));
+  $('chap').textContent = top ? '· ' + top.t : '';
+  if (act && desk() && !body.classList.contains('noside')) { const r = act.a.getBoundingClientRect(), s = $('side').getBoundingClientRect(); if (r.top < s.top + 40 || r.bottom > s.bottom - 40) act.a.scrollIntoView({block: 'center'}); }
+  store.set('page', cur + 1);
+}
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { const i = +e.target.dataset.i; if (e.isIntersecting) { for (let k = Math.max(0, i - 2); k <= Math.min(N - 1, i + 4); k++) draw(k); } });
+  update();
+  els.forEach((el, k) => { if (Math.abs(k - cur) > 12) drop(k); });
+  if (cache.size > 34) for (const k of [...cache.keys()]) if (Math.abs(k - cur) > 14) cache.delete(k);
+}, {rootMargin: '800px 0px'});
+els.forEach(el => io.observe(el));
+let st; addEventListener('scroll', () => { clearTimeout(st); st = setTimeout(update, 80); }, {passive: true});
+
+// ---- navigation ----
+const go = (n, smooth) => { n = Math.max(1, Math.min(N, n | 0)); els[n - 1].scrollIntoView({block: 'start', behavior: smooth ? 'smooth' : 'auto'}); if (!smooth) window.scrollBy(0, -70); };
+const step = d => { const s = spread && cur > 0 ? 2 : 1; let t = cur + 1 + d * s; if (spread && t > 1 && t % 2 === 1) t--; go(t); };
+pn.addEventListener('change', () => go(+pn.value));
+$('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
+const zoom = f => { const p = cur; setW(W * f); go(p + 1); };
+$('zi').onclick = () => zoom(1.15); $('zo').onclick = () => zoom(1 / 1.15);
+const fit = () => { const p = cur; setW(fitW()); go(p + 1); };
+$('fw').onclick = fit;
+$('sp').onclick = () => { const p = cur; spread = !spread; applySpread(); setW(fitW()); go(p + 1); toast(spread ? 'Two-page spread' : 'Single page'); };
+function toggleSide(on){ const p = cur; body.classList.toggle('noside', on === undefined ? undefined : !on); store.set('side', body.classList.contains('noside') ? '0' : '1'); sideW(); if (desk()) { setW(fitW()); go(p + 1); } }
+$('sb').onclick = () => toggleSide();
+const full = () => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen?.().catch(() => {}); };
+$('fs').onclick = full;
+$('ky').onclick = () => $('keys').classList.toggle('on');
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { sideW(); if (innerWidth < 1100 && spread) { spread = false; applySpread(); } setW(Math.min(W, fitW() * 2.5)); }, 150); });
+
 // ---- read-only protections ----
 const block = e => { e.preventDefault(); e.stopPropagation(); return false; };
 ['contextmenu','copy','cut','paste','dragstart','selectstart','drop'].forEach(t => document.addEventListener(t, block, true));
@@ -106,14 +203,22 @@ document.addEventListener('keydown', e => {
   if ((mod && ['p','s','c','x','a','u','o'].includes(k)) || (mod && e.shiftKey && ['i','j','c','s'].includes(k)) || k === 'f12' || k === 'printscreen') {
     block(e); toast(k === 'p' ? 'Printing is disabled' : k === 's' ? 'Download is disabled' : 'This book is read-only');
     if (k === 'printscreen') hide();
+    return;
   }
+  if (mod || e.altKey || e.target === pn) return;
+  const acts = {arrowright: () => step(1), arrowleft: () => step(-1), pagedown: () => step(1), pageup: () => step(-1), home: () => go(1), end: () => go(N), '+': () => zoom(1.15), '=': () => zoom(1.15), '-': () => zoom(1 / 1.15), w: fit, d: () => desk() && $('sp').click(), c: () => toggleSide(), f: full, '?': () => $('keys').classList.toggle('on'), escape: () => $('keys').classList.remove('on')};
+  if (acts[k]) { block(e); acts[k](); }
 }, true);
 document.addEventListener('keyup', e => { if ((e.key || '').toLowerCase() === 'printscreen') { try { navigator.clipboard.writeText(''); } catch (_) {} hide(); } }, true);
 window.addEventListener('beforeprint', () => { document.body.innerHTML = ''; });
-const hideEl = document.getElementById('hide');
+const hideEl = $('hide');
 function hide(){ hideEl.style.display = 'grid'; }
 hideEl.onclick = () => hideEl.style.display = 'none';
-go(1); window.scrollTo(0, 0);
+
+// ---- resume where the reader left off ----
+const last = +store.get('page');
+if (last > 1 && last <= N) { go(last); toast('Resumed at page ' + last); } else { go(1); window.scrollTo(0, 0); }
+update();
 })();
 </script>
 </body></html>
