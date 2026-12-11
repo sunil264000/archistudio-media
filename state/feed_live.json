@@ -237,5 +237,33 @@
    "instagram": "https://www.instagram.com/reel/DgzMrySCSUJ/",
    "youtube": "https://www.youtube.com/shorts/DTfK7_7-EMQ"
   }
+ },
+ "ae04": {
+  "err": [
+   "instagram",
+   "youtube"
+  ]
+ },
+ "mf02": {
+  "live": {
+   "instagram": "https://www.instagram.com/reel/DgzvG-0syhR/",
+   "youtube": "https://www.youtube.com/shorts/aQt83600o3I"
+  }
+ },
+ "q06": {
+  "err": [
+   "instagram"
+  ]
+ },
+ "vs02": {
+  "err": [
+   "instagram",
+   "youtube"
+  ]
+ },
+ "q06b": {
+  "err": [
+   "instagram"
+  ]
  }
 }
