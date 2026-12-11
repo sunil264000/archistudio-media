@@ -65,8 +65,8 @@ def compose(spec, wd, out):
     cen = {k: Polygon(r["poly"][0]["ext"]).representative_point().coords[0] for k, r in rooms.items()}
     md = J["extras"]["main_door"]; db = (md[0] - 300, 3444 + 300)
     oht = J["extras"]["oht"]; ohc = ((oht[0] + oht[2]) / 2, (oht[1] + oht[3]) / 2); sep = J["extras"]["septic"]; sepc = ((sep[0] + sep[2]) / 2, (sep[1] + sep[3]) / 2)
-    ELROOMS = [k for k in ["LIV", "ENT", "KIT", "LOBBY", "MBR", "BR2", "BATH", "POOJA"] if k in cen]
-    WET = [k for k in ["KIT", "BATH"] if k in cen]
+    ELROOMS = [k for k in ["LIV", "ENT", "KIT", "LOBBY", "MBR", "BR2", "BED2", "BATH", "TLT", "POOJA"] if k in cen]
+    WET = [k for k in ["KIT", "BATH", "TLT"] if k in cen]
     thumbs = []
     for k in ["PP-01", "PP-02", "PP-06", "PP-07", "PP-08"]:
         th = SH[k].resize((228, 161), Image.LANCZOS); ImageDraw.Draw(th).rectangle([0, 0, 227, 160], outline=INK, width=2); thumbs.append(th)
@@ -207,6 +207,87 @@ def compose(spec, wd, out):
                     lg = [("ELECTRICAL", ELEC), ("WATER SUPPLY", PLUMB), ("DRAINAGE", DRAIN)]
                     for i, (s, c) in enumerate(lg):
                         d.rectangle([72 + i * 300, 1294, 96 + i * 300, 1306], fill=c + (255,)); d.text((106 + i * 300, 1300), s, font=F(MONO, 20, b"Medium"), fill=INK_N + (255,), anchor="lm")
+            elif kind == "options":
+                ops = ch[k]["options"]; cwid, chei, gap = 300, 420, 36; x00 = (W - 3 * cwid - 2 * gap) // 2; y00 = 300
+                d = ImageDraw.Draw(frame, "RGBA"); scl = min((cwid - 40) / PW_, (chei - 60) / PD_)
+                for i, op in enumerate(ops):
+                    a_ = ease((lt - 0.15 - i * 0.35) / 0.45)
+                    if a_ <= 0: continue
+                    cx0 = x00 + i * (cwid + gap); cy0 = y00 + int((1 - a_) * 40)
+                    ox, oy = cx0 + (cwid - PW_ * scl) / 2, cy0 + chei - 30
+                    P_ = lambda x, y: (ox + x * scl, oy - y * scl)
+                    d.rectangle([cx0, cy0, cx0 + cwid, cy0 + chei], fill=(255, 255, 255, int(200 * a_)), outline=INK + (int(255 * a_),), width=2)
+                    d.rectangle([*P_(0, PD_), *P_(PW_, 0)], outline=MUTED + (int(255 * a_),), width=1)
+                    for (nm, x0, y0, x1, y1) in op["zones"]:
+                        hot = nm == op.get("hot")
+                        fill = ACC + (int(150 * a_),) if hot else (0xE6, 0xDF, 0xD3, int(255 * a_))
+                        d.rectangle([*P_(x0, y1), *P_(x1, y0)], fill=fill, outline=INK + (int(255 * a_),), width=3)
+                        cxy = P_((x0 + x1) / 2, (y0 + y1) / 2); fz = F(MONO, 15 if (x1 - x0) < 1700 else 17, b"Bold")
+                        d.text(cxy, nm, font=fz, fill=(INK if not hot else (255, 255, 255)) + (int(255 * a_),), anchor="mm")
+                    d.line([P_(0, -250), P_(PW_, -250)], fill=MUTED + (int(255 * a_),), width=3)
+                    d.text((cx0 + cwid / 2, cy0 + 22), op["title"], font=F(MONO, 24, b"Bold"), fill=INK + (int(255 * a_),), anchor="mm")
+                    yv = cy0 + chei + 34
+                    for li, ln_ in enumerate(op["verdict"]):
+                        d.text((cx0 + cwid / 2, yv + li * 30), ln_, font=F(INTER, 22), fill=(ACC if op.get("chosen") else MUTED) + (int(255 * a_),), anchor="mm")
+                st_ = ease((lt - 1.9) / 0.3)
+                if st_ > 0:
+                    i = [j for j, op in enumerate(ops) if op.get("chosen")][0]; cx0 = x00 + i * (cwid + gap)
+                    d.rectangle([cx0 - 6, y00 - 6, cx0 + cwid + 6, y00 + chei + 6], outline=ACC + (int(255 * st_),), width=7)
+                    d.text((cx0 + cwid / 2, y00 + chei - 40), "CHOSEN", font=F(MONO, 30, b"Bold"), fill=ACC + (int(255 * st_),), anchor="mm")
+                d.text((72, 1000), ch[k].get("note", ""), font=F(MONO, 21, b"Medium"), fill=ACC + (255,))
+            elif kind == "redline":
+                kf = ch[k]["kf"][0]; c = [kf["c0"][i] + (kf["c1"][i] - kf["c0"][i]) * eio(u) for i in (0, 1)]; w = kf["w0"] + (kf["w1"] - kf["w0"]) * eio(u)
+                cd = card(SH[kf["sheet"]], c, w); cs = 960 / w; hh = w * 820 / 960; cx0_, cy0_ = c[0] - w / 2, c[1] - hh / 2
+                cx0_ = max(0, min(SH[kf["sheet"]].size[0] - w, cx0_)); cy0_ = max(0, min(SH[kf["sheet"]].size[1] - hh, cy0_))
+                m = ch[k]["map"]   # sheet px = (m[0] + x * m[2], m[1] - y * m[2])
+                S = lambda x, y: ((m[0] + x * m[2] - cx0_) * cs, (m[1] - y * m[2] - cy0_) * cs)
+                dc = ImageDraw.Draw(cd, "RGBA"); RED = (0xD6, 0x2F, 0x2F)
+                for i, mk in enumerate(ch[k]["marks"]):
+                    g = ease((lt - 0.3 - i * 0.6) / 0.4)
+                    if g <= 0: continue
+                    x0, y0, x1, y1 = mk["box"]; p0, p1 = S(x0, y1), S(x1, y0)
+                    bx = [min(p0[0], p1[0]) - 10, min(p0[1], p1[1]) - 10, max(p0[0], p1[0]) + 10, max(p0[1], p1[1]) + 10]
+                    # revision cloud: scallops along the box
+                    per_ = 2 * ((bx[2] - bx[0]) + (bx[3] - bx[1])); nsc = max(8, int(per_ / 34)); pts = []
+                    for j in range(int(nsc * g) + 1):
+                        s_ = j / nsc * per_; L1, L2 = bx[2] - bx[0], bx[3] - bx[1]
+                        if s_ < L1: pts.append((bx[0] + s_, bx[1]))
+                        elif s_ < L1 + L2: pts.append((bx[2], bx[1] + s_ - L1))
+                        elif s_ < 2 * L1 + L2: pts.append((bx[2] - (s_ - L1 - L2), bx[3]))
+                        else: pts.append((bx[0], bx[3] - (s_ - 2 * L1 - L2)))
+                    for pa, pb in zip(pts, pts[1:]):
+                        r_ = math.hypot(pb[0] - pa[0], pb[1] - pa[1]) / 2; mc = ((pa[0] + pb[0]) / 2, (pa[1] + pb[1]) / 2)
+                        dc.ellipse([mc[0] - r_, mc[1] - r_, mc[0] + r_, mc[1] + r_], outline=RED + (255,), width=4)
+                    if g >= 1:
+                        tp = mk.get("tpos", "above"); tx = (bx[0] + bx[2]) / 2
+                        ty = bx[1] - 26 if tp == "above" else bx[3] + 26
+                        tf = F(SERIF, 34); bb = dc.textbbox((tx, ty), mk["note"], font=tf, anchor="mm")
+                        if bb[0] < 8: tx += 8 - bb[0]
+                        if bb[2] > 952: tx -= bb[2] - 952
+                        bb = dc.textbbox((tx, ty), mk["note"], font=tf, anchor="mm")
+                        dc.rectangle([bb[0] - 8, bb[1] - 4, bb[2] + 8, bb[3] + 6], fill=(255, 255, 255, 235)); dc.text((tx, ty), mk["note"], font=tf, fill=RED + (255,), anchor="mm")
+                rv = ease((lt - 2.1) / 0.3)
+                if rv > 0:
+                    dc.rectangle([700, 28, 940, 86], fill=RED + (int(235 * rv),)); dc.text((820, 57), "REV 0 → REV 1", font=F(MONO, 26, b"Bold"), fill=(255, 255, 255, int(255 * rv)), anchor="mm")
+                sh_ = Image.new("RGBA", (980, 840), (0, 0, 0, 0)); ImageDraw.Draw(sh_).rectangle([10, 10, 970, 830], fill=(0, 0, 0, 40)); sh_ = sh_.filter(ImageFilter.GaussianBlur(10))
+                frame.paste(sh_, (60 + 4, 260 + 8), sh_); frame.paste(cd, (60, 260))
+                d0.text((72, 1300), ch[k].get("note", "YOUR COMMENTS IN RED · REVISED DRAWING BACK"), font=F(MONO, 21, b"Medium"), fill=MUTED)
+            elif kind == "finalset":
+                d = ImageDraw.Draw(frame, "RGBA"); codes = ["PP-01", "PP-02", "PP-03", "PP-04", "PP-05", "PP-06", "PP-07", "PP-08"]
+                tw, th_, gx, gy = 300, 212, 18, 22; x00 = (W - 3 * tw - 2 * gx) // 2; y00 = 250
+                for i, cc in enumerate(codes):
+                    a_ = ease((lt - 0.1 - i * 0.18) / 0.3)
+                    if a_ <= 0: continue
+                    x = x00 + (i % 3) * (tw + gx); y = y00 + (i // 3) * (th_ + gy) + int((1 - a_) * 24)
+                    if cc not in SH: SH[cc] = Image.open(os.path.join(spec["sheets_dir"], cc + ".png")).convert("RGB")
+                    im = SH[cc].resize((tw, th_), Image.LANCZOS); im.putalpha(int(255 * a_)); frame.paste(im, (x, y), im)
+                    d.rectangle([x, y, x + tw - 1, y + th_ - 1], outline=INK + (int(255 * a_),), width=2)
+                    d.rectangle([x, y, x + 96, y + 30], fill=INK + (int(235 * a_),)); d.text((x + 48, y + 15), cc, font=F(MONO, 18, b"Bold"), fill=(255, 255, 255, int(255 * a_)), anchor="mm")
+                g = ease((lt - 1.8) / 0.4)
+                if g > 0:
+                    s_ = "   ·   ".join(ch[k]["chips"])
+                    bb = d.textbbox((W / 2, 995), s_, font=F(MONO, 26, b"Bold"), anchor="mm")
+                    d.rectangle([bb[0] - 16, bb[1] - 10, bb[2] + 16, bb[3] + 10], fill=ACC + (int(240 * g),)); d.text((W / 2, 995), s_, font=F(MONO, 26, b"Bold"), fill=(255, 255, 255, int(255 * g)), anchor="mm")
         else:  # CTA
             a = lambda dt: int(255 * ease((t - t_cta - dt) / 0.35))
             for i, th in enumerate(thumbs):

@@ -1,0 +1,47 @@
+{
+ "id": "gn03", "no": 3,
+ "plan_json": "/tmp/studio_out/PP-20x30-E.json",
+ "sheets_dir": "/tmp/gn03_sheets/png",
+ "cam_env": {"REEL_ORTHO": 29, "REEL_TZ": 4.0},
+ "hook_state": {"ff": 1, "ffoff": 2600, "fffurn": 1},
+ "keyword": "OPTIONS",
+ "timeline": {"hook": 2.4, "per": 3.0, "dur": 23.6},
+ "counter_top": "FROM PLOT TO SET", "counter_unit": "STEPS",
+ "side_labels": ["20'-0\" FRONT", "30'-0\"", "20'-0\" REAR", "30'-0\""],
+ "diag_label": "DIAGONAL 36'-1\"",
+ "plot_note": "YOU SEND: PLOT SIZES + FACING + FAMILY · WE START FROM THE NUMBERS",
+ "chapters": [
+  {"name": "YOUR PLOT + FAMILY", "kind": "plotdims"},
+  {"name": "3 LAYOUT OPTIONS", "kind": "options", "note": "SAME PLOT · 3 ZONING OPTIONS · YOU PICK ONE",
+   "options": [
+    {"title": "OPTION A", "chosen": true, "hot": "KITCHEN", "verdict": ["morning sun kitchen", "child in view"],
+     "zones": [["KITCHEN", 115, 1639, 2700, 3800], ["LIVING", 2700, 1639, 5981, 4880], ["DINING", 115, 3800, 2700, 4880], ["STAIR", 115, 4880, 2134, 8115], ["WC", 2134, 6200, 3460, 8115], ["BED 2", 3460, 4880, 5981, 8115]]},
+    {"title": "OPTION B", "hot": "KITCHEN", "verdict": ["kitchen at the rear", "no morning sun"],
+     "zones": [["LIVING", 115, 1639, 5981, 4500], ["STAIR", 115, 4500, 2134, 8115], ["DIN", 2134, 4500, 3460, 6200], ["WC", 2134, 6200, 3460, 8115], ["KITCHEN", 3460, 4500, 5981, 8115]]},
+    {"title": "OPTION C", "hot": "KITCHEN", "verdict": ["bed on the road side", "kitchen hidden"],
+     "zones": [["BED 2", 115, 1639, 2900, 4880], ["LIVING", 2900, 1639, 5981, 4880], ["STAIR", 115, 4880, 2134, 8115], ["DIN", 2134, 4880, 3460, 6200], ["WC", 2134, 6200, 3460, 8115], ["KITCHEN", 3460, 4880, 5981, 8115]]}
+   ]},
+  {"name": "REVISIONS IN RED", "kind": "redline", "note": "YOUR COMMENTS IN RED · REVISED SHEET BACK AS REV 1",
+   "kf": [{"sheet": "PP-02", "c0": [772, 1150], "w0": 1420, "c1": [772, 1150], "w1": 1320}],
+   "map": [412.5, 1675, 0.11811],
+   "marks": [
+    {"box": [300, 1450, 2500, 1830], "note": "kitchen window 2.0 m wide", "tpos": "below"},
+    {"box": [4950, 1600, 5990, 2700], "note": "pooja beside the door", "tpos": "above"},
+    {"box": [2150, 6150, 3470, 8150], "note": "toilet door off the lobby", "tpos": "above"}
+   ]},
+  {"name": "FINAL SET: DXF + PDF", "kind": "finalset", "chips": ["8 SHEETS", "DXF · 33 LAYERS", "PDF"]},
+  {"name": "STRUCTURE CHECKED", "kind": "struct"}
+ ],
+ "captions": [
+  [0.1, "Naksha kaise banta hai? Plot se final set tak.", "final"],
+  [2.5, "Pehle aapka plot aur family, naap ke saath.", "naap"],
+  [5.5, "Phir 3 layout options, aap ek chunte ho.", "chunte"],
+  [8.5, "Aapke comments pe revision, laal pen se.", "revision"],
+  [11.5, "Final: 8 sheets, DXF aur PDF dono.", "DXF"],
+  [14.5, "Columns aur beams, hamare licensed engineers check karte.", "engineers"]
+ ],
+ "checklist": ["Your plot + family brief", "3 layout options", "Revisions on your comments", "Final 8-sheet set: DXF + PDF", "Structure by our licensed engineers"],
+ "thumb_l1": "3 OPTIONS", "thumb_l2": "-> 1 FINAL SET",
+ "sample_line": "SAMPLE: CONCEPT SET PP-20x30-E · NOT A CLIENT PROJECT",
+ "cta_pre": "Price + details:", "cta_kw": "DM “OPTIONS”", "cta_post": "on Instagram · @the.arch_studio_"
+}

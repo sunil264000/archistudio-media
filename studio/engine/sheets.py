@@ -161,11 +161,13 @@ def draw_extras(sh, b, T, k=1.0, labels=True):
         sh.line(T((mx, y0 + 150)), T((mx, y1 - 150)), "A-RAMP")
         sh.poly([T((mx - 150, y1 - 450)), T((mx, y1 - 150)), T((mx + 150, y1 - 450))], "A-RAMP", closed=False)
         if labels: sh.text(*T((x1 + 150, (y0 + y1) / 2)), f"RAMP {ex['ramp']['slope']}\nUP +{ex['ramp']['rise']}", s(2.0) * f, "A-RAMP", align="ML")
-    for key, L, lab in (("sump", "P-SUMP", "UG SUMP\n(NE)"), ("septic", "P-SEPT", "SEPTIC\n(NW)")):
+    for key, L, lab in (("sump", "P-SUMP", "UG SUMP"), ("septic", "P-SEPT", "SEPTIC")):
         if key in ex:
-            x0, y0, x1, y1 = ex[key]; sh.rect(*T((x0, y0)), *T((x1, y1)), L)
+            x0, y0, x1, y1 = ex[key]; lab += f"\n({b.plot.zone((x0 + x1) / 2, (y0 + y1) / 2)})"; sh.rect(*T((x0, y0)), *T((x1, y1)), L)
             sh.line(T((x0, y0)), T((x1, y1)), L); sh.line(T((x0, y1)), T((x1, y0)), L)
-            if labels: sh.text(*T((x1 + 200, (y0 + y1) / 2)), lab, s(1.9) * f, L, align="ML")
+            if labels:
+                if x1 + 1300 > b.plot.W: sh.text(*T(((x0 + x1) / 2, y1 + 120)), lab.replace("\n", " "), s(1.7) * f, L, align="BC")
+                else: sh.text(*T((x1 + 200, (y0 + y1) / 2)), lab, s(1.9) * f, L, align="ML")
     if "gate" in ex:
         g0, g1 = ex["gate"]; sh.line(T((g0, 0)), T((g1, 0)), "A-DOOR"); sh.arc(T((g0, 0)), (g1 - g0) * k, 0, 90, "A-DOOR")
         if labels: sh.text(*T(((g0 + g1) / 2, -350)), "GATE", s(1.9) * f, align="TC")
