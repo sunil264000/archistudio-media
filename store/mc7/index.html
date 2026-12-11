@@ -76,7 +76,18 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
 @media(max-width:1099px){aside{position:fixed;left:0;z-index:25;box-shadow:20px 0 60px rgba(0,0,0,.5)}body:not(.noside) aside{margin-left:0}.nav,#sp,#fw,#ky{display:none}}
 @media(max-width:640px){header{gap:8px;padding:6px 10px;height:auto;flex-wrap:wrap}:root{--hh:96px}header h1 span,#chap,.dt,.sep{display:none}header h1{font-size:14px;min-width:0}.ctl{width:100%}.ctl select{flex:1;max-width:none;min-width:0}.ctl input{width:48px}#pages{padding:14px 6px 60px;gap:10px}}
 @media(min-width:641px){#toc{display:none}}
-@media print{html,body{display:none!important}}
+
+#scare{position:fixed;inset:0;z-index:99;display:none;place-items:center;text-align:center;background:#000;overflow:hidden;cursor:pointer}
+#scare.on{display:grid;animation:shk .09s infinite}
+#scare::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(160,0,0,.55),#000 65%);animation:flk .13s steps(2) infinite}
+#scare svg{position:relative;width:min(70vw,460px);height:auto;filter:drop-shadow(0 0 40px #f00);animation:zm .35s cubic-bezier(.2,2,.3,1)}
+#scare h2{position:relative;color:#ff2a2a;font:900 clamp(26px,5vw,54px)/1.1 Inter;text-transform:uppercase;letter-spacing:.02em;text-shadow:0 0 18px #f00,3px 3px 0 #300;margin-top:10px}
+#scare p{position:relative;color:#ddd;font:600 clamp(15px,2.2vw,22px) Inter;margin-top:12px}
+#scare small{position:relative;display:block;color:#777;font-size:12px;margin-top:22px}
+@keyframes shk{0%{transform:translate(0,0)}25%{transform:translate(-6px,4px)}50%{transform:translate(5px,-5px)}75%{transform:translate(-4px,-3px)}}
+@keyframes flk{0%{opacity:1}100%{opacity:.55}}
+@keyframes zm{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+@media print{html,body{display:block!important;background:#000!important}body>*{display:none!important}body::after{content:"Abee print karne ki soch raha hai kya? Chup chaap online padh le \1F440";display:block!important;color:#c00;font:900 40px Inter;text-align:center;padding-top:40vh}}
 </style></head>
 <body oncontextmenu="return false">
 <div id="prog"></div><div id="load"><div><i class="logo big">MC</i><p>Opening the book…</p><span></span></div></div>
@@ -102,7 +113,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
 </div>
 <button class="nav" id="prev" title="Previous page (←)">‹</button><button class="nav" id="next" title="Next page (→)">›</button>
 <div id="keys"><b>← →</b>Previous / next page<br><b>Home End</b>First / last page<br><b>+ −</b>Zoom<br><b>W</b>Fit to width<br><b>D</b>Two-page spread<br><b>C</b>Chapters panel<br><b>F</b>Fullscreen</div>
-<div id="toast"></div><div id="hide">Content hidden.<br>Click here to continue reading.</div>
+<div id="scare"><div><svg viewBox="0 0 200 220"><path d="M100 8C45 8 18 55 22 110c3 45 25 90 78 102 53-12 75-57 78-102C182 55 155 8 100 8z" fill="#e9e2d6"/><path d="M42 92c10-14 34-16 46 2-10 22-38 22-46-2zM112 94c12-18 36-16 46-2-8 24-36 24-46 2z" fill="#000"/><circle cx="64" cy="96" r="5" fill="#f00"/><circle cx="135" cy="96" r="5" fill="#f00"/><path d="M60 150c14-6 66-6 80 0-6 34-74 34-80 0z" fill="#000"/><path d="M68 151l6 10 6-11 7 12 6-12 7 12 6-12 7 12 6-11 6 10" fill="none" stroke="#e9e2d6" stroke-width="3"/><path d="M95 110l5 22 5-22" fill="none" stroke="#000" stroke-width="4"/><path d="M58 175c-4 15 0 30-2 40M140 175c4 15 0 30 2 40M100 186v30" stroke="#8a0000" stroke-width="4"/></svg><h2 id="sh">Abee download karne ki soch raha hai kya?</h2><p>Padh le chup chaap. 👀 Yeh book sirf online padhne ke liye hai.</p><small>Click karke wapas padho</small></div></div><div id="toast"></div><div id="hide">Content hidden.<br>Click here to continue reading.</div>
 <script>
 (async()=>{
 const BASE = "https://sunil264000.github.io/archistudio-media/store/mc7/";
@@ -215,8 +226,9 @@ const block = e => { e.preventDefault(); e.stopPropagation(); return false; };
 document.addEventListener('keydown', e => {
   const k = (e.key || '').toLowerCase(), mod = e.ctrlKey || e.metaKey;
   if ((mod && ['p','s','c','x','a','u','o'].includes(k)) || (mod && e.shiftKey && ['i','j','c','s'].includes(k)) || k === 'f12' || k === 'printscreen') {
-    block(e); toast(k === 'p' ? 'Printing is disabled' : k === 's' ? 'Download is disabled' : 'This book is read-only');
-    if (k === 'printscreen') hide();
+    block(e);
+    if (k === 'printscreen') { hide(); scare('Screenshot? Abee padh le chup chaap!'); }
+    else scare(k === 'p' ? 'Print karega? Abee padh le chup chaap!' : k === 's' ? 'Abee download karne ki soch raha hai kya?' : k === 'f12' || e.shiftKey || k === 'u' ? 'Code mein ghusega? Pakda gaya! 👁' : 'Copy karke kya karega? Padh le chup chaap!');
     return;
   }
   if (mod || e.altKey || e.target === pn) return;
@@ -224,7 +236,29 @@ document.addEventListener('keydown', e => {
   if (acts[k]) { block(e); acts[k](); }
 }, true);
 document.addEventListener('keyup', e => { if ((e.key || '').toLowerCase() === 'printscreen') { try { navigator.clipboard.writeText(''); } catch (_) {} hide(); } }, true);
-window.addEventListener('beforeprint', () => { document.body.innerHTML = ''; });
+window.addEventListener('beforeprint', () => scare('Print karega? Abee padh le chup chaap!'));
+
+// ---- jumpscare on download / right-click / print attempts ----
+const scareEl = $('scare'); let actx, lastScare = 0;
+function scare(msg){
+  if (Date.now() - lastScare < 1200) return; lastScare = Date.now();
+  $('sh').textContent = msg; scareEl.classList.add('on');
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const t = actx.currentTime, o = actx.createOscillator(), o2 = actx.createOscillator(), g = actx.createGain();
+    o.type = 'sawtooth'; o2.type = 'square'; o.frequency.setValueAtTime(900, t); o.frequency.exponentialRampToValueAtTime(120, t + .9);
+    o2.frequency.setValueAtTime(613, t); o2.frequency.exponentialRampToValueAtTime(90, t + .9);
+    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.35, t + .03); g.gain.exponentialRampToValueAtTime(.0001, t + 1);
+    o.connect(g); o2.connect(g); g.connect(actx.destination); o.start(t); o2.start(t); o.stop(t + 1); o2.stop(t + 1);
+  } catch (_) {}
+  try { navigator.vibrate && navigator.vibrate([200, 80, 300]); } catch (_) {}
+  clearTimeout(scareEl._t); scareEl._t = setTimeout(() => scareEl.classList.remove('on'), 3500);
+}
+scareEl.onclick = () => scareEl.classList.remove('on');
+document.addEventListener('contextmenu', () => scare('Abee right-click karke kya churane chala hai?'), true);
+document.addEventListener('dragstart', () => scare('Drag karke le jayega? Chup chaap padh le!'), true);
+let lp; document.addEventListener('touchstart', () => { lp = setTimeout(() => scare('Abee download karne ki soch raha hai kya?'), 650); }, {passive: true});
+['touchend','touchmove'].forEach(t => document.addEventListener(t, () => clearTimeout(lp), {passive: true}));
 const hideEl = $('hide');
 function hide(){ hideEl.style.display = 'grid'; }
 hideEl.onclick = () => hideEl.style.display = 'none';
