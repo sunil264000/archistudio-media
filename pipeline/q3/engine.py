@@ -365,11 +365,29 @@ def D_lap(p):
     P += dim(340, 560, 500, p.get("lap", "lap = ?"), WHITE)
     if p.get("label"): P += [("text", (450, 130), p["label"], 34, GOLD)]
     return P
+def D_furn(p):
+    """Side elevation: floor, one furniture item (table / counter / chair / wardrobe), height dimension with '?' (ergonomics questions)."""
+    kind = p.get("kind", "table"); P = [("line", [(80, 560), (820, 560)], DIM, 4), ("hatch", (80, 560, 820, 600), DIM)]
+    if kind == "counter":
+        P += [("rect", (200, 300, 700, 560), LINE, 5, (60, 70, 90)), ("rect", (190, 280, 710, 300), GOLD, 4, (80, 66, 30)), ("rect", (230, 520, 670, 560), DIM, 3, None)]
+        top = 280
+    elif kind == "chair":
+        P += [("rect", (300, 400, 600, 420), GOLD, 4, (80, 66, 30)), ("line", [(310, 420), (310, 560)], LINE, 6), ("line", [(590, 420), (590, 560)], LINE, 6), ("line", [(590, 400), (590, 160)], LINE, 6)]
+        top = 400
+    elif kind == "wardrobe":
+        P += [("rect", (300, 80, 600, 560), LINE, 5, (60, 70, 90)), ("line", [(320, 150), (580, 150)], GOLD, 4)]
+        P += dim(300, 600, 620, "depth ?", GOLD); return P
+    else:
+        P += [("rect", (180, 330, 720, 350), GOLD, 4, (80, 66, 30)), ("line", [(220, 350), (220, 560)], LINE, 6), ("line", [(680, 350), (680, 560)], LINE, 6)]
+        top = 330
+    P += [("arrow", (780, 560), (780, top), GOLD, 3), ("arrow", (780, top), (780, 560), GOLD, 3), ("text", (780, top - 50), p.get("label", "? mm"), 34, GOLD)]
+    if p.get("title"): P += [("text", (450, 40), p["title"], 34, WHITE)]
+    return P
 DIAG = dict(beam_udl=D_beam_udl, cantilever=D_cantilever, stair=D_stair, bond=D_bond, sun=D_sun, compass=D_compass, plot=D_plot, scale=D_scale,
             arch=D_arch, truss=D_truss, dome=D_dome, roof=D_roofs, footing=D_footing, rain=D_rain, wall=D_section_wall, none=D_none,
             plan=D_plan, fsection=D_floor_section, grid=D_grid, ramp=D_ramp, window=D_window, tank=D_tank, parking=D_parking, lintel=D_lintel,
             wind=D_wind, shadow=D_shadow, lamp=D_lamp, slab=D_slab, pitch=D_pitch, drain=D_drain, bsec=D_bsec, cavity=D_cavity, brick=D_brick,
-            dado=D_dado, tilegrid=D_tilegrid, layers=D_layers, trap=D_trap, exits=D_exits, lap=D_lap)
+            dado=D_dado, tilegrid=D_tilegrid, layers=D_layers, trap=D_trap, exits=D_exits, lap=D_lap, furn=D_furn)
 for _k in list(DIAG): DIAG[_k] = (lambda f: (lambda p: _fit(f(p))))(DIAG[_k])
 
 LW = 1.5
