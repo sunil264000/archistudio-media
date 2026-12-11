@@ -79,5 +79,15 @@
   "metricool_id": 463842841,
   "media": "https://static.metricool.com/planner/202612/8653064-file-16870368754516378656.mp4",
   "audio": "-16.3 LUFS / -2.3 dBTP (alimiter 0.5; loud.py pushed +1.0 dBTP)"
+ },
+ "q12b": {
+  "main": "q12",
+  "hook_main": "Baoli sadiyon se thandi kaise rehti hai?",
+  "hook_trial": "Bina AC, bina bijli: baoli thandi kaise?",
+  "trial_post": "2026-12-17 18:30",
+  "main_post": "2026-12-19 14:00",
+  "result": null,
+  "metricool_id": 464162852,
+  "media": "https://static.metricool.com/planner/202612/8653064-file-1157068297861834160.mp4"
  }
 }
