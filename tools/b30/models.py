@@ -136,4 +136,81 @@ def cds(M):
     return {"hero": ((50, -80, 12), (0, 0, 10), 30)}
 
 
-SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum, "cds": cds}
+def _disc(x, y, z, r, ang, m, depth=0.4):
+    """dark round 'opening' disc whose axis is horizontal at heading ang (rad, the face normal)"""
+    bpy.ops.mesh.primitive_cylinder_add(radius=r, depth=depth, vertices=48, location=(x, y, z),
+                                        rotation=(math.pi / 2, 0, ang + math.pi / 2))
+    return add(bpy.context.active_object, m)
+
+
+def _rbox(cx, cy, z, sx, sy, sz, a, m, name="rb"):
+    """box rotated by a (rad) about its centre"""
+    P = [_rot(p, a, cx, cy) for p in [(-sx / 2, -sy / 2), (sx / 2, -sy / 2), (sx / 2, sy / 2), (-sx / 2, sy / 2)]]
+    return prism(name, P, z, [z + sz] * 4, m)
+
+
+def _facecircles(cx, cy, a, half_depth, width, z0, h, n, r, B, C, V, arch=False):
+    """n big round (or arched) openings on the face of a block whose outward normal is heading a; concrete tie beam under each"""
+    nx, ny = math.cos(a), math.sin(a); tx, ty = -ny, nx
+    for k in range(n):
+        u = (k + 0.5) / n - 0.5; px = cx + nx * (half_depth + 0.05) + tx * u * width; py = cy + ny * (half_depth + 0.05) + ty * u * width
+        zc = z0 + h * 0.55
+        if arch:   # Kahn's segmental brick arch with a concrete tie: dark half disc on a dark rectangle
+            _disc(px, py, z0 + h * 0.45, r, a, V, 0.12)
+            _rbox(px, py, z0, 2 * r * 0.98, 0.12, h * 0.45, a + math.pi / 2, V, "arch")
+            _rbox(px + nx * 0.06, py + ny * 0.06, z0 + h * 0.45 - 0.35, 2 * r + 0.8, 0.3, 0.45, a + math.pi / 2, C, "tie")
+        else:
+            _disc(px, py, zc, r, a, V, 0.12)
+            _rbox(px + nx * 0.06, py + ny * 0.06, zc - r * 0.55, 2 * r * 0.84, 0.3, 0.5, a + math.pi / 2, C, "tie")
+
+
+def iima(M):
+    """IIM Ahmedabad (Louis Kahn with B.V. Doshi, 1962-1974; completed by Anant Raje): load-bearing exposed red brick,
+    big circular and arched openings with concrete tie beams. Simplified: Louis Kahn Plaza in the middle, library block
+    with big round openings on its north side, classroom and faculty wings left/right, dormitories set on a 45-degree
+    diagonal to the south-east, grouped around courts and joined by brick arcades, with tall brick service towers."""
+    ground(M)
+    B, C, D = M["brick"], M["concrete"], M["concrete_dark"]
+    V = mat("void", (0.07, 0.05, 0.04), 0.95)
+    plane(100, 70, M["paving"], z=0.02, y=12)
+    box(0, 0, 0, 46, 40, 0.35, C)                                           # Louis Kahn Plaza (raised paved court)
+    for k in range(4): box(0, -20.5 - k * 0.7, 0, 46 - k * 0.0, 0.7, 0.35 - k * 0.08, D)  # steps down to the south
+    # library block (north): 4 floors, big round openings facing the plaza
+    box(0, 32, 0, 50, 22, 17, B); box(0, 32, 17, 50.6, 22.6, 0.6, D)
+    _facecircles(0, 32, -math.pi / 2, 11, 46, 0, 17, 3, 5.0, B, C, V)
+    # classroom wing (west) and faculty wing (east): arched openings onto the plaza
+    box(-33, 2, 0, 20, 58, 12, B); box(-33, 2, 12, 20.6, 58.6, 0.5, D)
+    _facecircles(-33, 2, 0.0, 10, 52, 0, 12, 5, 3.6, B, C, V, arch=True)
+    box(33, 2, 0, 20, 58, 12, B); box(33, 2, 12, 20.6, 58.6, 0.5, D)
+    _facecircles(33, 2, math.pi, 10, 52, 0, 12, 5, 3.6, B, C, V, arch=True)
+    for sx in (-1, 1):                                                       # outer faces: round openings too
+        _facecircles(33 * sx, 2, 0.0 if sx > 0 else math.pi, 10, 52, 0, 12, 4, 3.0, B, C, V)
+    # dormitories: 45-degree diagonal rows to the south-east, 3 storeys, round openings, service towers, arcades
+    a = math.radians(-45); d1 = (math.cos(a), math.sin(a)); d2 = (-math.sin(a), math.cos(a))
+    for i in range(3):
+        for j in range(2):
+            cx = 18 + i * 21 * d1[0] - j * 24 * d2[0]; cy = -52 + i * 21 * d1[1] - j * 24 * d2[1]
+            _rbox(cx, cy, 0, 16, 14, 10.5, a, B, f"dorm{i}{j}")
+            _rbox(cx, cy, 10.5, 16.5, 14.5, 0.45, a, D, f"droof{i}{j}")
+            for side in range(4):
+                fa = a + side * math.pi / 2; hd = 7.0 if side % 2 else 8.0; w = 14 if side % 2 == 0 else 16
+                _facecircles(cx, cy, fa, hd, w * 0.9, 0.3, 10.2, 2, 2.4, B, C, V)
+            tx, ty = _rot((9.5, 7.5), a, cx, cy)                             # tall brick service tower at a corner
+            _rbox(tx, ty, 0, 3.2, 3.2, 14.5, a, B, f"tower{i}{j}")
+            _rbox(tx, ty, 14.5, 3.5, 3.5, 0.35, a, D, f"ttop{i}{j}")
+            if i < 2:                                                        # arcade to the next dorm in the row
+                ax, ay = _rot((13, 0), a, cx, cy)
+                _rbox(ax, ay, 0, 10, 3.4, 4.0, a, B, f"arc{i}{j}")
+                for t in (-1, 1):
+                    px, py = _rot((13 + t * 2.4, -1.75), a, cx, cy)
+                    _disc(px, py, 2.0, 1.4, a - math.pi / 2, V, 0.1)
+    for i in range(26):                                                      # neem trees round the edges (camera side open)
+        ang = math.radians(i * 29 % 360 + 5); rr = 95 + (i * 11) % 30
+        x, y = rr * math.cos(ang), rr * math.sin(ang)
+        if y < -20 and -60 < x < 120: continue
+        tree(x, y, 11, 4.5, M["tree"], D)
+    hills(M, y=1800)
+    return {"hero": ((60, -120, 30), (10, -10, 5), 30)}
+
+
+SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum, "cds": cds, "iima": iima}

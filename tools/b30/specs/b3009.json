@@ -1,0 +1,57 @@
+{
+ "id": "b3009",
+ "ep": 9,
+ "scene": "iima",
+ "dur": 26,
+ "name": "IIM Ahmedabad",
+ "place": "Gujarat · Louis Kahn",
+ "orbit": {
+  "target": [
+   10,
+   -24,
+   -6
+  ],
+  "r": 140,
+  "r1": 0.92,
+  "h0": 48,
+  "h1": 85,
+  "a0": -125,
+  "a1": -78,
+  "lens0": 30,
+  "lens1": 32
+ },
+ "hook": [
+  "Is masterpiece ko",
+  "todne wale the."
+ ],
+ "facts": [
+  {
+   "big": "1962",
+   "line": "B.V. Doshi ne Louis Kahn ko bulaya; 1962 mein design shuru",
+   "src": "IIMA Archives · ArchEyes · Dezeen"
+  },
+  {
+   "big": "LAL EENT",
+   "line": "Load-bearing khuli lal eent; concrete sirf tie-beam aur bracing mein",
+   "src": "iima.ac.in · Architectural Record"
+  },
+  {
+   "big": "GOL CHHED",
+   "line": "Deewaron mein bade gol aur arch chhed: andar chhanti roshni",
+   "src": "iima.ac.in · ArchEyes"
+  },
+  {
+   "big": "18 HOSTEL",
+   "line": "18 hostel blocks; 2020 mein 14 todne ka plan, virodh ke baad wapas",
+   "src": "iima.ac.in · Scroll · Dezeen (2021)"
+  },
+  {
+   "big": "1974",
+   "line": "1974 mein Kahn ka nidhan; Anant Raje ne baaki campus poora kiya",
+   "src": "IIMA Archives · ArchEyes · Dezeen"
+  }
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: Sangath (Doshi)"
+}
