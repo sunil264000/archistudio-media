@@ -1,0 +1,20 @@
+{
+ "id": "b3008",
+ "ep": 8,
+ "scene": "cds",
+ "dur": 26,
+ "name": "Centre for Development Studies",
+ "place": "Thiruvananthapuram · Laurie Baker",
+ "orbit": {"target": [0, 0, 2], "r": 95, "r1": 0.82, "h0": 14, "h1": 55, "a0": -130, "a1": -50, "lens0": 30, "lens1": 32},
+ "hook": ["Plaster nahi, paint nahi.", "Phir bhi masterpiece."],
+ "facts": [
+  {"big": "1970", "line": "K.N. Raj ne 1970 mein CDS shuru kiya; campus Laurie Baker ne banaya", "src": "The South First · ArchEyes"},
+  {"big": "10 ACRE", "line": "Pahadi par 10 acre: buildings dhalaan ke saath, kam se kam ped kate", "src": "ArchEyes · Mother Jones (2000)"},
+  {"big": "7 MANZIL", "line": "Library: 7-manzila gol brick tower, campus ki sabse oonchi building", "src": "cds.edu (K.N. Raj Library) · RTF"},
+  {"big": "JAALI", "line": "Eenton ki jaali: hawa aur naram roshni andar, seedhi dhoop bahar", "src": "ArchEyes · Mother Jones (2000)"},
+  {"big": "NO PLASTER", "line": "Eent khuli chhodi: Baker plaster ko bekaar kharcha maante the", "src": "ArchEyes · RTF"}
+ ],
+ "next": "Follow karo, series miss mat karna",
+ "end1": "Har din ek building.",
+ "end2": "Kal: IIM Ahmedabad"
+}

@@ -93,4 +93,47 @@ def govtmuseum(M):
     return {"hero": ((60, -90, 10), (0, 0, 9), 30)}
 
 
-SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum}
+def cds(M):
+    """Centre for Development Studies, Thiruvananthapuram (Laurie Baker, 1970s): wheel-like plan with the 7-storey round
+    brick library tower as hub (South First / cds.edu), low exposed-brick wings radiating out, brick jaali, wooded hillside."""
+    ground(M)
+    B, D, C = M["brick"], M["concrete_dark"], M["concrete"]
+    dark = mat("jaali_void", (0.08, 0.06, 0.05), 0.9)
+    plane(150, 150, mat("laterite", (0.48, 0.30, 0.20), 0.95, noise=0.4, scale=12), z=0.02)
+    R, FL, NF = 6.0, 3.2, 7
+    cyl(0, 0, 0, R, FL * NF, B, verts=64)                                  # round library tower, 7 floors
+    cyl(0, 0, FL * NF, R + 0.35, 0.6, D, verts=64)                          # roof edge
+    for f in range(NF):                                                    # floor bands + brick jaali (dark gaps)
+        z = f * FL
+        cyl(0, 0, z + FL - 0.18, R + 0.12, 0.18, D, verts=64)
+        for k in range(36):
+            a = 2 * math.pi * (k + 0.5 * (f % 2)) / 36
+            for r in range(3):
+                zz = z + 1.0 + r * 0.55
+                q = [_rot(p, a) for p in [(R - 0.05, -0.22), (R + 0.06, -0.22), (R + 0.06, 0.22), (R - 0.05, 0.22)]]
+                prism(f"j{f}_{k}_{r}", q, zz, [zz + 0.32] * 4, dark)
+    # wings radiating from the hub (wheel), 2 storeys, exposed brick, flat roofs with a dark parapet line
+    for w, (ang, L, H) in enumerate([(-100, 30, 7.0), (-30, 26, 7.0), (40, 28, 6.4), (110, 24, 7.0), (175, 27, 6.4)]):
+        a = math.radians(ang)
+        P = [_rot(p, a) for p in [(R + 2.0, -4.0), (R + 2.0 + L, -4.5), (R + 2.0 + L, 4.5), (R + 2.0, 4.0)]]
+        prism(f"wing{w}", P, 0, [H] * 4, B)
+        prism(f"wroof{w}", [_rot(p, a) for p in [(R + 1.8, -4.2), (R + 2.2 + L, -4.7), (R + 2.2 + L, 4.7), (R + 1.8, 4.2)]], H, [H + 0.4] * 4, D)
+        for t in range(int(L / 3.2)):                                        # jaali panels along both long faces
+            x = R + 4.0 + t * 3.2
+            for sgn in (-1, 1):
+                yy = sgn * (4.0 + 0.5 * (x - R - 2.0) / L) + sgn * 0.05
+                for r in range(2):
+                    zz = 1.0 + r * 3.3
+                    q = [_rot(p, a) for p in [(x - 0.9, yy - 0.06), (x + 0.9, yy - 0.06), (x + 0.9, yy + 0.06), (x - 0.9, yy + 0.06)]]
+                    prism(f"wj{w}_{t}_{sgn}_{r}", q, zz, [zz + 1.6] * 4, dark)
+        prism(f"link{w}", [_rot(p, a) for p in [(R - 0.2, -2.0), (R + 2.2, -2.0), (R + 2.2, 2.0), (R - 0.2, 2.0)]], 0, [3.4] * 4, B)
+    for i in range(40):                                                    # wooded hillside: trees between and around
+        ang = math.radians(i * 37 % 360 + 9); rr = 46 + (i * 13) % 30
+        x, y = rr * math.cos(ang), rr * math.sin(ang)
+        if y < 10 and x > -45: continue                                    # keep the camera side (south / east) open
+        tree(x, y, 10 + (i % 4) * 2, 4.0 + (i % 3), M["tree"], D)
+    hills(M, y=1600)
+    return {"hero": ((50, -80, 12), (0, 0, 10), 30)}
+
+
+SCENES = {"gandhibhawan": gandhibhawan, "govtmuseum": govtmuseum, "cds": cds}
