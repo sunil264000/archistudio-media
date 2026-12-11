@@ -57,7 +57,7 @@ spec = {"ep": 23, "id": "mf23", "title": "Solar aur energy ke 3 myths", "hue": [
                   {"short": "Insulation?", "myth": "Insulation sirf thande deshon ke liye hai",
                    "fact": "Garmi bhi chhat se andar aati hai. India ka residential code har climate zone mein roof U-value max 1.2 W/m²K maangta hai. Top floor ko sabse zyada fayda",
                    "src": "BEE Eco Niwas Samhita 2024 Cl 5.2.1.3; TERI", "myth_d": m3, "fact_d": f3}],
-        "end": ["Kaunsa myth", "tum maante the?"], "ask": "Comment mein number likho: 1, 2 ya 3", "next": "Next: Darwaze aur khidki ke 3 myths",
+        "note": "Note: bachat ke numbers estimate hain; asli bill AC model, kamre ke size aur mausam pe depend karta hai.", "end": ["Kaunsa myth", "tum maante the?"], "ask": "Comment mein number likho: 1, 2 ya 3", "next": "Next: Darwaze aur khidki ke 3 myths",
         "comment": "Tumhare ghar AC kitne degree pe chalta hai? 16, 20 ya 24? Comment karo 👇 (Jo AC 16 pe chalate hain, unko bhejo)",
         "sources": ["Energy Saving Trust, 'Myths about solar': panels work best in direct sunlight but still generate electricity on cloudy days (light that passes through clouds)",
                     "SunPower, 'Do solar panels work on cloudy days?': output drops under clouds but does not stop",

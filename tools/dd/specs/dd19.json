@@ -1,0 +1,215 @@
+{
+ "id": "dd19",
+ "ep": 19,
+ "title": [
+  "KHURRA:",
+  "CHHAT KA PAANI KAHAN JAAYE?"
+ ],
+ "hook": "Chhat pe paani rukta hai? Ye 45 cm missing hai",
+ "end": [
+  "Khurra neecha + kinare gol,",
+  "~30 m² chhat pe ek 100 mm pipe"
+ ],
+ "next": "Kal: Inspection chamber",
+ "comment": "Tumhari chhat pe baarish ke baad paani rukta hai? Haan / Na likho 👇",
+ "len_x": 1.6,
+ "ground_z": 0.0,
+ "cam_z": 0.0,
+ "cam_r": 4.6,
+ "lens": 34,
+ "shift_x": 0.22,
+ "shift_y": 0.0,
+ "cam_a": [
+  -30,
+  -8
+ ],
+ "cam_h": [
+  2.3,
+  2.8
+ ],
+ "layers": [
+  {
+   "name": "wall",
+   "label": "",
+   "y": [
+    0.0,
+    0.23
+   ],
+   "z": [
+    -1.0,
+    0.0
+   ],
+   "mat": "brick"
+  },
+  {
+   "name": "slab",
+   "label": "RCC roof slab",
+   "y": [
+    -0.1,
+    1.05
+   ],
+   "z": [
+    0.0,
+    0.15
+   ],
+   "mat": "concrete_dark"
+  },
+  {
+   "name": "pvc",
+   "label": "PVC sheet neeche (~1 m x 1 m)",
+   "y": [
+    0.0,
+    0.95
+   ],
+   "z": [
+    0.15,
+    0.158
+   ],
+   "x": [
+    -0.19999999999999996,
+    0.8
+   ],
+   "ay": 0.85,
+   "mat": "dpc",
+   "key": true
+  },
+  {
+   "name": "screed",
+   "label": "Terrace ka slope khurra ki taraf",
+   "parts": [
+    [
+     -0.8,
+     0.35,
+     0.23,
+     0.68,
+     0.158,
+     0.23
+    ],
+    [
+     -0.8,
+     0.8,
+     0.68,
+     0.87,
+     0.158,
+     0.26
+    ],
+    [
+     -0.8,
+     0.8,
+     0.87,
+     1.05,
+     0.158,
+     0.29
+    ]
+   ],
+   "y": [
+    0.23,
+    1.05
+   ],
+   "z": [
+    0.158,
+    0.29
+   ],
+   "ay": 0.9,
+   "az": 0.26,
+   "mat": "floor"
+  },
+  {
+   "name": "khurra",
+   "label": "Khurra 45x45 cm: CC 1:2:4, ~5 cm, neecha",
+   "y": [
+    0.23,
+    0.68
+   ],
+   "z": [
+    0.158,
+    0.178
+   ],
+   "x": [
+    0.35,
+    0.8
+   ],
+   "ax": 0.6,
+   "ay": 0.45,
+   "az": 0.178,
+   "mat": "concrete",
+   "key": true
+  },
+  {
+   "name": "parapet",
+   "label": "Parapet mein outlet ka raasta",
+   "parts": [
+    [
+     -0.8,
+     0.58,
+     0.0,
+     0.23,
+     0.15,
+     0.95
+    ],
+    [
+     0.58,
+     0.8,
+     0.0,
+     0.23,
+     0.3,
+     0.95
+    ]
+   ],
+   "y": [
+    0.0,
+    0.23
+   ],
+   "z": [
+    0.15,
+    0.95
+   ],
+   "az": 0.6,
+   "mat": "brick"
+  },
+  {
+   "name": "spout",
+   "label": "Outlet: kinare gol, paani smooth",
+   "y": [
+    -0.19,
+    0.25
+   ],
+   "z": [
+    0.165,
+    0.24
+   ],
+   "x": [
+    0.62,
+    0.76
+   ],
+   "ax": 0.76,
+   "mat": "pvc",
+   "key": true
+  },
+  {
+   "name": "pipe",
+   "label": "100 mm pipe: ~30 m² chhat pe ek",
+   "y": [
+    -0.27,
+    -0.15
+   ],
+   "z": [
+    -1.0,
+    0.25
+   ],
+   "x": [
+    0.63,
+    0.75
+   ],
+   "ax": 0.75,
+   "az": -0.5,
+   "mat": "pvc",
+   "key": true
+  }
+ ],
+ "sources": [
+  "BMTPC House Building Digest 12 (Prevention of Dampness): khurra is a depressed portion of the roof just before the rainwater pipe outlet, about 45 x 45 cm, cement concrete about 1:2:4, about 5 cm thick, over a thin plastic or aluminium sheet, top lower than the adjacent roof, sloping uniformly to the outlet, sides of khurra and outlet well rounded; RCC roofs normally sloped; one 10 cm rainwater pipe for every 30 sq m of roof",
+  "CPWD DSR item wording (SBI terrace repair BOQ, Item 1.3): making khurras 45x45 cm with average minimum thickness of 5 cm cement concrete 1:2:4 over PVC sheet 1 m x 1 m x 400 micron, finished with 12 mm cement plaster 1:3, rounding the edges and finishing the outlet",
+  "IS 2527:1984 Code of practice for fixing rainwater gutters and down pipes for roof drainage: Cl 5.1 roofs designed for effectual drainage; 5.2.2.2 round-cornered outlets give smoother flow; Table 3: 100 mm pipe serves 28.5 m2 of roof at 150 mm/h rainfall (42.7 m2 at 100 mm/h)"
+ ]
+}
