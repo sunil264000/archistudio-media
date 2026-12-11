@@ -1,0 +1,10 @@
+{
+  "note": "Buffer publisher log. key = reel id; value = {buffer_ig, buffer_yt, due_ist, metricool_id, metricool_uuid, source_media}",
+  "queued": {
+    "cd05": {"buffer_ig": "6b1c2bafa005c256b600d90b", "buffer_yt": "6b1c2bb02db604a5088fa7e8", "due_ist": "2026-12-12 09:00", "metricool_id": 461070719},
+    "mf03": {"buffer_ig": "6b1c2bb08f298016c650c148", "buffer_yt": "6b1c2bb0493a6639d484aea5", "due_ist": "2026-12-12 18:00", "metricool_id": 461395473},
+    "vs02": {"buffer_ig": "6b1c2bb1493a6639d484aea6", "buffer_yt": "6b1c2bc9f0acc85badd18a34", "due_ist": "2026-12-12 21:00 (YT 2026-12-13 12:00)", "metricool_id": 461538936},
+    "pp01": {"buffer_ig": "6b1c2bc8f0acc85badd18a32", "buffer_yt": "6b1c2bc9b64bd9c0f1d6ab4b", "due_ist": "2026-12-13 19:00", "metricool_id": 461787863}
+  },
+  "buffer_drafts_parked": ["q09","q11","q13","q15","q17","cd08","cd09","cd10","ae06","ae07 (old Dec-8 captions; reuse only after re-captioning)"]
+}
