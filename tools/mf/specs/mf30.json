@@ -1826,7 +1826,7 @@
    ]
   }
  ],
- "note": "Note: char layer khud strength nahi deta, wo sirf andar ki lakdi ko garmi se bachata hai (AWC). Isliye fire design mein beam ko char depth jitna mota banate hain. Ascent mein concrete base + lift/stair core, baaki CLT + glulam.",
+ "note": "Note: char layer khud strength nahi deta, wo sirf andar ki lakdi ko garmi se bachata hai (AWC). Fire design mein char depth ghata ke bachi lakdi ki strength check hoti hai (AWC TR10). Ascent mein concrete base + lift/stair core, baaki CLT + glulam.",
  "end": [
   "Kaunsa myth",
   "tum maante the?"

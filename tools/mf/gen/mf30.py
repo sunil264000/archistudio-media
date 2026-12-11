@@ -58,7 +58,7 @@ spec = {"ep": 30, "id": "mf30", "title": "Lakdi (timber) ke 3 myths", "hue": [40
                   {"short": "Oonchi nahi?", "myth": "Lakdi se 2-3 manzil se oonchi building nahi banti",
                    "fact": "Ascent, Milwaukee: 25 manzil, 86.6 m. CLT + glulam timber, core concrete ka",
                    "src": "CTBUH Skyscraper Center; Dezeen", "myth_d": m3, "fact_d": f3}],
-        "note": "Note: char layer khud strength nahi deta, wo sirf andar ki lakdi ko garmi se bachata hai (AWC). Isliye fire design mein beam ko char depth jitna mota banate hain. Ascent mein concrete base + lift/stair core, baaki CLT + glulam.",
+        "note": "Note: char layer khud strength nahi deta, wo sirf andar ki lakdi ko garmi se bachata hai (AWC). Fire design mein char depth ghata ke bachi lakdi ki strength check hoti hai (AWC TR10). Ascent mein concrete base + lift/stair core, baaki CLT + glulam.",
         "end": ["Kaunsa myth", "tum maante the?"], "ask": "Comment mein number likho: 1, 2 ya 3", "next": "Next: Glass building ke 3 myths",
         "comment": "Tumhare ghar mein darwaza/khidki ki lakdi kabhi mudi ya phati hai? Haan / Nahi likho 👇 (carpenter dost ko bhejo)",
         "sources": ["American Wood Council, Fire Performance of Wood (awc.org): the char layer insulates the underlying wood and slows charring; the char layer contributes no strength",

@@ -15,10 +15,10 @@
  "len_x": 2.6,
  "ground_z": -0.95,
  "cam_z": 0.15,
- "cam_r": 4.0,
+ "cam_r": 4.5,
  "lens": 34,
- "shift_x": 0.07,
- "shift_y": 0.0,
+ "shift_x": 0.1,
+ "shift_y": 0.035,
  "cam_a": [
   -74,
   -52
@@ -920,7 +920,7 @@
   },
   {
    "name": "beamst",
-   "label": "Pehla stirrup: face se 50 mm",
+   "label": "Pehla stirrup: 50 mm pe",
    "parts": [
     [
      0.15000000000000002,
