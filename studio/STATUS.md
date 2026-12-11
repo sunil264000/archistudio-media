@@ -3,6 +3,26 @@
 ## Owner-set catalogue prices
 (none yet: store shows "DM for price" until the owner writes prices here)
 
+## Run 2026-12-11 ~21:40 IST (run 10)
+DONE
+- PLAN 6/36: studio/plans/pp_20x30_S.py = PP-20x30-S, young couple + toddler on a SOUTH road: guest bed GF front-left (SW), kitchen SE front-right with a south window + 1.2 m servery to the dining, S4 Grihakshat door -> 1.15 m foyer -> living + dining at the bright north rear, pooja NE, dog-leg stair rear-left (NW) entered under its upper flight, stacked toilets N-middle; FF master front-left, WFH study SE over the kitchen (walls on walls, no free columns in FF rooms), kids room + play NE, small lobby. 880 sft built-up, coverage 73%, FAR 1.47, all NBC/daylight/vent/stair MET. Vastu 8/11 honest (master centre in W cell, stair NW, centre column). Style classical.
+- PLAN 7/36: studio/plans/pp_30x40_N.py = PP-30x40-N, retired couple, G only (G+1 ready), wheelchair: +150 plinth, 1:12 ramp from the N5 Soma gate, 1.4 m lobby linking every room, pooja NE in the north living, sump NE (tanker from road), porch + septic NW, accessible bath W with 2 sliding doors, kitchen + dining SE open to the lobby, master SW, guest bed E. 629 sft built-up, coverage 60%. All NBC checks MET. Vastu 10/11 (centre column). Style glass-box.
+- Both DXFs audited (recover + audit 0 errors, 41 layers, watermark x16, title block x8, no owner name / prices); PDFs 9 pages; PP-02/03/05/07/08 + cover checked with Read.
+- Drive: PP-20x30-S.pdf 1jSQx88PNIkdzM82D01lHpr3glCPcbQ2K, .dxf 1yaG-_H7-sAZ_WDIbSc0uD2KdS-aldemC; PP-30x40-N.pdf 1C2G7Ql3C9Uuz0UUpyPLqrjXFSl3JnG_P, .dxf 1RJViboveWo5uh6bR-1IsjXnozt_oyKwF. Previews studio/previews/PP-20x30-S_* and PP-30x40-N_*.
+- pp04 (20x30 W hot-front buffer, 41.5 s, -14.1 LUFS): spec studio/reels/pp04.json, brief pipeline/briefs/pp04.md, v/pp04.mp4 + cover, preview studio/previews/pp04_frames.jpg (9 preview stills + 11 mp4 frames checked). SCHEDULED Sun 2027-01-17 19:00 IST IG REEL + YT Short, Metricool 464168788, DM "DHOOP", first comment filled; recorded.
+- ENGINE reel_gn.py: services chapters take "layers" (elec / plumb / drain / hvac) so each service gets its own chapter; new HVAC layer (indoor unit per room, dashed copper/drain run to an outdoor unit on the nearest outer wall, tonnage chip ~1 TR per 130 sft; spec keys ac_rooms / ac_wall); legend adapts to 4 layers.
+- gn04 X-ray "deewar ke andar kya hai" (26.4 s, -14.0 LUFS) on PP-30x40-E: structure, electrical, water, drainage, AC, all layers no clash -> CTA DM "XRAY". spec studio/reels/gn04.json, brief pipeline/briefs/gn04.md, v/gn04.mp4 + cover, preview studio/previews/gn04_frames.jpg (15 frames checked). SCHEDULED Wed 2027-01-06 19:00 IST IG TRIAL_REEL + YT Short, Metricool 464172959; recorded.
+- Note: tried making free ends of 115 partitions column-free in core.columns() -> it changes published Vastu scores (PP-20x30-N 9->10) and leaves 5.9 m beam spans, so reverted; plans avoid free columns in FF rooms by stacking walls instead.
+
+NEXT (in order)
+1. pp01 measure: 24h Mon 2026-12-14 19:00, 72h Wed 12-16 19:00 -> state/pp_kpi.csv (+ gn01 trial 24h Thu 12-17 / 72h Sat 12-19); apply ANALYSER rule at each 72 h mark.
+2. Queue now: pp01 12-13, gn01 T 12-16, es01 12-20, gn02 T 12-23, pp02 12-27, gn03 T 12-30, pp03 01-03, gn04 T 01-06, es02 01-10, pp04 01-17. Next: pp05 (20x30 S or 30x40 N) Sun 2027-01-24, gn05 trial Wed 2027-01-13 (e.g. "5 galtiyan jo naksha mein dikh jaati hain" redline proof, or interior/3D elevation service).
+3. Plans 8..: 30x40 W (shaded west verandah), 30x40 S (verandah N rear garden, ramp front), then 40x60 E/N/S, then 20x40, 25x40, 25x50, 30x50, 30x60, 50x80 (12 plans -> store catalogue; 7 done).
+4. Engine polish: FF balcony + jaali not in PP-07 / 3D JSON; PP-30x40-E sheet polish list (run 1) + re-upload; pp03 road label vs 40'-0" dim; septic label overlaps the car label on PP-02 (30x40 N).
+5. setup: `pip install --break-system-packages OpenEXR` still needed every run (reel_post).
+BLOCKERS
+- none.
+
 ## Run 2026-12-11 ~17:40 IST (run 9)
 DONE
 - Run 8 (13:50 IST) had built plan 4 PP-20x30-E (Drive: PP-20x30-E.pdf 1aH4TNw4DlhKPEsFy84gAH1189U7Nxnsp, .dxf 1RxaaOvl5vlTtgUwt2qT-krxdtf6Gvgqb) + gn03 and scheduled gn03 (Metricool 463568137, Wed 2026-12-30 19:00 IST, IG TRIAL_REEL + YT Short, DM OPTIONS) but ended before recording -> now recorded (tracker row + record.py).
