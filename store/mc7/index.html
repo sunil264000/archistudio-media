@@ -5,18 +5,21 @@
 <meta name="description" content="Master Chandigarh: the complete study book of Chandigarh's history, planning, architecture and heritage.">
 <meta name="robots" content="noimageindex, noarchive">
 <meta property="og:title" content="Master Chandigarh · The Complete Study Book">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8553d'/%3E%3Cpath d='M14 46V18l10 16 10-16v28' fill='none' stroke='%23fff' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M52 22a10 12 0 1 0 0 20' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#121316">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#1b1c20;--bar:#121316;--panel:#16171b;--line:#2a2b31;--ink:#f2efe9;--mut:#9c968c;--acc:#c8553d;--side:300px;--hh:58px}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html{scroll-behavior:auto}body{background:radial-gradient(1200px 600px at 50% -10%,#26272d,transparent),var(--bg);background-attachment:fixed}
+html,body{color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 button{font:inherit;color:inherit}
 #prog{position:fixed;top:0;left:0;height:3px;background:var(--acc);width:0;z-index:30;transition:width .2s}
 header{position:sticky;top:0;z-index:20;height:var(--hh);background:rgba(18,19,22,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:0 16px}
 header h1{font-size:15px;font-weight:600;flex:1;min-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header h1 span{color:var(--mut);font-weight:400}
+.logo{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#d8664c,#a9402b);color:#fff;font:700 11px Inter;font-style:normal;margin-right:10px;vertical-align:middle;letter-spacing:.02em;box-shadow:0 4px 12px -4px rgba(200,85,61,.7)}
 #chap{color:var(--mut);font-size:13px;font-weight:400;margin-left:10px}
 .ctl{display:flex;align-items:center;gap:6px}
 .ctl button,.ctl select,.ctl input{background:#24252b;color:var(--ink);border:1px solid #33343b;border-radius:8px;height:34px;padding:0 10px;font:500 14px Inter}
@@ -42,9 +45,12 @@ main{flex:1;min-width:0}
 #pages.spread .pg:first-child{grid-column:1/-1;justify-self:center}
 #pages.spread .pg:nth-child(even){border-radius:3px 0 0 3px}
 #pages.spread .pg:nth-child(odd):not(:first-child){border-radius:0 3px 3px 0}
-.pg{position:relative;width:var(--w);max-width:100%;background:#fff;box-shadow:0 14px 44px -12px rgba(0,0,0,.65);border-radius:3px;overflow:hidden}
+.pg{position:relative;width:var(--w);max-width:100%;background:#fff;box-shadow:0 1px 0 rgba(255,255,255,.04),0 2px 6px rgba(0,0,0,.35),0 24px 60px -18px rgba(0,0,0,.7);border-radius:3px;overflow:hidden;transition:transform .25s}
+.pg::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+#pages.spread .pg:nth-child(even)::after{background:linear-gradient(270deg,rgba(0,0,0,.12),transparent 4%)}
+#pages.spread .pg:nth-child(odd):not(:first-child)::after{background:linear-gradient(90deg,rgba(0,0,0,.12),transparent 4%)}
 .pg::before{content:"";display:block;padding-top:calc(var(--r) * 100%)}
-.pg canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;animation:fi .35s ease}
+.pg canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:high-quality;filter:contrast(1.04) saturate(1.04);pointer-events:none;z-index:1;animation:fi .35s ease}
 @keyframes fi{from{opacity:0}to{opacity:1}}
 .pg .n{position:absolute;inset:0;display:grid;place-items:center;color:#bbb;font:500 13px 'JetBrains Mono';background:linear-gradient(100deg,#fff 40%,#f3f3f3 50%,#fff 60%) 0 0/200% 100%;animation:sh 1.4s linear infinite}
 @keyframes sh{to{background-position:-200% 0}}
@@ -55,6 +61,14 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
 #keys{position:fixed;right:18px;bottom:18px;z-index:16;background:#111215;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:13px;color:var(--mut);display:none;line-height:1.9}
 #keys b{color:var(--ink);font-family:'JetBrains Mono';font-size:12px;background:#24252b;padding:1px 6px;border-radius:5px;margin-right:6px}
 #keys.on{display:block}
+#load{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;text-align:center;transition:opacity .4s}
+#load.off{opacity:0;pointer-events:none}
+#load .big{width:64px;height:64px;font-size:22px;border-radius:16px;margin:0 0 16px}
+#load p{color:var(--mut);font-size:14px;margin-bottom:14px}
+#load span{display:block;width:140px;height:3px;margin:auto;border-radius:3px;background:linear-gradient(90deg,transparent,var(--acc),transparent) 0 0/50% 100% no-repeat,#2a2b31;animation:ld 1.1s ease-in-out infinite}
+@keyframes ld{from{background-position:-100% 0}to{background-position:200% 0}}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#34353c;border-radius:10px;border:2px solid var(--bg)}::-webkit-scrollbar-track{background:transparent}
+.ctl button:focus-visible,aside a:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 #toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#000;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;transition:.3s;z-index:50;pointer-events:none}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 #hide{position:fixed;inset:0;background:var(--bg);z-index:40;display:none;place-items:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
@@ -65,10 +79,10 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:0 16px 40px}
 @media print{html,body{display:none!important}}
 </style></head>
 <body oncontextmenu="return false">
-<div id="prog"></div>
+<div id="prog"></div><div id="load"><div><i class="logo big">MC</i><p>Opening the book…</p><span></span></div></div>
 <header>
  <div class="ctl"><button id="sb" title="Chapters (C)">☰</button></div>
- <h1>Master Chandigarh <span>· read online</span><span id="chap"></span></h1>
+ <h1><i class="logo">MC</i>Master Chandigarh <span>· read online</span><span id="chap"></span></h1>
  <div class="ctl">
   <select id="toc" aria-label="Chapters"><option value="">Chapters</option></select>
   <input id="pn" inputmode="numeric" aria-label="Page"><span class="mono">/ <b id="tot"></b></span>
@@ -138,7 +152,7 @@ async function draw(i){
   const bm = await bitmap(i);
   if (el._c !== c) return;
   c.width = bm.width; c.height = bm.height;
-  c.getContext('2d').drawImage(bm, 0, 0);
+  const g = c.getContext('2d'); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high'; g.drawImage(bm, 0, 0);
   el.insertBefore(c, el.firstChild);
 }
 function drop(i){ const el = els[i]; if (el._c) { el._c.remove(); el._c = null; } }
@@ -219,6 +233,7 @@ hideEl.onclick = () => hideEl.style.display = 'none';
 const last = +store.get('page');
 if (last > 1 && last <= N) { go(last); toast('Resumed at page ' + last); } else { go(1); window.scrollTo(0, 0); }
 update();
+draw(Math.max(0, (+store.get('page') || 1) - 1)).finally(() => setTimeout(() => $('load').classList.add('off'), 150));
 })();
 </script>
 </body></html>
