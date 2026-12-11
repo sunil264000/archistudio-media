@@ -165,8 +165,7 @@ def build(J, sc):
         tc = {"0": "#C9A27E", "1": "#5B4A3C"} if ("BED" in lab or "DOUBLE" in lab or "SOFA" in lab or "QUEEN" in lab) else {"0": "#9DAF8A", "1": "#4A5644"} if ("WARDROBE" in lab or "TV" in lab) else {"0": "#FFFFFF", "1": "#3A424C"}
         ob = mkobj("furn", bm, sc, json.dumps(tc), kind="furn"); ob["h"] = h; objs["furn" if lv == 0 else "fffurn"].append(ob)
     # car (accent)
-    car = J["extras"].get("car")
-    if car:
+    for car in [J["extras"].get(k) for k in ("car", "car2") if J["extras"].get(k)]:
         x0, y0, x1, y1 = car
         bm = bmesh.new(); tri_mesh(bm, box(x0, y0, x1, y1), 150, 800, bottom=True); tri_mesh(bm, box(x0 + 150, y0 + 900, x1 - 150, y1 - 900), 800, 1350)
         ob = mkobj("car", bm, sc, kind="accent"); objs["furn"].append(ob); ob["h"] = 0

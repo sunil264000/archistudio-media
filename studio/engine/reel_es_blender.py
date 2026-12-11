@@ -215,8 +215,7 @@ def build(J, sc, style, night):
         for r_ in rows: add("solar", r_, roof1 + 500, roof1 + 560, "#3B5368" if not night else "#1E2A36")
         for r_ in rows: add("solar_leg", unary_union([box(x, r_.bounds[1] + 100, x + 60, r_.bounds[1] + 160) for x in range(int(x0s) + 200, int(x1s), 1500)]), roof1, roof1 + 500, K["frame"])
     # --- car, trees, people
-    car = J["extras"].get("car")
-    if car:
+    for car in [J["extras"].get(k) for k in ("car", "car2") if J["extras"].get(k)]:
         x0, y0, x1, y1 = car
         add("car", box(x0, y0, x1, y1), 150, 800, S["car"]); add("car_top", box(x0 + 150, y0 + 900, x1 - 150, y1 - 900), 800, 1350, S["car"])
         add("car_glass", box(x0 + 160, y0 + 880, x1 - 160, y0 + 920), 820, 1300, "#2B3A44", glass=True)

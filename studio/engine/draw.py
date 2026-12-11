@@ -76,7 +76,7 @@ class Sheet:
         self.text(x0 + s(4), y0 + s(36), f"{self.code}  {self.title}", s(4.2), "A-TTLB-TEXT", bold=True)
         self.text(x0 + s(4), y0 + s(29), sub, s(2.6), "A-TTLB-TEXT")
         self.text(x0 + s(4), y0 + s(23.5), "Generic setbacks assumed - check local bye-laws. All dims in mm unless noted.", s(2.2), "A-TTLB-TEXT")
-        self.text(x0 + s(4), y0 + s(12), f"SCALE 1:{self.scale} @ A2", s(3), "A-TTLB-TEXT")
+        self.text(x0 + s(4), y0 + s(12), f"SCALE 1:{self.scale} @ {'A1' if self.paper[0] > 700 else 'A2'}", s(3), "A-TTLB-TEXT")
         self.text(x0 + s(4), y0 + s(5), "CONCEPT DESIGN · NOT A CLIENT PROJECT", s(2.6), "A-TTLB-TEXT", color="#C8553D")
         self.text(x0 + s(124), y0 + s(12), f"SHEET {sheet_no}/{total}", s(3), "A-TTLB-TEXT")
         self.text(x0 + s(124), y0 + s(5), "REV 0 · 2026-12", s(2.6), "A-TTLB-TEXT")

@@ -87,13 +87,12 @@ g = extrude("ground", {"ext": [(-400, -400), (W + 400 + (NL - 1) * GAP, -400), (
 ramp = J["extras"].get("ramp")
 if ramp:
     x0, y0, x1, y1 = ramp["box"]; extrude("ramp", {"ext": [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], "holes": []}, 0, 75)
-car = J["extras"].get("car")
-if car:
+for car in [J["extras"].get(k) for k in ("car", "car2") if J["extras"].get(k)]:
     x0, y0, x1, y1 = car; extrude("car", {"ext": [(x0, y0), (x1, y0), (x1, y1), (x0, y1)], "holes": []}, 0, 1100, hx("#C8553D"))
 for bk in J["extras"].get("bikes", []):
     x0, y0, x1, y1 = bk; extrude("bike", {"ext": [(x0 + 200, y0 + 150), (x1 - 200, y0 + 150), (x1 - 200, y1 - 150), (x0 + 200, y1 - 150)], "holes": []}, 0, 900, hx("#C8553D"))
 cam_d = bpy.data.cameras.new("cam"); cam = bpy.data.objects.new("cam", cam_d); sc.collection.objects.link(cam); sc.camera = cam
-cam_d.type = 'ORTHO'; cam_d.ortho_scale = 15.5 if NL == 1 else 17.0
+cam_d.type = 'ORTHO'; cam_d.ortho_scale = float(os.environ.get("ISO_ORTHO", 0)) or max(15.5 if NL == 1 else 17.0, 0.62 * (W + D + (NL - 1) * GAP) * M)
 cam.rotation_euler = (math.radians(55), 0, math.radians(-135 + 180))
 tgt = mathutils.Vector(((W + (NL - 1) * GAP) / 2 * M, D / 2 * M, 0.6)); d = mathutils.Vector((0, 0, 1)); d.rotate(cam.rotation_euler)
 cam.location = tgt + d * 40

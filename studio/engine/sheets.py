@@ -118,7 +118,8 @@ def draw_rooms_text(sh, b, T, k=1.0, area=True):
         if r.kind == "pooja": nm = "POOJA"
         elif r.kind == "stair" and b.extras.get("stair", {}).get("treads"): continue
         else: nm = r.name
-        c = r.poly.representative_point() if r.key != "LIV" else Point(r.poly.bounds[0] + 1700, r.poly.bounds[1] + 1500)
+        lp = b.extras.get("label_pos", {}).get(r.key)
+        c = Point(*lp) if lp else (r.poly.representative_point() if r.key != "LIV" else Point(r.poly.bounds[0] + 1700, r.poly.bounds[1] + 1500))
         sh.text(*T((c.x, c.y + 150)), nm, s(2.8 if r.kind not in ("pooja", "store") else 1.9) * (1 if k == 1 else 0.75), align="BC", bold=True)
         if area and r.kind not in ("pooja", "stair") and not (r.kind == "circ" and b.carpet(r) < 2.5):
             w, d = b.clear_dims(r); a = b.carpet(r)
@@ -147,10 +148,11 @@ def draw_plot_base(sh, b, T, k=1.0, road=True):
 
 def draw_extras(sh, b, T, k=1.0, labels=True):
     s = sh.ph; ex = b.extras; f = 1 if k == 1 else 0.8
-    if "car" in ex:
-        x0, y0, x1, y1 = ex["car"]; sh.rect(*T((x0, y0)), *T((x1, y1)), "A-PARK")
+    for ck in ("car", "car2"):
+        if ck not in ex: continue
+        x0, y0, x1, y1 = ex[ck]; sh.rect(*T((x0, y0)), *T((x1, y1)), "A-PARK")
         sh.rect(*T((x0 + 150, y0 + 900)), *T((x1 - 150, y0 + 1900)), "A-PARK")
-        if labels: sh.text(*T(((x0 + x1) / 2, y0 + 450)), "CAR ≤4.4 m", s(1.9) * f, "A-PARK", align="MC")
+        if labels: sh.text(*T(((x0 + x1) / 2, y0 + 450)), ex.get("car_label", "CAR ≤4.4 m"), s(1.9) * f, "A-PARK", align="MC")
     if "ramp" in ex:
         x0, y0, x1, y1 = ex["ramp"]["box"]; sh.rect(*T((x0, y0)), *T((x1, y1)), "A-RAMP")
         n = 8
@@ -449,10 +451,15 @@ def build_sheets(b, meta):
     sheets = []
     OX, OY = 3500, 6800
     T = lambda p: (OX + p[0], OY + p[1])
+    # big plots (D > 13 m or W > 11 m) go to A1 at 1:50 (ARCHITECT.md); notes column moves right of the plan
+    A1 = P.D > 13000 or P.W > 11000
+    PAPER_ = (841, 594) if A1 else (594, 420)
+    NX = max(17500, OX + P.W + 6200) if A1 else 17500
+    NY = 594 * 50 - 2200 if A1 else 18800
     north = FACING[P.facing]["north_deg"]
 
     def base(code2, title):
-        sh = Sheet(f"{code}/{code2}", title); sheets.append(sh); return sh
+        sh = Sheet(f"{code}/{code2}", title, paper=PAPER_); sheets.append(sh); return sh
 
     # PP-01 site plan + Vastu overlay
     sh = base("PP-01", "SITE PLAN + SETBACKS + VASTU OVERLAY")
@@ -471,14 +478,14 @@ def build_sheets(b, meta):
     sh.north(OX + P.W + 2700, OY + P.D + 600, north)
     sh.scalebar(OX, OY - 6200)
     st = meta["area"]
-    y = notes(sh, 17500, 18800, "SITE DATA", [
+    y = notes(sh, NX, NY, "SITE DATA", [
         f"Plot {P.w_ft:g} x {P.d_ft:g} ft = {st['plot_sqft']} sq ft, road on the {P.facing}.",
         f"Setbacks assumed F/R/L/R = {'/'.join(f'{v:g}' for v in P.setbacks_ft)} ft (generic - check local bye-laws).",
         f"Covered {st['covered_sqft']} sq ft = {st['coverage_pct']}% ground coverage.",
         "Hatched padas = recommended entry padas (32-pada system, 8 per side counted from the front-right corner).",
         "Terracotta 3x3 grid = Vastu zones; centre = Brahmasthan.",
     ] + meta.get("site_notes", []), width_chars=62)
-    sheets_vastu_card(sh, b, 17500, y - 800)
+    sheets_vastu_card(sh, b, NX, y - 800)
     sh.frame(sub)
 
     # PP-02 GF working plan
@@ -490,7 +497,7 @@ def build_sheets(b, meta):
     for (a, c, lab) in meta.get("sections", []):
         sh.line(T(a), T(c), "A-SECT"); sh.text(*T(a), lab, sh.ph(3.2), align="MC", bold=True); sh.text(*T(c), lab, sh.ph(3.2), align="MC", bold=True)
     sh.north(OX + P.W + 2700, OY + P.D + 600, north); sh.scalebar(OX, OY - 6200)
-    notes(sh, 17500, 18800, "PLAN NOTES", meta["plan_notes"], width_chars=62)
+    notes(sh, NX, NY, "PLAN NOTES", meta["plan_notes"], width_chars=62)
     sh.frame(sub)
 
     # PP-03 first floor / future provision
@@ -506,7 +513,7 @@ def build_sheets(b, meta):
         for (a, c, lab) in meta.get("sections", []):
             sh.line(T(a), T(c), "A-SECT"); sh.text(*T(a), lab, sh.ph(3.2), align="MC", bold=True); sh.text(*T(c), lab, sh.ph(3.2), align="MC", bold=True)
         sh.north(OX + P.W + 2700, OY + P.D + 600, north); sh.scalebar(OX, OY - 6200)
-        notes(sh, 17500, 18800, "FIRST FLOOR NOTES  (FFL +%d)" % (b.plinth + b.ftf), meta["ff_notes"], width_chars=62)
+        notes(sh, NX, NY, "FIRST FLOOR NOTES  (FFL +%d)" % (b.plinth + b.ftf), meta["ff_notes"], width_chars=62)
         sh.frame(sub)
     else:
         for p in polys(fp_): sh.poly([T(c) for c in p.exterior.coords[:-1]], "A-OVHD")
@@ -515,7 +522,7 @@ def build_sheets(b, meta):
         for x in sorted(set(round(c[0]) for c in cols)): sh.line(T((x, -300)), T((x, P.D + 300)), "A-GRID")
         for y_ in sorted(set(round(c[1]) for c in cols)): sh.line(T((-300, y_)), T((P.W + 300, y_)), "A-GRID")
         sh.north(OX + P.W + 2700, OY + P.D + 600, north)
-        notes(sh, 17500, 18800, "FIRST FLOOR PROVISION", meta["ff_notes"], width_chars=62)
+        notes(sh, NX, NY, "FIRST FLOOR PROVISION", meta["ff_notes"], width_chars=62)
         sh.frame(sub)
 
     # PP-04 terrace
@@ -550,15 +557,16 @@ def build_sheets(b, meta):
     rx = (fx0 + ex["mumty"][0]) / 2 if "mumty" in ex else (fx0 + fx1) / 2
     sh.text(*T((rx, (fy0 + fy1) / 2 + 800)), "ROOF SLAB · slope 1:100 to RWPs\nwaterproofing + heat-reflective tiles", sh.ph(2.0), align="MC")
     sh.north(OX + P.W + 2700, OY + P.D + 600, north)
-    notes(sh, 17500, 18800, "TERRACE NOTES", meta["terrace_notes"], width_chars=62)
+    notes(sh, NX, NY, "TERRACE NOTES", meta["terrace_notes"], width_chars=62)
     sh.frame(sub)
 
     # PP-05 furniture + area statement
     sh = base("PP-05", "FURNITURE LAYOUT + AREA STATEMENT")
-    two = b.upper is not None and P.W <= 7000
+    two = b.upper is not None and (P.W <= 7000 or A1)
     plans = [(b, T, meta["furniture"])]
     if two:
-        T0 = lambda p: (1500 + p[0], OY + p[1]); T1 = lambda p: (9300 + p[0], OY + p[1])
+        x1_ = 1500 + P.W + 2500 if A1 else 9300
+        T0 = lambda p: (1500 + p[0], OY + p[1]); T1 = lambda p: (x1_ + p[0], OY + p[1])
         plans = [(b, T0, meta["furniture"]), (b.upper, T1, meta.get("furniture_ff", []))]
     for bl, TT, furn in plans:
         draw_plot_base(sh, b, TT, road=False)
@@ -580,15 +588,16 @@ def build_sheets(b, meta):
             w, d = bl.clear_dims(r); a = bl.carpet(r); tot += a
             rows.append(((("FF " if lvl == 1 else f"L{lvl} ") if lvl else "") + r.name, f"{w:.2f} x {d:.2f}", f"{a:.1f}", f"{a * 10.764:.0f}"))
     rows.append(("TOTAL CARPET", "", f"{tot:.1f}", f"{tot * 10.764:.0f}"))
-    y = table(sh, 17500, 18800, rows, [48, 34, 22, 18], h=2.4)
+    NX5 = (1500 + 2 * P.W + 2500 + 2000) if (A1 and b.upper is not None) else NX
+    y = table(sh, NX5, NY, rows, [48, 34, 22, 18], h=2.4)
     st = meta["area"]
     rows2 = [("AREA STATEMENT", "sq ft"), ("Plot", st["plot_sqft"]), ("Ground coverage (outer face)", f"{st['covered_sqft']} ({st['coverage_pct']}%)")]
     if len(st.get("levels", [])) > 1:
         for l in st["levels"]: rows2.append((("Ground floor" if l["level"] == 0 else "First floor" if l["level"] == 1 else f"Level {l['level']}") + " built-up", l["builtup_sqft"]))
         rows2.append(("FAR (generic, check bye-laws)", st["far"]))
     rows2 += [("Built-up, enclosed (total)", st["builtup_enclosed_sqft"]), ("Carpet (approx.)", st["carpet_sqft"])]
-    table(sh, 17500, y - sh.ph(8), rows2, [70, 52], h=2.4)
-    if two: sh.north(9300 + P.W / 2, OY + P.D + 2200, north)
+    table(sh, NX5, y - sh.ph(8), rows2, [70, 52], h=2.4)
+    if two: sh.north((x1_ if A1 else 9300) + P.W / 2, OY + P.D + 2200, north)
     else: sh.north(OX + P.W + 2700, OY + P.D + 600, north)
     sh.frame(sub)
 
@@ -623,7 +632,7 @@ def build_sheets(b, meta):
         TS = lambda p: (2000 + p[0] - 1500, 3500 + p[1])
         elevation(sh, b, TS, "side", meta["style"])
         sh.text(2000, 10200, "SIDE ELEVATION (right side, seen from the side setback)", sh.ph(3.2), bold=True)
-    notes(sh, 17500, 18800, "ELEVATION NOTES", meta["elev_notes"], width_chars=62)
+    notes(sh, NX, NY, "ELEVATION NOTES", meta["elev_notes"], width_chars=62)
     sh.frame(sub)
 
     # PP-08 schedules + notes + Vastu card + checks
@@ -638,12 +647,12 @@ def build_sheets(b, meta):
     rem = meta.get("dw_remarks", {})
     for (tag, kind, w, sill, head), n in sorted(agg.items()):
         rows.append((tag, kind.upper(), w, sill, head, n, rem.get(tag, "")))
-    y = table(sh, 1500, 19000, rows, [12, 20, 16, 13, 13, 10, 78], h=2.3)
+    y = table(sh, 1500, NY + 200, rows, [12, 20, 16, 13, 13, 10, 78], h=2.3)
     y = notes(sh, 1500, y - sh.ph(8), "GENERAL NOTES", meta["general_notes"], h=2.3, width_chars=95)
     rows = [("CHECK (health + function)", "RESULT", "DETAIL")]
     for item, ok, det in b.checks(): rows.append((item, "MET" if ok else "NOT MET", det))
     table(sh, 1500, y - sh.ph(4), rows, [46, 18, 98], h=2.1, color_col=1)
-    sheets_vastu_card(sh, b, 17500, 19000, big=True)
+    sheets_vastu_card(sh, b, max(17500, NX), NY + 200, big=True)
     sh.frame(sub)
     n = len(sheets)
     for i, s_ in enumerate(sheets, 1):
