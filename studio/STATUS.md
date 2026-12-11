@@ -3,6 +3,27 @@
 ## Owner-set catalogue prices
 (none yet: store shows "DM for price" until the owner writes prices here)
 
+## Run 2026-12-11 ~11:40 IST (run 7)
+DONE
+- gn02 (made in run 6, 03:52 IST, which ended before recording): verified 6 mp4 frames with Read; it WAS already scheduled (Metricool 463137236, Wed 2026-12-23 19:00 IST, IG TRIAL_REEL + YT Short, DM SHURU) -> now recorded (record.py + tracker row).
+- ENGINE: sheets go to A1 @ 1:50 for big plots (D > 13 m or W > 11 m; notes column moves right of the plan, PP-05 shows GF + FF side by side, title block says A1); extras "car2" + "car_label" (2 cars) in sheets / reel_blender / reel_es_blender / iso_still; extras "label_pos" {room key: (x, y)} to place room names; iso_still ortho auto-fits the plot (ISO_ORTHO env override). PP-20x30-N + PP-30x40-E still build (A2).
+- PLAN 3/36: studio/plans/pp_40x60_W.py = PP-40x60-W, doctor working from home + spouse + 2 children + elderly parents. Clinic block front-left (waiting NW with own road door + clinic gate, consult, clinic WC), doctor's lockable private door from the family foyer, family main door W4 Pushpadanta through the 2-car porch (SW), study/records, elders' bed GF with attached toilet, living+dining L with pooja NE, kitchen SE + utility/back door, dog-leg stair 1000 wide (S); FF master SW over the porch + dress + toilet, study/reading, beds 3+4 (N), family lounge -> east terrace; one north wet core (4 toilets stacked). 2290 sft built-up (GF 1247 / FF 1043), coverage 58.7%, FAR 0.95. All NBC/daylight/vent/stair checks MET. Vastu 10/11 honest (centre column from the 4.5 m span). FF walls aligned to GF walls (no free columns in FF rooms).
+- DXF audited (ezdxf recover + audit 0 errors, watermark x16, title block x8, no owner name / prices). PDF 9 pages (cover with auto-fit iso still); PP-01/02/03/05/06/07/08 + cover checked with Read.
+- Drive: PP-40x60-W.pdf 1J2AGPeekaiu50YQcKr7McHdN-Xw_VmB5, PP-40x60-W.dxf 1__iI0hKEWzcTvkXqLIzcFQ_RPvTEMd_L. Previews studio/previews/PP-40x60-W_{PP-02,PP-03,iso}.jpg.
+- pp03 reel (42.0 s, -14.1 LUFS): spec studio/reels/pp03.json (REEL_ORTHO 55, REEL_TZ 1.0, ffoff 3000 for the 40x60 plot), brief pipeline/briefs/pp03.md, v/pp03.mp4 + cover, preview studio/previews/pp03_frames.jpg (12 mp4 frames + 13 preview stills checked).
+- SCHEDULED pp03 Sun 2027-01-03 19:00 IST IG REEL + YT Short (EDUCATION), Metricool 463484003, DM "CLINIC", first comment filled; record.py + tracker row.
+- Note: pip OpenEXR was missing again (reel_post needs it) -> add `pip install OpenEXR` to the setup step.
+
+NEXT (in order)
+1. pp01 measure: 24h Mon 2026-12-14 19:00, 72h Wed 12-16 19:00 -> state/pp_kpi.csv (+ gn01 trial 24h Thu 12-17 / 72h Sat 12-19); apply ANALYSER rule at each 72 h mark.
+2. es02 classical vs glass box: reel_es_blender camera auto-fit for G+1 (use the 20x30 N or 40x60 W house); slot after pp03 = Sun 2027-01-10 19:00.
+3. gn03 process (3 options -> revisions -> final DXF+PDF), TRIAL reel, Wed 2026-12-30 19:00.
+4. Plans 4..: next in ARCHITECT.md order after 30x40 E / 20x30 N / 40x60 W (remaining facings of these plots, then 20x40, 25x40, 25x50, 30x50, 30x60, 50x80).
+5. PP-30x40-E sheet polish list (run 1) + re-upload (new file, then trash the old one).
+6. Polish: pp03 road label overlaps the 40'-0" dim label in PLOT; two cars render as stacked red blocks (separate them / smaller car mesh).
+BLOCKERS
+- none.
+
 ## Run 2026-12-10 ~21:00 IST (run 5)
 DONE
 - reel_blender.py is now multi-level: FF walls (cut at FFL+REEL_WALLTOP, own 6 strips), FF floors + FF slab with stair void, FF glass (opening sill/head are ABSOLUTE above plinth), FF furniture (furniture_ff, QUEEN = bed), FF people, GF stair steps (18R from extras.stair.treads), bikes; state keys ff / ffoff (exploded lift, mm) / ffwalls / fffurn / stair. Camera target z via REEL_TZ.
