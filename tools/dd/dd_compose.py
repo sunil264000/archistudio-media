@@ -78,7 +78,9 @@ def frame(fi):
         for j, ln in enumerate(lines): d.text((x0 + 20, yy - hh / 2 + 11 + j * 42), ln, font=fl, fill=(INK if key else WHITE) + (int(255 * a),))
     # end card
     if t > END_T:
-        a = ease((t - END_T) / 0.4); fe = F(ANTON, 76)
+        a = ease((t - END_T) / 0.4); fs = 76
+        while fs > 52 and max(d.textlength(ln, font=F(ANTON, fs)) for ln in spec["end"]) > W - 180: fs -= 2  # quality 2026-12-11: end lines stay inside the card
+        fe = F(ANTON, fs)
         d.rounded_rectangle([60, 1230, W - 60, 1560], 26, fill=(10, 12, 18, int(225 * a)))
         for k, ln in enumerate(spec["end"]): tc(d, W / 2, 1255 + k * 88, ln, fe, (GOLD if k else WHITE) + (int(255 * a),))
         tc(d, W / 2, 1450, spec["next"] + "  ·  @the.arch_studio_", F(IB, 34), WHITE + (int(230 * a),))
