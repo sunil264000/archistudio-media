@@ -1,4 +1,4 @@
-# Content insights (updated 2026-12-22 16:15 IST)
+# Content insights (updated 2026-12-22 15:45 IST; Metricool numbers same as 10:45 run, koi naya data nahi)
 
 **Alert: koi naya reel Dec 13 ke baad publish nahi hua.** Metricool scheduled posts "account limit" ERROR pe ruke hain (free plan, Jan 1 tak), aur Buffer queue 0 hai. Isliye IG followers flat hain (2,085; Dec 10 pe 2,088).
 **YouTube check karo:** Dec 13–15 ko channel pe Bigg Boss / Punjabi song shorts seedha YouTube se post hue (Buffer ke through nahi). Dec 13 ke 1.6 lakh views aur 84 → 1,090 subs ka jump usi din ka hai; ab subs 978 pe gir rahe hain.

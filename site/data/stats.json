@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T10:45+05:30",
- "fetched": "2026-12-22T16:12+05:30",
+ "updated": "2026-12-22T15:42+05:30",
+ "fetched": "2026-12-22T15:45+05:30",
  "kpis": {
   "ig_followers": 2085.0,
   "ig_net": 36.0,
@@ -876,7 +876,7 @@
   "Weak hook: Ye 3 baatein sab maante hain... Sab galat lost 86% in the first 3 s. Open future reels with a question plus a number.",
   "Architecture Explained gets the most saves per view (1.53%). Give it the next free slot."
  ],
- "insights_md": "# Content insights (updated 2026-12-22 16:15 IST)\n\n**Alert: koi naya reel Dec 13 ke baad publish nahi hua.** Metricool scheduled posts \"account limit\" ERROR pe ruke hain (free plan, Jan 1 tak), aur Buffer queue 0 hai. Isliye IG followers flat hain (2,085; Dec 10 pe 2,088).\n**YouTube check karo:** Dec 13–15 ko channel pe Bigg Boss / Punjabi song shorts seedha YouTube se post hue (Buffer ke through nahi). Dec 13 ke 1.6 lakh views aur 84 → 1,090 subs ka jump usi din ka hai; ab subs 978 pe gir rahe hain.\nAccount average (26 IG reels): 760 views, save rate 0.52%, avg watch 6.7 s, skip rate 66%.\nTop 3 (score): Beam gehra kyun (ae02, 1,817 views, save 2.15%), Balcony steel (ae03, 2,246 views, save 1.16%), Load path (ae01, 1,238 views, save 1.29%). Teeno Architecture Explained, teeno \"kyun?\" question hook ke saath ek structural galti/raaz; saves account average se 2–4x.\nChandigarh Decoded watch time sabse lamba (avg 14 s vs 6.7 s; Sector 13 skip sirf 35.6%), par saves kam (0.22%): log dekhte hain, save nahi karte. Mystery hooks (\"13 kahan gaya?\") sabse kam skip.\nBottom 2: \"Sardi ki ye 1 galti\" (201 views, 0 saves) aur Quiz Ep 05 (144 views, skip 85%). Myth vs Fact ka \"Ye 3 baatein sab maante hain...\" hook 82–86% skip karta hai: generic opening, koi number/visual nahi.\nQuizzes avg 282 views; pehle 3 s mein board dikhta hai, sawaal nahi.\nNext banao: structural \"kyun\" reels (Chajja steel upar kyun, Fallingwater cantilever), aur Chandigarh mystery hooks (Governor Palace jo bana hi nahi, station door kyun). Tracker mein ye ideas upar kiye gaye.\nMyth vs Fact ka opening badlo: pehle line mein specific myth + number (jaise \"Column mein 10 mm ke 4 sariye? Galat.\").\nElevenLabs: sirf 372 characters bache, reset ~Jan 8. Tab tak silent formats (quiz, dd, db).\n",
+ "insights_md": "# Content insights (updated 2026-12-22 15:45 IST; Metricool numbers same as 10:45 run, koi naya data nahi)\n\n**Alert: koi naya reel Dec 13 ke baad publish nahi hua.** Metricool scheduled posts \"account limit\" ERROR pe ruke hain (free plan, Jan 1 tak), aur Buffer queue 0 hai. Isliye IG followers flat hain (2,085; Dec 10 pe 2,088).\n**YouTube check karo:** Dec 13–15 ko channel pe Bigg Boss / Punjabi song shorts seedha YouTube se post hue (Buffer ke through nahi). Dec 13 ke 1.6 lakh views aur 84 → 1,090 subs ka jump usi din ka hai; ab subs 978 pe gir rahe hain.\nAccount average (26 IG reels): 760 views, save rate 0.52%, avg watch 6.7 s, skip rate 66%.\nTop 3 (score): Beam gehra kyun (ae02, 1,817 views, save 2.15%), Balcony steel (ae03, 2,246 views, save 1.16%), Load path (ae01, 1,238 views, save 1.29%). Teeno Architecture Explained, teeno \"kyun?\" question hook ke saath ek structural galti/raaz; saves account average se 2–4x.\nChandigarh Decoded watch time sabse lamba (avg 14 s vs 6.7 s; Sector 13 skip sirf 35.6%), par saves kam (0.22%): log dekhte hain, save nahi karte. Mystery hooks (\"13 kahan gaya?\") sabse kam skip.\nBottom 2: \"Sardi ki ye 1 galti\" (201 views, 0 saves) aur Quiz Ep 05 (144 views, skip 85%). Myth vs Fact ka \"Ye 3 baatein sab maante hain...\" hook 82–86% skip karta hai: generic opening, koi number/visual nahi.\nQuizzes avg 282 views; pehle 3 s mein board dikhta hai, sawaal nahi.\nNext banao: structural \"kyun\" reels (Chajja steel upar kyun, Fallingwater cantilever), aur Chandigarh mystery hooks (Governor Palace jo bana hi nahi, station door kyun). Tracker mein ye ideas upar kiye gaye.\nMyth vs Fact ka opening badlo: pehle line mein specific myth + number (jaise \"Column mein 10 mm ke 4 sariye? Galat.\").\nElevenLabs: sirf 372 characters bache, reset ~Jan 8. Tab tak silent formats (quiz, dd, db).\n",
  "milestones": [
   [
    "yt_subs:100",
@@ -920,27 +920,6 @@
   ]
  ],
  "upcoming": [
-  {
-   "id": "dd08",
-   "series": "Detail Decoded",
-   "title": "Plinth beam: ghar ki kamarbandh",
-   "when": "2026-12-22 12:00",
-   "scheduler": "Metricool"
-  },
-  {
-   "id": "promo04",
-   "series": "Bundle Promo",
-   "title": "60 CAD blocks + furniture plan + sets",
-   "when": "2026-12-22 13:00",
-   "scheduler": "Metricool"
-  },
-  {
-   "id": "q15",
-   "series": "Archi Quiz",
-   "title": "Roofs & Rain",
-   "when": "2026-12-22 14:00",
-   "scheduler": "Buffer"
-  },
   {
    "id": "db09",
    "series": "Drawing Basics",
@@ -1002,6 +981,27 @@
    "series": "Detail Decoded",
    "title": "Cavity wall: do deewar, beech mein hawa",
    "when": "2026-12-24 12:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "q17",
+   "series": "Archi Quiz",
+   "title": "Chandigarh Planning",
+   "when": "2026-12-24 14:00",
+   "scheduler": "Buffer"
+  },
+  {
+   "id": "db11",
+   "series": "Drawing Basics",
+   "title": "Wall section kaise padhein",
+   "when": "2026-12-24 17:00",
+   "scheduler": "Metricool"
+  },
+  {
+   "id": "mf15",
+   "series": "Myth vs Fact",
+   "title": "Tiles aur flooring ke 3 myths",
+   "when": "2026-12-24 18:00",
    "scheduler": "Metricool"
   }
  ],
@@ -1080,14 +1080,14 @@
   }
  ],
  "runlog": [
+  "2026-12-22 10:45 IST · analytics task (scheduled cloud run) · analytics 12-22: IG 2085, YT 978 subs, 43 milestones; ALERT no posts since Dec 13 (Metricool limit, Buffer 0), off-topic shorts on YT; 8 ideas moved up",
   "2026-12-11 22:32 IST · newseries [newseries] · newseries run 10: made b3011 Kanchanjunga (new kanchanjunga model; ArchEyes/ArchDaily/Archnet/De Gruyter/CTBUH; QA 2 framing rounds (top cropped -> r 145), text stroke added, 5 video frames; -15.4 LUFS/-1.5 dBTP) + p3d11 Farnsworth House simplified (Wikipedia/ArchEyes/NPS; new p3d lift/glass/glass_alpha; QA 3 rounds, fixed step text 3.0 m, column filling frame, lift shot; -14.9 LUFS/-1.3 dBTP); scheduled b3011 Dec 20 10:30 (464215561), p3d11 Dec 20 15:30 (464215613); feed synced; runway b30 9d / p3d 9d",
   "2026-12-11 22:09 IST · worker · worker: 3 silent db (db24-26) Jan 6-8; EL 885 till Jan 8; feed synced; Metricool account-limit ERROR on q06b/ae04/vs02 today",
   "2026-12-11 22:20 IST · worker · made 3 (db 3 SILENT: db24 Kitchen plan, db25 Toilet plan, db26 Staircase plan; cd 0 / ae 0 voiced: EL 885 < 1500 reserve, reset Jan 8) · scheduled 3 (db24 Jan 6 17:00 464175075, db25 Jan 7 464179879, db26 Jan 8 464184524) · QA: 2 rounds stills per reel (fixed triangle labels on lines, wall-touching dims, swing label on arc, step profile over text) + 5 video frames each, -14.9/-15.0/-14.9 LUFS, <= -2.0 dBTP, 27.6 s · EL chars left 885 · total reels 244 · runway cd 31 d / db 28 d / ae 23 d · feed synced (22 matched) · ALERT Metricool 'account limit' ERROR on q06b 18:30, ae04 20:00, vs02 21:00 today (Sunil pushed)",
   "2026-12-11 22:03 IST · studio [studio] · studio run 10: plans 6+7 (20x30 S, 30x40 N), pp04 sched Jan 17, gn04 trial sched Jan 6, reel_gn AC layer",
   "2026-12-11 22:03 IST · studio [studio] · studio run 10: plans 6+7/36 PP-20x30-S (Vastu 8/11) + PP-30x40-N (10/11) -> Drive; pp04 20x30 W reel scheduled Sun Jan 17 19:00 (464168788, DM DHOOP); reel_gn per-layer services + AC layer; gn04 X-ray trial reel Wed Jan 6 19:00 (464172959, DM XRAY). Next: pp01 KPIs Dec 14/16, plans 30x40 W/S",
   "2026-12-11 21:54 IST · growth [growth] · growth: made+scheduled vs11 Seelan/DPC swing (Dec 20 21:00, 464160394; NSW Heritage + BRE DG245 + BMTPC HBD 12 + IS 3067; QA 2 rounds stills (bottom lines on chips, unsourced '10 saal' removed) + 6 video frames, -15.2 LUFS / -1.7 dBTP, 17.4 s), promo05 room-size cheat sheet (Fri Dec 25 13:00, 464160770; -14.9 LUFS), trial q12b new surprise hook_b (Dec 17 18:30, 464162852; 96 kHz loudness fix -16.5 LUFS / -3.9 dBTP); analytics pull 4 (Metricool unchanged: IG 2080, YT 58, AE03 2077 views best, vs01 skip 44.2%); GROWTH 10 already updated today; swings to Dec 20, promos to Dec 25, trials to Dec 17; feed synced (16 IG); long-form ~Dec 26; no comment connector",
-  "2026-12-11 21:50 IST · visual [visual] · visual: made mf30 Lakdi ke 3 myths (AWC Fire Performance + TR10 + EN 1995-1-2 char 30-50 mm/h range; OSU EM 8600 + Missouri S&T FSP ~30%; CTBUH + Dezeen Ascent 86.6 m/25 storeys; QA 2 rounds stills (fixed 4-line fact box) + 5 video frames; -14.9 LUFS / -1.5 dBTP, 27.6 s) + dd24 Beam-column joint (IS 13920:1993 Cl 3.4/6.2.5/6.3.5/7.4.6/8.1 + NICEE EQ Tips 19/20; beam 2d hoop spacing dropped (1993 vs 2016 differ); QA 3 framing tests, re-rendered after cage touched label column + hook; 5+5 video frames; limiter chain fix -> -14.5 LUFS / -2.3 dBTP, 16.8 s); scheduled dd24 Jan 7 12:00 (464157079), mf30 Jan 8 18:00 (464135671); feed synced (16 IG); runway dd 27d / mf 27d",
-  "2026-12-11 18:37 IST · visual [visual] · visual: made mf29 Bijli girne ke 3 myths (NWS/NOAA + LPI + IS/IEC 62305-3; Empire State exact count dropped; QA 2 rounds stills (earth pit under FACT box moved up, text off bolt, myth 3 shortened) + 4 video frames; -14.9 LUFS / -1.4 dBTP, 27.6 s) + dd23 Shear wall (IS 13920:1993 Cl 9.1.2/9.1.4/9.1.5/9.4.1 + NICEE EQ Tip 23 + 2016 summary; QA 2 framing tests (first cut cropped left) + 5 video frames + full-res crop; -14.7 LUFS / -1.1 dBTP, 16.8 s); scheduled dd23 Jan 6 12:00 (463901359), mf29 Jan 7 18:00 (463887399); dd24-26 ideas added; feed synced (16 IG); runway dd 26d / mf 27d"
+  "2026-12-11 21:50 IST · visual [visual] · visual: made mf30 Lakdi ke 3 myths (AWC Fire Performance + TR10 + EN 1995-1-2 char 30-50 mm/h range; OSU EM 8600 + Missouri S&T FSP ~30%; CTBUH + Dezeen Ascent 86.6 m/25 storeys; QA 2 rounds stills (fixed 4-line fact box) + 5 video frames; -14.9 LUFS / -1.5 dBTP, 27.6 s) + dd24 Beam-column joint (IS 13920:1993 Cl 3.4/6.2.5/6.3.5/7.4.6/8.1 + NICEE EQ Tips 19/20; beam 2d hoop spacing dropped (1993 vs 2016 differ); QA 3 framing tests, re-rendered after cage touched label column + hook; 5+5 video frames; limiter chain fix -> -14.5 LUFS / -2.3 dBTP, 16.8 s); scheduled dd24 Jan 7 12:00 (464157079), mf30 Jan 8 18:00 (464135671); feed synced (16 IG); runway dd 27d / mf 27d"
  ],
  "new_milestones": [
   "YouTube subscribers crossed 100! (now 978)",
