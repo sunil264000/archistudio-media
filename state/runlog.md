@@ -130,3 +130,4 @@
 - 2026-12-22 10:45 IST · analytics task (scheduled cloud run) · analytics 12-22: IG 2085, YT 978 subs, 43 milestones; ALERT no posts since Dec 13 (Metricool limit, Buffer 0), off-topic shorts on YT; 8 ideas moved up
 - 2026-12-22 15:42 IST · analytics task · analytics 12-22 15:45: IG 2085, YT 978, data unchanged since morning, 0 milestones; still no posts since Dec 13 (Metricool limit, Buffer 0)
 - 2026-12-22 22:42 IST · analytics task · analytics 12-22 22:45: IG 2085, YT 978, data unchanged, 0 milestones; still no posts since Dec 13 (Metricool limit, Buffer 0)
+- 2026-12-23 06:48 IST · daily autopilot (scheduled cloud run) · daily: 6 parked Buffer drafts scheduled Dec 23-26 (IG 6, YT 4); Buffer upload_asset needs reconnect; 10 Metricool rows blocked; EL 372 till Jan 8
