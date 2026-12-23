@@ -637,3 +637,10 @@ Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lan
 - Cadence (owner approved "3-4 best reels a day"): IG 3-4/day, YT 2/day (the 2 strongest of the IG day). Slots IST: 09:00 Chandigarh Decoded · 12:00/13:00 secondary (b30 / dd / p3d / promo, alternate) · 18:00 share-reel (mf / vs Ghar ka Sach / ae) · 19:00 Studio (pp Sunday, es/gn per studio/PLAN.md) or 21:00 viral swing. Quizzes: max 2/week (they underperform: 72-81% 3-s skip).
 - Media: upload_asset with the Metricool static media URL (static.metricool.com/... mp4) or raw.githubusercontent URL; then create_post customScheduled with the caption/title from the Metricool post (YT categoryId "27", madeForKids false, type short).
 - After queuing: record in state/publish_log.json, then set the Metricool copy to draft (updateScheduledPost with draft true, everything else unchanged) so it can never double-publish when Metricool's limit resets on Jan 1. Before 2026-12-31 every Metricool post dated 2027-01-01 or later must be draft (publisher does this in batches) — EXCEPT never touch the "HOSTING COPY - do not publish" drafts (already drafts, leave them).
+
+## Status 2026-12-23 daily autopilot (~06:45-07:00 IST)
+- Buffer was EMPTY (0 scheduled) and nothing published since Dec 13. **Buffer `upload_asset` now fails: "connector requires additional permissions" -> owner must reconnect Buffer in Claude connector settings.** Until then new media can't reach Buffer.
+- Workaround used: re-scheduled the parked Buffer drafts (media already attached) with `edit_post` (mode customScheduled, saveToDraft false) + ElevenLabs credit line appended: cd08 Dec 23 09:00 (IG+YT), q17 Dec 23 14:00 (IG), ae06 Dec 23 18:00 (IG; YT Dec 26 18:00), cd09 Dec 24 09:00 (IG+YT), q15 Dec 24 14:00 (IG), cd10 Dec 25 09:00 (IG+YT). Still parked: q09, q11, q13, ae07.
+- **Buffer free YouTube limit is now 1 post/day** (error on a 2nd YT post the same day), not 2.
+- dd09-11, db10-12, mf14-16, ae08 (Metricool Dec 23-25) marked `blocked` in the tracker: Metricool will ERROR (limit), re-queue via Buffer after reconnect.
+- EL 372 chars left (reset 2027-01-08 15:45 IST): no voice this run.

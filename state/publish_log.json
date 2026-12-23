@@ -1,10 +1,65 @@
 {
-  "note": "Buffer publisher log. key = reel id; value = {buffer_ig, buffer_yt, due_ist, metricool_id, metricool_uuid, source_media}",
-  "queued": {
-    "cd05": {"buffer_ig": "6b1c2bafa005c256b600d90b", "buffer_yt": "6b1c2bb02db604a5088fa7e8", "due_ist": "2026-12-12 09:00", "metricool_id": 461070719},
-    "mf03": {"buffer_ig": "6b1c2bb08f298016c650c148", "buffer_yt": "6b1c2bb0493a6639d484aea5", "due_ist": "2026-12-12 18:00", "metricool_id": 461395473},
-    "vs02": {"buffer_ig": "6b1c2bb1493a6639d484aea6", "buffer_yt": "6b1c2bc9f0acc85badd18a34", "due_ist": "2026-12-12 21:00 (YT 2026-12-13 12:00)", "metricool_id": 461538936},
-    "pp01": {"buffer_ig": "6b1c2bc8f0acc85badd18a32", "buffer_yt": "6b1c2bc9b64bd9c0f1d6ab4b", "due_ist": "2026-12-13 19:00", "metricool_id": 461787863}
+ "note": "Buffer publisher log. key = reel id; value = {buffer_ig, buffer_yt, due_ist, metricool_id, metricool_uuid, source_media}",
+ "queued": {
+  "cd05": {
+   "buffer_ig": "6b1c2bafa005c256b600d90b",
+   "buffer_yt": "6b1c2bb02db604a5088fa7e8",
+   "due_ist": "2026-12-12 09:00",
+   "metricool_id": 461070719
   },
-  "buffer_drafts_parked": ["q09","q11","q13","q15","q17","cd08","cd09","cd10","ae06","ae07 (old Dec-8 captions; reuse only after re-captioning)"]
+  "mf03": {
+   "buffer_ig": "6b1c2bb08f298016c650c148",
+   "buffer_yt": "6b1c2bb0493a6639d484aea5",
+   "due_ist": "2026-12-12 18:00",
+   "metricool_id": 461395473
+  },
+  "vs02": {
+   "buffer_ig": "6b1c2bb1493a6639d484aea6",
+   "buffer_yt": "6b1c2bc9f0acc85badd18a34",
+   "due_ist": "2026-12-12 21:00 (YT 2026-12-13 12:00)",
+   "metricool_id": 461538936
+  },
+  "pp01": {
+   "buffer_ig": "6b1c2bc8f0acc85badd18a32",
+   "buffer_yt": "6b1c2bc9b64bd9c0f1d6ab4b",
+   "due_ist": "2026-12-13 19:00",
+   "metricool_id": 461787863
+  },
+  "cd08": {
+   "due_ist": "2026-12-23 09:00",
+   "buffer": "IG 6b1799afe9a01f6c1ca2823e + YT 6b1799af7206e7ff62092abd",
+   "source": "parked draft"
+  },
+  "q17": {
+   "due_ist": "2026-12-23 14:00",
+   "buffer": "IG only 6b1799e1a28b87b0a41a8b26 (YT 1/day limit)",
+   "source": "parked draft"
+  },
+  "ae06": {
+   "due_ist": "2026-12-23 18:00",
+   "buffer": "IG 6b1799b27206e7ff62092cef; YT 6b1799b3ee2d0d48821490bc on 2026-12-26 18:00 (YT 1/day limit)",
+   "source": "parked draft"
+  },
+  "cd09": {
+   "due_ist": "2026-12-24 09:00",
+   "buffer": "IG 6b1799b5e9a01f6c1ca28539 + YT 6b1799ddeec48920d0ebc846",
+   "source": "parked draft"
+  },
+  "q15": {
+   "due_ist": "2026-12-24 14:00",
+   "buffer": "IG only 6b1799de94f7f1d40f73280d",
+   "source": "parked draft"
+  },
+  "cd10": {
+   "due_ist": "2026-12-25 09:00",
+   "buffer": "IG 6b1799e3eec48920d0ebcbf2 + YT 6b1799e4ee2d0d488214a787",
+   "source": "parked draft"
+  }
+ },
+ "buffer_drafts_parked": [
+  "q09",
+  "q11",
+  "q13",
+  "ae07 (old Dec-8 captions; reuse only after re-captioning)"
+ ]
 }
