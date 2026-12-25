@@ -134,7 +134,7 @@
    "ax": 0.07,
    "ay": 0.0,
    "az": 0.6,
-   "mat": "granite",
+   "mat": "gravel",
    "key": true
   },
   {
@@ -201,7 +201,7 @@
    "ax": 0.6,
    "ay": 0.0,
    "az": 1.2,
-   "mat": "soil"
+   "mat": "soil_brown"
   }
  ],
  "sources": [

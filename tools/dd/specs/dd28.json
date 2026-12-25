@@ -1,0 +1,389 @@
+{
+ "id": "dd28",
+ "ep": 28,
+ "engine": "studio",
+ "slow": 0.5,
+ "min_dur": 15.0,
+ "bevel": 0.003,
+ "title": [
+  "RECHARGE PIT:",
+  "BAARISH WAPAS ZAMEEN MEIN"
+ ],
+ "hook": "Chhat ka paani naali mein? Zameen mein bhejo",
+ "end": [
+  "Boulder, gravel, sand:",
+  "paani saaf hoke neeche"
+ ],
+ "next": "Next: Filler slab",
+ "comment": "Tumhare ghar mein rainwater harvesting hai? Haan / Nahi likho 👇",
+ "len_x": 2.6,
+ "ground_z": -1.62,
+ "cam_z": -0.45,
+ "cam_r": 7.3,
+ "lens": 34,
+ "shift_x": 0.122,
+ "shift_y": -0.02,
+ "cam_a": [
+  -108,
+  -80
+ ],
+ "cam_h": [
+  1.9,
+  2.9
+ ],
+ "layers": [
+  {
+   "name": "soil",
+   "label": "Gaddha: 1-2 m chauda, 2-3 m gehra",
+   "why": "Chhat 100 sq m tak ho to aisa pit chalta hai",
+   "parts": [
+    [
+     -0.92,
+     -0.48,
+     0.0,
+     0.95,
+     -1.62,
+     0.0
+    ],
+    [
+     0.42,
+     0.86,
+     0.0,
+     0.95,
+     -1.62,
+     0.0
+    ],
+    [
+     -0.48,
+     0.42,
+     0.62,
+     0.95,
+     -1.62,
+     0.0
+    ],
+    [
+     -0.48,
+     0.42,
+     0.0,
+     0.62,
+     -1.62,
+     -1.3
+    ]
+   ],
+   "x": [
+    -0.92,
+    0.86
+   ],
+   "y": [
+    0,
+    0.95
+   ],
+   "z": [
+    -1.62,
+    0.0
+   ],
+   "ax": 0.64,
+   "ay": 0.0,
+   "az": -1.4,
+   "mat": "soil_brown"
+  },
+  {
+   "name": "boulder",
+   "label": "Boulders: 5-20 cm",
+   "why": "Sabse neeche: bade gap se paani jaldi utarta hai",
+   "stones": {
+    "box": [
+     -0.48,
+     0.42,
+     0.0,
+     0.62,
+     -1.3,
+     -0.86
+    ],
+    "r": [
+     0.065,
+     0.105
+    ],
+    "seed": 4,
+    "fill": 9000
+   },
+   "x": [
+    -0.48,
+    0.42
+   ],
+   "y": [
+    0,
+    0.62
+   ],
+   "z": [
+    -1.3,
+    -0.86
+   ],
+   "ax": 0.3,
+   "ay": 0.0,
+   "az": -1.08,
+   "mat": "boulder"
+  },
+  {
+   "name": "gravel",
+   "label": "Gravel: beech ki layer",
+   "why": "Sand ko neeche girne se rokta hai",
+   "stones": {
+    "box": [
+     -0.48,
+     0.42,
+     0.0,
+     0.62,
+     -0.89,
+     -0.6
+    ],
+    "r": [
+     0.026,
+     0.04
+    ],
+    "seed": 9,
+    "fill": 26000
+   },
+   "x": [
+    -0.48,
+    0.42
+   ],
+   "y": [
+    0,
+    0.62
+   ],
+   "z": [
+    -0.89,
+    -0.6
+   ],
+   "ax": 0.3,
+   "ay": 0.0,
+   "az": -0.74,
+   "mat": "pebble"
+  },
+  {
+   "name": "sand",
+   "label": "Coarse sand: 1.5-2 mm",
+   "why": "Mitti yahin ruk jaati hai, upar se saaf kar lo",
+   "parts": [
+    [
+     -0.478,
+     0.418,
+     0.0,
+     0.618,
+     -0.615,
+     -0.36
+    ]
+   ],
+   "x": [
+    -0.48,
+    0.42
+   ],
+   "y": [
+    0,
+    0.62
+   ],
+   "z": [
+    -0.615,
+    -0.36
+   ],
+   "ax": 0.3,
+   "ay": 0.0,
+   "az": -0.48,
+   "mat": "sand",
+   "key": true
+  },
+  {
+   "name": "curb",
+   "label": "Upar eent ki lining",
+   "why": "Kinare ki mitti pit mein nahi girti",
+   "parts": [
+    [
+     -0.5549999999999999,
+     -0.474,
+     -0.006,
+     0.695,
+     -0.34,
+     0.09
+    ],
+    [
+     0.414,
+     0.495,
+     -0.006,
+     0.695,
+     -0.34,
+     0.09
+    ],
+    [
+     -0.474,
+     0.414,
+     0.614,
+     0.695,
+     -0.34,
+     0.09
+    ]
+   ],
+   "x": [
+    -0.5549999999999999,
+    0.495
+   ],
+   "y": [
+    0,
+    0.695
+   ],
+   "z": [
+    -0.34,
+    0.09
+   ],
+   "ax": 0.495,
+   "ay": 0.0,
+   "az": -0.1,
+   "mat": "brick"
+  },
+  {
+   "name": "cham",
+   "label": "Chamber: kachra yahin",
+   "why": "Patte aur ret pit se pehle hi ruk jaate hain",
+   "parts": [
+    [
+     -0.9,
+     -0.62,
+     0.02,
+     0.08,
+     0.0,
+     0.26
+    ],
+    [
+     -0.9,
+     -0.62,
+     0.36,
+     0.42,
+     0.0,
+     0.26
+    ],
+    [
+     -0.9,
+     -0.84,
+     0.08,
+     0.36,
+     0.0,
+     0.26
+    ],
+    [
+     -0.68,
+     -0.62,
+     0.08,
+     0.36,
+     0.0,
+     0.26
+    ]
+   ],
+   "x": [
+    -0.9,
+    -0.62
+   ],
+   "y": [
+    0.02,
+    0.42
+   ],
+   "z": [
+    0.0,
+    0.26
+   ],
+   "ax": -0.62,
+   "ay": 0.2,
+   "az": 0.22,
+   "mat": "brick"
+  },
+  {
+   "name": "pipe",
+   "label": "Chhat ka pipe + bypass",
+   "why": "Pehli baarish bahar nikaalo, wahi gandagi laati hai",
+   "cyls": [
+    [
+     -0.76,
+     0.22,
+     0.2,
+     -0.76,
+     0.22,
+     1.02,
+     0.045,
+     24
+    ],
+    [
+     -0.62,
+     0.22,
+     0.13,
+     -0.4,
+     0.22,
+     0.13,
+     0.04,
+     24
+    ],
+    [
+     -0.76,
+     0.22,
+     0.6,
+     -0.98,
+     0.22,
+     0.52,
+     0.035,
+     24
+    ]
+   ],
+   "x": [
+    -1.02,
+    -0.4
+   ],
+   "y": [
+    0.17,
+    0.27
+   ],
+   "z": [
+    0.09,
+    1.15
+   ],
+   "ax": -0.72,
+   "ay": 0.2,
+   "az": 0.85,
+   "mat": "pvc",
+   "key": true
+  },
+  {
+   "name": "water",
+   "label": "Paani zameen mein",
+   "parts": [
+    [
+     -0.474,
+     0.414,
+     0.004,
+     0.614,
+     -0.36,
+     -0.2
+    ]
+   ],
+   "x": [
+    -0.48,
+    0.42
+   ],
+   "y": [
+    0,
+    0.62
+   ],
+   "z": [
+    -0.36,
+    -0.2
+   ],
+   "ax": 0.2,
+   "ay": 0.0,
+   "az": -0.27,
+   "mat": "water",
+   "key": true
+  }
+ ],
+ "sources": [
+  "CGWB (Central Ground Water Board), Standard designs of artificial recharge structures for Delhi: boulders 5-20 cm at the bottom, gravel in the middle, coarse sand 1.5-2.0 mm at the top so that silt deposits on top and can easily be removed; by-pass arrangement before the collection chamber to reject the first showers",
+  "Vikaspedia (Government of India), Rain water harvesting techniques to augment ground water: recharge pits for buildings with a roof area of 100 sq m, generally 1 to 2 m wide and 2 to 3 m deep, back filled with boulders, gravel and coarse sand",
+  "IS 15797:2008 Roof top rainwater harvesting, guidelines (BIS)"
+ ]
+}

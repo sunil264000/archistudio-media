@@ -1,3 +1,11 @@
+> **SYSTEM PAUSED by the owner on 2026-12-25 (10:12 IST).** Do not render, schedule, post or start any lane until he says "resume".
+> The three scheduled tasks are off. New reels from that morning (dd25, dd26, mf32, mf33, db27, db28) are finished, in Drive and in `v/`, NOT scheduled.
+> To resume: dd27 and dd28 specs are ready in the new studio look (`tools/dd/make.sh dd27`, `tools/dd/make.sh dd28`).
+>
+> **Google Drive layout** (`state/drive_media.json`): one subfolder per series inside "The Arch Studio - Media", files named `<id> <title>.mp4`. The connector takes at most about 7 MB a file; bigger files (all quizzes, cd01-07, ae01-05, most b30/p3d) are not there yet, the owner decides how to move them.
+>
+> **Detail Decoded "studio" look** (from Ep 26): spec keys `engine: "studio"`, `slow: 0.5`, `min_dur: 15`, a `why` line per layer; layers can also use `cyls` (round bars, pipes) and `stones` (packed stones, mats boulder / pebble / rubble). One command: `tools/dd/make.sh ddNN`. 2D series: `tools/mf/make.sh mfNN|dbNN`; new shape `["poly", pts, line, width, fill]`.
+
 # ArchiStudio Reels Autopilot: Master File
 
 > **Read QUALITY.md first (v4, 2026-12-09): quality beats count. Every new reel must clear that checklist.**

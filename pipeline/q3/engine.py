@@ -159,7 +159,7 @@ def _fit(P, ymax=520):
     ys = []
     for pr in P:
         k = pr[0]
-        if k == "line": ys += [q[1] for q in pr[1]]
+        if k in ("line", "poly"): ys += [q[1] for q in pr[1]]
         elif k in ("rect", "hatch", "arc"): ys += [pr[1][1], pr[1][3]]
         elif k == "text": ys += [pr[1][1], pr[1][1] + pr[3]]
         elif k == "circle": ys += [pr[1][1] - pr[1][2], pr[1][1] + pr[1][2]]
@@ -172,7 +172,7 @@ def _fit(P, ymax=520):
     out = []
     for pr in P:
         k = pr[0]
-        if k == "line": out.append((k, [(x, Y(y)) for x, y in pr[1]]) + tuple(pr[2:]))
+        if k in ("line", "poly"): out.append((k, [(x, Y(y)) for x, y in pr[1]]) + tuple(pr[2:]))
         elif k in ("rect", "hatch", "arc"): b = pr[1]; out.append((k, (b[0], Y(b[1]), b[2], Y(b[3]))) + tuple(pr[2:]))
         elif k == "text": out.append((k, (pr[1][0], Y(pr[1][1]))) + tuple(pr[2:]))
         elif k == "circle": out.append((k, (pr[1][0], Y(pr[1][1]), pr[1][2])) + tuple(pr[2:]))
@@ -417,6 +417,14 @@ def draw_diagram(fr, prims, prog, ox=90, oy=470, a=1.0, sc=1.0):
                 L = math.dist(p0, p1)
                 if left <= 0: break
                 u = min(1, left / L); d.line([p0, (p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u)], fill=pr[2] + (int(255 * a),), width=max(2, int(pr[3] * sc * LW))); left -= L
+        elif kind == "poly":                                  # closed polygon: ("poly", pts, line colour, width, fill or None)
+            pts = [T(q) for q in pr[1]]
+            if len(pr) > 4 and pr[4] and k > 0.5: d.polygon(pts, fill=tuple(pr[4]) + (int(255 * a * (k - .5) * 2),))
+            pc = pts + [pts[0]]; left = sum(math.dist(p0, p1) for p0, p1 in zip(pc[:-1], pc[1:])) * k
+            for p0, p1 in zip(pc[:-1], pc[1:]):
+                L = math.dist(p0, p1)
+                if left <= 0: break
+                u = min(1, left / L) if L else 1; d.line([p0, (p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u)], fill=tuple(pr[2]) + (int(255 * a),), width=max(2, int(pr[3] * sc * LW))); left -= L
         elif kind == "hatch":
             x0, y0, x1, y1 = pr[1]
             for j in range(0, int((x1 - x0) + (y1 - y0)), 22):
@@ -431,6 +439,7 @@ def draw_diagram(fr, prims, prog, ox=90, oy=470, a=1.0, sc=1.0):
             d.arc([x0, y0, x1, y1], pr[2], pr[2] + (pr[3] - pr[2]) * k, fill=pr[4] + (int(255 * a),), width=max(2, int(pr[5] * sc * LW)))
         elif kind == "circle":
             x, y, r = pr[1]; x, y = T((x, y)); r *= k * sc
+            if len(pr) > 4 and pr[4] and k > 0.5: d.ellipse([x - r, y - r, x + r, y + r], fill=tuple(pr[4]) + (int(255 * a * (k - .5) * 2),))   # optional fill
             d.ellipse([x - r, y - r, x + r, y + r], outline=pr[2] + (int(255 * a),), width=pr[3])
         elif kind == "arrow":
             p0, p1 = T(pr[1]), T(pr[2]); p1 = (p0[0] + (p1[0] - p0[0]) * k, p0[1] + (p1[1] - p0[1]) * k)
