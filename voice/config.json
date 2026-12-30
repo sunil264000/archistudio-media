@@ -1,7 +1,14 @@
 {
  "model": "bulbul:v3",
- "voice": "",
- "audition": ["shubh", "manan", "kabir", "ishita", "shreya", "priya"],
+ "voice": "shubh",
+ "audition": [
+  "shubh",
+  "manan",
+  "kabir",
+  "ishita",
+  "shreya",
+  "priya"
+ ],
  "pace": 1.05,
  "temperature": 0.6,
  "rs_per_1000_chars": 3,

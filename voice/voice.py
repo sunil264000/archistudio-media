@@ -43,5 +43,8 @@ def main(name, voices):
     return 0
 
 if __name__ == '__main__':
-    try: sys.exit(main(os.environ.get('SCRIPT', 'sample'), os.environ.get('VOICE', '').strip()))
+    try:
+        n = os.environ.get('SCRIPT', 'sample')
+        names = sorted(f[:-4] for f in os.listdir(os.path.join(H, 'scripts')) if f.endswith('.txt') and f != 'sample.txt') if n == 'all' else [n]
+        sys.exit(max([main(x, os.environ.get('VOICE', '').strip()) for x in names] or [0]))
     except Err as e: print('::error::' + str(e)); sys.exit(1)

@@ -1,5 +1,8 @@
 name: voice
 on:
+  push:
+    branches: [main]
+    paths: ['voice/scripts/**']
   workflow_dispatch:
     inputs:
       script:
@@ -24,7 +27,7 @@ jobs:
       - run: python3 voice/voice.py
         env:
           SARVAM_KEY: ${{ secrets.SARVAM_KEY }}
-          SCRIPT: ${{ inputs.script }}
+          SCRIPT: ${{ inputs.script || 'all' }}
           VOICE: ${{ inputs.voice }}
       - name: Save the clips
         if: always()

@@ -29,11 +29,11 @@ def call(method, path, **a):
     except urllib.error.URLError as e: raise Err(f'network: {e.reason}')
 
 def pick(items, posted, now, cfg):
-    """The oldest reel that is due and not done, or None."""
+    """The reel to post now, or None: new reels from the inbox first, then the oldest."""
     done = [x for x in posted.values() if x.get('at')]
     if done and (now - max(D.datetime.fromisoformat(x['at']) for x in done)).total_seconds() < cfg['gap_minutes'] * 60: return None
     due = [x for x in items if x['id'] not in posted and D.datetime.fromisoformat(x['due']) <= now]
-    return min(due, key=lambda x: x['due']) if due else None
+    return min(due, key=lambda x: (not x.get('first'), x['due'])) if due else None
 
 def with_cta(caption, cta):
     """Adds the enquiry line before the 'Follow' line, unless the caption already asks for a comment or a DM."""

@@ -1,0 +1,34 @@
+name: intake
+on:
+  push:
+    branches: [main]
+    paths: ['inbox/*.json', 'inbox/*.mp4']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            autopost
+            inbox
+          filter: blob:none
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - id: run
+        run: python3 autopost/intake.py
+      - name: Save the result
+        if: always()
+        run: |
+          git add --sparse -A inbox autopost v
+          git diff --cached --quiet && exit 0
+          git -c user.name=archistudio-intake -c user.email=actions@users.noreply.github.com commit -m "intake: reels from the inbox"
+          for i in 1 2 3 4; do git push && exit 0; git pull --rebase; done
+          exit 1
