@@ -27,7 +27,9 @@ jobs:
       - name: Save the result
         if: always()
         run: |
-          git add --sparse -A inbox autopost v
+          git add --sparse -A inbox autopost
+          [ -d v ] && git add --sparse v
+          if git diff --cached --name-only --diff-filter=D -- v | grep -q .; then echo "::error::would delete videos, stopping"; exit 1; fi
           git diff --cached --quiet && exit 0
           git -c user.name=archistudio-intake -c user.email=actions@users.noreply.github.com commit -m "intake: reels from the inbox"
           for i in 1 2 3 4; do git push && exit 0; git pull --rebase; done
