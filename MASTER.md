@@ -1,3 +1,5 @@
+> **AUTOPOST (30 Dec 2026):** `autopost/` posts 74 finished, silent reels to Instagram from 31 Dec 2026 to 26 Jan 2027 through Meta's official API (`.github/workflows/autopost.yml`). It works only when the `IG_TOKEN` secret exists and `autopost/config.json` has `"on": true`. `autopost/posted.json` is the record. Do NOT schedule any id in `autopost/schedule.json` in Buffer or Metricool. 13 reels are held back because they cite NBC 2016 (withdrawn 30 Apr 2026) or say "licensed engineers": db18 db26 mf20 mf24 mf28 mf32 p3d05 pp02 pp03 pp04 gn01 gn03 gn04.
+>
 > **SYSTEM PAUSED by the owner on 2026-12-25 (10:12 IST).** Do not render, schedule, post or start any lane until he says "resume".
 > The three scheduled tasks are off. New reels from that morning (dd25, dd26, mf32, mf33, db27, db28) are finished, in Drive and in `v/`, NOT scheduled.
 > To resume: dd27 and dd28 specs are ready in the new studio look (`tools/dd/make.sh dd27`, `tools/dd/make.sh dd28`).

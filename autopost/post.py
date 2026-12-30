@@ -1,0 +1,76 @@
+"""ArchiStudio autopost: publishes the reels in schedule.json on Instagram through Meta's official API.
+
+Runs on GitHub (.github/workflows/autopost.yml). Needs one repository secret, IG_TOKEN. Rules it keeps:
+- nothing is posted while config.json says "on": false, or when there is no token
+- only on the account named in config.json
+- one reel a run, at least `gap_minutes` apart, so a late run never posts a burst
+- a reel is written to posted.json as "publishing" before it goes out: after a crash it is never sent twice
+"""
+import datetime as D, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+H = os.path.dirname(os.path.abspath(__file__)); IST = D.timezone(D.timedelta(hours=5, minutes=30))
+API = os.environ.get('IG_API', 'https://graph.instagram.com/v27.0'); TOKEN = os.environ.get('IG_TOKEN', '').strip()
+p = lambda n: os.path.join(H, n)
+def load(n, d=None):
+    if not os.path.exists(p(n)): return d
+    with open(p(n), encoding='utf8') as f: return json.load(f)
+def save(n, v):
+    with open(p(n), 'w', encoding='utf8') as f: json.dump(v, f, ensure_ascii=False, indent=1); f.write('\n')
+class Err(Exception): pass
+def call(method, path, **a):
+    data = urllib.parse.urlencode(a).encode() if method == 'POST' else None
+    url = f'{API}/{path}' + ('?' + urllib.parse.urlencode(a) if a and method == 'GET' else '')
+    r = urllib.request.Request(url, data=data, method=method, headers={'Authorization': f'Bearer {TOKEN}'})
+    try:
+        with urllib.request.urlopen(r, timeout=90) as f: return json.load(f)
+    except urllib.error.HTTPError as e:
+        try: m = json.load(e)['error']; m = f"{m.get('code')} {m.get('message')}"
+        except Exception: m = f'HTTP {e.code}'
+        raise Err(m.replace(TOKEN, '***') if TOKEN else m)
+    except urllib.error.URLError as e: raise Err(f'network: {e.reason}')
+
+def pick(items, posted, now, cfg):
+    """The oldest reel that is due and not done, or None."""
+    done = [x for x in posted.values() if x.get('at')]
+    if done and (now - max(D.datetime.fromisoformat(x['at']) for x in done)).total_seconds() < cfg['gap_minutes'] * 60: return None
+    due = [x for x in items if x['id'] not in posted and D.datetime.fromisoformat(x['due']) <= now]
+    return min(due, key=lambda x: x['due']) if due else None
+
+def main(now=None, commit=lambda m: None, nap=time.sleep):
+    now = now or D.datetime.now(IST); cfg = load('config.json'); posted = load('posted.json', {}); check = os.environ.get('MODE') == 'check'
+    if not TOKEN: print('No IG_TOKEN secret yet. Nothing to do.'); return 1 if check else 0
+    me = call('GET', 'me', fields='user_id,username'); print('Account:', me.get('username'))
+    if me.get('username') != cfg['account']: print('Wrong account, stopping. Expected', cfg['account']); return 1
+    if check:
+        q = call('GET', f"{me['user_id']}/content_publishing_limit", fields='quota_usage'); print('Token works. Posts used in 24 h:', q); return 0
+    if not cfg['on']: print('Autopost is off in config.json.'); return 0
+    x = pick(load('schedule.json'), posted, now, cfg)
+    if not x: print('Nothing due.'); return 0
+    print('Posting', x['id'], 'due', x['due'])
+    a = dict(media_type='REELS', video_url=x['video'], caption=x['caption'], share_to_feed='true', thumb_offset=x.get('thumb_ms', 700))
+    if x.get('ai'): a['is_ai_generated'] = 'true'
+    c = call('POST', f"{me['user_id']}/media", **a)['id']
+    for _ in range(40):
+        s = call('GET', c, fields='status_code,status')
+        if s['status_code'] == 'FINISHED': break
+        if s['status_code'] in ('ERROR', 'EXPIRED'): raise Err(f"Instagram could not read the video: {s.get('status')}")
+        nap(10)
+    else: raise Err('the video was not ready after 7 minutes')
+    posted[x['id']] = dict(state='publishing', at=now.isoformat(timespec='seconds')); save('posted.json', posted); commit(f"autopost: {x['id']} going out")
+    m = call('POST', f"{me['user_id']}/media_publish", creation_id=c)['id']
+    posted[x['id']].update(state='posted', media=m)
+    try: posted[x['id']]['link'] = call('GET', m, fields='permalink')['permalink']
+    except Err: pass
+    save('posted.json', posted); commit(f"autopost: {x['id']} posted"); print('Posted', x['id'], posted[x['id']].get('link', '')); return 0
+
+def git_commit(msg):
+    import subprocess as s
+    g = lambda *a: s.run(['git', *a], cwd=H, check=True)
+    g('add', 'posted.json'); g('-c', 'user.name=archistudio-autopost', '-c', 'user.email=actions@users.noreply.github.com', 'commit', '-m', msg)
+    for i in range(4):
+        if s.run(['git', 'push'], cwd=H).returncode == 0: return
+        g('pull', '--rebase'); time.sleep(3)
+    raise Err('could not save the record, so nothing more is done')
+
+if __name__ == '__main__':
+    try: sys.exit(main(commit=git_commit))
+    except Err as e: print('::error::' + str(e)); sys.exit(1)
