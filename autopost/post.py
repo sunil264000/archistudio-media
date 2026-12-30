@@ -35,6 +35,14 @@ def pick(items, posted, now, cfg):
     due = [x for x in items if x['id'] not in posted and D.datetime.fromisoformat(x['due']) <= now]
     return min(due, key=lambda x: x['due']) if due else None
 
+def with_cta(caption, cta):
+    """Adds the enquiry line before the 'Follow' line, unless the caption already asks for a comment or a DM."""
+    low = caption.lower()
+    if not cta or 'comment' in low or 'shuru"' in low: return caption
+    i = caption.find('Follow @')
+    out = caption[:i] + cta + '\n\n' + caption[i:] if i >= 0 else caption + '\n\n' + cta
+    return out if len(out) <= 2200 else caption
+
 def main(now=None, commit=lambda m: None, nap=time.sleep):
     now = now or D.datetime.now(IST); cfg = load('config.json'); posted = load('posted.json', {}); mode = os.environ.get('MODE'); check = mode == 'check'; dry = mode == 'dry'
     if not TOKEN: print('No IG_TOKEN secret yet. Nothing to do.'); return 1 if check else 0
@@ -47,7 +55,7 @@ def main(now=None, commit=lambda m: None, nap=time.sleep):
     x = next((i for i in items if i['id'] not in posted), None) if dry else pick(items, posted, now, cfg)
     if not x: print('Nothing due.'); return 0
     print('Test upload, will NOT be published:' if dry else 'Posting', x['id'], 'due', x['due'])
-    a = dict(media_type='REELS', video_url=x['video'], caption=x['caption'], share_to_feed='true', thumb_offset=x.get('thumb_ms', 700))
+    a = dict(media_type='REELS', video_url=x['video'], caption=with_cta(x['caption'], cfg.get('cta')), share_to_feed='true', thumb_offset=x.get('thumb_ms', 700))
     if x.get('ai'): a['is_ai_generated'] = 'true'
     c = call('POST', f"{me['user_id']}/media", **a)['id']
     for _ in range(40):
