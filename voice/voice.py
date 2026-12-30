@@ -1,0 +1,47 @@
+"""ArchiStudio voiceover: turns voice/scripts/<name>.txt (Devanagari, one sentence group per line) into WAV files with Sarvam Bulbul.
+
+Runs on GitHub (.github/workflows/voice.yml). Needs one repository secret, SARVAM_KEY. Every character costs credits, so:
+- a line that already has a WAV for the same text, voice and pace is never made again
+- a run stops before it starts if it needs more than `max_chars_per_run`
+"""
+import base64, hashlib, json, os, re, sys, urllib.error, urllib.request, wave
+H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
+KEY = os.environ.get('SARVAM_KEY', '').strip()
+class Err(Exception): pass
+
+def speak(text, voice, cfg, lang_field='language_code'):
+    body = {'text': text, lang_field: 'hi-IN', 'model': cfg['model'], 'speaker': voice, 'pace': cfg['pace'], 'temperature': cfg['temperature'], 'speech_sample_rate': 48000}
+    r = urllib.request.Request(URL, json.dumps(body).encode(), {'api-subscription-key': KEY, 'Content-Type': 'application/json'})
+    try:
+        with urllib.request.urlopen(r, timeout=120) as f: return base64.b64decode(''.join(json.load(f)['audios']))
+    except urllib.error.HTTPError as e:
+        m = e.read().decode('utf8', 'replace')[:300].replace(KEY, '***')
+        if e.code in (400, 422) and 'target_language_code' in m and lang_field == 'language_code': return speak(text, voice, cfg, 'target_language_code')
+        raise Err(f'Sarvam {e.code}: {m}')
+    except urllib.error.URLError as e: raise Err(f'network: {e.reason}')
+
+def main(name, voices):
+    if not KEY: print('::error::No SARVAM_KEY secret yet.'); return 1
+    if not re.fullmatch(r'[a-z0-9-]+', name): raise Err('bad script name')
+    cfg = json.load(open(os.path.join(H, 'config.json'), encoding='utf8'))
+    lines = [l.strip() for l in open(os.path.join(H, 'scripts', name + '.txt'), encoding='utf8') if l.strip() and not l.startswith('#')]
+    voices = cfg['audition'] if voices == 'audition' else [voices or cfg['voice']]
+    if not voices[0]: raise Err('no voice chosen yet: run with "audition" first')
+    todo = []
+    for v in voices:
+        if not re.fullmatch(r'[a-z0-9_]+', v): raise Err('bad voice name')
+        for i, t in enumerate(lines, 1):
+            h = hashlib.sha1(f"{t}|{v}|{cfg['model']}|{cfg['pace']}|{cfg['temperature']}".encode()).hexdigest()[:8]
+            p = os.path.join(H, 'out', name, f'{v}-{i:02d}-{h}.wav')
+            if not os.path.exists(p): todo.append((t, v, p))
+    n = sum(len(t) for t, _, _ in todo); print(f'{len(todo)} clips to make, {n} characters, about Rs {n * cfg["rs_per_1000_chars"] / 1000:.2f}')
+    if n > cfg['max_chars_per_run']: raise Err(f"over the limit of {cfg['max_chars_per_run']} characters for one run")
+    for t, v, p in todo:
+        a = speak(t, v, cfg); os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, 'wb') as f: f.write(a)
+        with wave.open(p) as w: print(os.path.basename(p), f'{w.getnframes() / w.getframerate():.1f} s')
+    return 0
+
+if __name__ == '__main__':
+    try: sys.exit(main(os.environ.get('SCRIPT', 'sample'), os.environ.get('VOICE', '').strip()))
+    except Err as e: print('::error::' + str(e)); sys.exit(1)

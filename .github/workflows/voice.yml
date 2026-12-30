@@ -1,0 +1,36 @@
+name: voice
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: 'file name in voice/scripts, without .txt'
+        default: sample
+      voice:
+        description: 'voice name, "audition" for all test voices, empty for the chosen one'
+        default: audition
+permissions:
+  contents: write
+concurrency:
+  group: voice
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: voice
+          filter: blob:none
+      - run: python3 voice/voice.py
+        env:
+          SARVAM_KEY: ${{ secrets.SARVAM_KEY }}
+          SCRIPT: ${{ inputs.script }}
+          VOICE: ${{ inputs.voice }}
+      - name: Save the clips
+        if: always()
+        run: |
+          git add voice/out || true
+          git diff --cached --quiet && exit 0
+          git -c user.name=archistudio-voice -c user.email=actions@users.noreply.github.com commit -m "voice clips"
+          for i in 1 2 3 4; do git push && exit 0; git pull --rebase; done
+          exit 1
