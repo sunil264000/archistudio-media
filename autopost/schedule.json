@@ -48,6 +48,18 @@
   "caption": "Chhat pe chemical lagwa liya, phir bhi leak? Pehle ye 3 myths dekho.\n\nMyth vs Fact, Ep 06: Waterproofing\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day001",
+  "due": "2027-01-01T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day001.mp4",
+  "caption": "100 din. ₹1 lakh. Sirf Instagram se. Day 1 ki kamai ₹0.\n\nSofa ka paper cutout plan ke scale par rakhiye. Entry se kitchen tak raasta khula hai?\n\nApne ghar ka naksha banwana hai toh Instagram par @the.arch_studio_ ko PLAN aur plot ka size DM karein.\n\n#gharbanana #houseplan #livingroom #3ddesign #100dayschallenge",
+  "ai": true,
+  "thumb_ms": 1167,
+  "first": true,
+  "yt_title": "Ghar ka naksha banwane se pehle sofa test | ₹1 lakh challenge Day 1",
+  "series": "Shuruaat",
+  "sources": []
+ },
+ {
   "id": "vs11",
   "due": "2027-01-02T09:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/vs11.mp4",
@@ -66,6 +78,24 @@
   "caption": "Seedhi banwane se pehle ye 3 baatein jaan lo.\n\nMyth vs Fact, Ep 07: Seedhi\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day002",
+  "due": "2027-01-02T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day002.mp4",
+  "caption": "AutoCAD mein 10 minute ka challenge. Ek kamra, 4 commands.\n\nL se line, O se offset, TR se trim, I se ready door block. Is practice file ki unit inch hai. 9 inch sirf is example ka naap hai.\n\nSave karo aur apna kamra banao.\n\nSource · Autodesk AutoCAD Help aur Shortcuts Guide\n@the.arch_studio_\n#autocad #floorplan #drafting #architecturestudents #studiolife",
+  "ai": true,
+  "thumb_ms": 1367,
+  "first": true,
+  "yt_title": "AutoCAD ke 4 shortcuts se ek kamra banao | L, O, TR, I",
+  "series": "Studio Life",
+  "sources": [
+   "https://www.autodesk.com/shortcuts/autocad",
+   "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-E8C1190C-A26C-484C-ADDD-DDF81666F69F.htm",
+   "https://help.autodesk.com/view/ACD/2026/ENU/?guid=GUID-C0E4246D-C420-42BD-A6FC-8B1852EFD005",
+   "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-B1A185EF-07C6-4C53-A76F-05ADE11F5C32.htm",
+   "https://help.autodesk.com/view/ACD/2026/ENU/index.html?guid=GUID-B840AB4A-91E2-4FEC-900A-33E40D1E1925"
+  ]
+ },
+ {
   "id": "b3004",
   "due": "2027-01-03T09:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b3004.mp4",
@@ -82,6 +112,18 @@
   "due": "2027-01-03T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf08.mp4",
   "caption": "Badi khidki matlab zyada hawa? Itna seedha nahi hai.\n\nMyth vs Fact, Ep 08: Khidki aur hawa\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "day003",
+  "due": "2027-01-03T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day003.mp4",
+  "caption": "Bed fit ho gaya. Almari khulegi?\n\nIs 3D example mein bed khiskane ke baad bhi khule palle ke sire aur bed ke beech sirf 15 cm bache. Apne plan par palla ghoomne ka ghera aur khade hone ki jagah, dono check karein.\n\nApne ghar ka naksha banwana hai? Instagram par @the.arch_studio_ ko PLAN aur plot ka size DM karein.\n\n#bedroomdesign #gharbanana #wardrobedesign #floorplan #3ddesign",
+  "ai": true,
+  "thumb_ms": 366,
+  "first": true,
+  "yt_title": "Bedroom layout ki galti | Bed fit hai, almari kaise khulegi?",
+  "series": "Naksha Doctor",
+  "sources": []
  },
  {
   "id": "db20",
