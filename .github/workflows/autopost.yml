@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'check = test the key only, nothing is posted'
+        description: 'check = test the key, dry = test upload without publishing, post = post what is due'
         type: choice
-        options: [check, post]
+        options: [check, dry, post]
         default: check
 permissions:
   contents: write

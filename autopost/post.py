@@ -36,16 +36,17 @@ def pick(items, posted, now, cfg):
     return min(due, key=lambda x: x['due']) if due else None
 
 def main(now=None, commit=lambda m: None, nap=time.sleep):
-    now = now or D.datetime.now(IST); cfg = load('config.json'); posted = load('posted.json', {}); check = os.environ.get('MODE') == 'check'
+    now = now or D.datetime.now(IST); cfg = load('config.json'); posted = load('posted.json', {}); mode = os.environ.get('MODE'); check = mode == 'check'; dry = mode == 'dry'
     if not TOKEN: print('No IG_TOKEN secret yet. Nothing to do.'); return 1 if check else 0
     me = call('GET', 'me', fields='user_id,username'); print('Account:', me.get('username'))
     if me.get('username') != cfg['account']: print('Wrong account, stopping. Expected', cfg['account']); return 1
     if check:
         q = call('GET', f"{me['user_id']}/content_publishing_limit", fields='quota_usage'); print('Token works. Posts used in 24 h:', q); return 0
-    if not cfg['on']: print('Autopost is off in config.json.'); return 0
-    x = pick(load('schedule.json'), posted, now, cfg)
+    if not cfg['on'] and not dry: print('Autopost is off in config.json.'); return 0
+    items = load('schedule.json')
+    x = next((i for i in items if i['id'] not in posted), None) if dry else pick(items, posted, now, cfg)
     if not x: print('Nothing due.'); return 0
-    print('Posting', x['id'], 'due', x['due'])
+    print('Test upload, will NOT be published:' if dry else 'Posting', x['id'], 'due', x['due'])
     a = dict(media_type='REELS', video_url=x['video'], caption=x['caption'], share_to_feed='true', thumb_offset=x.get('thumb_ms', 700))
     if x.get('ai'): a['is_ai_generated'] = 'true'
     c = call('POST', f"{me['user_id']}/media", **a)['id']
@@ -55,6 +56,7 @@ def main(now=None, commit=lambda m: None, nap=time.sleep):
         if s['status_code'] in ('ERROR', 'EXPIRED'): raise Err(f"Instagram could not read the video: {s.get('status')}")
         nap(10)
     else: raise Err('the video was not ready after 7 minutes')
+    if dry: print('Instagram accepted the video. Not published.'); return 0
     posted[x['id']] = dict(state='publishing', at=now.isoformat(timespec='seconds')); save('posted.json', posted); commit(f"autopost: {x['id']} going out")
     m = call('POST', f"{me['user_id']}/media_publish", creation_id=c)['id']
     posted[x['id']].update(state='posted', media=m)
