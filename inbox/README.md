@@ -11,6 +11,7 @@ Put a finished reel here as two files with the same name. GitHub checks it, move
  "due": "2027-01-04T20:00",
  "series": "Paisa Bachao",
  "caption": "...",
+ "yt_title": "Tiles kharidne se pehle ye test karo",
  "ai": true,
  "cover_ms": 700,
  "transcript": "the words spoken",

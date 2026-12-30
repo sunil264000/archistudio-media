@@ -29,9 +29,10 @@ def check(j, mp4, known, taken, now):
     if i in known: bad.append(f'id {i} is already used')
     cap = j.get('caption') or ''
     if not cap.strip(): bad.append('caption is empty')
+    if len(j.get('yt_title') or '') > 90: bad.append('"yt_title" is over 90 characters')
     if len(cap) > 2150: bad.append(f'caption is {len(cap)} characters, limit 2150')
     if len(re.findall(r'#\w+', cap)) > 8: bad.append('more than 8 hashtags')
-    text = cap + '\n' + str(j.get('transcript', '')) + '\n' + str(j.get('screen_text', ''))
+    text = cap + '\n' + str(j.get('yt_title', '')) + '\n' + str(j.get('transcript', '')) + '\n' + str(j.get('screen_text', ''))
     bad += ['text ' + m for r, m in BANNED if re.search(r, text, re.I)]
     if not j.get('transcript') and not j.get('screen_text'): bad.append('give "transcript" (voice) or "screen_text" (words on screen)')
     if not isinstance(j.get('ai'), bool): bad.append('"ai" must be true or false (true for an AI voice or AI pictures)')
@@ -80,7 +81,7 @@ def main(now=None):
         if stem not in known and subprocess.run(['git', 'ls-files', f'v/{stem}.mp4'], cwd=R, capture_output=True, text=True).stdout.strip(): bad.append(f'v/{stem}.mp4 exists, choose another id')
         if bad: fail += 1; out.append(f'- **{stem}: NOT scheduled.** ' + '; '.join(bad)); continue
         os.makedirs(v, exist_ok=True); shutil.move(mp4, os.path.join(v, stem + '.mp4')); os.remove(jp)
-        sch.append(dict(id=stem, due=due.isoformat(), video=RAW + stem + '.mp4', caption=j['caption'], ai=j['ai'], thumb_ms=j.get('cover_ms', 700), first=True, series=j.get('series', ''), sources=j.get('sources', [])))
+        sch.append(dict(id=stem, due=due.isoformat(), video=RAW + stem + '.mp4', caption=j['caption'], ai=j['ai'], thumb_ms=j.get('cover_ms', 700), first=True, yt_title=j.get('yt_title', ''), series=j.get('series', ''), sources=j.get('sources', [])))
         known.add(stem); out.append(f'- {stem}: scheduled for {due:%d %b %Y, %H:%M}. ' + '; '.join(note))
     if out:
         sch.sort(key=lambda x: x['due'])

@@ -37,3 +37,9 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           MODE: ${{ inputs.mode }}
+      - name: YouTube
+        if: always()
+        run: python3 autopost/youtube.py
+        env:
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          MODE: ${{ inputs.mode }}
