@@ -12,6 +12,10 @@ on:
     - cron: '13 13 * * *'
     - cron: '33,53 14 * * *'
     - cron: '13 15 * * *'
+  # GitHub's schedule is unreliable; the real clock is autopost/timer/worker.js. Other runs in this repo also give it a push.
+  workflow_run:
+    workflows: [voice, intake]
+    types: [completed]
   workflow_dispatch:
     inputs:
       mode:
@@ -37,9 +41,11 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           MODE: ${{ inputs.mode }}
+          EVENT: ${{ github.event_name }}
       - name: YouTube
         if: always()
         run: python3 autopost/youtube.py
         env:
           BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
           MODE: ${{ inputs.mode }}
+          EVENT: ${{ github.event_name }}

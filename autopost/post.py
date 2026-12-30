@@ -50,6 +50,7 @@ def main(now=None, commit=lambda m: None, nap=time.sleep):
     if me.get('username') != cfg['account']: print('Wrong account, stopping. Expected', cfg['account']); return 1
     if check:
         q = call('GET', f"{me['user_id']}/content_publishing_limit", fields='quota_usage'); print('Token works. Posts used in 24 h:', q); return 0
+    if os.environ.get('EVENT') in ('schedule', 'workflow_run') and not 8 <= now.hour < 23: print('Night time, a late start posts nothing.'); return 0
     if not cfg['on'] and not dry: print('Autopost is off in config.json.'); return 0
     items = load('schedule.json')
     x = next((i for i in items if i['id'] not in posted), None) if dry else pick(items, posted, now, cfg)
