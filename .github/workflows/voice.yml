@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       script:
-        description: 'script name without .txt, or check-eleven for a read-only ElevenLabs voice check'
+        description: 'script name without .txt, check-eleven for a free look at the ElevenLabs keys, or sounds for the effects'
         default: sample
       voice:
         description: 'voice name, "audition" for all test voices, empty for the chosen one'
@@ -122,7 +122,7 @@ jobs:
       - name: Save the clips
         if: always()
         run: |
-          git add voice/out voice/config.json || true
+          git add voice/out voice/made.json || true
           git diff --cached --quiet && exit 0
           git -c user.name=archistudio-voice -c user.email=actions@users.noreply.github.com commit -m "voice clips"
           for i in 1 2 3 4; do git push && exit 0; git pull --rebase; done

@@ -1,0 +1,94 @@
+{
+ "model": "eleven_text_to_sound_v3",
+ "credits_per_second": 40,
+ "keep_for_voices": 9000,
+ "max_credits_per_run": 1500,
+ "sounds": [
+  {
+   "id": "chai_pour",
+   "seconds": 3,
+   "prompt": "Hot tea poured slowly from a small steel kettle into a glass, close, intimate, no music"
+  },
+  {
+   "id": "glass_clink",
+   "seconds": 1,
+   "prompt": "Two small thick tea glasses touching softly once, close, outdoor night"
+  },
+  {
+   "id": "paper_open",
+   "seconds": 3,
+   "prompt": "Large drawing sheet unrolled slowly on a wooden bench, crisp paper, close"
+  },
+  {
+   "id": "pencil",
+   "seconds": 2.5,
+   "prompt": "Soft pencil drawing one long line on thick paper, close, dry, calm"
+  },
+  {
+   "id": "steps",
+   "seconds": 4,
+   "prompt": "Leather sandals walking slowly on a stone pavement, a few steps, outdoor night, going away"
+  },
+  {
+   "id": "night",
+   "seconds": 20,
+   "loop": true,
+   "prompt": "Quiet Indian summer night under a neem tree, soft crickets, gentle leaves, very far city, calm, no music, no voices"
+  },
+  {
+   "id": "paper_crumple",
+   "seconds": 2,
+   "prompt": "A sheet of paper crumpled by hand slowly and dropped on the floor"
+  },
+  {
+   "id": "brick",
+   "seconds": 2,
+   "prompt": "A mason taps a clay brick into place with a trowel handle, two soft taps, courtyard"
+  },
+  {
+   "id": "door",
+   "seconds": 3,
+   "prompt": "Old wooden Indian door opens slowly with a gentle creak and an iron latch"
+  },
+  {
+   "id": "rain",
+   "seconds": 20,
+   "loop": true,
+   "prompt": "Soft steady rain in an open courtyard, drops on stone and a tin edge, calm, no thunder, no music"
+  },
+  {
+   "id": "studio_1994",
+   "seconds": 20,
+   "loop": true,
+   "prompt": "Quiet drawing studio at night, old ceiling fan turning slowly, faint wall clock, soft rain outside a window, no voices"
+  },
+  {
+   "id": "match_lamp",
+   "seconds": 2,
+   "prompt": "A match strikes and a small flame settles, close, quiet"
+  },
+  {
+   "id": "kitchen",
+   "seconds": 20,
+   "loop": true,
+   "prompt": "Early morning Indian kitchen, gentle simmer, distant birds, soft steel sound once, calm, no voices, no music"
+  },
+  {
+   "id": "kite",
+   "seconds": 3,
+   "prompt": "Paper kite fluttering in the wind, string humming, close, short"
+  },
+  {
+   "id": "site",
+   "seconds": 18,
+   "loop": true,
+   "prompt": "Small house construction site from a distance, soft trowel, birds, light wind, calm, no voices"
+  },
+  {
+   "id": "fire",
+   "seconds": 15,
+   "loop": true,
+   "prompt": "Small bonfire at night, soft crackle, warm, close, no voices"
+  }
+ ]
+}

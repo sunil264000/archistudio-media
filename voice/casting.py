@@ -1,6 +1,7 @@
 """Shared, credential-free line parsing and filenames for Actions and the studio."""
 import hashlib
 import json
+import os
 import re
 
 
@@ -11,11 +12,28 @@ def spoken(text):
     return re.sub(r'\s+', ' ', TAG.sub('', text)).strip()
 
 
-def tier(raw, cfg, name):
-    """'eleven' or 'sarvam' for a whole script. '# voice: eleven' or '# voice: sarvam' in the script wins over the id list.
-    The list counts once 'eleven_on' is true: voice.py sets it by itself when a key with a paid plan is there."""
+def made():
+    """Which provider made each script, written by voice.py. A finished script never changes its voices by itself."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'made.json'), encoding='utf8') as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def is_special(cfg, name):
+    return any(re.match(x, name) for x in cfg.get('eleven_ids', []))
+
+
+def asked(raw):
+    """'# voice: eleven' or '# voice: sarvam' in a script wins over everything."""
     m = re.search(r'^#\s*voice:\s*(eleven|sarvam)\s*$', raw, re.M)
-    return m[1] if m else 'eleven' if cfg.get('eleven_on') and any(re.match(x, name) for x in cfg.get('eleven_ids', [])) else 'sarvam'
+    return m[1] if m else None
+
+
+def tier(raw, cfg, name):
+    """'eleven' or 'sarvam' for a whole script. voice.py decides for a new special script when it sees the balance."""
+    return asked(raw) or made().get(name) or 'sarvam'
 
 
 def for_script(raw, cfg, name):

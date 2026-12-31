@@ -5,7 +5,7 @@ Runs on GitHub (.github/workflows/voice.yml). Use Actions secrets only for the s
 - a run stops before it starts if it needs more than `max_chars_per_run`
 """
 import base64, http.client, io, json, os, re, shutil, subprocess, sys, urllib.error, urllib.request, wave
-from casting import for_script, resolve
+from casting import asked, for_script, is_special, made, resolve
 H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
 # Sarvam keys: secrets SARVAM_KEY, SARVAM_KEY_2 ... SARVAM_KEY_60. THE NEWEST (highest number) IS USED FIRST.
 # So after adding money anywhere, the owner saves that account's key under the next number and the system moves to it by itself.
@@ -78,16 +78,33 @@ def eleven_key(need, test=False):
         print(f'ElevenLabs key {i} of {len(ELEVEN)}, plan {tier}.'); return k
     raise Err('No ElevenLabs key can make this script. ' + '; '.join(why))
 
-def switch_on():
-    """Turns the special voices on the first time a paid ElevenLabs plan is there. It never turns them off."""
-    p = os.path.join(H, 'config.json'); cfg = json.load(open(p, encoding='utf8'))
-    if cfg.get('eleven_on') or not ELEVEN: return
-    for k in ELEVEN:
-        try: tier, _ = eleven_plan(k)
-        except Err: continue
-        if tier and tier != 'free':
-            cfg['eleven_on'] = True; json.dump(cfg, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-            print(f'ElevenLabs plan {tier} found. Special reels now use ElevenLabs.'); return
+def decide(name, raw, cfg):
+    """Once for each new special script: ElevenLabs if a paid plan can pay for all of it, otherwise Sarvam for all of it."""
+    book = made()
+    if asked(raw) or name in book or name.startswith('test-'): return
+    pick = 'sarvam'
+    if is_special(cfg, name):
+        need = sum(len(resolve(l, for_script('# voice: eleven', cfg, name), i)['text']) for i, l in enumerate((l.strip() for l in raw.split('\n') if l.strip() and not l.lstrip().startswith('#')), 1))
+        try: eleven_key(need); pick = 'eleven'
+        except Err as e: print(f'::notice::{name}: made with Sarvam. {e}')
+    book[name] = pick
+    with open(os.path.join(H, 'made.json'), 'w', encoding='utf8') as f: json.dump(dict(sorted(book.items())), f, indent=0)
+
+def sounds():
+    """Makes the sound effects of sounds.json with ElevenLabs, once each, in order. Stops while enough credits for the voices are left."""
+    q = json.load(open(os.path.join(H, 'sounds.json'), encoding='utf8')); d = os.path.join(H, 'out', 'sounds'); os.makedirs(d, exist_ok=True)
+    spent = 0
+    for x in q['sounds']:
+        if not re.fullmatch(r'[a-z0-9_]{2,40}', x['id']): raise Err('bad sound name')
+        p = os.path.join(d, x['id'] + '.mp3'); cost = int(x['seconds'] * q['credits_per_second'])
+        if os.path.exists(p): continue
+        if spent + cost > q['max_credits_per_run']: print(f"{x['id']} and later ones wait for the next run."); break
+        try: key = eleven_key(cost + q['keep_for_voices'])
+        except Err as e: print(f'::notice::Sounds wait. {e}'); break
+        data = eleven_call(key, 'sound-generation?output_format=mp3_44100_128', {'text': x['prompt'], 'duration_seconds': x['seconds'], 'loop': bool(x.get('loop')), 'prompt_influence': x.get('influence', .4), 'model_id': q['model']}, 'audio/mpeg')
+        with open(p + '.tmp', 'wb') as f: f.write(data)
+        os.replace(p + '.tmp', p); spent += cost; print(x['id'], f'{len(data)//1000} KB, about {cost} credits')
+    return 0
 
 def eleven_request(route, key):
     try: data = eleven_call(key, 'text-to-speech/' + route['speaker'] + '?output_format=mp3_44100_128', route['settings']['request'], 'audio/mpeg')
@@ -164,6 +181,7 @@ def main(name, voices):
     with open(os.path.join(H, 'scripts', name + '.txt'), encoding='utf8') as src:
         raw = src.read()
     lines = [l.strip() for l in raw.split('\n') if l.strip() and not l.lstrip().startswith('#')]
+    if len(voices) < 2 and voices != 'audition': decide(name, raw, cfg)
     cfg = for_script(raw, cfg, name)
     voices = cfg['audition'] if voices == 'audition' else [voices or cfg['voice']]
     todo = {}
@@ -212,14 +230,17 @@ if __name__ == '__main__':
     try:
         n = os.environ.get('SCRIPT', 'sample')
         if n == 'check-eleven': sys.exit(check_eleven())
+        if n == 'sounds': sys.exit(sounds())
         if n == 'check-keys': sys.exit(check_keys())
         if n == 'cast-audition': sys.exit(audition())
         names = sorted(f[:-4] for f in os.listdir(os.path.join(H, 'scripts')) if f.endswith('.txt') and f != 'sample.txt' and not f.startswith('test-')) if n == 'all' else [n]
-        if n == 'all': switch_on()
         bad = 0
         for x in names:
             try: bad = max(bad, main(x, os.environ.get('VOICE', '').strip()))
             except Empty: raise
             except Err as e: print(f'::error::{x}: {e}'); bad = 1  # one bad script must not stop the others
+        if n == 'all' and ELEVEN:
+            try: sounds()
+            except Err as e: print(f'::warning::sounds: {e}')
         sys.exit(bad)
     except Err as e: print('::error::' + str(e)); sys.exit(1)

@@ -198,6 +198,5 @@
  "eleven_ids": [
   "^kp",
   "^d[0-9]{3}$"
- ],
- "eleven_on": false
+ ]
 }
