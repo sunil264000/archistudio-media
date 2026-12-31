@@ -10,10 +10,10 @@ on:
     inputs:
       script:
         description: 'script name without .txt, check-eleven for a free look at the ElevenLabs keys, or sounds for the effects'
-        default: sample
+        default: all
       voice:
         description: 'voice name, "audition" for all test voices, empty for the chosen one'
-        default: audition
+        default: ''
 permissions:
   contents: write
 concurrency:
