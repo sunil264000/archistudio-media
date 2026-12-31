@@ -1,0 +1,18 @@
+{
+ "id": "kp01",
+ "series": "Kal Phir Aana",
+ "due": "2026-12-31T21:00",
+ "approved": true,
+ "ai": true,
+ "has_facts": false,
+ "cover_ms": 2800,
+ "yt_title": "Architecture jury ne 5 mahine ka plan kyun kaata? | Kal Phir Aana 1",
+ "caption": "5 mahine ki mehnat. 2 minute ki jury.\n\nKishan ne har kamre ka naam likha tha. Bas rehne wale ka naam chhoot gaya.\n\nTumhare plan mein subah ki pehli chai kaun piyega? Comment mein uska naam likho.\n\n(Kahani kalpanik hai. AI voiceover.)\n\nFollow @the.arch_studio_\n#KalPhirAana #ArchitectureStudent #BArch #DesignJury",
+ "transcript": "Raat ke 9 baje. Jury khatam ho chuki thi. Kishan ka ghar jaane ka mann nahi tha. Beta, chai thandi ho rahi hai. Kya hua? 5 mahine ki mehnat thi, uncle. 2 minute mein kaat di. Hmm... Is ghar mein rehta kaun hai? Matlab... client? Naam kya hai uska? Naam? Naam toh nahi socha. Toh jury ne tumhe nahi kaata, beta. Ek khaali ghar ko kaata hai. Aaj raat bas ek kaam karo. Is ghar mein ek insaan basao. Subah uthkar woh chai kahan piyega? Bas, itna bana lo. Uncle, aap ye sab kaise jaante hain? Kal phir aana. Aap bhi Kishan jaise thake hue ho? Toh roz raat 9 baje, isi bench par.",
+ "screen_text": "Raat ke 9 baje. Jury khatam ho chuki thi. Kishan ka ghar jaane ka mann nahi tha. Beta, chai thandi ho rahi hai. Kya hua? 5 mahine ki mehnat thi, uncle. 2 minute mein… kaat di. Hmm... Is ghar mein rehta kaun hai? Matlab... client? Naam kya hai uska? Naam? Naam toh nahi socha. Toh jury ne tumhe nahi kaata, beta. Ek khaali ghar ko kaata hai. Aaj raat bas ek kaam karo. Is ghar mein ek insaan basao. Subah uthkar woh chai kahan piyega? Bas, itna bana lo. Uncle, aap ye sab kaise jaante hain? Kal phir aana. Aap bhi Kishan jaise thake hue ho? Toh roz raat 9 baje, isi bench par.",
+ "audio_source": "Sarvam, existing 12 dialogue clips. Studio sound design.",
+ "required_voice": "elevenlabs",
+ "audio_status": "Sarvam timing reference only. Owner declined Sarvam for this series.",
+ "preferred_review": "kp01-voice.mp4",
+ "engine": "ElevenLabs"
+}
