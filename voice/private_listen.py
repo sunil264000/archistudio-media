@@ -17,7 +17,7 @@ def start():
     for _ in range(90):
         time.sleep(6)
         run('git','fetch','--quiet','--depth=2','origin','refs/heads/'+BRANCH)
-        raw=subprocess.run(['git','show','FETCH_HEAD:'+str(TRANS/'input.cms')],stderr=subprocess.DEVNULL,capture_output=True)
+        raw=subprocess.run(['git','show','FETCH_HEAD:'+str(TRANS/'input.cms')],stderr=subprocess.DEVNULL,stdout=subprocess.PIPE)
         if raw.returncode or len(raw.stdout)>700000:continue
         dec=subprocess.run(['openssl','cms','-decrypt','-binary','-inform','DER','-recip',str(TRANS/'receiver.pem'),'-inkey',str(TEMP/'once.key')],input=raw.stdout,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
         if dec.returncode:continue
