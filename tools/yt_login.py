@@ -1,6 +1,6 @@
 """One-time YouTube login for the Archi Studio auto-uploader. Runs on the owner's own PC, standard Python only.
 
-Put the client file downloaded from Google Cloud (client_secret_....json) next to this script, then run it.
+Download the client file from Google Cloud (client_secret_....json). It is found in Downloads or next to this script.
 Your browser opens, you log in and choose the channel. The finished key goes to your clipboard:
 paste it in GitHub as the secret YT_KEY. It is not printed and not saved anywhere.
 """
@@ -9,8 +9,9 @@ H = os.path.dirname(os.path.abspath(__file__))
 SCOPE = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly'
 def end(m): print('\n' + m); input('\nEnter dabao...'); sys.exit()
 def main():
-    f = sorted(glob.glob(os.path.join(H, 'client_secret*.json')), key=os.path.getmtime)
-    if not f: end('client_secret....json file isi folder mein rakho, phir dobara chalao.')
+    f = [x for d in (H, os.path.join(os.path.expanduser('~'), 'Downloads')) for x in glob.glob(os.path.join(d, 'client_secret*.json')) if 'archi-studio-uploader' in open(x, encoding='utf8').read()]
+    f.sort(key=os.path.getmtime)
+    if not f: end('client_secret....json file Downloads mein ya isi folder mein nahi mili. Google Cloud se JSON download karo, phir dobara chalao.')
     c = json.load(open(f[-1], encoding='utf8')).get('installed')
     if not c: end('Ye file "Desktop app" wali nahi hai. Google Cloud mein Desktop app client banao.')
     state, got = secrets.token_urlsafe(24), {}
