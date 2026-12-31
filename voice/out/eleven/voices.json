@@ -43,7 +43,7 @@
     "language": "en",
     "accent": "american"
    },
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D"
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D"
   },
   {
    "voice_id": "IKne3meq5aSn9XLyUdCD",
@@ -58,7 +58,7 @@
     "language": "en",
     "accent": "australian"
    },
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D"
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D"
   },
   {
    "voice_id": "JBFqnCBsd6RMkjVDRZzb",
@@ -73,7 +73,7 @@
     "language": "en",
     "accent": "british"
    },
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D"
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D"
   },
   {
    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
@@ -252,7 +252,7 @@
     "language": "en",
     "accent": "american"
    },
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D"
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D"
   },
   {
    "voice_id": "onwK4e9ZLuTAKqWW03F9",
@@ -267,7 +267,7 @@
     "language": "en",
     "accent": "british"
    },
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D"
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D"
   },
   {
    "voice_id": "pFZP5JQG7iQjIQuC4Bku",
@@ -356,7 +356,7 @@
     "descriptive": "confident",
     "accent": "standard"
    },
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/kiaJRdXJzloFWi6AtFBf/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTWhEU0NwZGRFSENYd2Myc3pLY2oubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D"
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/kiaJRdXJzloFWi6AtFBf/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTWhEU0NwZGRFSENYd2Myc3pLY2oubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D"
   },
   {
    "voice_id": "vIdhHAZdn1bGjKe1dFw8",
@@ -403,7 +403,7 @@
    "cloned_by_count": 6729,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/CpNnySMkmwruhz4pkGpo/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoidnMyNlE1eHZWSU8zZnBVYlh1QTQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/CpNnySMkmwruhz4pkGpo/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoidnMyNlE1eHZWSU8zZnBVYlh1QTQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -418,7 +418,7 @@
    "cloned_by_count": 7212,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/iLpGCYkFnnGoa4bBSlqm/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjOTc3OTEyZTYxMjg0ZTVlOTc4NTA3NDM4Nzk0ZWYyOSIsImZpbGVuYW1lIjoiMTZiNjk0NzItYjYzYy00Zjc0LThmY2YtNWZmNTliM2ZjYTc3Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/iLpGCYkFnnGoa4bBSlqm/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjOTc3OTEyZTYxMjg0ZTVlOTc4NTA3NDM4Nzk0ZWYyOSIsImZpbGVuYW1lIjoiMTZiNjk0NzItYjYzYy00Zjc0LThmY2YtNWZmNTliM2ZjYTc3Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -523,7 +523,7 @@
    "cloned_by_count": 10122,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HUhzc6T3O7ac6SwrrqL2/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlMzJjMmM4YTExMTM0OWU2YWNiMTk2OTkzMDJmZGUwZiIsImZpbGVuYW1lIjoiMjdmNzc0YzQtZjAzMS00ZmU4LTlkNTAtOTE3MTg0ZGJiMjM2Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HUhzc6T3O7ac6SwrrqL2/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlMzJjMmM4YTExMTM0OWU2YWNiMTk2OTkzMDJmZGUwZiIsImZpbGVuYW1lIjoiMjdmNzc0YzQtZjAzMS00ZmU4LTlkNTAtOTE3MTg0ZGJiMjM2Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -538,7 +538,7 @@
    "cloned_by_count": 2596,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/xTKpeAf5MDgnOmAFEywI/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI2MzFiZjVhMjBjMmQ0NWZmYWNjMTMxMWViNWRlYzQxZiIsImZpbGVuYW1lIjoiQkx0Y0J6QWZnc2RuamV4SHFMRmYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/xTKpeAf5MDgnOmAFEywI/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI2MzFiZjVhMjBjMmQ0NWZmYWNjMTMxMWViNWRlYzQxZiIsImZpbGVuYW1lIjoiQkx0Y0J6QWZnc2RuamV4SHFMRmYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -568,7 +568,7 @@
    "cloned_by_count": 2477,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JC5CBXLZbkEMt52L9Raa/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI0NzYxOTQxNGMxNmY0Y2ZkOTY0MTkwZGI5ZDM3NzVjNSIsImZpbGVuYW1lIjoiZTE2NjMxNTYtOGFlYy00NmIyLWFhN2YtYmYyNWQxOGZlNTA0Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JC5CBXLZbkEMt52L9Raa/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI0NzYxOTQxNGMxNmY0Y2ZkOTY0MTkwZGI5ZDM3NzVjNSIsImZpbGVuYW1lIjoiZTE2NjMxNTYtOGFlYy00NmIyLWFhN2YtYmYyNWQxOGZlNTA0Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -583,7 +583,7 @@
    "cloned_by_count": 1063,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/9CO1Vnmc0M3ePKa8DujS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIzMjUyMTA5ZmQ5MGY0Y2Y5YjU3MWZjZGNiMGM1MzlmYyIsImZpbGVuYW1lIjoiMTE0NGYyZWQtNDAzZC00MmFjLWJhMjctZmY2ZjczN2U0YmI3Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/9CO1Vnmc0M3ePKa8DujS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIzMjUyMTA5ZmQ5MGY0Y2Y5YjU3MWZjZGNiMGM1MzlmYyIsImZpbGVuYW1lIjoiMTE0NGYyZWQtNDAzZC00MmFjLWJhMjctZmY2ZjczN2U0YmI3Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -594,11 +594,11 @@
    "descriptive": "calm",
    "use_case": "characters_animation",
    "description": "A calm, grounded grandpa male narrator with a warm, slightly raspy timbre and a steady, unhurried pace. Natural and understated, suited for literary fiction, character-driven storytelling, and reflective audiobooks, with subtle inflection for dialogue and quiet emotional beats.",
-   "usage_character_count_1y": 1303998,
-   "cloned_by_count": 2464,
+   "usage_character_count_1y": 1307813,
+   "cloned_by_count": 2481,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/W6LGAzr52MjJazvXqoXq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3ZTE4ZTViMTcyN2U0MzNkODM3MzkwZTJiYzE1M2ZmNyIsImZpbGVuYW1lIjoiQmVNbm1GYUxvU01vTDhLMUNBbzQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/W6LGAzr52MjJazvXqoXq/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3ZTE4ZTViMTcyN2U0MzNkODM3MzkwZTJiYzE1M2ZmNyIsImZpbGVuYW1lIjoiQmVNbm1GYUxvU01vTDhLMUNBbzQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -613,7 +613,7 @@
    "cloned_by_count": 4063,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/2qnbMAl08RtkidYFI0Sr/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlMmZiMTAwMjg3MjE0NTU1OWQ5YWE1YzExYmYyNDA3NSIsImZpbGVuYW1lIjoiYmJiMTNmZDktNjM5OC00ZTFmLTk2MzItYTg2YmRjNGY3NjczLm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/2qnbMAl08RtkidYFI0Sr/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlMmZiMTAwMjg3MjE0NTU1OWQ5YWE1YzExYmYyNDA3NSIsImZpbGVuYW1lIjoiYmJiMTNmZDktNjM5OC00ZTFmLTk2MzItYTg2YmRjNGY3NjczLm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -628,7 +628,7 @@
    "cloned_by_count": 417,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/40qQUGj0U8T2l5TMuHKl/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZWM1YjZlM2YxNTk0Y2FiYjNlZTkwMGRkMjg5YTExYSIsImZpbGVuYW1lIjoiNTYzYTBjZDYtZjUwYS00ZTEzLWI2MDYtMzY0ZDU0YzYzNDMwLm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/40qQUGj0U8T2l5TMuHKl/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZWM1YjZlM2YxNTk0Y2FiYjNlZTkwMGRkMjg5YTExYSIsImZpbGVuYW1lIjoiNTYzYTBjZDYtZjUwYS00ZTEzLWI2MDYtMzY0ZDU0YzYzNDMwLm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -654,11 +654,11 @@
    "descriptive": "mature",
    "use_case": "narrative_story",
    "description": "Resonant Audiobook, Podcast, and Narration.",
-   "usage_character_count_1y": 20293961,
-   "cloned_by_count": 8473,
+   "usage_character_count_1y": 20304382,
+   "cloned_by_count": 8483,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HK3xkNbHTfHbcqlp7mXo/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmNWUxN2Q4YjQ1ZWQ0MWZmYjhiYWZhNTkxNTI5ZGM4MSIsImZpbGVuYW1lIjoiVlBDNWo0ckY2aWVJdHFCVGdhOW8ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HK3xkNbHTfHbcqlp7mXo/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmNWUxN2Q4YjQ1ZWQ0MWZmYjhiYWZhNTkxNTI5ZGM4MSIsImZpbGVuYW1lIjoiVlBDNWo0ckY2aWVJdHFCVGdhOW8ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -699,8 +699,8 @@
    "descriptive": "confident",
    "use_case": "characters_animation",
    "description": "A gritty, raspy character voice for politicians, rogues, and rough types, with a distinct rolled R and grounded authority. Ideal for RPG video games, LitRPG, epic fantasy, audiobooks, historical storytelling, speeches, documentaries, NPCs, villains, and robbers. Combines weathered warmth with measured cadence and conviction. Brings gravitas, sincerity, and battle-hardened presence to every line, whether delivering serious commentary, dramatic moments, or rugged everyday dialogue.",
-   "usage_character_count_1y": 4708194,
-   "cloned_by_count": 5753,
+   "usage_character_count_1y": 4737060,
+   "cloned_by_count": 5766,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b28cc4a9d0384cf9857840644b429281/voices/U2swAVvmpE98PJAkPUMP/FvzHeLWQBuj8GFuliax4.mp3",
@@ -793,7 +793,7 @@
    "cloned_by_count": 3883,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/uwa7x2cEPjh6UUDdIkTj/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhZDM4NDQyMzI4ZmQ0Mzc1YWEyMTY0OGU5Mjc4ZmQ5ZSIsImZpbGVuYW1lIjoiOEVCQlUwT1JFU3JieXhKR085UksubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/uwa7x2cEPjh6UUDdIkTj/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhZDM4NDQyMzI4ZmQ0Mzc1YWEyMTY0OGU5Mjc4ZmQ5ZSIsImZpbGVuYW1lIjoiOEVCQlUwT1JFU3JieXhKR085UksubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -838,7 +838,7 @@
    "cloned_by_count": 3204,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/jsQZaQ22xaNCrus7aTPu/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIwNjFhNTUxOGIyNDI0N2FhYjlhYWEyMGY0YzJhNjQ3NyIsImZpbGVuYW1lIjoiM0dJdjlRZlJQMXQwVWNuSG5ITU4ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/jsQZaQ22xaNCrus7aTPu/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIwNjFhNTUxOGIyNDI0N2FhYjlhYWEyMGY0YzJhNjQ3NyIsImZpbGVuYW1lIjoiM0dJdjlRZlJQMXQwVWNuSG5ITU4ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -853,7 +853,7 @@
    "cloned_by_count": 937,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/vvwkrESXXqAvaDYdzIzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyNjQ1ZmI5MjE4OGU0NzMwYjk0ZGY4NmM5ZjhmYWYxZiIsImZpbGVuYW1lIjoiOGIxYzJlMDAtNzFkYy00MDM3LThjZGYtM2MwOTlkMTg4ZjYyLm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/vvwkrESXXqAvaDYdzIzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyNjQ1ZmI5MjE4OGU0NzMwYjk0ZGY4NmM5ZjhmYWYxZiIsImZpbGVuYW1lIjoiOGIxYzJlMDAtNzFkYy00MDM3LThjZGYtM2MwOTlkMTg4ZjYyLm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -883,7 +883,7 @@
    "cloned_by_count": 3870,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/gRPwZFYxBbXTrxXJzU6u/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyYWFlMjdlMjcyNGE0MDU2YjliOTlkZDQwMTczNGI4NyIsImZpbGVuYW1lIjoiU0pncXdmOWtHZHc4cHNkVWo4SVAubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/gRPwZFYxBbXTrxXJzU6u/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyYWFlMjdlMjcyNGE0MDU2YjliOTlkZDQwMTczNGI4NyIsImZpbGVuYW1lIjoiU0pncXdmOWtHZHc4cHNkVWo4SVAubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -913,7 +913,7 @@
    "cloned_by_count": 22056,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/rSLmFOTRq9g87aTxSUr6/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhMjY2ZjQ0ZDg1MDU0NDhkOGZmNzdmMjc1Mzc5M2I3YiIsImZpbGVuYW1lIjoicDY5VFl5Z0NUcW9YUkpvWnYwb0QubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/rSLmFOTRq9g87aTxSUr6/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhMjY2ZjQ0ZDg1MDU0NDhkOGZmNzdmMjc1Mzc5M2I3YiIsImZpbGVuYW1lIjoicDY5VFl5Z0NUcW9YUkpvWnYwb0QubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -928,7 +928,7 @@
    "cloned_by_count": 1809,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/OlQWvlX92ByiBPMvucf0/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3OTg3NjM5NjU5YzQ0YzIxODMxOWY2MGY3YTgxMWQzYyIsImZpbGVuYW1lIjoiOTRkZGZmZDgtNjllZS00OGYwLThlNDAtZTgyM2Y4MDlmMTE0Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/OlQWvlX92ByiBPMvucf0/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI3OTg3NjM5NjU5YzQ0YzIxODMxOWY2MGY3YTgxMWQzYyIsImZpbGVuYW1lIjoiOTRkZGZmZDgtNjllZS00OGYwLThlNDAtZTgyM2Y4MDlmMTE0Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -1018,7 +1018,7 @@
    "cloned_by_count": 536,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/8TnaL0xoMY3RHKYoYTKt/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1NjNjM2UzODI0NTc0N2FhYmE4Y2NlNzM4YmJiYTY2OSIsImZpbGVuYW1lIjoiZjAxOWQ1YmEtYzRjMy00MDI4LWFlOGEtY2M1ZWViMjI4MWFlLm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/8TnaL0xoMY3RHKYoYTKt/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1NjNjM2UzODI0NTc0N2FhYmE4Y2NlNzM4YmJiYTY2OSIsImZpbGVuYW1lIjoiZjAxOWQ1YmEtYzRjMy00MDI4LWFlOGEtY2M1ZWViMjI4MWFlLm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -1119,8 +1119,8 @@
    "descriptive": "calm",
    "use_case": "narrative_story",
    "description": "Deep, calm South African male voice with a natural Afrikaans accent. Measured, technically authoritative and reflective, with clear articulation, understated warmth and dry humour. Best suited to engineering, faith-based narration and long-form documentary-style storytelling.",
-   "usage_character_count_1y": 2285247,
-   "cloned_by_count": 1194,
+   "usage_character_count_1y": 2285912,
+   "cloned_by_count": 1198,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/a8c86c44c0fe4f06a2f58d8111b90cda/voices/Y5DBfC9OXFsodBOHrchq/384bd599-be38-46e8-8bd5-92d17b9c7730.mp3",
@@ -1153,7 +1153,7 @@
    "cloned_by_count": 4160,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/sQGQZsvZ9uPuxtTy1uNh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkYjFlZjkxNjZiOGI0N2RlODgxMzczZDliMWYwYzRhNiIsImZpbGVuYW1lIjoiYzkzNDk3N2EtNTI0Yy00YzMyLTgzMjMtMTY1NGU3M2M1MDNiLm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/sQGQZsvZ9uPuxtTy1uNh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkYjFlZjkxNjZiOGI0N2RlODgxMzczZDliMWYwYzRhNiIsImZpbGVuYW1lIjoiYzkzNDk3N2EtNTI0Yy00YzMyLTgzMjMtMTY1NGU3M2M1MDNiLm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -1164,8 +1164,8 @@
    "descriptive": "calm",
    "use_case": "narrative_story",
    "description": "Warm & gentle grandfather voice with a soft, slightly weathered tone and a calm, unhurried pace. Every word feels like a cozy evening by the fireplace: kind, reassuring and full of lived experience. Ideal for bedtime stories, audiobooks, fairy tales, children’s content, heartfelt ads, commercials, documentaries and nostalgic storytelling. A loving, trustworthy presence that makes listeners feel safe and at home.",
-   "usage_character_count_1y": 8461614,
-   "cloned_by_count": 7617,
+   "usage_character_count_1y": 8482856,
+   "cloned_by_count": 7627,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b28cc4a9d0384cf9857840644b429281/voices/YyYOpSknZlewhHezK5bv/30uGN9hnk661WTWiXWtn.mp3",
@@ -1209,8 +1209,8 @@
    "descriptive": "casual",
    "use_case": "entertainment_tv",
    "description": "Animated storyteller, Mature Man with a rogue attitude, takes on politics",
-   "usage_character_count_1y": 2542731,
-   "cloned_by_count": 1682,
+   "usage_character_count_1y": 2543769,
+   "cloned_by_count": 1684,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4f17d02d25e54053bd49b363384cd152/voices/qE598pWTKNVcF4JNLrNs/qO4wNOrDXUf14fxRxbhf.mp3",
@@ -1380,7 +1380,7 @@
    "cloned_by_count": 35207,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/WuePGPKIAIKI8COZpzce/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoia25MTUwzUDlhVnpkZWRwSjFhd2QubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/WuePGPKIAIKI8COZpzce/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoia25MTUwzUDlhVnpkZWRwSjFhd2QubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1410,7 +1410,7 @@
    "cloned_by_count": 462080,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/d0grukerEzs069eKIauC/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiT0VVMGVvTkhPdVR2azJyQ0h1RHgubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/d0grukerEzs069eKIauC/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiT0VVMGVvTkhPdVR2azJyQ0h1RHgubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1421,8 +1421,8 @@
    "descriptive": "serious",
    "use_case": "narrative_story",
    "description": "Yatin is a successful actor and voiceover artist who has done dubbing for various short films, movies, and more. His voice carries a suspenseful quality that keeps audiences hooked until the end, making it perfect for thrillers, crime documentaries, and mystery narrations.",
-   "usage_character_count_1y": 335907174,
-   "cloned_by_count": 41025,
+   "usage_character_count_1y": 336036387,
+   "cloned_by_count": 41061,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/7eRpHPIAaX3Z8JIv8xfg/33eYTIeiRg8BLPwcrwmW.mp3",
@@ -1485,7 +1485,7 @@
    "cloned_by_count": 149516,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/ypnkIsDASPgHZuanrF0q/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiRXRIemt1SlVGb3BwZHhTZmhVaW4ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/ypnkIsDASPgHZuanrF0q/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiRXRIemt1SlVGb3BwZHhTZmhVaW4ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1590,7 +1590,7 @@
    "cloned_by_count": 177125,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/SGbOfpm28edC83pZ9iGb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoidUtjUnlMMHF4UlJObzZqZ1pwM28ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/SGbOfpm28edC83pZ9iGb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoidUtjUnlMMHF4UlJObzZqZ1pwM28ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1620,7 +1620,7 @@
    "cloned_by_count": 37319,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/7UUQ7nKkAFuNp9HpqSDh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoicjZBcmp4ZnI5bVJ3WWVlZjZ2TzkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/7UUQ7nKkAFuNp9HpqSDh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoicjZBcmp4ZnI5bVJ3WWVlZjZ2TzkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1650,7 +1650,7 @@
    "cloned_by_count": 89234,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/6Iq2c772ZFrYvSuWijYS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiQXVUOUZhcmo1Q0t3TTR6WnNOQlMubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/6Iq2c772ZFrYvSuWijYS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiQXVUOUZhcmo1Q0t3TTR6WnNOQlMubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1665,7 +1665,7 @@
    "cloned_by_count": 15082,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/zlREppBW1FE7WsYs43Sz/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRDNrNkhIdE5yb3Q2djhVS3U4SHQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/zlREppBW1FE7WsYs43Sz/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRDNrNkhIdE5yb3Q2djhVS3U4SHQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1706,8 +1706,8 @@
    "descriptive": "deep",
    "use_case": "narrative_story",
    "description": "Intense, gripping, and powerful, this male storyteller carries epic tales of gods, wars, and legends with a commanding, cinematic weight. His rising and falling pacing keeps listeners hooked through long episodes, lifting watch time and retention. Built for story channels, audiobooks, podcasts, documentaries, and devotional content. Ideal for publishers, studios, and production houses.",
-   "usage_character_count_1y": 103934667,
-   "cloned_by_count": 33883,
+   "usage_character_count_1y": 104116487,
+   "cloned_by_count": 33934,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/HqRQSXEwwdjbY3dgUSzb/XEC8c8mX84hYCLQ9WVR7.mp3",
@@ -1721,11 +1721,11 @@
    "descriptive": "modulated",
    "use_case": "conversational",
    "description": "Jeet is an experienced theatre artist from Bihar. He has used all of his professional experience to master that tone. You can use his voice for any character who wants to speak in that style, whether for conversation, narration, dialogues, or more.",
-   "usage_character_count_1y": 94894054,
-   "cloned_by_count": 16588,
+   "usage_character_count_1y": 94940065,
+   "cloned_by_count": 16615,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/3Th96YoTP1kEKxJroYo1/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiMVlsbjRmeUl4Z3lqTzFBdGxjQmEubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/3Th96YoTP1kEKxJroYo1/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiMVlsbjRmeUl4Z3lqTzFBdGxjQmEubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1740,7 +1740,7 @@
    "cloned_by_count": 66972,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/QO2wwSVI9F7DwU5uUXDX/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoieFNHME5zdW9DS1lOTE5xU0FnZmUubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/QO2wwSVI9F7DwU5uUXDX/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoieFNHME5zdW9DS1lOTE5xU0FnZmUubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1751,11 +1751,11 @@
    "descriptive": "formal",
    "use_case": "conversational",
    "description": "P.K. Anil Kumar is a veteran in the ad industry and has a great command of the Hindi language. Voice is exciting, energetic, and full of clear Hindi pronunciation. Suitable for conversations.",
-   "usage_character_count_1y": 89967778,
-   "cloned_by_count": 89259,
+   "usage_character_count_1y": 89969266,
+   "cloned_by_count": 89275,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JTPrASXyK62cF3L7w8hv/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiUXJKbnlDZUdpdFBQVlhWRkpxa24ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JTPrASXyK62cF3L7w8hv/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiUXJKbnlDZUdpdFBQVlhWRkpxa24ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1770,7 +1770,7 @@
    "cloned_by_count": 144438,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/bUTE2M5LdnqaUCd5tJB3/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoidzE2b2hycFAxd0kxRFR2U2JQRXkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/bUTE2M5LdnqaUCd5tJB3/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoidzE2b2hycFAxd0kxRFR2U2JQRXkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1815,7 +1815,7 @@
    "cloned_by_count": 144646,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Uyx98Ek4uMNmWN7E28CD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiNVIyZE0xU3BHWlEyWElYMEhwYUIubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Uyx98Ek4uMNmWN7E28CD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiNVIyZE0xU3BHWlEyWElYMEhwYUIubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1845,7 +1845,7 @@
    "cloned_by_count": 29931,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Mbwx1ZAXuMdYGtJRjvvQ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoibGVDYmFwU0M2T3IxeHo3U0JyV3QubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Mbwx1ZAXuMdYGtJRjvvQ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoibGVDYmFwU0M2T3IxeHo3U0JyV3QubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1890,7 +1890,7 @@
    "cloned_by_count": 62940,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/NAuCjDa0V2FYHGI2F2CS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWHhVMzZ3cDRZazdFWFNQdllrN1UubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/NAuCjDa0V2FYHGI2F2CS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWHhVMzZ3cDRZazdFWFNQdllrN1UubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -1980,7 +1980,7 @@
    "cloned_by_count": 43666,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/jOjeeDVKnAxGl1jZDUwy/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmZDlmYTc0ODZhZDc0OTZiYWY1NGIyZjE1OTZiYjA5MyIsImZpbGVuYW1lIjoiQ1hsb21UMUZCdEZtS0xwOG00eWEubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/jOjeeDVKnAxGl1jZDUwy/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmZDlmYTc0ODZhZDc0OTZiYWY1NGIyZjE1OTZiYjA5MyIsImZpbGVuYW1lIjoiQ1hsb21UMUZCdEZtS0xwOG00eWEubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2010,7 +2010,7 @@
    "cloned_by_count": 44297,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/l1CrgWMeEfm3xvPbn4YE/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiVThyNTk4bnRYN0ozS0lpVmlnS2cubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/l1CrgWMeEfm3xvPbn4YE/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiVThyNTk4bnRYN0ozS0lpVmlnS2cubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2025,7 +2025,22 @@
    "cloned_by_count": 26562,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/j7yQHuKNC1hdt1LBPAks/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxMjg3NjY5YzRhYjE0ZTQ5YTI1NDdhN2FiZjBkZjBhNCIsImZpbGVuYW1lIjoiY2h6VlIxV3YyZ1p5NEh3b3JNa2MubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/j7yQHuKNC1hdt1LBPAks/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxMjg3NjY5YzRhYjE0ZTQ5YTI1NDdhN2FiZjBkZjBhNCIsImZpbGVuYW1lIjoiY2h6VlIxV3YyZ1p5NEh3b3JNa2MubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
+   "featured": false
+  },
+  {
+   "voice_id": "HTUuC7OeeEt6OL5fViVe",
+   "name": "Harsh - Resonant, Serious and Dramatic",
+   "category": "high_quality",
+   "accent": "standard",
+   "descriptive": "calm",
+   "use_case": "informative_educational",
+   "description": "Harsh brings a resonant, authoritative tone perfect for immersive documentary narration. His voice shines in wildlife, nature, mythological and ancient history-focused content—balancing clarity with a touch of dramatic intrigue.\n\nPerfect for long-form YouTube documentaries, wildlife OTT shows, travel series, and historical explainer channels.",
+   "usage_character_count_1y": 56073653,
+   "cloned_by_count": 33694,
+   "free_users_allowed": true,
+   "rate": 1.0,
+   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/HTUuC7OeeEt6OL5fViVe/3E0TYxlxXPrskXJuCcMS.mp3",
    "featured": false
   },
   {
@@ -2044,21 +2059,6 @@
    "featured": false
   },
   {
-   "voice_id": "HTUuC7OeeEt6OL5fViVe",
-   "name": "Harsh - Resonant, Serious and Dramatic",
-   "category": "high_quality",
-   "accent": "standard",
-   "descriptive": "calm",
-   "use_case": "informative_educational",
-   "description": "Harsh brings a resonant, authoritative tone perfect for immersive documentary narration. His voice shines in wildlife, nature, mythological and ancient history-focused content—balancing clarity with a touch of dramatic intrigue.\n\nPerfect for long-form YouTube documentaries, wildlife OTT shows, travel series, and historical explainer channels.",
-   "usage_character_count_1y": 55917468,
-   "cloned_by_count": 33600,
-   "free_users_allowed": true,
-   "rate": 1.0,
-   "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/HTUuC7OeeEt6OL5fViVe/3E0TYxlxXPrskXJuCcMS.mp3",
-   "featured": false
-  },
-  {
    "voice_id": "GEy67osAKBH7dIeBURsd",
    "name": "Vihan A – Sharp Banking Support Voice",
    "category": "professional",
@@ -2070,7 +2070,7 @@
    "cloned_by_count": 5157,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/GEy67osAKBH7dIeBURsd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoibnIxTDZQbHFrSVNscXVYUjhWcGgubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/GEy67osAKBH7dIeBURsd/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoibnIxTDZQbHFrSVNscXVYUjhWcGgubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2081,11 +2081,11 @@
    "descriptive": "confident",
    "use_case": "conversational",
    "description": "Manu is the pen name of a very passionate artist who has maintained a passion for voiceover, singing, and music despite a corporate life. You will hear that passion in his voice, which can be used for any kind of narration, social media videos, advertisements, and more.",
-   "usage_character_count_1y": 55206696,
-   "cloned_by_count": 48483,
+   "usage_character_count_1y": 55216909,
+   "cloned_by_count": 48500,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/MUMZpJj46Atf8HF4CyAx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiUDNXSnZaSzZyTFhSU1lKeVNtcnUubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/MUMZpJj46Atf8HF4CyAx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiUDNXSnZaSzZyTFhSU1lKeVNtcnUubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2096,8 +2096,8 @@
    "descriptive": "professional",
    "use_case": "informative_educational",
    "description": "Shrey is a pen name of a voice-over artist who has a very deep voice. His Indian English voice is already loved by many. His voice is great for creating content in professional and conversational spaces. So if you are looking for audiobooks, social media, or any ad-related voice, this is the voice to go for.",
-   "usage_character_count_1y": 54590694,
-   "cloned_by_count": 145300,
+   "usage_character_count_1y": 54715007,
+   "cloned_by_count": 145485,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/IMzcdjL6UK1gZxag6QAU/p14rbUHkjp5KN59kRWEw.mp3",
@@ -2126,11 +2126,11 @@
    "descriptive": "intense",
    "use_case": "narrative_story",
    "description": "A deep, cinematic voice that draws listeners into thrilling narratives, mysteries, and dark revelations.\n\nAlok K’s delivery is intense yet composed—perfect for true crime podcasts, suspense narrations, dramatic documentaries, and mystery shorts. His tone builds tension with every pause, making him ideal for YouTube thrillers, OTT trailers, audio series, and narrative-driven social content. Whether it’s a secret unfolding or a chilling twist, Alok’s voice keeps audiences hooked.",
-   "usage_character_count_1y": 51290417,
-   "cloned_by_count": 38290,
+   "usage_character_count_1y": 51333282,
+   "cloned_by_count": 38298,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/oABbH1EqNQfpzYZZOAPR/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZkoxUWFTSVFoNndmTW1LYkh0ZlQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/oABbH1EqNQfpzYZZOAPR/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZkoxUWFTSVFoNndmTW1LYkh0ZlQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2156,11 +2156,11 @@
    "descriptive": "confident",
    "use_case": "informative_educational",
    "description": "A professional Voice for your Podcast, TED Talk or Insta Reels.",
-   "usage_character_count_1y": 48453364,
-   "cloned_by_count": 55209,
+   "usage_character_count_1y": 48469164,
+   "cloned_by_count": 55218,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/bpkHhw4QrZFYIfahwsHh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoid1BEcWo4a29jU1ZBUEFVUVpod2drUnBVOHI4MyIsImZpbGVuYW1lIjoiOWRkNDgyNTUtNTFmNy00NDZiLTg2ZWQtNTRiZjRlNmYxNTRlLm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/bpkHhw4QrZFYIfahwsHh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoid1BEcWo4a29jU1ZBUEFVUVpod2drUnBVOHI4MyIsImZpbGVuYW1lIjoiOWRkNDgyNTUtNTFmNy00NDZiLTg2ZWQtNTRiZjRlNmYxNTRlLm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -2190,7 +2190,7 @@
    "cloned_by_count": 30067,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/cFvQm3lZl5miSWHxawFj/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoieHJENGpxcksxTVZ1dWVlTWFEYkkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/cFvQm3lZl5miSWHxawFj/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoieHJENGpxcksxTVZ1dWVlTWFEYkkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2295,7 +2295,7 @@
    "cloned_by_count": 32523,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/8ursn6Hp3QzKo5nsChno/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoibjRvY2JQTjkxRkE4OU1NY29HN04ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/8ursn6Hp3QzKo5nsChno/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoibjRvY2JQTjkxRkE4OU1NY29HN04ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2310,7 +2310,7 @@
    "cloned_by_count": 16404,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/0h0djH5IqUoVaa1Pnuq7/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRHh0NHExcFU0VDFRNDMySkc0VHAubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/0h0djH5IqUoVaa1Pnuq7/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRHh0NHExcFU0VDFRNDMySkc0VHAubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2340,7 +2340,7 @@
    "cloned_by_count": 26722,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/5R5l4hjTzceiVcmc5YXQ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTkJIMjdhRElRMlVWSld3S3UwSHYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/5R5l4hjTzceiVcmc5YXQ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTkJIMjdhRElRMlVWSld3S3UwSHYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2385,7 +2385,7 @@
    "cloned_by_count": 25492,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/YkAJCvEzSQvG7K2YK9kx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiY1ZXekE4MWs4cTJ1b3dqSnlod2gubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/YkAJCvEzSQvG7K2YK9kx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiY1ZXekE4MWs4cTJ1b3dqSnlod2gubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2400,7 +2400,7 @@
    "cloned_by_count": 28913,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/yD3f554gXhA5NxImkyqU/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUlVpN21nakJWclFwV2pMbnA1MHIubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/yD3f554gXhA5NxImkyqU/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUlVpN21nakJWclFwV2pMbnA1MHIubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2415,7 +2415,7 @@
    "cloned_by_count": 112228,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HP3OkBOPWanmqpjL7XVM/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiZWZlY0JMek9KREJVTFMycE9xUVUubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HP3OkBOPWanmqpjL7XVM/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiZWZlY0JMek9KREJVTFMycE9xUVUubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2445,7 +2445,7 @@
    "cloned_by_count": 38783,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/qsz5tTEjPvsiIJZIpM8S/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyNDYzYzViNDAyZTU0ODI2OTk4NThmOGQzYTA2NWU2MyIsImZpbGVuYW1lIjoiblFLVGN3cXNXNDFGdjFWcUlOeUQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/qsz5tTEjPvsiIJZIpM8S/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIyNDYzYzViNDAyZTU0ODI2OTk4NThmOGQzYTA2NWU2MyIsImZpbGVuYW1lIjoiblFLVGN3cXNXNDFGdjFWcUlOeUQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2460,7 +2460,7 @@
    "cloned_by_count": 11063,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/l0tyP5L0GpmWY5X8dJhn/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRXR4REVQYXpzbmJMMjdOQng4Vk8ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/l0tyP5L0GpmWY5X8dJhn/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRXR4REVQYXpzbmJMMjdOQng4Vk8ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2486,8 +2486,8 @@
    "descriptive": "professional",
    "use_case": "characters_animation",
    "description": "Middle aged man, Hindi Language, Indian accent, good for serious character voice, villain, dark, and horror.",
-   "usage_character_count_1y": 33010264,
-   "cloned_by_count": 43254,
+   "usage_character_count_1y": 33029952,
+   "cloned_by_count": 43296,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/custom/voices/efGTHf4ukBiG4n8lptfp/BWAIYxcJy3QCY6lW7ccx.mp3",
@@ -2546,8 +2546,8 @@
    "descriptive": "deep",
    "use_case": "narrative_story",
    "description": "Commanding, resonant, and authoritative, Kuber J delivers the kind of weighty Hindi narration that documentaries are built around. His steady tone carries history specials, true crime series, nature films, and investigative storytelling with the gravitas that keeps viewers locked in scene after scene. Perfect for documentary filmmakers, history channels, true crime podcasts, and streaming platforms building premium Hindi factual content.",
-   "usage_character_count_1y": 30584731,
-   "cloned_by_count": 12788,
+   "usage_character_count_1y": 30640475,
+   "cloned_by_count": 12805,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/unEFMOkn1ERDgzALVe2Z/TRO0Qy8JVvPlZMi84Voo.mp3",
@@ -2561,8 +2561,8 @@
    "descriptive": "meditative",
    "use_case": "narrative_story",
    "description": "RJ Aarush brings a sharp, articulate voice with just the right balance of drama and clarity, making him ideal for midnight thrillers, horror tales, and edge-of-the-seat suspense series. With his radio-ready tone and modulated pace, RJ Aarush enhances dramatic narration with natural believability.\n\nBest suited for Audio Platforms and thriller podcasts.",
-   "usage_character_count_1y": 30355613,
-   "cloned_by_count": 8078,
+   "usage_character_count_1y": 30363191,
+   "cloned_by_count": 8079,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/4TtQOFdD5CTAMJR5jZen/IoGXXrh6dZ2IhVdzc0q0.mp3",
@@ -2666,8 +2666,8 @@
    "descriptive": "serious",
    "use_case": "narrative_story",
    "description": "A bold, captivating voice built for tension, thrill, and spine-chilling storytelling.\n\nHarsh delivers each line with intensity and control—perfect for crime podcasts, suspense YouTube channels, drama audiobooks, and dark narration content. Whether unraveling a twisted mystery or narrating a late-night thriller, his voice keeps listeners hooked. Best suited for platforms like Spotify, Audible, YouTube, and TV-style narration.",
-   "usage_character_count_1y": 27058771,
-   "cloned_by_count": 61592,
+   "usage_character_count_1y": 27086841,
+   "cloned_by_count": 61635,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/aSbn2iItLXLBz5EjbVhS/N8EYfuT4NPpc9WcJ5d25.mp3",
@@ -2681,8 +2681,8 @@
    "descriptive": "confident",
    "use_case": "social_media",
    "description": "Energetic, punchy male narrator with a natural Indian storytelling style. Sounds great in both Hindi and English, with an authentic Indian accent. Fast-paced and gripping, perfect for Shorts, Reels, viral stories, facts, and dramatic hooks.",
-   "usage_character_count_1y": 26631963,
-   "cloned_by_count": 13613,
+   "usage_character_count_1y": 26773103,
+   "cloned_by_count": 13689,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/82af8b50f63f4313bb8beb57040ba8f1/voices/tbNmrxvBSFe1YOyXX3mh/1yylrABhNiiYWQr6B7af.mp3",
@@ -2790,7 +2790,7 @@
    "cloned_by_count": 11747,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/NU1Fa3MOP5Doh4ymoYLl/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTXJjUWV1Y2QybUlOeVlteXlGU3oubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/NU1Fa3MOP5Doh4ymoYLl/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTXJjUWV1Y2QybUlOeVlteXlGU3oubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   }
  ],
@@ -2878,11 +2878,11 @@
    "descriptive": "modulated",
    "use_case": "narrative_story",
    "description": "Viraj delivers a richly modulated and emotionally expressive tone—ideal for audiobooks and storytelling with vivid dialogue. His voice naturally shifts between characters, making it perfect for fiction, romance, thrillers, and mythology.\n\nThis profile is specially tuned for dialogue-heavy narration. With over 1.5 billion characters across his other profiles, Viraj is already one of ElevenLabs’ most celebrated voices.\n\nGreat fit for Audible, PocketFM, Spotify, KukuFM, & other longform platforms.",
-   "usage_character_count_1y": 1281163500,
-   "cloned_by_count": 779490,
+   "usage_character_count_1y": 1283793953,
+   "cloned_by_count": 780770,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/3AMU7jXQuQa3oRvRqUmb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiR3hnM2Zkd0ZaMEp3dEltTm1mS0EubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/3AMU7jXQuQa3oRvRqUmb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiR3hnM2Zkd0ZaMEp3dEltTm1mS0EubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -2893,8 +2893,8 @@
    "descriptive": "formal",
    "use_case": "conversational",
    "description": "Raju's voice is already loved by more than 100k users and has been widely used for various conversational use cases. Therefore, we decided to record Raju again and create a dataset specifically tailored for customer care, sales agents, and similar applications. So, if you need a voice for chatbots or any other AI agent where a natural and conversational tone is essential, Raju's voice is the perfect choice for you.",
-   "usage_character_count_1y": 1084692691,
-   "cloned_by_count": 104094,
+   "usage_character_count_1y": 1084408606,
+   "cloned_by_count": 104132,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/eyVoIoi3vo6sJoHOKgAc/qlejKLyFFlUBuJmp1fp4.mp3",
@@ -2942,7 +2942,7 @@
    "cloned_by_count": 446862,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/iWNf11sz1GrUE4ppxTOL/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiN0N1RWpTYkRnaGdDaG1OeUNNYmcubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/iWNf11sz1GrUE4ppxTOL/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiN0N1RWpTYkRnaGdDaG1OeUNNYmcubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3017,7 +3017,7 @@
    "cloned_by_count": 35997,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3062,7 +3062,7 @@
    "cloned_by_count": 203286,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/X0Kc6dUd5Kws5uwEyOnL/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiTDRZb1RrZmY5dGhDckoycEgzdmYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/X0Kc6dUd5Kws5uwEyOnL/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiTDRZb1RrZmY5dGhDckoycEgzdmYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3073,11 +3073,11 @@
    "descriptive": "excited",
    "use_case": "advertisement",
    "description": "Energetic, bold, and built to be heard — Bunty brings a loud, expressive energy to mass market advertising that cuts through instantly and leaves a lasting impression. His high-voltage delivery makes every commercial feel like an event worth paying attention to. Built for FMCG ads, retail commercials, radio spots, and high-energy brand campaigns. Ideal for advertising agencies, D2C brands, and production houses building mass appeal campaigns that need a voice as big as the audience.\n",
-   "usage_character_count_1y": 282313580,
-   "cloned_by_count": 212060,
+   "usage_character_count_1y": 283293631,
+   "cloned_by_count": 212688,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/TQ4yGmeeAKKKno7d1w6E/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUEVrMTVqM3NzTlNoUHZRbEJSeVQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/TQ4yGmeeAKKKno7d1w6E/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUEVrMTVqM3NzTlNoUHZRbEJSeVQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3107,7 +3107,7 @@
    "cloned_by_count": 100097,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/0UZ29F1kNDvmelKG8QCM/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiSG5aMVJTelQ4QnNTbG9mdlFFT3UubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/0UZ29F1kNDvmelKG8QCM/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiSG5aMVJTelQ4QnNTbG9mdlFFT3UubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3362,7 +3362,7 @@
    "cloned_by_count": 69349,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/V5edweUl22SRhFZeRyuH/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiT1RrbDlIc3NiaW92VmY5bjdYSkkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/V5edweUl22SRhFZeRyuH/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiT1RrbDlIc3NiaW92VmY5bjdYSkkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3392,7 +3392,7 @@
    "cloned_by_count": 39755,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/lOJWQNMBIzoU3N0EnOya/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiM1liOHRsZTkyWjdWRVBVZmJYS1EubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/lOJWQNMBIzoU3N0EnOya/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiM1liOHRsZTkyWjdWRVBVZmJYS1EubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3422,7 +3422,7 @@
    "cloned_by_count": 46481,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JlfM9BOUS7FcsHfTqsAy/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiNXhhbURYdUd3WTlzTk1COGpHMlAubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/JlfM9BOUS7FcsHfTqsAy/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiNXhhbURYdUd3WTlzTk1COGpHMlAubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3463,8 +3463,8 @@
    "descriptive": "confident",
    "use_case": "social_media",
    "description": "Anant’s voice is confident, clear, and straightforward sounding trustworthy and impactful. His tone strikes the balance between authority and warmth, making him ideal for videos where the speaker is guiding, teaching, or sharing practical insights.\n\nWhether you’re building a personal brand on platforms like YouTube, Instagram, or recording online courses.\n\nAnant’s vocal style feels like advice from someone you respect and actually want to listen to.",
-   "usage_character_count_1y": 79094087,
-   "cloned_by_count": 37675,
+   "usage_character_count_1y": 79132989,
+   "cloned_by_count": 37685,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/T3s9anIvGvoeogXyFyMt/HDwpfCi0JdygMDj3jvzL.mp3",
@@ -3478,11 +3478,11 @@
    "descriptive": "pleasant",
    "use_case": "conversational",
    "description": "Devrath delivers a smooth, gentle, and easy-flowing tone designed for comfortable listening. His calm delivery keeps narration steady and immersive without overwhelming the listener, making long-form content feel relaxed and natural. Ideal for audiobooks, storytelling, narrative content, podcasts, and voice-led videos where a soft, engaging presence enhances the listening experience.",
-   "usage_character_count_1y": 78684107,
-   "cloned_by_count": 4393,
+   "usage_character_count_1y": 78690613,
+   "cloned_by_count": 4399,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/CJO3W2klwOrvv8eRxMKF/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiYkVIRFd0d3ZQYmhDUE1xYzltdjQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/CJO3W2klwOrvv8eRxMKF/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiYkVIRFd0d3ZQYmhDUE1xYzltdjQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3512,7 +3512,7 @@
    "cloned_by_count": 32560,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Zh845mZcOk2fUoLpOzfD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZU5PUFRia3hIS3E4QUNHRUpqcU0ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Zh845mZcOk2fUoLpOzfD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZU5PUFRia3hIS3E4QUNHRUpqcU0ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3538,8 +3538,8 @@
    "descriptive": "relaxed",
    "use_case": "narrative_story",
    "description": "A velvety, emotionally rich voice that feels like a trusted companion at midnight, RJ Rakshit brings a deeply intimate & calming storytelling tone. \r\n\r\nRakshit is the real brother of Viraj, whose voice is one of the best-performing on ElevenLabs. With storytelling excellence clearly running in the family, this new profile is crafted for romantic fiction, late-night monologues, and audio letters across platforms like Spotify, Audible, Gaana, and Pocket FM.",
-   "usage_character_count_1y": 71813796,
-   "cloned_by_count": 35796,
+   "usage_character_count_1y": 71874910,
+   "cloned_by_count": 35810,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/k1QOdxmfP7snU9FBdiLb/huzF73UpXWywrEHgLJm1.mp3",
@@ -3572,7 +3572,7 @@
    "cloned_by_count": 43150,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/q4KoKwFyTWQ0Fvvsl9LW/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiYnlFVTI3bkxDR1V4dUN5czl1TW0ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/q4KoKwFyTWQ0Fvvsl9LW/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiYnlFVTI3bkxDR1V4dUN5czl1TW0ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3782,7 +3782,7 @@
    "cloned_by_count": 18551,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/nz09Q9CDAFErYIezui5v/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiQjFqamFHY1Q4TXZES2EwSmNtZlYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/nz09Q9CDAFErYIezui5v/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiQjFqamFHY1Q4TXZES2EwSmNtZlYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3812,7 +3812,7 @@
    "cloned_by_count": 86742,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/fKe9ZDqkOtN9VMLdbWJ5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiRnp1RFRrMnpJRmNOTUlFS2s0U09WaDVXaG53MSIsImZpbGVuYW1lIjoiWGtUVWN4bkJ2VklMTFZxUTZ5YUUubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/fKe9ZDqkOtN9VMLdbWJ5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiRnp1RFRrMnpJRmNOTUlFS2s0U09WaDVXaG53MSIsImZpbGVuYW1lIjoiWGtUVWN4bkJ2VklMTFZxUTZ5YUUubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3838,11 +3838,11 @@
    "descriptive": "modulated",
    "use_case": "characters_animation",
    "description": "Kavish is a young and talented actor and voice artist. His voice carries a wide range of emotions and excellent modulation, making it perfect for various use cases such as animated characters, dubbing, audiobooks, advertisements, and voiceovers for films and games.",
-   "usage_character_count_1y": 50934528,
-   "cloned_by_count": 49853,
+   "usage_character_count_1y": 50922083,
+   "cloned_by_count": 49896,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/r21m7BAbXjtux814CeJE/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoidjdvMEx6c1B3ODFpbzlwS296ZGUubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/r21m7BAbXjtux814CeJE/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoidjdvMEx6c1B3ODFpbzlwS296ZGUubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3872,7 +3872,7 @@
    "cloned_by_count": 26354,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/T93rAO1cXVhnf5IQIf9X/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjMzkyYTM2MTI4ZjU0ZjI5ODhmNGY5NzE0OGMxMDUxZiIsImZpbGVuYW1lIjoiYnJJalZMckRWbG1sbDBFSm5Wb2oubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/T93rAO1cXVhnf5IQIf9X/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjMzkyYTM2MTI4ZjU0ZjI5ODhmNGY5NzE0OGMxMDUxZiIsImZpbGVuYW1lIjoiYnJJalZMckRWbG1sbDBFSm5Wb2oubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -3898,8 +3898,8 @@
    "descriptive": "modulated",
    "use_case": "narrative_story",
    "description": "Amit carries a calm, deeply modulated voice that draws listeners into the world of ancient legends and forgotten histories. His soothing tone and measured delivery are ideal for mythology narration, folklore storytelling, documentary-style history content, and sacred text readings. A strong fit for faceless YouTube channels, history podcasts, audiobook production, and digital platforms covering Indian mythology, ancient civilizations, and epic lore.\n\n",
-   "usage_character_count_1y": 39743475,
-   "cloned_by_count": 15639,
+   "usage_character_count_1y": 39753732,
+   "cloned_by_count": 15641,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/HqfCLLlpxKRcqdfwUPXj/nYLhIpbSKS6lgxJxz2lE.mp3",
@@ -3932,7 +3932,7 @@
    "cloned_by_count": 920,
    "free_users_allowed": false,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/GFPzvjIVMwZrfuxnAP4l/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1OWU2MWRkOGY0NGE0OWZkYmNhMzZiNjQxNDE4MDQxNCIsImZpbGVuYW1lIjoiSXNHNzFjNjltQURVNmRicnhBNHYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/GFPzvjIVMwZrfuxnAP4l/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1OWU2MWRkOGY0NGE0OWZkYmNhMzZiNjQxNDE4MDQxNCIsImZpbGVuYW1lIjoiSXNHNzFjNjltQURVNmRicnhBNHYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4127,7 +4127,7 @@
    "cloned_by_count": 75680,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/qSV5UqvHBC0Widy71Esh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoieHphbGc5ZDZsMnRjU244eExGNzkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/qSV5UqvHBC0Widy71Esh/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoieHphbGc5ZDZsMnRjU244eExGNzkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4138,11 +4138,11 @@
    "descriptive": "deep",
    "use_case": "narrative_story",
    "description": "Neel delivers a deep, dramatic, and intensely engaging tone crafted for epic mythology narration. His powerful delivery adds weight and emotion to legendary stories while maintaining clarity and strong storytelling rhythm. Ideal for Ramayana and Mahabharata narration, Puranic storytelling, spiritual epics, mythological audiobooks, and cinematic storytelling formats. Works well for mythology channels, devotional storytelling platforms, long-form audio narratives, and epic storytelling series.",
-   "usage_character_count_1y": 33030134,
-   "cloned_by_count": 13478,
+   "usage_character_count_1y": 33118137,
+   "cloned_by_count": 13508,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/PnaKthDVqB7PvUN6iU48/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiN2RlRlF4cXdIYkQ2Ynk5c2Q5ZEEubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/PnaKthDVqB7PvUN6iU48/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiN2RlRlF4cXdIYkQ2Ynk5c2Q5ZEEubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4202,7 +4202,7 @@
    "cloned_by_count": 3542,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/K0JkRcnnqtJOP749opMo/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI4Y2U3NTRmODVlY2M0NWU2ODRhNWQ0YTNhNjA2ODkzMyIsImZpbGVuYW1lIjoiZjdkNTU4NTAtMmMyYS00Y2VmLWEyZGUtYjc4YWUyMzc0MDc2Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODY5NjgwMDAwMDAwMH0%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/K0JkRcnnqtJOP749opMo/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI4Y2U3NTRmODVlY2M0NWU2ODRhNWQ0YTNhNjA2ODkzMyIsImZpbGVuYW1lIjoiZjdkNTU4NTAtMmMyYS00Y2VmLWEyZGUtYjc4YWUyMzc0MDc2Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODcwMDQwMDAwMDAwMH0%3D",
    "featured": false
   },
   {
@@ -4258,11 +4258,11 @@
    "descriptive": "confident",
    "use_case": "entertainment_tv",
    "description": "Professional, precise, and completely fluent across market data, figures, and financial content — Vikram S delivers financial news narration with the clarity and authority that numbers demand. His clean, measured delivery makes complex market updates, earnings reports, and data-heavy content easy to follow without losing credibility. Built for financial news, market updates, stock reports, and investor narration. Ideal for fintech apps, trading platforms, financial news channels, & BFSI content.",
-   "usage_character_count_1y": 31332310,
-   "cloned_by_count": 15556,
+   "usage_character_count_1y": 31364029,
+   "cloned_by_count": 15562,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/3mk0o2e2EMyMmyMe6Enx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiVDZNb2FvZzVmYnp1eFozMVB5RnYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/3mk0o2e2EMyMmyMe6Enx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiVDZNb2FvZzVmYnp1eFozMVB5RnYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4273,8 +4273,8 @@
    "descriptive": "cute",
    "use_case": "characters_animation",
    "description": "Gappu is loud, funny, and impossible to ignore — a talkative animated character voice bursting with playful energy. His expressive, comedic delivery brings children's stories to life — perfect for the lovable, cheeky animal character kids can't get enough of. Built for children's story apps, cartoon animations, kids' channels, & funny animated content — a natural fit for animators, children's content creators, looking for a voice that makes little ones laugh, listen, and ask for more.\n\n",
-   "usage_character_count_1y": 31216240,
-   "cloned_by_count": 43683,
+   "usage_character_count_1y": 31297138,
+   "cloned_by_count": 43811,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/psk8YLODv4ETdKheNwwz/WC98XZ7HHa1Gem8Daf3k.mp3",
@@ -4309,7 +4309,7 @@
    "cloned_by_count": 61009,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/OtEfb2LVzIE45wdYe54M/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiNXlocjNUUUdKWHp5VHpmZWExWVIubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/OtEfb2LVzIE45wdYe54M/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiNXlocjNUUUdKWHp5VHpmZWExWVIubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4324,7 +4324,7 @@
    "cloned_by_count": 18913,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/kiaJRdXJzloFWi6AtFBf/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTWhEU0NwZGRFSENYd2Myc3pLY2oubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/kiaJRdXJzloFWi6AtFBf/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiTWhEU0NwZGRFSENYd2Myc3pLY2oubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4354,7 +4354,7 @@
    "cloned_by_count": 22660,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/KYiVPerWcenyBTIvWbfY/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZ2RTSGI5UlRLTkFRM1FDRmlPOXYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/KYiVPerWcenyBTIvWbfY/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZ2RTSGI5UlRLTkFRM1FDRmlPOXYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4365,8 +4365,8 @@
    "descriptive": "upbeat",
    "use_case": "conversational",
    "description": "Simran’s voice is warm, youthful, and naturally clear—ideal for support interactions that require both friendliness and reliability.\n\n\n\nSimran is the real-life partner of Viraj, another top voice on ElevenLabs with over a billion characters generated, both come from a customer support background.\n\nThis voice is optimized for use across private banks like HDFC, ICICI, IDFC etc as well as prominent NBFCs such as Bajaj Finance, Muthoot Finance, HDB Financial, Aditya Birla Finance, and Tata Capital.",
-   "usage_character_count_1y": 2519440920,
-   "cloned_by_count": 9242,
+   "usage_character_count_1y": 2519482235,
+   "cloned_by_count": 9281,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/9w21nMuk8CWXIME31V1S/jD5e2Ll3kkLl76h4QDjK.mp3",
@@ -4399,7 +4399,7 @@
    "cloned_by_count": 10268,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/7w5JDCUNbeKrn4ySFgfu/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoidlF5cXdaNnBTUThvdjZSVUZSbVIubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/7w5JDCUNbeKrn4ySFgfu/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoidlF5cXdaNnBTUThvdjZSVUZSbVIubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4444,7 +4444,7 @@
    "cloned_by_count": 1270938,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/1qEiC6qsybMkmnNdVMbK/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiSG9UNEE0OHJwMVp4RlYyYUFRdlQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/1qEiC6qsybMkmnNdVMbK/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiSG9UNEE0OHJwMVp4RlYyYUFRdlQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4504,7 +4504,7 @@
    "cloned_by_count": 5285,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/81xnrLNObbKDEs179emP/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWEFrdWNtaVpIRlhZQ05aRUtOVTgubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/81xnrLNObbKDEs179emP/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWEFrdWNtaVpIRlhZQ05aRUtOVTgubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4519,7 +4519,7 @@
    "cloned_by_count": 29304,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/broqrJkktxd1CclKTudW/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoieDgxQmhrOEswRHhkZk1yQ21DbUYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/broqrJkktxd1CclKTudW/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoieDgxQmhrOEswRHhkZk1yQ21DbUYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4530,8 +4530,8 @@
    "descriptive": "modulated",
    "use_case": "narrative_story",
    "description": "Tarini, the pen name of a talented script Supervisor and director from Mumbai, is a multi-talented individual. Her abilities shine through her voice, showcasing remarkable modulation, variation, and loving energy. Give it a try and you will love it. ",
-   "usage_character_count_1y": 684990748,
-   "cloned_by_count": 127492,
+   "usage_character_count_1y": 684818158,
+   "cloned_by_count": 127526,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/FFmp1h1BMl0iVHA0JxrI/B4wu2pWIRxNorpvBAWmA.mp3",
@@ -4579,7 +4579,7 @@
    "cloned_by_count": 417654,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/RABOvaPec1ymXz02oDQi/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWXlud044QWpwTldzbXRwOHdqbXMubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/RABOvaPec1ymXz02oDQi/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWXlud044QWpwTldzbXRwOHdqbXMubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4639,7 +4639,7 @@
    "cloned_by_count": 58929,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/RDWdsTU6N02BFftbIEAp/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZFp0aU9JZkVwVG1zREQxVUx1RjIubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/RDWdsTU6N02BFftbIEAp/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiZFp0aU9JZkVwVG1zREQxVUx1RjIubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4684,7 +4684,7 @@
    "cloned_by_count": 20477,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/UrB5rVw5j9MDZWDZJtOJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiM2tZWUg2T2tCYnVRNWYyTlFPQTEubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/UrB5rVw5j9MDZWDZJtOJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiM2tZWUg2T2tCYnVRNWYyTlFPQTEubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4695,8 +4695,8 @@
    "descriptive": "gentle",
    "use_case": "conversational",
    "description": "A light, cheerful voice that feels like a genuine friend by your side.\n\nZara’s tone is bubbly, kind, and approachable—perfect for AI companions, interactive story apps, daily affirmations, and friendly chatbots. Whether it’s for Replika-style agents, emotional wellness platforms, or casual voice interactions on YouTube or voice-first mobile apps, Zara brings warmth, relatability, and a personal touch to every conversation.",
-   "usage_character_count_1y": 346266930,
-   "cloned_by_count": 48670,
+   "usage_character_count_1y": 346366111,
+   "cloned_by_count": 48686,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/k2intd1ORm0YUH8etnXg/Q6uCGtVTkdHJYa1nRa2Z.mp3",
@@ -4714,7 +4714,7 @@
    "cloned_by_count": 7715,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Ek86tj0PS0XTYchY9Ody/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiT0hxcnlXelFKYUladThqWTUwbG0ubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Ek86tj0PS0XTYchY9Ody/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiT0hxcnlXelFKYUladThqWTUwbG0ubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4729,7 +4729,7 @@
    "cloned_by_count": 273427,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4755,11 +4755,11 @@
    "descriptive": "casual",
    "use_case": "conversational",
    "description": "A bubbly, expressive voice that sounds just like your favorite friend spilling tea over texts.\n\nSimran’s tone is light, fast-paced, and full of playful energy—perfect for Gen Z-focused content, AI BFFs, social media storytelling, and voice-based gossip apps. Whether it's for YouTube shorts, Instagram reels, Snapchat series, or interactive voice chats, Simran brings that ultra-relatable, “girl-next-door” charm that hooks listeners instantly.",
-   "usage_character_count_1y": 300797904,
-   "cloned_by_count": 134377,
+   "usage_character_count_1y": 300677955,
+   "cloned_by_count": 134419,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/TRnaQb7q41oL7sV0w6Bu/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRHNYSEdGcDBXMjNGRHFKZEVsYzkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/TRnaQb7q41oL7sV0w6Bu/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiRHNYSEdGcDBXMjNGRHFKZEVsYzkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4774,7 +4774,7 @@
    "cloned_by_count": 975225,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/MF4J4IDTRo0AxOO4dpFR/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoicHZkcEpQcWdoY29VbW84WUtiT2wubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/MF4J4IDTRo0AxOO4dpFR/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoicHZkcEpQcWdoY29VbW84WUtiT2wubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4789,7 +4789,7 @@
    "cloned_by_count": 2562,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Q8IZqDnT6hdlgSwYlITR/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiVExRWGtCY2F3cWR0a2NDSVljTTkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Q8IZqDnT6hdlgSwYlITR/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiVExRWGtCY2F3cWR0a2NDSVljTTkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4879,7 +4879,7 @@
    "cloned_by_count": 34677,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/8baRIHZEGj62eS9YHzC6/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUmZCSHA4MXgxUUVmY1FrWW92YksubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/8baRIHZEGj62eS9YHzC6/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUmZCSHA4MXgxUUVmY1FrWW92YksubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4909,7 +4909,7 @@
    "cloned_by_count": 101737,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/1zUSi8LeHs9M2mV8X6YS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWEpiOVYxSFVkUjNlUW5qTXd6VHMubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/1zUSi8LeHs9M2mV8X6YS/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWEpiOVYxSFVkUjNlUW5qTXd6VHMubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -4935,8 +4935,8 @@
    "descriptive": "relaxed",
    "use_case": "narrative_story",
    "description": "A soothing voice intimate late-night storytelling, gentle reflections, and calming narratives.\n\nKanika’s velvety, relaxed tone creates the perfect atmosphere for winding down, making it ideal for bedtime stories, reflective monologues, or late-night radio shows. With over 300 million characters created on ElevenLabs, Kanika's voice has captivated countless listeners with its warmth and authenticity. Perfect for audiobooks, podcasts, and guided meditations.",
-   "usage_character_count_1y": 170914895,
-   "cloned_by_count": 169445,
+   "usage_character_count_1y": 171672421,
+   "cloned_by_count": 170503,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/XcWoPxj7pwnIgM3dQnWv/ky1zXZefrUSbcaIuvHqq.mp3",
@@ -5074,7 +5074,7 @@
    "cloned_by_count": 6061,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/a4pBCXKPIhwCOCs3eW2Z/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiM08wa0RhcWdLUGE0YzRJWDdCNXAubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/a4pBCXKPIhwCOCs3eW2Z/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiM08wa0RhcWdLUGE0YzRJWDdCNXAubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5164,7 +5164,7 @@
    "cloned_by_count": 79685,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/lfQ3pGxnwOiKjnQKdwts/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiMmJRMDVkVzVCYzREQndNcEh5c1gubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/lfQ3pGxnwOiKjnQKdwts/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiMmJRMDVkVzVCYzREQndNcEh5c1gubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5190,8 +5190,8 @@
    "descriptive": "serious",
    "use_case": "narrative_story",
    "description": "A bold, immersive voice designed to build tension, mystery, and late-night intrigue in audio thrillers.\n\nSamisha’s tone is rich, cinematic, and perfectly paced—ideal for crime stories, psychological thrillers, supernatural fiction, and dark fantasy podcasts. Whether it’s for Spotify, Audible, YouTube, or drama series narration apps, her voice pulls listeners in with every word, making twists and turns feel chillingly real.",
-   "usage_character_count_1y": 86021883,
-   "cloned_by_count": 93745,
+   "usage_character_count_1y": 86108572,
+   "cloned_by_count": 93819,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/vzov6y10x6nsGNFg883S/HjLr1UxvwprQxdcLeNCr.mp3",
@@ -5224,7 +5224,7 @@
    "cloned_by_count": 8854,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HBlqQDCBvQxsEK8OFtEZ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiR0VIdmN2bFZPSVRndFZUMFZyM3oubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/HBlqQDCBvQxsEK8OFtEZ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiR0VIdmN2bFZPSVRndFZUMFZyM3oubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5235,8 +5235,8 @@
    "descriptive": "professional",
    "use_case": "conversational",
    "description": "Anika is a calm, empathetic, and listener-first voice, specially crafted for customer service experiences.\r\n\r\nAlready a trusted name in the support voice space, this refined version features improved pronunciation, slower pacing, and a naturally comforting tone that helps reduce caller stress and increase satisfaction.\r\n\r\nPerfect for: wellness brands, helplines, banking, healthcare, and high-emotion support roles.\r\n",
-   "usage_character_count_1y": 79973265,
-   "cloned_by_count": 59188,
+   "usage_character_count_1y": 80003628,
+   "cloned_by_count": 59200,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/RXe6OFmxoC0nlSWpuCDy/tn5MYy3pOiL0FS7DgvgA.mp3",
@@ -5254,7 +5254,7 @@
    "cloned_by_count": 148003,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/SZfY4K69FwXus87eayHK/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibmJmak1xNUNjc3JFVm05cnM5a2IubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/SZfY4K69FwXus87eayHK/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibmJmak1xNUNjc3JFVm05cnM5a2IubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5269,7 +5269,7 @@
    "cloned_by_count": 78622,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/hGb0Exk8cp4vQEnwolxa/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiZ21wcjVLTkNreXVjMkZ1VVY3QlMubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/hGb0Exk8cp4vQEnwolxa/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoiZ21wcjVLTkNreXVjMkZ1VVY3QlMubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5314,7 +5314,7 @@
    "cloned_by_count": 43052,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/RwXLkVKnRloV1UPh3Ccx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWDJxcXhsdkFoVFJRTkFFekl6OEQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/RwXLkVKnRloV1UPh3Ccx/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiWDJxcXhsdkFoVFJRTkFFekl6OEQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5344,7 +5344,7 @@
    "cloned_by_count": 17525,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Ui0HFqLn4HkcAenlJJVJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiMWlSYUczVXhCNHVDNUhNbWw3dlYubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/Ui0HFqLn4HkcAenlJJVJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiMWlSYUczVXhCNHVDNUhNbWw3dlYubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5359,7 +5359,7 @@
    "cloned_by_count": 5967,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/ORVGo3ZHEjX3DEHCzG6S/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiajR5anFrU0tFakdmajQ2VFUwVXkubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/ORVGo3ZHEjX3DEHCzG6S/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiajR5anFrU0tFakdmajQ2VFUwVXkubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5434,7 +5434,7 @@
    "cloned_by_count": 50657,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/UbB19hYD8fvYxwJAVTY5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiV0cwYk14QzNUNVpZbWZiTDREV0kubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/UbB19hYD8fvYxwJAVTY5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiV0cwYk14QzNUNVpZbWZiTDREV0kubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5524,7 +5524,7 @@
    "cloned_by_count": 42554,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/FDQcYNtvPtQjNlTyU3du/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiVGRZcXRlZEpRMU1YdWMyaENmZmZOZHVXV0tIMyIsImZpbGVuYW1lIjoiMjZhQnVmR0xhZXNnSzM2T0l3VkoubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/FDQcYNtvPtQjNlTyU3du/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ1c2VyX2lkIjoiVGRZcXRlZEpRMU1YdWMyaENmZmZOZHVXV0tIMyIsImZpbGVuYW1lIjoiMjZhQnVmR0xhZXNnSzM2T0l3VkoubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5569,7 +5569,7 @@
    "cloned_by_count": 28887,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/YJpPt0sBEgMzYwcMkF5o/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUjJlOEM4aDBBdUZ5MjBYSmY1R2wubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/YJpPt0sBEgMzYwcMkF5o/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiUjJlOEM4aDBBdUZ5MjBYSmY1R2wubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5595,8 +5595,8 @@
    "descriptive": "confident",
    "use_case": "entertainment_tv",
    "description": "Kanika brings a balanced, immersive storytelling quality that makes any documentary feel like essential viewing. Her composed yet engaging delivery holds attention across the widest range of subjects. A distinctive voice that becomes a signature element of any documentary series — a natural fit for documentary filmmakers, investigative podcast producers, documentary channels, and content studios building cinematic, story-driven factual content across any genre.",
-   "usage_character_count_1y": 49145566,
-   "cloned_by_count": 31621,
+   "usage_character_count_1y": 49175933,
+   "cloned_by_count": 31630,
    "free_users_allowed": true,
    "rate": 1.0,
    "preview_url": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/CYZATuZ1tjgW8es1QfPG/CGzNtDEOVzLYxkqodqh3.mp3",
@@ -5659,7 +5659,7 @@
    "cloned_by_count": 13067,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/nUagRYBWb90CoyEXd8zt/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiOGZOQVN3czl2U1JScThaWlZVZUQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/nUagRYBWb90CoyEXd8zt/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiOGZOQVN3czl2U1JScThaWlZVZUQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
@@ -5764,7 +5764,7 @@
    "cloned_by_count": 46666,
    "free_users_allowed": true,
    "rate": 1.0,
-   "preview_url": "https://api.us.elevenlabs.io/v1/voices/VZyYADHcMi33m0wO9zD1/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaXhrNzlCNE4xSDJRa0ZMbGR6bkQubXAzIiwidGltZXN0YW1wIjoxNzk4Njk2ODAwMDAwMDAwfQ%3D%3D",
+   "preview_url": "https://api.us.elevenlabs.io/v1/voices/VZyYADHcMi33m0wO9zD1/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaXhrNzlCNE4xSDJRa0ZMbGR6bkQubXAzIiwidGltZXN0YW1wIjoxNzk4NzAwNDAwMDAwMDAwfQ%3D%3D",
    "featured": false
   },
   {
