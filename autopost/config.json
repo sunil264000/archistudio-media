@@ -2,6 +2,7 @@
  "on": true,
  "account": "the.arch_studio_",
  "gap_minutes": 95,
+ "per_day": 4,
  "cta": "Naksha banwana hai? Comment mein \"SHURU\" likho.",
  "youtube": {
   "on": true,

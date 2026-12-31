@@ -654,3 +654,8 @@ Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lan
 - **Buffer free YouTube limit is now 1 post/day** (error on a 2nd YT post the same day), not 2.
 - dd09-11, db10-12, mf14-16, ae08 (Metricool Dec 23-25) marked `blocked` in the tracker: Metricool will ERROR (limit), re-queue via Buffer after reconnect.
 - EL 372 chars left (reset 2027-01-08 15:45 IST): no voice this run.
+
+## 300-reel plan (from 4 Jan 2027)
+- Ids `a001`-`a100` (09:00, teaching, tied to the free file of the day), `b001`-`b100` (13:00, home, public, freelancers), `c001`-`c100` (20:00, "Bina Bole", no voice). ASTRA makes them; the plan is `plan/300-reels.csv` in its kit.
+- `config.json` `per_day: 4`: new reels (`first`) and date-bound ones (`fixed`, vs10 on 26 Jan) go out on time. Old reels only fill the day up to four, after 17:30 when three or more new ones are planned. No old reel is dropped; they just move later.
+- `intake.py` checks the 90-minute clash only against other new reels.

@@ -43,7 +43,7 @@ def check(j, mp4, known, taken, now):
     try:
         due = D.datetime.fromisoformat(str(j['due'])).replace(tzinfo=IST)
         if due < now - D.timedelta(hours=3): bad.append(f'due {j["due"]} is in the past')
-        if any(abs((due - t).total_seconds()) < 90 * 60 for t in taken): bad.append(f'another reel is within 90 minutes of {j["due"]}')
+        if any(abs((due - t).total_seconds()) < 90 * 60 for t in taken): bad.append(f'another new reel is within 90 minutes of {j["due"]}')
     except (KeyError, ValueError): bad.append('"due" must look like 2027-01-04T20:00 (India time)')
     if not os.path.exists(mp4): return bad + [f'{os.path.basename(mp4)} is missing'], note, due
     size = os.path.getsize(mp4) / 1e6
@@ -75,7 +75,7 @@ def main(now=None):
         try: j = load(jp, {})
         except ValueError as e: out.append(f'- **{f}: NOT scheduled.** The file is not valid JSON ({e})'); fail += 1; continue
         stem = f[:-5]; mp4 = os.path.join(IN, stem + '.mp4')
-        taken = [D.datetime.fromisoformat(x['due']) for x in sch if x['id'] not in posted]
+        taken = [D.datetime.fromisoformat(x['due']) for x in sch if x['id'] not in posted and x.get('first')]
         bad, note, due = check(j, mp4, known, taken, now)
         if j.get('id') != stem: bad.append('the file name and the id must be the same')
         if stem not in known and subprocess.run(['git', 'ls-files', f'v/{stem}.mp4'], cwd=R, capture_output=True, text=True).stdout.strip(): bad.append(f'v/{stem}.mp4 exists, choose another id')
@@ -92,6 +92,6 @@ def main(now=None):
 if __name__ == '__main__':
     if len(sys.argv) == 3 and sys.argv[1] == 'check':
         p = sys.argv[2]; j = load(p, {}); sch = load(os.path.join(H, 'schedule.json'), []); posted = load(os.path.join(H, 'posted.json'), {})
-        b, n, _ = check(j, p[:-5] + '.mp4', {x['id'] for x in sch} | set(posted), [D.datetime.fromisoformat(x['due']) for x in sch if x['id'] not in posted], D.datetime.now(IST))
+        b, n, _ = check(j, p[:-5] + '.mp4', {x['id'] for x in sch} | set(posted), [D.datetime.fromisoformat(x['due']) for x in sch if x['id'] not in posted and x.get('first')], D.datetime.now(IST))
         print('OK' if not b else 'FIX:\n- ' + '\n- '.join(b)); print('\n'.join(n)); sys.exit(1 if b else 0)
     sys.exit(main())
