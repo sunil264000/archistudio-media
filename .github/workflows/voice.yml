@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       script:
-        description: 'file name in voice/scripts, without .txt'
+        description: 'script name without .txt, or check-eleven for a read-only ElevenLabs voice check'
         default: sample
       voice:
         description: 'voice name, "audition" for all test voices, empty for the chosen one'
@@ -27,8 +27,17 @@ jobs:
         with:
           sparse-checkout: voice
           filter: blob:none
+      - name: Prepare audio conversion when ElevenLabs is enabled
+        env:
+          USE_ELEVEN: ${{ secrets.ELEVENLABS_API_KEY != '' }}
+        run: |
+          if [ "$USE_ELEVEN" = true ] && ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
       - run: python3 voice/voice.py
         env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           SARVAM_KEY: ${{ secrets.SARVAM_KEY }}
           SARVAM_KEY_2: ${{ secrets.SARVAM_KEY_2 }}
           SARVAM_KEY_3: ${{ secrets.SARVAM_KEY_3 }}

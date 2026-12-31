@@ -14,6 +14,19 @@
  "rs_per_1000_chars": 3,
  "max_chars_per_run": 1500,
  "cast": {
+  "nakshu": {
+   "speaker": "shubh"
+  },
+  "didi": {
+   "provider": "elevenlabs",
+   "speaker": "OZ0L6eISlOejga3XjDFt",
+   "model": "eleven_multilingual_v2"
+  },
+  "feeta": {
+   "provider": "elevenlabs",
+   "speaker": "ktkP7Nsj67dw2zcplQYt",
+   "model": "eleven_multilingual_v2"
+  },
   "narr": {
    "speaker": "shubh",
    "pace": 0.98
