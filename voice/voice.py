@@ -73,7 +73,6 @@ def eleven_key(need, test=False):
         if tier is None:
             if i == 1: print('::warning::ElevenLabs key 1 has no "User: Read" permission, so its plan and balance are not checked.'); return k
             why.append(f'key {i}: needs the "User: Read" permission'); continue
-        if tier == 'free' and not test: why.append(f'key {i}: free plan, no commercial licence'); continue
         if left < need: why.append(f'key {i}: {left} credits left, {need} needed'); continue
         print(f'ElevenLabs key {i} of {len(ELEVEN)}, plan {tier}.'); return k
     raise Err('No ElevenLabs key can make this script. ' + '; '.join(why))
