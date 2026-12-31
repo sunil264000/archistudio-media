@@ -31,68 +31,86 @@ def speak(text, voice, cfg, lang_field='language_code'):
         raise Err(f'Sarvam HTTP {e.code}. Check the speaker and account permissions.')
     except urllib.error.URLError as e: raise Err(f'network: {e.reason}')
 
-def eleven_request(route, check=False):
-    """Send only the selected line to ElevenLabs. Never expose headers or error bodies."""
-    key = os.environ.get('ELEVENLABS_API_KEY', '').strip()
-    if not key:
-        raise Err('Missing GitHub Actions secret ELEVENLABS_API_KEY')
-    speaker = route['speaker']
-    url = 'https://api.elevenlabs.io/v1/'
-    if check:
-        url += 'voices/' + speaker
-        body = None
-    else:
-        url += 'text-to-speech/' + speaker + '?output_format=mp3_44100_128'
-        body = json.dumps(route['settings']['request']).encode()
-    request = urllib.request.Request(url, data=body, headers={
-        'xi-api-key': key, 'Content-Type': 'application/json',
-        'Accept': 'application/json' if check else 'audio/mpeg'})
-    class NoRedirect(urllib.request.HTTPRedirectHandler):
-        def redirect_request(self, *args, **kwargs):
-            return None
+# ElevenLabs keys: secrets ELEVENLABS_API_KEY, ELEVENLABS_API_KEY_2 ... _20. Used in this order.
+# The whole script is made with one key. The next key is used when a key is replaced or its paid plan has too few credits left.
+# Only paid plans make reel voices: the free plan has no commercial licence and allows one free account per person.
+ELEVEN = [os.environ[n].strip() for n in ['ELEVENLABS_API_KEY'] + [f'ELEVENLABS_API_KEY_{i}' for i in range(2, 21)] if os.environ.get(n, '').strip()]
+ELEVEN = list(dict.fromkeys(ELEVEN))
+EL = 'https://api.elevenlabs.io/v1/'
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+def eleven_call(key, path, body=None, accept='application/json'):
+    """One request. Error text from the provider is reduced to its short code, headers are never shown."""
+    r = urllib.request.Request(EL + path, data=None if body is None else json.dumps(body).encode(), headers={'xi-api-key': key, 'Content-Type': 'application/json', 'Accept': accept})
     try:
-        with urllib.request.build_opener(NoRedirect).open(request, timeout=120) as response:
-            data = response.read(12_000_001)
-    except urllib.error.HTTPError as exc:
-        if exc.code == 402:
-            raise Empty('ElevenLabs 402. Check balance. No automatic voice switch.') from None
-        raise Err(f"ElevenLabs HTTP {exc.code} for [{route['role']}]. Check key permissions, credits and voice access.") from None
-    except (OSError, ValueError, http.client.HTTPException):
-        raise Err('ElevenLabs request did not complete. Check the account before resubmitting.') from None
-    if not data or len(data) > 12_000_000:
-        raise Err('Invalid ElevenLabs response size')
-    if check:
-        try:
-            if json.loads(data).get('voice_id') != speaker:
-                raise Err('Unexpected ElevenLabs voice')
-        except (ValueError, AttributeError):
-            raise Err('Invalid ElevenLabs voice metadata') from None
-        return
-    # Normalise the provider audio to the existing studio WAV spec.
+        with urllib.request.build_opener(NoRedirect).open(r, timeout=180) as f: data = f.read(12_000_001)
+    except urllib.error.HTTPError as e:
+        try: d = json.loads(e.read(20000)).get('detail'); d = d if isinstance(d, dict) else {}; code = str(d.get('status') or d.get('code') or '')
+        except (ValueError, AttributeError): code = ''
+        code = code if re.fullmatch(r'[A-Za-z_]{1,60}', code) else 'no detail'
+        x = (Empty if e.code == 402 and 'paid' not in code or 'quota' in code else Err)(f'ElevenLabs {e.code} ({code})'); x.http = e.code; x.code = code; raise x from None
+    except (OSError, ValueError, http.client.HTTPException): raise Err('ElevenLabs request did not complete. Check the account before sending again.') from None
+    if not data or len(data) > 12_000_000: raise Err('Invalid ElevenLabs response size')
+    return data
+
+def eleven_plan(key):
+    """(plan name or None when the key may not read it, credits left or None)"""
+    try: d = json.loads(eleven_call(key, 'user/subscription')); return str(d.get('tier')), int(d['character_limit']) - int(d['character_count'])
+    except Err as e:
+        if getattr(e, 'http', 0) in (401, 403) and 'permission' in e.code: return None, None
+        raise
+
+def eleven_key(need):
+    """The first key whose paid plan can pay for the whole script."""
+    if not ELEVEN: raise Err('Missing GitHub Actions secret ELEVENLABS_API_KEY')
+    why = []
+    for i, k in enumerate(ELEVEN, 1):
+        try: tier, left = eleven_plan(k)
+        except Err as e: why.append(f'key {i}: {e}'); continue
+        if tier is None:
+            if i == 1: print('::warning::ElevenLabs key 1 has no "User: Read" permission, so its plan and balance are not checked.'); return k
+            why.append(f'key {i}: needs the "User: Read" permission'); continue
+        if tier == 'free': why.append(f'key {i}: free plan, no commercial licence'); continue
+        if left < need: why.append(f'key {i}: {left} credits left, {need} needed'); continue
+        print(f'ElevenLabs key {i} of {len(ELEVEN)}, plan {tier}.'); return k
+    raise Empty('No ElevenLabs key can make this script. ' + '; '.join(why))
+
+def eleven_request(route, key):
+    try: data = eleven_call(key, 'text-to-speech/' + route['speaker'] + '?output_format=mp3_44100_128', route['settings']['request'], 'audio/mpeg')
+    except Empty: raise
+    except Err as e: raise Err(f"{e} for [{route['role']}]") from None
     try:
-        pcm = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-xerror',
-                              '-f', 'mp3', '-i', 'pipe:0', '-vn', '-ac', '1',
-                              '-ar', '48000', '-f', 's16le', 'pipe:1'],
+        pcm = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-xerror', '-f', 'mp3', '-i', 'pipe:0', '-vn', '-ac', '1', '-ar', '48000', '-f', 's16le', 'pipe:1'],
                              input=data, capture_output=True, check=True, timeout=45).stdout
-    except (OSError, subprocess.SubprocessError):
-        raise Err('ElevenLabs audio decode failed') from None
-    if len(pcm) < 960 or len(pcm) % 2:
-        raise Err('ElevenLabs returned empty or incomplete speech')
+    except (OSError, subprocess.SubprocessError): raise Err('ElevenLabs audio decode failed') from None
+    if len(pcm) < 960 or len(pcm) % 2: raise Err('ElevenLabs returned empty or incomplete speech')
     buf = io.BytesIO()
-    with wave.open(buf, 'wb') as out:
-        out.setparams((1, 2, 48000, 0, 'NONE', 'not compressed'))
-        out.writeframes(pcm)
+    with wave.open(buf, 'wb') as out: out.setparams((1, 2, 48000, 0, 'NONE', 'not compressed')); out.writeframes(pcm)
     return buf.getvalue()
 
-
 def check_eleven():
-    # Optional read-only check. Requires Voices Read in addition to Text to Speech.
-    with open(os.path.join(H, 'config.json'), encoding='utf8') as src:
-        cfg = json.load(src)
-    for tag, item in cfg['cast'].items():
-        if item.get('provider') == 'elevenlabs':
-            eleven_request(resolve(f'[{tag}] नमस्ते', cfg, 1), check=True)
-            print(f'ElevenLabs [{tag}] voice metadata available. No speech requested.')
+    """Costs nothing. Says which keys work, their plan, and lists Hindi voices to choose from in voice/out/eleven/voices.json."""
+    if not ELEVEN: raise Err('No ELEVENLABS_API_KEY secret yet.')
+    good = None
+    for i, k in enumerate(ELEVEN, 1):
+        try:
+            tier, left = eleven_plan(k)
+            print(f'Key {i} of {len(ELEVEN)}: ' + ('works, may not read its plan' if tier is None else f'plan {tier}, about {round(left, -2)} credits left'))
+            good = good or k
+        except Err as e: print(f'Key {i} of {len(ELEVEN)}: {e}')
+    if not good: return 1
+    out = {}
+    for name, path in [('models', 'models'), ('mine', 'voices'), ('hi_male_old', 'shared-voices?page_size=60&language=hi&gender=male&age=old'), ('hi_male_mid', 'shared-voices?page_size=100&language=hi&gender=male&age=middle_aged&sort=usage_character_count_1y'),
+                       ('hi_male_young', 'shared-voices?page_size=100&language=hi&gender=male&age=young&sort=usage_character_count_1y'), ('hi_female', 'shared-voices?page_size=100&language=hi&gender=female&sort=usage_character_count_1y')]:
+        try: d = json.loads(eleven_call(good, path))
+        except Err as e: print(name, e); continue
+        if name == 'models': out[name] = [{k: m.get(k) for k in ('model_id', 'name', 'can_do_text_to_speech', 'maximum_text_length_per_request', 'model_rates')} for m in d]
+        else: out[name] = [{k: v.get(k) for k in ('voice_id', 'name', 'category', 'accent', 'descriptive', 'use_case', 'description', 'usage_character_count_1y', 'cloned_by_count', 'free_users_allowed', 'rate', 'labels', 'preview_url', 'featured') if v.get(k) is not None} for v in d.get('voices', [])]
+        print(name, len(out[name]))
+    p = os.path.join(H, 'out', 'eleven'); os.makedirs(p, exist_ok=True); json.dump(out, open(os.path.join(p, 'voices.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     return 0
 
 
@@ -157,13 +175,12 @@ def main(name, voices):
     if counts['sarvam'] and not KEYS:
         raise Err('No SARVAM_KEY secret yet.')
     if counts['elevenlabs']:
-        if not os.getenv('ELEVENLABS_API_KEY', '').strip():
-            raise Err('Missing GitHub Actions secret ELEVENLABS_API_KEY')
         if not shutil.which('ffmpeg'):
             raise Err('FFmpeg is required for ElevenLabs.')
+        eleven = eleven_key(counts['elevenlabs'])
     for path, route in todo.items():
         if route['provider'] == 'elevenlabs':
-            data = eleven_request(route)
+            data = eleven_request(route, eleven)
         else:
             data = speak(route['text'], route['speaker'], route['settings'])
         save_clip(path, data)
