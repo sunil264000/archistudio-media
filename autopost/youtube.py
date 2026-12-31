@@ -69,10 +69,18 @@ def texts(x):
     cap = x['caption']; lines = cap.split('\n'); head = next(l for l in lines if l.strip()).strip()
     t = (x.get('yt_title') or head).replace('<', '').replace('>', '').strip()
     if len(t) > 90: t = t[:90].rsplit(' ', 1)[0].rstrip(' ,.:') + '...'
-    keep = [l for l in lines if not re.search(r'follow @|shuru"|naksha banwana hai', l, re.I)]
+    # The launch cuts already contain one editorial or client question.
+    launch = bool(re.fullmatch(r'[abcd]\d{3}', x.get('id', '')))
+    strip_line = r'follow @' if launch else r'follow @|shuru"|naksha banwana hai'
+    keep = [l for l in lines if not re.search(strip_line, l, re.I)]
     body = re.sub(r'\n{3,}', '\n\n', '\n'.join(keep)).strip(); tags = re.findall(r'#\w+', body); body = re.sub(r'\n*(#\w+\s*)+$', '', body).strip()
-    d = body + '\n\nNaksha ya 3D banwana hai? Instagram par DM karo: @the.arch_studio_\nRoz naya video, Subscribe karo.'
-    if x.get('ai'): d += '\n\n(AI awaaz)'
+    if launch:
+        d = body
+        if '@the.arch_studio_' not in d: d += '\n\nInstagram · @the.arch_studio_'
+        if x.get('ai'): d += '\n\n(AI-assisted production)'
+    else:
+        d = body + '\n\nNaksha ya 3D banwana hai? Instagram par DM karo: @the.arch_studio_\nRoz naya video, Subscribe karo.'
+        if x.get('ai'): d += '\n\n(AI awaaz)'
     return t + ' #shorts', (d + '\n\n' + ' '.join(tags)).strip()[:4900]
 
 def pick(items, posted, sent, now, c):
