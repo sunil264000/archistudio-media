@@ -6,9 +6,11 @@ Runs on GitHub (.github/workflows/voice.yml). Needs one repository secret, SARVA
 """
 import base64, hashlib, json, os, re, sys, urllib.error, urllib.request, wave
 H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
-# SARVAM_KEY, then SARVAM_KEY_2 to SARVAM_KEY_6: keys of the owner's one Sarvam account. All share that account's balance.
-# The next key is used only when Sarvam no longer accepts the current one (deleted or replaced), never to get around a limit or an empty balance.
-KEYS = [k for k in (os.environ.get(n, '').strip() for n in ['SARVAM_KEY'] + [f'SARVAM_KEY_{i}' for i in range(2, 7)]) if k]
+# SARVAM_KEY_2 to SARVAM_KEY_6 are keys of the owner's recharged Sarvam account (31 Dec 2026) and share its balance.
+# SARVAM_KEY is from an older account with no credits: used only when none of the others is set.
+# The next key is used only when Sarvam no longer accepts the current one (deleted or replaced), never because a balance is empty.
+_get = lambda n: os.environ.get(n, '').strip()
+KEYS = [k for k in map(_get, [f'SARVAM_KEY_{i}' for i in range(2, 7)]) if k] or [k for k in [_get('SARVAM_KEY')] if k]
 class Err(Exception): pass
 class Empty(Err): pass  # the Sarvam balance is used up
 

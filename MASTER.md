@@ -667,3 +667,5 @@ Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lan
 
 ## Voice
 When the Sarvam balance is empty the run says so and stops. `voice.yml` also runs three times a day and makes whatever is missing, so after a recharge nothing has to be restarted. `voice/retired/` holds scripts that must not be voiced.
+
+Sarvam keys: `SARVAM_KEY_2` to `SARVAM_KEY_6` belong to the recharged account and are used first. `SARVAM_KEY` (older account, empty) is only the fallback when they are missing. Test all keys: run the workflow `voice` with script `check-keys`.
