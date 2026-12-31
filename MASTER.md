@@ -672,3 +672,9 @@ Sarvam keys: `SARVAM_KEY`, `SARVAM_KEY_2` ... `SARVAM_KEY_60`. The highest numbe
 
 ## Corner tag and names (from 1 Jan 2027)
 `autopost/stamp.py` puts "Din N/100 · followers · +new" and up to four names of people who commented NAAM in the top left corner of each Instagram reel (y 150 to 210, from second 1). Instagram gives no app the names of followers. Settings: `config.json` "stamp". `"stamp": false` on a schedule item skips it. The stamped file is on the branch `stamped`. The 400-reel plan now starts on 1 January (Day 1 = Day 1 of the challenge); the challenge reel keeps 20:00, silent stories go out at 21:00.
+
+## Kal Phir Aana (series, 31 Dec 2026 to 29 Jan 2027)
+Daily 21:00, ids `kp01` to `kp30`. The bible, plan, characters and scene code are in the owner's kit, folder `kahani/`.
+- **Several voices in one script:** start a line with `[kishan]`, `[madhav]`, `[jawan]`, `[sir]`, `[mistri]` or `[narr]`. Roles are in `voice/config.json`, `cast`. A line without a role is the narrator, and old file names stay the same.
+- **Audition:** put samples in `voice/audition.json` and run the voice workflow with script `cast-audition`.
+- **Own cover:** `autopost/covers/<id>.jpg` is used as the reel's cover. Without it, `cover_ms` picks a frame.
