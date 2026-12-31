@@ -18,9 +18,12 @@
   "privacy": "public"
  },
  "vs06": {
-  "state": "sending",
+  "state": "sent",
   "at": "2026-12-31T12:48:03+05:30",
   "title": "Ye mandir banaya nahi, ek hi chattan se kaata gaya. Kailasa mandir, Ellora. #shorts",
-  "tries": 1
+  "tries": 1,
+  "post": "IB985HOXTSM",
+  "link": "https://www.youtube.com/shorts/IB985HOXTSM",
+  "privacy": "public"
  }
 }
