@@ -27,9 +27,12 @@
   "privacy": "public"
  },
  "dd02": {
-  "state": "sending",
+  "state": "sent",
   "at": "2026-12-31T13:48:03+05:30",
   "title": "Khidki ke upar ki patti mein steel kahan jaata hai? Lintel mein neeche, chajje mein upar. #shorts",
-  "tries": 1
+  "tries": 1,
+  "post": "mMhHsBOvv2M",
+  "link": "https://www.youtube.com/shorts/mMhHsBOvv2M",
+  "privacy": "public"
  }
 }
