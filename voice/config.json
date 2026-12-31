@@ -12,5 +12,33 @@
  "pace": 1.05,
  "temperature": 0.6,
  "rs_per_1000_chars": 3,
- "max_chars_per_run": 1500
+ "max_chars_per_run": 1500,
+ "cast": {
+  "narr": {
+   "speaker": "shubh",
+   "pace": 0.98
+  },
+  "madhav": {
+   "speaker": "anand_hi_documentary",
+   "model": "bulbul:v4-flash",
+   "pace": 0.9
+  },
+  "jawan": {
+   "speaker": "anand",
+   "pace": 1.0
+  },
+  "kishan": {
+   "speaker": "aayan",
+   "pace": 0.95,
+   "temperature": 0.7
+  },
+  "sir": {
+   "speaker": "kabir",
+   "pace": 0.95
+  },
+  "mistri": {
+   "speaker": "gokul",
+   "pace": 0.92
+  }
+ }
 }
