@@ -1,0 +1,17 @@
+{
+ "id": "a001",
+ "due": "2027-01-01T09:00",
+ "series": "Seekho",
+ "yt_title": "Plan ghumaya ya render palta? A ya B | SketchUp camera test",
+ "caption": "Ek hi desk, do tasveerein. Teer par khade hokar khidki ki taraf dekho. Kitaabein kis haath ki taraf aayengi?\n\nPehli nazar mein kaunsa render sahi laga? Comment mein A ya B likho.\n\n#SketchUp #PlanReading #ArchitectureStudent",
+ "ai": true,
+ "approved": true,
+ "cover_ms": 3510,
+ "screen_text": "A, B, Yahaan, L, R, Sahi, SketchUp / Camera. Ek hi plan hai. Lekin inmein se ek render ulta hai. A, ya B? A! Kitaabein toh daayin taraf hain. Achha? Is teer pe khade ho jaao. Ab plan aise ghumaao, ki khidki saamne ho. Arre! Kitaabein toh baayin taraf aa gayin! Aur peela lamp daayin taraf. Toh sahi jawaab hai… B! SketchUp mein camera lagaane se pehle, ye waala test kar lena. Ek minute! Maine plan ghumaaya tha, ya palta tha?",
+ "transcript": "एक ही प्लान है। लेकिन इनमें से एक रेंडर उल्टा है। ए, या बी?\nए! किताबें तो दाईं तरफ़ हैं।\nअच्छा? इस तीर पे खड़े हो जाओ।\nअब प्लान ऐसे घुमाओ, कि खिड़की सामने हो।\nअरे! किताबें तो बाईं तरफ़ आ गईं!\nऔर पीला लैंप दाईं तरफ़। तो सही जवाब है... बी!\nस्केचअप में कैमरा लगाने से पहले, ये वाला टेस्ट कर लेना।\nएक मिनट! मैंने प्लान घुमाया था, या पलटा था?",
+ "has_facts": true,
+ "sources": [
+  "https://help.sketchup.com/en/sketchup/walking-through-model"
+ ],
+ "draft": false
+}
