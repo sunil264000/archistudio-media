@@ -52,9 +52,15 @@ def with_cta(caption, cta):
     out = caption[:i] + cta + '\n\n' + caption[i:] if i >= 0 else caption + '\n\n' + cta
     return out if len(out) <= 2200 else caption
 
+def editorial_diary(xid, caption):
+    """Day 4 onward keeps the single question the owner reviewed."""
+    match = re.fullmatch(r'day([0-9]{3})', xid or '')
+    return bool(match and 4 <= int(match[1]) <= 100 and re.search(r'\bcomment\b', caption, re.I))
+
 def with_naam(caption, xid, st):
     """Challenge reels ask for the NAAM comment instead of the enquiry line (see stamp.py)."""
     if not st.get('on') or not re.match(st.get('ask_on', '$^'), xid) or re.search(r'\bnaam\b.{0,30}comment|comment.{0,30}\bnaam\b', caption, re.I): return caption, False
+    if editorial_diary(xid, caption): return caption, False
     i = caption.find('Follow @'); j = re.search(r'\n+#', caption); i = i if i >= 0 else (j.start() if j else len(caption)); ask = st['ask']
     out = caption[:i].rstrip() + '\n\n' + ask + '\n\n' + caption[i:].lstrip()
     return (out.strip(), True) if len(out) <= 2200 else (caption, False)

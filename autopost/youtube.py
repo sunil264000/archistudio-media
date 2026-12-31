@@ -70,7 +70,7 @@ def texts(x):
     t = (x.get('yt_title') or head).replace('<', '').replace('>', '').strip()
     if len(t) > 90: t = t[:90].rsplit(' ', 1)[0].rstrip(' ,.:') + '...'
     # The launch cuts already contain one editorial or client question.
-    launch = bool(re.fullmatch(r'[abcd]\d{3}', x.get('id', '')))
+    launch = bool(re.fullmatch(r'[abcd]\d{3}', x.get('id', ''))) or P.editorial_diary(x.get('id'), cap)
     strip_line = r'follow @' if launch else r'follow @|shuru"|naksha banwana hai'
     keep = [l for l in lines if not re.search(strip_line, l, re.I)]
     body = re.sub(r'\n{3,}', '\n\n', '\n'.join(keep)).strip(); tags = re.findall(r'#\w+', body); body = re.sub(r'\n*(#\w+\s*)+$', '', body).strip()
