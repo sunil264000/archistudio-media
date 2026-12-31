@@ -1,6 +1,9 @@
 name: autopost
-# 9:00, 13:00, 15:15, 18:00 and 20:00 IST, with later tries because GitHub can start a run late
+# IST slots 09, 13, 16, 18, 20, 21 plus legacy slots and retries.
 on:
+  push:
+    branches: [main]
+    paths: ['autopost/config.json']
   schedule:
     - cron: '33,53 3 * * *'
     - cron: '13 4 * * *'
@@ -8,6 +11,8 @@ on:
     - cron: '13 8 * * *'
     - cron: '48 9 * * *'
     - cron: '8,28 10 * * *'
+    - cron: '30,50 10,15 * * *'
+    - cron: '10 11,16 * * *'
     - cron: '33,53 12 * * *'
     - cron: '13 13 * * *'
     - cron: '33,53 14 * * *'
@@ -35,6 +40,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           sparse-checkout: autopost
           filter: blob:none
       - name: Tools for the corner tag
@@ -42,6 +48,7 @@ jobs:
           python3 -c 'import PIL' 2>/dev/null || pip install -q --break-system-packages pillow || true
           which ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) || true
       - run: python3 autopost/post.py
+        if: github.event_name != 'push'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           MODE: ${{ inputs.mode }}

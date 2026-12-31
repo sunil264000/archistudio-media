@@ -32,13 +32,15 @@ def pick(items, posted, now, cfg):
     """The reel to post now, or None: new reels from the inbox first, then the oldest."""
     done = [x for x in posted.values() if x.get('at')]
     if done and (now - max(D.datetime.fromisoformat(x['at']) for x in done)).total_seconds() < cfg['gap_minutes'] * 60: return None
-    # New reels (first) and date-bound ones (fixed) go out on time. Old reels only fill the day up to per_day,
-    # and wait until the evening when three or more new reels are planned that day.
+    # Keep room for each approved release. Library posts can fill free slots only.
     T = lambda x: D.datetime.fromisoformat(x['due']); top = lambda x: bool(x.get('first') or x.get('fixed')); day = now.astimezone(IST).date()
     sent = sum(D.datetime.fromisoformat(x['at']).astimezone(IST).date() == day for x in done)
     left = sum(top(x) and x['id'] not in posted and T(x).astimezone(IST).date() <= day for x in items)
-    new = sum(top(x) and T(x).astimezone(IST).date() == day for x in items); t = now.astimezone(IST)
-    old_ok = sent + left < cfg.get('per_day', 4) and (new < 3 or t.hour * 60 + t.minute >= 17 * 60 + 30)
+    cap = cfg.get('per_day', 4)
+    if day.isoformat() < cfg.get('launch_start', ''): cap = min(cap, 4)
+    if day.isoformat() > cfg.get('launch_end', '9999'): cap = min(cap, 5)
+    reserved = any(top(x) and x['id'] not in posted and now < T(x) < now + D.timedelta(minutes=cfg['gap_minutes']) for x in items)
+    old_ok = sent + left < cap and not reserved
     due = [x for x in items if x['id'] not in posted and T(x) <= now and (top(x) or old_ok)]
     return min(due, key=lambda x: (not top(x), x['due'])) if due else None
 

@@ -1,8 +1,10 @@
 {
  "on": true,
  "account": "the.arch_studio_",
- "gap_minutes": 55,
- "per_day": 4,
+ "gap_minutes": 45,
+ "per_day": 6,
+ "launch_start": "2027-01-01",
+ "launch_end": "2027-01-29",
  "cta": "Naksha banwana hai? Comment mein \"SHURU\" likho.",
  "stamp": {
   "on": true,
@@ -15,8 +17,8 @@
  },
  "youtube": {
   "on": true,
-  "per_day": 4,
-  "gap_minutes": 60,
+  "per_day": 6,
+  "gap_minutes": 40,
   "channel": "The Arch Studio",
   "channel_id": "6b1799105ead0a865d5384ad",
   "skip": []

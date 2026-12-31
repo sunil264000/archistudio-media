@@ -76,7 +76,9 @@ def texts(x):
     return t + ' #shorts', (d + '\n\n' + ' '.join(tags)).strip()[:4900]
 
 def pick(items, posted, sent, now, c):
-    recent = [s for s in sent.values() if s.get('state') != 'refused' and (now - D.datetime.fromisoformat(s['at'])).total_seconds() < 86460]
+    # The studio calendar resets at midnight in India. Keep the spacing check across midnight.
+    day = now.astimezone(P.IST).date()
+    recent = [s for s in sent.values() if s.get('state') != 'refused' and D.datetime.fromisoformat(s['at']).astimezone(P.IST).date() == day]
     if len(recent) >= c['per_day']: return None
     ago = lambda t: (now - D.datetime.fromisoformat(t)).total_seconds()
     if any(ago(s['at']) < c.get('gap_minutes', 0) * 60 for s in sent.values()): return None  # also after a refusal: the limit is for the whole channel
