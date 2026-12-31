@@ -6,7 +6,9 @@
  "cta": "Naksha banwana hai? Comment mein \"SHURU\" likho.",
  "youtube": {
   "on": true,
-  "per_day": 1,
+  "per_day": 4,
+  "gap_minutes": 60,
+  "channel": "The Arch Studio",
   "channel_id": "6b1799105ead0a865d5384ad",
   "skip": []
  }

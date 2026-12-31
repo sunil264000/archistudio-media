@@ -1,5 +1,8 @@
 name: voice
+# The daily run makes what is still missing, for example after a recharge. With nothing missing it costs nothing.
 on:
+  schedule:
+    - cron: '17 1,7,13 * * *'
   push:
     branches: [main]
     paths: ['voice/scripts/**']

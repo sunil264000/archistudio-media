@@ -46,6 +46,7 @@ jobs:
         if: always()
         run: python3 autopost/youtube.py
         env:
+          YT_KEY: ${{ secrets.YT_KEY }}
           BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
           MODE: ${{ inputs.mode }}
           EVENT: ${{ github.event_name }}

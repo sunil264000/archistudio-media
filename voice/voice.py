@@ -8,6 +8,7 @@ import base64, hashlib, json, os, re, sys, urllib.error, urllib.request, wave
 H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
 KEY = os.environ.get('SARVAM_KEY', '').strip()
 class Err(Exception): pass
+class Empty(Err): pass  # the Sarvam balance is used up
 
 def speak(text, voice, cfg, lang_field='language_code'):
     body = {'text': text, lang_field: 'hi-IN', 'model': cfg['model'], 'speaker': voice, 'pace': cfg['pace'], 'temperature': cfg['temperature'], 'speech_sample_rate': 48000}
@@ -17,6 +18,7 @@ def speak(text, voice, cfg, lang_field='language_code'):
     except urllib.error.HTTPError as e:
         m = e.read().decode('utf8', 'replace')[:300].replace(KEY, '***')
         if e.code in (400, 422) and 'target_language_code' in m and lang_field == 'language_code': return speak(text, voice, cfg, 'target_language_code')
+        if e.code == 402: raise Empty('Sarvam balance khatam. Recharge karo, baaki awaaz apne aap banegi.')
         raise Err(f'Sarvam {e.code}: {m}')
     except urllib.error.URLError as e: raise Err(f'network: {e.reason}')
 
@@ -46,5 +48,10 @@ if __name__ == '__main__':
     try:
         n = os.environ.get('SCRIPT', 'sample')
         names = sorted(f[:-4] for f in os.listdir(os.path.join(H, 'scripts')) if f.endswith('.txt') and f != 'sample.txt') if n == 'all' else [n]
-        sys.exit(max([main(x, os.environ.get('VOICE', '').strip()) for x in names] or [0]))
+        bad = 0
+        for x in names:
+            try: bad = max(bad, main(x, os.environ.get('VOICE', '').strip()))
+            except Empty: raise
+            except Err as e: print(f'::error::{x}: {e}'); bad = 1  # one bad script must not stop the others
+        sys.exit(bad)
     except Err as e: print('::error::' + str(e)); sys.exit(1)

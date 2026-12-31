@@ -659,3 +659,11 @@ Plan + team memos: studio/PLAN.md and studio/team/*.md (read PLAN.md first). Lan
 - Ids `a001`-`a100` (09:00, teaching, tied to the free file of the day), `b001`-`b100` (13:00, home, public, freelancers), `c001`-`c100` (20:00, "Bina Bole", no voice). ASTRA makes them; the plan is `plan/300-reels.csv` in its kit.
 - `config.json` `per_day: 4`: new reels (`first`) and date-bound ones (`fixed`, vs10 on 26 Jan) go out on time. Old reels only fill the day up to four, after 17:30 when three or more new ones are planned. No old reel is dropped; they just move later.
 - `intake.py` checks the 90-minute clash only against other new reels.
+
+**Update, 31 Dec 2026, 10:50 IST: 400 reels.** A fourth stream, `d001`-`d100` at 18:00 ("Naksha Zinda", line-drawing design chains). Plan: `plan/400-reels.csv` in ASTRA's kit. The cap stays 4 a day, so old reels go out only on days with fewer than four new ones.
+
+## YouTube, free (31 Dec 2026)
+`autopost/youtube.py` uploads with YouTube's own API when the secret `YT_KEY` exists. Google lifted the private lock on unverified projects on 2 Nov 2026 and allows 100 uploads a day. `tools/yt_login.py` (a copy is in ASTRA's kit, `youtube/`) makes the key on the owner's PC; the Google Cloud app must be "In production", otherwise the login ends after 7 days. Buffer is only the fallback. Record: `autopost/youtube.json`. State `sending` for long means: check YouTube Studio by hand.
+
+## Voice
+When the Sarvam balance is empty the run says so and stops. `voice.yml` also runs three times a day and makes whatever is missing, so after a recharge nothing has to be restarted. `voice/retired/` holds scripts that must not be voiced.
