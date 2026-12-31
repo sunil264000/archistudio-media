@@ -192,6 +192,36 @@
      "similarity_boost": 0.8
     }
    }
+  },
+  "tmadhav": {
+   "who": "Listening test only, default voice Bill",
+   "provider": "elevenlabs",
+   "model": "eleven_v4",
+   "speaker": "pqHfZKP75CvOlQylNhV4",
+   "voice_settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8
+   }
+  },
+  "tkishan": {
+   "who": "Listening test only, default voice Will",
+   "provider": "elevenlabs",
+   "model": "eleven_v4",
+   "speaker": "bIHbv24MWmeRgasZH58o",
+   "voice_settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8
+   }
+  },
+  "tnarr": {
+   "who": "Listening test only, default voice George",
+   "provider": "elevenlabs",
+   "model": "eleven_v4",
+   "speaker": "JBFqnCBsd6RMkjVDRZzb",
+   "voice_settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8
+   }
   }
  },
  "eleven_model": "eleven_v4",
