@@ -29,12 +29,26 @@
   },
   "narr": {
    "speaker": "shubh",
-   "pace": 0.98
+   "pace": 0.98,
+   "eleven": {
+    "speaker": "4BoDaQ6aygOP6fpsUmJe",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
   },
   "madhav": {
    "speaker": "anand_hi_documentary",
    "model": "bulbul:v4-flash",
-   "pace": 0.9
+   "pace": 0.9,
+   "eleven": {
+    "speaker": "XNJDyPyJ8r4J7de0WJwB",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
   },
   "jawan": {
    "speaker": "anand",
@@ -43,7 +57,14 @@
   "kishan": {
    "speaker": "aayan",
    "pace": 0.95,
-   "temperature": 0.7
+   "temperature": 0.7,
+   "eleven": {
+    "speaker": "X0Kc6dUd5Kws5uwEyOnL",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
   },
   "sir": {
    "speaker": "kabir",
@@ -53,5 +74,7 @@
    "speaker": "gokul",
    "pace": 0.92
   }
- }
+ },
+ "eleven_model": "eleven_v4",
+ "eleven_ids": []
 }

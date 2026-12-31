@@ -5,7 +5,7 @@ Runs on GitHub (.github/workflows/voice.yml). Use Actions secrets only for the s
 - a run stops before it starts if it needs more than `max_chars_per_run`
 """
 import base64, http.client, io, json, os, re, shutil, subprocess, sys, urllib.error, urllib.request, wave
-from casting import resolve
+from casting import for_script, resolve
 H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
 # Sarvam keys: secrets SARVAM_KEY, SARVAM_KEY_2 ... SARVAM_KEY_60. THE NEWEST (highest number) IS USED FIRST.
 # So after adding money anywhere, the owner saves that account's key under the next number and the system moves to it by itself.
@@ -33,7 +33,7 @@ def speak(text, voice, cfg, lang_field='language_code'):
 
 # ElevenLabs keys: secrets ELEVENLABS_API_KEY, ELEVENLABS_API_KEY_2 ... _20. Used in this order.
 # The whole script is made with one key. The next key is used when a key is replaced or its paid plan has too few credits left.
-# Only paid plans make reel voices: the free plan has no commercial licence and allows one free account per person.
+# Only paid plans make reel voices (scripts named test-... may use the free plan, for listening only): the free plan has no commercial licence and allows one free account per person.
 ELEVEN = [os.environ[n].strip() for n in ['ELEVENLABS_API_KEY'] + [f'ELEVENLABS_API_KEY_{i}' for i in range(2, 21)] if os.environ.get(n, '').strip()]
 ELEVEN = list(dict.fromkeys(ELEVEN))
 EL = 'https://api.elevenlabs.io/v1/'
@@ -63,7 +63,7 @@ def eleven_plan(key):
         if getattr(e, 'http', 0) in (401, 403) and 'permission' in e.code: return None, None
         raise
 
-def eleven_key(need):
+def eleven_key(need, test=False):
     """The first key whose paid plan can pay for the whole script."""
     if not ELEVEN: raise Err('Missing GitHub Actions secret ELEVENLABS_API_KEY')
     why = []
@@ -73,14 +73,13 @@ def eleven_key(need):
         if tier is None:
             if i == 1: print('::warning::ElevenLabs key 1 has no "User: Read" permission, so its plan and balance are not checked.'); return k
             why.append(f'key {i}: needs the "User: Read" permission'); continue
-        if tier == 'free': why.append(f'key {i}: free plan, no commercial licence'); continue
+        if tier == 'free' and not test: why.append(f'key {i}: free plan, no commercial licence'); continue
         if left < need: why.append(f'key {i}: {left} credits left, {need} needed'); continue
         print(f'ElevenLabs key {i} of {len(ELEVEN)}, plan {tier}.'); return k
-    raise Empty('No ElevenLabs key can make this script. ' + '; '.join(why))
+    raise Err('No ElevenLabs key can make this script. ' + '; '.join(why))
 
 def eleven_request(route, key):
     try: data = eleven_call(key, 'text-to-speech/' + route['speaker'] + '?output_format=mp3_44100_128', route['settings']['request'], 'audio/mpeg')
-    except Empty: raise
     except Err as e: raise Err(f"{e} for [{route['role']}]") from None
     try:
         pcm = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-xerror', '-f', 'mp3', '-i', 'pipe:0', '-vn', '-ac', '1', '-ar', '48000', '-f', 's16le', 'pipe:1'],
@@ -152,7 +151,9 @@ def main(name, voices):
     with open(os.path.join(H, 'config.json'), encoding='utf8') as src:
         cfg = json.load(src)
     with open(os.path.join(H, 'scripts', name + '.txt'), encoding='utf8') as src:
-        lines = [l.strip() for l in src if l.strip() and not l.lstrip().startswith('#')]
+        raw = src.read()
+    lines = [l.strip() for l in raw.split('\n') if l.strip() and not l.lstrip().startswith('#')]
+    cfg = for_script(raw, cfg, name)
     voices = cfg['audition'] if voices == 'audition' else [voices or cfg['voice']]
     todo = {}
     for speaker in voices:
@@ -177,7 +178,7 @@ def main(name, voices):
     if counts['elevenlabs']:
         if not shutil.which('ffmpeg'):
             raise Err('FFmpeg is required for ElevenLabs.')
-        eleven = eleven_key(counts['elevenlabs'])
+        eleven = eleven_key(counts['elevenlabs'], name.startswith('test-'))
     for path, route in todo.items():
         if route['provider'] == 'elevenlabs':
             data = eleven_request(route, eleven)
@@ -202,7 +203,7 @@ if __name__ == '__main__':
         if n == 'check-eleven': sys.exit(check_eleven())
         if n == 'check-keys': sys.exit(check_keys())
         if n == 'cast-audition': sys.exit(audition())
-        names = sorted(f[:-4] for f in os.listdir(os.path.join(H, 'scripts')) if f.endswith('.txt') and f != 'sample.txt') if n == 'all' else [n]
+        names = sorted(f[:-4] for f in os.listdir(os.path.join(H, 'scripts')) if f.endswith('.txt') and f != 'sample.txt' and not f.startswith('test-')) if n == 'all' else [n]
         bad = 0
         for x in names:
             try: bad = max(bad, main(x, os.environ.get('VOICE', '').strip()))

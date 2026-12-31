@@ -1,0 +1,13 @@
+# voice: eleven
+[narr] [quiet, night-time storyteller] रात के नौ बजे। जूरी ख़त्म हो चुकी थी। किशन का घर जाने का मन नहीं था।
+[madhav] [warm, gentle] बेटा... चाय ठंडी हो रही है। क्या हुआ?
+[kishan] [exhausted, voice low] पाँच महीने की मेहनत थी अंकल... [exhales] दो मिनट में काट दी।
+[madhav] [thoughtful] हम्म... इस घर में रहता कौन है?
+[kishan] [confused] मतलब... क्लाइंट।
+[madhav] [curious, soft] नाम क्या है उसका?
+[kishan] [hesitant] नाम... नाम तो नहीं सोचा।
+[madhav] [kind, slow] तो जूरी ने तुम्हें नहीं काटा, बेटा। एक खाली घर को काटा है।
+[madhav] [reassuring] आज रात बस एक काम करो। इस घर में एक इंसान बसाओ। सुबह उठकर वो चाय कहाँ पिएगा? [smiling] बस इतना बना लो।
+[kishan] [surprised, a little hopeful] अंकल, आप ये सब कैसे जानते हैं?
+[madhav] [soft chuckle] कल फिर आना।
+[narr] [warm] आप भी किशन जैसे थके हुए हो? तो रोज़ रात नौ बजे... इसी बेंच पर।
