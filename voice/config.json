@@ -15,21 +15,14 @@
  "max_chars_per_run": 1500,
  "cast": {
   "nakshu": {
+   "who": "Nakshu, host of the challenge and normal reels",
    "speaker": "shubh"
   },
-  "didi": {
-   "provider": "elevenlabs",
-   "speaker": "OZ0L6eISlOejga3XjDFt",
-   "model": "eleven_multilingual_v2"
-  },
-  "feeta": {
-   "provider": "elevenlabs",
-   "speaker": "ktkP7Nsj67dw2zcplQYt",
-   "model": "eleven_multilingual_v2"
-  },
   "narr": {
+   "who": "Narrator of special reels",
    "speaker": "shubh",
-   "pace": 0.98,
+   "pace": 0.92,
+   "temperature": 0.9,
    "eleven": {
     "speaker": "4BoDaQ6aygOP6fpsUmJe",
     "voice_settings": {
@@ -38,10 +31,26 @@
     }
    }
   },
-  "madhav": {
-   "speaker": "anand_hi_documentary",
+  "kishan": {
+   "who": "Kishan, tired 3rd year student",
+   "speaker": "aayan_hi_conversational",
    "model": "bulbul:v4-flash",
    "pace": 0.9,
+   "temperature": 0.9,
+   "eleven": {
+    "speaker": "P5Y7cJhVoUoFVrXgyLyN",
+    "voice_settings": {
+     "stability": 0.4,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "madhav": {
+   "who": "Madhav uncle, past 50",
+   "speaker": "kabir_hi_conversational",
+   "model": "bulbul:v4-flash",
+   "pace": 0.86,
+   "temperature": 0.9,
    "eleven": {
     "speaker": "XNJDyPyJ8r4J7de0WJwB",
     "voice_settings": {
@@ -51,15 +60,12 @@
    }
   },
   "jawan": {
+   "who": "Madhav in 1994 to 2008",
    "speaker": "anand",
-   "pace": 1.0
-  },
-  "kishan": {
-   "speaker": "aayan",
    "pace": 0.95,
-   "temperature": 0.7,
+   "temperature": 0.9,
    "eleven": {
-    "speaker": "X0Kc6dUd5Kws5uwEyOnL",
+    "speaker": "Sxk6njaoa7XLsAFT7WcN",
     "voice_settings": {
      "stability": 0.5,
      "similarity_boost": 0.8
@@ -67,14 +73,131 @@
    }
   },
   "sir": {
-   "speaker": "kabir",
-   "pace": 0.95
+   "who": "Jury and studio teacher",
+   "speaker": "ashutosh_hi_conversational",
+   "model": "bulbul:v4-flash",
+   "pace": 0.92,
+   "temperature": 0.8,
+   "eleven": {
+    "speaker": "xZp4zaaBzoWhWxxrcAij",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
   },
   "mistri": {
+   "who": "Ramdeen mistri",
    "speaker": "gokul",
-   "pace": 0.92
+   "pace": 0.9,
+   "temperature": 0.9,
+   "eleven": {
+    "speaker": "PboFIQ6kckfADmG3UQYF",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "maa": {
+   "who": "Maa",
+   "speaker": "kavya_hi_conversational",
+   "model": "bulbul:v4-flash",
+   "pace": 0.9,
+   "temperature": 0.9,
+   "eleven": {
+    "speaker": "1qEiC6qsybMkmnNdVMbK",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "nani": {
+   "who": "Nani",
+   "speaker": "shreya",
+   "pace": 0.82,
+   "temperature": 0.9,
+   "eleven": {
+    "speaker": "wSMP2ehaozb5I36yi8vg",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "client": {
+   "who": "Client, a father of about 45",
+   "speaker": "rahul_hi_conversational",
+   "model": "bulbul:v4-flash",
+   "pace": 0.98,
+   "temperature": 0.9,
+   "eleven": {
+    "speaker": "zT03pEAEi0VHKciJODfn",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "didi": {
+   "who": "Didi, anganwadi teacher of Naksha Zinda",
+   "speaker": "ishita",
+   "pace": 0.95,
+   "temperature": 0.9,
+   "eleven": {
+    "speaker": "OZ0L6eISlOejga3XjDFt",
+    "voice_settings": {
+     "stability": 0.5,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "chhutki": {
+   "who": "Chhutki, about 6, of Naksha Zinda. Mostly sounds and one or two words",
+   "speaker": "priya",
+   "pace": 1.05,
+   "temperature": 0.95,
+   "eleven": {
+    "speaker": "gHu9GtaHOXcSqFTK06ux",
+    "voice_settings": {
+     "stability": 0.35,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "junior": {
+   "who": "First year junior, last episode",
+   "speaker": "aayan",
+   "pace": 1.0,
+   "temperature": 0.95,
+   "eleven": {
+    "speaker": "X0Kc6dUd5Kws5uwEyOnL",
+    "voice_settings": {
+     "stability": 0.4,
+     "similarity_boost": 0.8
+    }
+   }
+  },
+  "feeta": {
+   "who": "Feeta, tape measure puppy. Almost never speaks, one short line at most",
+   "speaker": "manan_hi_conversational",
+   "model": "bulbul:v4-flash",
+   "pace": 1.1,
+   "temperature": 0.95,
+   "eleven": {
+    "speaker": "ktkP7Nsj67dw2zcplQYt",
+    "voice_settings": {
+     "stability": 0.35,
+     "similarity_boost": 0.8
+    }
+   }
   }
  },
  "eleven_model": "eleven_v4",
- "eleven_ids": []
+ "eleven_ids": [
+  "^kp",
+  "^d[0-9]{3}$"
+ ],
+ "eleven_on": false
 }

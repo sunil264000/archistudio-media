@@ -12,9 +12,10 @@ def spoken(text):
 
 
 def tier(raw, cfg, name):
-    """'eleven' or 'sarvam' for a whole script. '# voice: eleven' or '# voice: sarvam' in the script wins over the id list."""
+    """'eleven' or 'sarvam' for a whole script. '# voice: eleven' or '# voice: sarvam' in the script wins over the id list.
+    The list counts once 'eleven_on' is true: voice.py sets it by itself when a key with a paid plan is there."""
     m = re.search(r'^#\s*voice:\s*(eleven|sarvam)\s*$', raw, re.M)
-    return m[1] if m else 'eleven' if any(re.match(x, name) for x in cfg.get('eleven_ids', [])) else 'sarvam'
+    return m[1] if m else 'eleven' if cfg.get('eleven_on') and any(re.match(x, name) for x in cfg.get('eleven_ids', [])) else 'sarvam'
 
 
 def for_script(raw, cfg, name):

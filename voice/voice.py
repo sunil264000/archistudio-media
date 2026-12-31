@@ -78,6 +78,17 @@ def eleven_key(need, test=False):
         print(f'ElevenLabs key {i} of {len(ELEVEN)}, plan {tier}.'); return k
     raise Err('No ElevenLabs key can make this script. ' + '; '.join(why))
 
+def switch_on():
+    """Turns the special voices on the first time a paid ElevenLabs plan is there. It never turns them off."""
+    p = os.path.join(H, 'config.json'); cfg = json.load(open(p, encoding='utf8'))
+    if cfg.get('eleven_on') or not ELEVEN: return
+    for k in ELEVEN:
+        try: tier, _ = eleven_plan(k)
+        except Err: continue
+        if tier and tier != 'free':
+            cfg['eleven_on'] = True; json.dump(cfg, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+            print(f'ElevenLabs plan {tier} found. Special reels now use ElevenLabs.'); return
+
 def eleven_request(route, key):
     try: data = eleven_call(key, 'text-to-speech/' + route['speaker'] + '?output_format=mp3_44100_128', route['settings']['request'], 'audio/mpeg')
     except Err as e: raise Err(f"{e} for [{route['role']}]") from None
@@ -204,6 +215,7 @@ if __name__ == '__main__':
         if n == 'check-keys': sys.exit(check_keys())
         if n == 'cast-audition': sys.exit(audition())
         names = sorted(f[:-4] for f in os.listdir(os.path.join(H, 'scripts')) if f.endswith('.txt') and f != 'sample.txt' and not f.startswith('test-')) if n == 'all' else [n]
+        if n == 'all': switch_on()
         bad = 0
         for x in names:
             try: bad = max(bad, main(x, os.environ.get('VOICE', '').strip()))
