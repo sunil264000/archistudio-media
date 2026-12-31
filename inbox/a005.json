@@ -1,0 +1,17 @@
+{
+ "id": "a005",
+ "due": "2027-01-05T09:00",
+ "series": "Seekho",
+ "yt_title": "Print nikalte hi deewaar chhoti kyun hui? | PDF scale check",
+ "caption": "4 metre ki deewaar 1:100 par kaagaz mein 4 cm honi chahiye. Ruler ka zero ek kinaare se milaao. Doosra kinaara kahaan aa raha hai?\n\nAcrobat mein Fit page ke hisaab se scale badal sakta hai. Actual Size par sahi paper aur chaaron kinaare preview mein check karo. Ye ek sample drawing hai.\n\nTum print ki kaunsi line pehle naapte ho? Comment mein batao.\n\nSource • Adobe Acrobat Help, Adjust page size for printing PDFs\n#WorkingDrawings #ArchitectureStudent #PDF",
+ "cover_ms": 13820,
+ "ai": true,
+ "screen_text": "4 m, 1 : 100, 400 cm / 100 = 4 cm, Fit, Actual Size, 4 cm se kam, Zero milaao. Sir, print lete hi meri chaar metre ki deewaar chhoti ho gayi! Drawing mein? Ya kaagaz par? Zara scale padho. Ek anupaat sau. Matlab chaar metre ki line kaagaz par chaar centimetre. Ab print waali line naapo. Arre, ye toh chaar se bhi kam hai! Acrobat mein print karte waqt, Fit chuna tha? Woh panne ke hisaab se drawing chhoti ya badi kar sakta hai. Sahi size ka paper lo. Actual Size par preview mein chaaron kinaare dekho. Kuchh kat toh nahi raha? Ab print naapa. Poore chaar centimetre! Sheet par likha scale padho, lekin print par ek jaana pehchaana naap zaroor jaancho.",
+ "transcript": "सर, प्रिंट लेते ही मेरी चार मीटर की दीवार छोटी हो गई!\nड्रॉइंग में? या काग़ज़ पर? ज़रा स्केल पढ़ो।\nएक अनुपात सौ। मतलब चार मीटर की लाइन काग़ज़ पर चार सेंटीमीटर।\nअब प्रिंट वाली लाइन नापो।\nअरे, ये तो चार से भी कम है!\nएक्रोबैट में प्रिंट करते वक़्त, फ़िट चुना था? वो पन्ने के हिसाब से ड्रॉइंग छोटी या बड़ी कर सकता है।\nसही साइज़ का पेपर लो। एक्चुअल साइज़ पर प्रीव्यू में चारों किनारे देखो। कुछ कट तो नहीं रहा?\nअब प्रिंट नापा। पूरे चार सेंटीमीटर!\nशीट पर लिखा स्केल पढ़ो, लेकिन प्रिंट पर एक जाना पहचाना नाप ज़रूर जाँचो।",
+ "has_facts": true,
+ "sources": [
+  "https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html"
+ ],
+ "approved": true,
+ "draft": false
+}
