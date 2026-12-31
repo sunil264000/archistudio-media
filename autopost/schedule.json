@@ -48,16 +48,73 @@
   "caption": "Roof plan ki 3 galtiyan. Paani kis taraf jaayega, ye likha hai?\n\nFollow @the.arch_studio_\n#architecturestudent #barch #autocad #workingdrawing #architecture"
  },
  {
+  "id": "a001",
+  "due": "2027-01-01T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a001.mp4",
+  "caption": "Ek hi desk, do tasveerein. Teer par khade hokar khidki ki taraf dekho. Kitaabein kis haath ki taraf aayengi?\n\nPehli nazar mein kaunsa render sahi laga? Comment mein A ya B likho.\n\n#SketchUp #PlanReading #ArchitectureStudent",
+  "ai": true,
+  "thumb_ms": 3510,
+  "first": true,
+  "yt_title": "Plan ghumaya ya render palta? A ya B | SketchUp camera test",
+  "series": "Seekho",
+  "sources": [
+   "https://help.sketchup.com/en/sketchup/walking-through-model"
+  ]
+ },
+ {
   "id": "dd03",
   "due": "2027-01-01T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd03.mp4",
   "caption": "Chhat leak ho rahi hai? Aksar galti beech mein nahi, kinare pe hoti hai.\n\nDetail Decoded, Ep 03\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b001",
+  "due": "2027-01-01T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b001.mp4",
+  "caption": "Bete ko ek kamra aur chahiye tha. Maa ko Papa ke akhbaar ki dhoop aur garmiyon mein neem ki chhaaon. Isliye pehle charpai ki jagah tay hui.\n\nApne plot ka ghar plan karwana hai? Comment mein SHURU ke saath plot ka size aur road kis taraf hai, likho.\n\nKalpanik design • #GharKaNaksha #Aangan #HomeDesign",
+  "ai": true,
+  "thumb_ms": 2230,
+  "first": true,
+  "yt_title": "Maa, aangan ki jagah ek aur kamra? | Neem ka kya karoge?",
+  "series": "Mazedaar",
+  "sources": []
+ },
+ {
+  "id": "c001",
+  "due": "2027-01-01T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c001.mp4",
+  "caption": "Maa peechhe hati toh tamatar mil gaya. 🍅\n\nWahi board, wahi jagah. Bas doosri baar roshni almaari ke neeche se aayi. Light final karte waqt apni roz waali jagah se dekhna kaam aata hai.\n\nTumhare kitchen mein parchhaai sabse zyada kahaan padti hai? Comment mein batao.\n\nSource • US DOE, High Performance Residential Lighting, Kitchens\n#KitchenDesign #GharKaTest",
+  "ai": true,
+  "thumb_ms": 7210,
+  "first": true,
+  "yt_title": "Kitchen mein light on hai, phir bhi chopping board par andhera kyun?",
+  "series": "Ghar ka Test",
+  "sources": [
+   "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/strategy_guideline_high_perf_lighting.pdf#page=47"
+  ]
+ },
+ {
   "id": "mf06",
   "due": "2027-01-01T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf06.mp4",
   "caption": "Chhat pe chemical lagwa liya, phir bhi leak? Pehle ye 3 myths dekho.\n\nMyth vs Fact, Ep 06: Waterproofing\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d001",
+  "due": "2027-01-01T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d001.mp4",
+  "caption": "Chhutki ki chappal bachane chale the. Almari khiskaayi toh Chhutki bhi mil gayi. 👀\n\nBachpan mein tum kahaan chhupte the? Comment mein batao.\n\n@the.arch_studio_\n#NakshaZinda #Anganwadi #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 3840,
+  "first": true,
+  "yt_title": "Anganwadi Design | Chhutki ki chappal se poora naksha",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.spniwcd.wcd.gov.in/archive/download/1zP4zL#page=55",
+   "https://www.spniwcd.wcd.gov.in/archive/download/1zP5zL#page=21",
+   "https://spniwcd.wcd.gov.in/uploads/pdf/Guidelines%20for%20construction%20of%20AWCS%20under%20MGNREGA%20in%20convergence%20with%20ICDS.pdf#page=4",
+   "https://www.epa.gov/sites/default/files/2020-06/documents/stormwatersolutionscongregations_508.pdf#page=9"
+  ]
  },
  {
   "id": "day001",
@@ -90,16 +147,70 @@
   "caption": "Deewar neeche se geeli? Paani zameen se chadh raha hai. Wajah aur ilaaj dekho.\n\nGhar banwa rahe kisi apne ko bhejo.\n\nFollow @the.arch_studio_\n#houseplan #homedesign #gharkanaksha #homeconstruction #interiordesign"
  },
  {
+  "id": "a002",
+  "due": "2027-01-02T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a002.mp4",
+  "caption": "Ek kadam seedha upar wale floor par padta hai. Is seedhi ke practice model mein 2700 mm ko 150 mm se baanta. 18 baar upar uthe aur beech mein 17 alag treads bane.\n\nYe ginti ka example hai. Site design ke liye local checks alag hain.\n\nTumhe kis sketch se samajh aaya, chhoti seedhi ya badi? Comment mein batao.\n\n#Staircase #ArchitectureStudent #SectionDrawing",
+  "ai": true,
+  "thumb_ms": 4630,
+  "first": true,
+  "yt_title": "18 baar pair uthaya, phir 17 paaydaan kyun? | Staircase section",
+  "series": "Seekho",
+  "sources": [
+   "Original single flight arithmetic. node reels/a002/test.cjs verified practiceSteps(2700) and practiceSteps(3000)."
+  ]
+ },
+ {
   "id": "dd04",
   "due": "2027-01-02T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd04.mp4",
   "caption": "Khidki ke neeche deewar pe kaale daag? Wajah ek chhoti si groove hai jo kisi ne banayi hi nahi.\n\nDetail Decoded, Ep 04\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b002",
+  "due": "2027-01-02T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b002.mp4",
+  "caption": "Kal ki file maangi thi. Aaj ka experiment bhejte bhejte bach gaye.\n\nHamare is example mein NEEM_GF_R04.pdf ka matlab hai project Neem, ground floor, revision 04. Pehle bheji hui copy maangein toh sent mail ka attachment mila lo.\n\nTumhare folder mein FINAL ka sabse ajeeb naam kya hai? Comment mein likho.\n\nKalpanik scene, AI voiceover.\n@the.arch_studio_\n#Drafting #AutoCAD #Freelance #ArchitectureStudio",
+  "ai": true,
+  "thumb_ms": 8250,
+  "first": true,
+  "yt_title": "Final_final ya R04? Drawing revisions kaise sambhalein",
+  "series": "Studio aur kaam",
+  "sources": []
+ },
+ {
+  "id": "c003",
+  "due": "2027-01-02T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c003.mp4",
+  "caption": "Ek pencil ka chhajja, ek torch ka sooraj. Pencil wahin rahi, lekin torch neeche aayi toh roshni kitaab tak pahunch gayi.\n\nIs sketch mein roshni saamne se aa rahi hai. Asli ghar mein disha, mausam aur waqt bhi dekhne honge.\n\nTumhari khidki se kis waqt seedhi dhoop aati hai? Comment mein batao.\n\nSource • US DOE, The Building Architectural Design, Solar Shading\n#SunStudy #GharKaTest",
+  "ai": true,
+  "thumb_ms": 2560,
+  "first": true,
+  "yt_title": "Chhajja hai, phir bhi kitaab par dhoop kyun? | Pencil se samjho",
+  "series": "Ghar ka Test",
+  "sources": [
+   "https://www.energy.gov/sites/default/files/2013/12/f5/sustainable_guide_ch4.pdf#page=10"
+  ]
+ },
+ {
   "id": "mf07",
   "due": "2027-01-02T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf07.mp4",
   "caption": "Seedhi banwane se pehle ye 3 baatein jaan lo.\n\nMyth vs Fact, Ep 07: Seedhi\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d002",
+  "due": "2027-01-02T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d002.mp4",
+  "caption": "Do thaaliyan 56 cm mein aa gayin. Kohniyon ki baari aayi toh mez badhaani padi.\n\nGhar mein mez khareedne se pehle ek baar kaagaz par khaana laga ke dekho. Saath baitho, roti todo, beech se daal paroso. Ab pencil se kinaara banao.\n\nTumhare ghar ki sabse badi thaali kitne cm ki hai? Comment mein batao.\n\nIs sketch mein JS Hotelware ki 28 cm steel thaali ka naap liya hai. Har ghar ki mez alag hogi.\n\n@the.arch_studio_\n#NakshaZinda #DiningTable #InteriorDesign #Ghar",
+  "ai": true,
+  "thumb_ms": 710,
+  "first": true,
+  "yt_title": "Sirf thaali naapoge toh kohni kahaan jaayegi? | Dining table design",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://jshotelware.com/products/stainless-steel-hammered-round-thali-plate-indian-dinnerware-11-diameter-28-cm"
+  ]
  },
  {
   "id": "day002",
@@ -138,16 +249,69 @@
   "caption": "Chandigarh ka Open Hand hawa se ghoomta hai.\n\nFollow @the.arch_studio_\n#architecture #indianarchitecture #archistudent #engineering #india"
  },
  {
+  "id": "a003",
+  "due": "2027-01-03T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a003.mp4",
+  "caption": "Sir ne khidki khiska di. Nani ne apni kursi maang li.\n\nJury mein ek chhota sa test dikhao. Ek hi roshni mein khidki ki jagah badlo. Dono baar kis par dhoop padi? Ye kalpanik model hai. Asli ghar mein jagah, mausam, samay aur saamne ki rukawat check karni hogi.\n\nTumhari jury ka sabse yaadgaar sawaal kya tha? Comment mein likho.\n\nKalpanik kahani • @the.arch_studio_\n#Jury #ArchitectureStudent #DesignStudio",
+  "ai": true,
+  "thumb_ms": 22790,
+  "first": true,
+  "yt_title": "Jury ne poocha, khidki yahin kyun? Nani ka jawab",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd05",
   "due": "2027-01-03T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd05.mp4",
   "caption": "Slab ke andar steel ka jaal kaise bichta hai? Kaunsi bar neeche, kaunsi upar, dekh lo.\n\nDetail Decoded, Ep 05\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b003",
+  "due": "2027-01-03T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b003.mp4",
+  "caption": "Gate ke beech se sofa chhup gaya. Maa ne bola, kinaare se bhi dekh. Wahi doosra angle plan badal gaya.\n\nIss sketch mein aankh ki unchaai par ek thos ot maani hai.\n\nTumhare gate se pehle kya dikhta hai? Comment mein batao.\n\nKalpanik kahani • #Privacy #HousePlan #Aangan",
+  "ai": true,
+  "thumb_ms": 1760,
+  "first": true,
+  "yt_title": "Doodh waale ko Maa ke serial ka kaise pata? | Gate se privacy ka test",
+  "series": "Chuno",
+  "sources": []
+ },
+ {
+  "id": "c002",
+  "due": "2027-01-03T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c002.mp4",
+  "caption": "Ek hi farsh, do shuruaat. Is paper model mein 250 cm ke andar jod samet 60 cm ka module liya.\n\nEk taraf se chalo toh 4 poore aur 10 cm bachta hai. Beech mein ek tile ka centre rakho toh 3 poore aur dono taraf 35 cm. Asli cuts ke liye site ka naap aur joints alag se check honge.\n\nTum kaunsa layout chunte aur kyun? Comment mein batao.\n\n#TileLayout #InteriorDetail #GharKaTest",
+  "ai": true,
+  "thumb_ms": 18100,
+  "first": true,
+  "yt_title": "Tile ke kinaare 10 cm bache? Wahi farsh, do layouts",
+  "series": "Ghar ka Test",
+  "sources": [
+   "Original paper model. 250 = 60 x 4 + 10 = 35 + 60 x 3 + 35. Module includes joint."
+  ]
+ },
+ {
   "id": "mf08",
   "due": "2027-01-03T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf08.mp4",
   "caption": "Badi khidki matlab zyada hawa? Itna seedha nahi hai.\n\nMyth vs Fact, Ep 08: Khidki aur hawa\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d003",
+  "due": "2027-01-03T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d003.mp4",
+  "caption": "Chhat par dhoop thi. Lekin thermometer kamre ke andar, seedhi dhoop se door tha.\n\nAhmedabad, October 2017. Subah 10 se shaam 5 tak do alag gharon ki andar ki hawa ka ausat. Bina coating ki tin wali chhat ke neeche 34.6°C. Solar-reflective safed coating wali tin ke neeche 33.5°C. Ye us din ka comparison tha. Doosre ghar mein farq alag ho sakta hai.\n\nTumhare kamre ke upar kis cheez ki chhat hai? Comment mein batao.\n\nSource • Vellingiri et al., 2020, Figure 2, PMC7227734\n@the.arch_studio_\n#CoolRoof #Ahmedabad #NakshaZinda",
+  "ai": true,
+  "thumb_ms": 14862,
+  "first": true,
+  "yt_title": "Safed chhat se kamra kitna thanda? Ahmedabad ki study",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/",
+   "https://www.epa.gov/heatislands/using-cool-roofs-reduce-heat-islands"
+  ]
  },
  {
   "id": "day003",
@@ -180,16 +344,72 @@
   "caption": "Plan pe bed fit, asli mein nahi? Furniture plan ki 3 galtiyan.\n\nFollow @the.arch_studio_\n#architecturestudent #barch #autocad #workingdrawing #architecture"
  },
  {
+  "id": "a004",
+  "due": "2027-01-04T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a004.mp4",
+  "caption": "Chhote sketch mein sirf WC aur basin hain. Bade mein shower ki jagah bhi hai. Dono ke andar ke naap drawing par hain.\n\nIs example mein bahar khaali jagah maani hai. Apni site ke liye fixture ka asli size, darwaaze ka poora ghoomna, baahar ka raasta aur local rules check karna zaroori hai.\n\nAgar baahar gali hoti, tum is darwaaze ko kaise badalte? Comment mein batao.\n\nFixture reference • Jaquar OPS-WHT-15953BIUFPM aur CNS-WHT-813\n@the.arch_studio_\n#BathroomPlan #ArchitectureStudent #FloorPlan",
+  "ai": true,
+  "thumb_ms": 21738,
+  "first": true,
+  "yt_title": "1.5 m² mein nahaoge kahaan? WC aur bathroom ka fark",
+  "series": "Seekho",
+  "sources": [
+   "https://www.jaquar.com/download/sample/10762",
+   "https://www.jaquar.com/download/sample/2831",
+   "Original examples and dimensional checks in reels/a004/study.py"
+  ]
+ },
+ {
   "id": "dd06",
   "due": "2027-01-04T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd06.mp4",
   "caption": "Deewar ke andar hawa, aur phir bhi mazboot. Rat-trap bond kaise kaam karta hai?\n\nDetail Decoded, Ep 06\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b004",
+  "due": "2027-01-04T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b004.mp4",
+  "caption": "Subah ka alarm kitchen se kyun aa raha hai? Kyunki phone ki jagah plan mein kisi ne poochhi hi nahi.\n\nFurniture ki drawing par pehle apni routine mark karo. Final electrical points electrician ke saath decide karo.\n\nApne ghar ki planning ke liye comment mein SHURU ke saath plot ka size aur road ki taraf likho.\n\nKalpanik scene · AI voiceover\n#GharKaNaksha #InteriorPlanning #ElectricalLayout",
+  "ai": true,
+  "thumb_ms": 1160,
+  "first": true,
+  "yt_title": "Phone kitchen mein kyun charge ho raha hai? | Ghar ka electrical plan",
+  "series": "Ghar ki baat",
+  "sources": []
+ },
+ {
+  "id": "c004",
+  "due": "2027-01-04T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c004.mp4",
+  "caption": "Junior ne render mein khidki banaayi hi nahi thi. Woh uske peechhe thi! 🪟\n\nKaali screen par reflection dekho. Yahan desk ghumaane se khidki bagal mein aa gayi. Agar chamak bache toh parda adjust karke farq dekho.\n\nTumhari band screen mein kya dikha? Comment mein batao.\n\nSource • OSHA Computer Workstations, Glare\n#StudyRoom #DeskSetup #GharKaTest",
+  "ai": true,
+  "thumb_ms": 6300,
+  "first": true,
+  "yt_title": "Screen band hai, phir bhi khidki kaise dikhi? | Study desk test",
+  "series": "Ghar ka Test",
+  "sources": [
+   "https://www.osha.gov/etools/computer-workstations/workstation-environment"
+  ]
+ },
+ {
   "id": "mf09",
   "due": "2027-01-04T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf09.mp4",
   "caption": "Bada kamra matlab achha kamra?\n\nMyth vs Fact, Ep 09: Room size\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d004",
+  "due": "2027-01-04T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d004.mp4",
+  "caption": "Meera ne palang ke paas scooter khada kar diya. Kagaz wala!\n\nIndia ke NSS survey mein July 2008 se June 2009 tak gharon mein rehne walon ka ausat floor area gaon mein 8.39 m² aur shehar mein 9.45 m² prati vyakti tha. Ye us waqt ka hisaab hai. Kamron aur baramde ka farsh sab mein baanta gaya. Chaar log aur Meera ka ghar bas misaal hain.\n\nTumhare ghar mein sab ek saath kahan baithte hain? Comment mein batao.\n\nSource • MoSPI, NSS Report 535, Statement 4.8\nFollow @the.arch_studio_\n#NakshaZinda #GharKaNaksha #FloorArea",
+  "ai": true,
+  "thumb_ms": 1780,
+  "first": true,
+  "yt_title": "Ghar mein ek insaan ka kitna floor area tha? NSS 2008–09",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://mospi.gov.in/sites/default/files/publication_reports/535_final.pdf#page=87"
+  ]
  },
  {
   "id": "kp05",
@@ -214,6 +434,18 @@
   "due": "2027-01-05T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd07.mp4",
   "caption": "Column ke neeche steel ka jaal upar kyun nahi, neeche kyun?\n\nDetail Decoded, Ep 07\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "b005",
+  "due": "2027-01-05T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b005.mp4",
+  "caption": "Jaali pasand hai, par kahaan? Pehle elevation par seedhi milaayi. Ab sample ko gali ki taraf se din aur raat dono mein dekhna hai.\n\nStudio ke liye architectural drawings ya 3D ka kaam hai? Comment mein SHURU ke saath kaam aur deadline likho.\n\nKalpanik brief • #Elevation #Jaali #FreelanceDesign",
+  "ai": true,
+  "thumb_ms": 4250,
+  "first": true,
+  "yt_title": "Poora ghar chhalni bana diya? | Seedhi par jaali ka design test",
+  "series": "Studio aur kaam",
+  "sources": []
  },
  {
   "id": "mf10",
