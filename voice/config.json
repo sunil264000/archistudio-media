@@ -24,9 +24,9 @@
    "pace": 0.92,
    "temperature": 0.9,
    "eleven": {
-    "speaker": "4BoDaQ6aygOP6fpsUmJe",
+    "speaker": "JBFqnCBsd6RMkjVDRZzb",
     "voice_settings": {
-     "stability": 0.5,
+     "stability": 0.45,
      "similarity_boost": 0.8
     }
    }
@@ -38,9 +38,9 @@
    "pace": 0.9,
    "temperature": 0.9,
    "eleven": {
-    "speaker": "P5Y7cJhVoUoFVrXgyLyN",
+    "speaker": "bIHbv24MWmeRgasZH58o",
     "voice_settings": {
-     "stability": 0.4,
+     "stability": 0.45,
      "similarity_boost": 0.8
     }
    }
@@ -52,9 +52,9 @@
    "pace": 0.86,
    "temperature": 0.9,
    "eleven": {
-    "speaker": "XNJDyPyJ8r4J7de0WJwB",
+    "speaker": "pqHfZKP75CvOlQylNhV4",
     "voice_settings": {
-     "stability": 0.5,
+     "stability": 0.45,
      "similarity_boost": 0.8
     }
    }
@@ -192,41 +192,20 @@
      "similarity_boost": 0.8
     }
    }
-  },
-  "tmadhav": {
-   "who": "Listening test only, default voice Bill",
-   "provider": "elevenlabs",
-   "model": "eleven_v4",
-   "speaker": "pqHfZKP75CvOlQylNhV4",
-   "voice_settings": {
-    "stability": 0.45,
-    "similarity_boost": 0.8
-   }
-  },
-  "tkishan": {
-   "who": "Listening test only, default voice Will",
-   "provider": "elevenlabs",
-   "model": "eleven_v4",
-   "speaker": "bIHbv24MWmeRgasZH58o",
-   "voice_settings": {
-    "stability": 0.45,
-    "similarity_boost": 0.8
-   }
-  },
-  "tnarr": {
-   "who": "Listening test only, default voice George",
-   "provider": "elevenlabs",
-   "model": "eleven_v4",
-   "speaker": "JBFqnCBsd6RMkjVDRZzb",
-   "voice_settings": {
-    "stability": 0.45,
-    "similarity_boost": 0.8
-   }
   }
  },
  "eleven_model": "eleven_v4",
  "eleven_ids": [
   "^kp",
   "^d[0-9]{3}$"
- ]
+ ],
+ "eleven_upgrade": {
+  "kp01": "2026-12-31",
+  "kp02": "2027-01-01",
+  "kp03": "2027-01-02",
+  "kp04": "2027-01-03",
+  "kp05": "2027-01-04",
+  "kp06": "2027-01-05",
+  "kp07": "2027-01-06"
+ }
 }

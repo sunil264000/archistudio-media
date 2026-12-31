@@ -4,7 +4,7 @@ Runs on GitHub (.github/workflows/voice.yml). Use Actions secrets only for the s
 - a line that already has a WAV for the same text, voice and pace is never made again
 - a run stops before it starts if it needs more than `max_chars_per_run`
 """
-import base64, http.client, io, json, os, re, shutil, subprocess, sys, urllib.error, urllib.request, wave
+import base64, datetime, http.client, io, json, os, re, shutil, subprocess, sys, urllib.error, urllib.request, wave
 from casting import asked, for_script, is_special, made, resolve
 H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
 # Sarvam keys: secrets SARVAM_KEY, SARVAM_KEY_2 ... SARVAM_KEY_60. THE NEWEST (highest number) IS USED FIRST.
@@ -81,7 +81,10 @@ def eleven_key(need, test=False):
 def decide(name, raw, cfg):
     """Once for each new special script: ElevenLabs if a paid plan can pay for all of it, otherwise Sarvam for all of it."""
     book = made()
-    if asked(raw) or name in book or name.startswith('test-'): return
+    if asked(raw) or name.startswith('test-'): return
+    # scripts first made with Sarvam move to ElevenLabs when credits arrive before their day (config.json, eleven_upgrade)
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5.5)).date().isoformat()
+    if name in book and not (book[name] == 'sarvam' and today <= cfg.get('eleven_upgrade', {}).get(name, '')): return
     pick = 'sarvam'
     if is_special(cfg, name):
         need = sum(len(resolve(l, for_script('# voice: eleven', cfg, name), i)['text']) for i, l in enumerate((l.strip() for l in raw.split('\n') if l.strip() and not l.lstrip().startswith('#')), 1))
