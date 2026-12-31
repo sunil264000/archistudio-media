@@ -43,7 +43,7 @@ def check(j, mp4, known, taken, now):
     try:
         due = D.datetime.fromisoformat(str(j['due'])).replace(tzinfo=IST)
         if due < now - D.timedelta(hours=3): bad.append(f'due {j["due"]} is in the past')
-        if any(abs((due - t).total_seconds()) < 90 * 60 for t in taken): bad.append(f'another new reel is within 90 minutes of {j["due"]}')
+        if any(abs((due - t).total_seconds()) < 55 * 60 for t in taken): bad.append(f'another new reel is within 55 minutes of {j["due"]}')
     except (KeyError, ValueError): bad.append('"due" must look like 2027-01-04T20:00 (India time)')
     if not os.path.exists(mp4): return bad + [f'{os.path.basename(mp4)} is missing'], note, due
     size = os.path.getsize(mp4) / 1e6

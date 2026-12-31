@@ -1,9 +1,18 @@
 {
  "on": true,
  "account": "the.arch_studio_",
- "gap_minutes": 95,
+ "gap_minutes": 55,
  "per_day": 4,
  "cta": "Naksha banwana hai? Comment mein \"SHURU\" likho.",
+ "stamp": {
+  "on": true,
+  "day_one": "2027-01-01",
+  "days": 100,
+  "names": 4,
+  "ask_on": "^(day|extra|launch)",
+  "ask_from": "2026-12-31",
+  "ask": "Agli reel ke corner mein apna naam chahiye? Comment mein NAAM likho."
+ },
  "youtube": {
   "on": true,
   "per_day": 4,

@@ -6,7 +6,7 @@ Runs on GitHub (.github/workflows/autopost.yml). Needs one repository secret, IG
 - one reel a run, at least `gap_minutes` apart, so a late run never posts a burst
 - a reel is written to posted.json as "publishing" before it goes out: after a crash it is never sent twice
 """
-import datetime as D, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime as D, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 H = os.path.dirname(os.path.abspath(__file__)); IST = D.timezone(D.timedelta(hours=5, minutes=30))
 API = os.environ.get('IG_API', 'https://graph.instagram.com/v27.0'); TOKEN = os.environ.get('IG_TOKEN', '').strip()
 p = lambda n: os.path.join(H, n)
@@ -50,6 +50,13 @@ def with_cta(caption, cta):
     out = caption[:i] + cta + '\n\n' + caption[i:] if i >= 0 else caption + '\n\n' + cta
     return out if len(out) <= 2200 else caption
 
+def with_naam(caption, xid, st):
+    """Challenge reels ask for the NAAM comment instead of the enquiry line (see stamp.py)."""
+    if not st.get('on') or not re.match(st.get('ask_on', '$^'), xid) or re.search(r'\bnaam\b.{0,30}comment|comment.{0,30}\bnaam\b', caption, re.I): return caption, False
+    i = caption.find('Follow @'); j = re.search(r'\n+#', caption); i = i if i >= 0 else (j.start() if j else len(caption)); ask = st['ask']
+    out = caption[:i].rstrip() + '\n\n' + ask + '\n\n' + caption[i:].lstrip()
+    return (out.strip(), True) if len(out) <= 2200 else (caption, False)
+
 def main(now=None, commit=lambda m: None, nap=time.sleep):
     now = now or D.datetime.now(IST); cfg = load('config.json'); posted = load('posted.json', {}); mode = os.environ.get('MODE'); check = mode == 'check'; dry = mode == 'dry'
     if not TOKEN: print('No IG_TOKEN secret yet. Nothing to do.'); return 1 if check else 0
@@ -63,7 +70,9 @@ def main(now=None, commit=lambda m: None, nap=time.sleep):
     x = next((i for i in items if i['id'] not in posted), None) if dry else pick(items, posted, now, cfg)
     if not x: print('Nothing due.'); return 0
     print('Test upload, will NOT be published:' if dry else 'Posting', x['id'], 'due', x['due'])
-    a = dict(media_type='REELS', video_url=x['video'], caption=with_cta(x['caption'], cfg.get('cta')), share_to_feed='true', thumb_offset=x.get('thumb_ms', 700))
+    st = cfg.get('stamp') or {}; cap, asked = with_naam(x['caption'], x['id'], st if now.date().isoformat() >= st.get('ask_from', '9999') or dry else {})
+    import stamp; url, live = stamp.make(x, call, me['username'], cfg, load, save, now, dry)
+    a = dict(media_type='REELS', video_url=url, caption=cap if asked else with_cta(cap, cfg.get('cta')), share_to_feed='true', thumb_offset=x.get('thumb_ms', 700))
     if x.get('ai'): a['is_ai_generated'] = 'true'
     c = call('POST', f"{me['user_id']}/media", **a)['id']
     for _ in range(40):
@@ -78,12 +87,12 @@ def main(now=None, commit=lambda m: None, nap=time.sleep):
     posted[x['id']].update(state='posted', media=m)
     try: posted[x['id']]['link'] = call('GET', m, fields='permalink')['permalink']
     except Err: pass
-    save('posted.json', posted); commit(f"autopost: {x['id']} posted"); print('Posted', x['id'], posted[x['id']].get('link', '')); return 0
+    live(); save('posted.json', posted); commit(f"autopost: {x['id']} posted"); print('Posted', x['id'], posted[x['id']].get('link', '')); return 0
 
 def git_commit(msg):
     import subprocess as s
     g = lambda *a: s.run(['git', *a], cwd=H, check=True)
-    g('add', 'posted.json'); g('-c', 'user.name=archistudio-autopost', '-c', 'user.email=actions@users.noreply.github.com', 'commit', '-m', msg)
+    g('add', 'posted.json', *[f for f in ['stamp.json'] if os.path.exists(p(f))]); g('-c', 'user.name=archistudio-autopost', '-c', 'user.email=actions@users.noreply.github.com', 'commit', '-m', msg)
     for i in range(4):
         if s.run(['git', 'push'], cwd=H).returncode == 0: return
         g('pull', '--rebase'); time.sleep(3)

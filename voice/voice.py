@@ -6,11 +6,11 @@ Runs on GitHub (.github/workflows/voice.yml). Needs one repository secret, SARVA
 """
 import base64, hashlib, json, os, re, sys, urllib.error, urllib.request, wave
 H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
-# SARVAM_KEY_2 to SARVAM_KEY_6 are keys of the owner's recharged Sarvam account (31 Dec 2026) and share its balance.
-# SARVAM_KEY is from an older account with no credits: used only when none of the others is set.
-# The next key is used only when Sarvam no longer accepts the current one (deleted or replaced), never because a balance is empty.
-_get = lambda n: os.environ.get(n, '').strip()
-KEYS = [k for k in map(_get, [f'SARVAM_KEY_{i}' for i in range(2, 7)]) if k] or [k for k in [_get('SARVAM_KEY')] if k]
+# Sarvam keys: secrets SARVAM_KEY, SARVAM_KEY_2 ... SARVAM_KEY_60. THE NEWEST (highest number) IS USED FIRST.
+# So after adding money anywhere, the owner saves that account's key under the next number and the system moves to it by itself.
+# An older key is used only when Sarvam no longer accepts the newer one (deleted or replaced), never because a balance is empty.
+_num = lambda n: 1 if n == 'SARVAM_KEY' else int(n.rsplit('_', 1)[1])
+KEYS = [os.environ[n].strip() for n in sorted((n for n in os.environ if re.fullmatch(r'SARVAM_KEY(_\d+)?', n) and os.environ[n].strip()), key=_num, reverse=True)]
 class Err(Exception): pass
 class Empty(Err): pass  # the Sarvam balance is used up
 

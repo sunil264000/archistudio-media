@@ -37,6 +37,10 @@ jobs:
         with:
           sparse-checkout: autopost
           filter: blob:none
+      - name: Tools for the corner tag
+        run: |
+          python3 -c 'import PIL' 2>/dev/null || pip install -q --break-system-packages pillow || true
+          which ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) || true
       - run: python3 autopost/post.py
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
