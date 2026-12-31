@@ -74,6 +74,7 @@ def main(now=None, commit=lambda m: None, nap=time.sleep):
     import stamp; url, live = stamp.make(x, call, me['username'], cfg, load, save, now, dry)
     a = dict(media_type='REELS', video_url=url, caption=cap if asked else with_cta(cap, cfg.get('cta')), share_to_feed='true', thumb_offset=x.get('thumb_ms', 700))
     if x.get('ai'): a['is_ai_generated'] = 'true'
+    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'covers', x['id'] + '.jpg')): a['cover_url'] = f"https://raw.githubusercontent.com/sunil264000/archistudio-media/main/autopost/covers/{x['id']}.jpg"
     c = call('POST', f"{me['user_id']}/media", **a)['id']
     for _ in range(40):
         s = call('GET', c, fields='status_code,status')
