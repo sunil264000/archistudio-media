@@ -1,3 +1,4 @@
+# voice: eleven
 [narr] [soft] दो जनवरी। किशन बेंच पर बैठे बैठे सो गया।
 [madhav] [concerned] कितनी रातें हुईं?
 [kishan] [sleepy] दो... जूरी से पहले सब जागते हैं, अंकल।

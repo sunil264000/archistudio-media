@@ -1,3 +1,4 @@
+# voice: eleven
 [kishan] [hurt] सर ने कहा, ये प्लान है या मज़ाक?
 [madhav] [calm] ये तो ग़ुस्सा हुआ। सवाल क्या था?
 [kishan] [confused] सवाल? ...सवाल तो याद ही नहीं।
