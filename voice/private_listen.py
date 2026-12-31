@@ -54,6 +54,9 @@ def record():
     except api.Err as e:return stop(str(e))
     if remaining is None or not plan:return stop('primary balance not verifiable')
     state.update(remaining=remaining,plan=plan)
+    # Stock cast for this private audition. The three main voices remain as chosen.
+    defaults={'jawan':'IKne3meq5aSn9XLyUdCD','sir':'onwK4e9ZLuTAKqWW03F9','mistri':'N2lVS1w4EtoT3dr4eOWO',
+              'maa':'Xb7hH8MSUJpSbSDYk0k2','nani':'pFZP5JQG7iQjIQuC4Bku','client':'CwhRBWXzGAHq8TQ4Fs17','junior':'TX3LPaxmHKxFdv7VOQHJ'}
     for episode in data['episodes']:
         k=episode['id']
         if not re.fullmatch('kp(?:0[2-9]|[12][0-9]|30)',k):return stop('unexpected id')
@@ -62,20 +65,31 @@ def record():
         routed=for_script('# voice: eleven',cfg,k)
         lines=[resolve(s,routed,n) for n,s in enumerate(items,1)]
         if not all(l['provider']=='elevenlabs' for l in lines):return stop('configuration mismatch')
-        need=sum(len(l['text']) for l in lines)
-        if need>cfg['max_chars_per_run'] or need>remaining:return stop('insufficient balance for '+k)
+        kept=episode['kept']
+        if any(type(i)!=int or not 1<=i<=len(lines) for i in kept):return stop('invalid cached line')
+        requests={}
         for i,line in enumerate(lines,1):
+            if i in kept:continue
+            req=dict(line['settings']['request'])
+            spk=defaults.get(line['role'],line['speaker'])
+            if k not in ('kp02','kp22','kp28','kp30') and i!=episode['focus']:
+                req.update(model_id='eleven_flash_v2_5',language_code='hi',text=line['spoken'])
+            requests[i]=(spk,req)
+        need=sum((len(r['text'])+1)//2 if r['model_id']=='eleven_flash_v2_5' else len(r['text']) for _,r in requests.values())
+        if need>cfg['max_chars_per_run'] or need>remaining:return stop('insufficient balance for '+k)
+        details=dict(id=k,script=episode['digest'],kept=kept,models={})
+        for i,(spk,req) in requests.items():
             try:
                 state['attempted']+=1
-                req=line['settings']['request']
-                raw=api.eleven_call(key,'text-to-speech/'+line['speaker']+'?output_format=mp3_44100_128',req,'audio/mpeg')
+                raw=api.eleven_call(key,'text-to-speech/'+spk+'?output_format=mp3_44100_128',req,'audio/mpeg')
                 if not (raw[:3]==b'ID3' or raw[:1]==b'\xff') or len(raw)<900:raise api.Err('Invalid response')
                 result[f'{i:02d}.mp3']=raw
+                details['models'][i]=req['model_id']
                 state['clips']+=1
             except api.Err as e:
-                if result:seal(k,result,dict(id=k,complete=False,script=episode['digest']))
+                if result:seal(k,result,dict(details,complete=False))
                 return stop(k+' line '+str(i)+' '+str(e))
-        seal(k,result,dict(id=k,complete=True,script=episode['digest']))
+        seal(k,result,dict(details,complete=True))
         state['done'].append(k)
         print('Finished listening cut',len(state['done']),flush=True)
         try:plan,remaining=api.eleven_plan(key)
