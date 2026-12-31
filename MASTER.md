@@ -678,3 +678,6 @@ Daily 21:00, ids `kp01` to `kp30`. The bible, plan, characters and scene code ar
 - **Several voices in one script:** start a line with `[kishan]`, `[madhav]`, `[jawan]`, `[sir]`, `[mistri]` or `[narr]`. Roles are in `voice/config.json`, `cast`. A line without a role is the narrator, and old file names stay the same.
 - **Audition:** put samples in `voice/audition.json` and run the voice workflow with script `cast-audition`.
 - **Own cover:** `autopost/covers/<id>.jpg` is used as the reel's cover. Without it, `cover_ms` picks a frame.
+- **Two levels of voice:** normal reels use Sarvam, special reels (`eleven_ids` in `voice/config.json`: kp and d) use ElevenLabs v4. `voice.py` sets `eleven_on` by itself when it finds a key with a paid plan. `# voice: sarvam` or `# voice: eleven` in a script wins.
+- **ElevenLabs keys:** secrets `ELEVENLABS_API_KEY`, `ELEVENLABS_API_KEY_2` to `_20`. One script uses one key. The next key is used when one is replaced or its paid plan has too few credits. Free plans are skipped: no commercial licence, one free account per person, and no Hindi library voices over the API. Key permissions: Text to Speech, Voices Read, User Read. Free check: run the voice workflow with script `check-eleven`.
+- **Acting directions:** `[kishan] [exhausted] ...`. ElevenLabs acts them, Sarvam never hears them.
