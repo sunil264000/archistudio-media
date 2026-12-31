@@ -412,6 +412,18 @@
   ]
  },
  {
+  "id": "day004",
+  "due": "2027-01-04T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day004.mp4",
+  "caption": "Do ghar ya ek? Camera badla, kamra wahi hai.\n\n3D brief mein plan par camera ki jagah dot se dikhaiye. Jidhar dekhna hai udhar teer lagaiye. Har view ko number dijiye.\n\nRaat mein kaunsa view pasand aaya? Comment mein 01 ya 02 likho.\n\n#3drender #interiordesign #freelanceindia #livingroom #archviz",
+  "ai": true,
+  "thumb_ms": 413,
+  "first": true,
+  "yt_title": "3D render ka brief kaise dein? Ek living room, do camera angles",
+  "series": "Freelance Team",
+  "sources": []
+ },
+ {
   "id": "kp05",
   "due": "2027-01-04T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp05.mp4",
@@ -428,6 +440,20 @@
   "due": "2027-01-05T09:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/es01.mp4",
   "caption": "Ek plan, 4 chehre. 30x40 East, tumhe kaunsa pasand aaya? Comment mein 1 se 4.\n\nConcept design hai, client project nahi.\n\nFollow @the.arch_studio_\n#houseplan #homedesign #gharkanaksha #homeconstruction #interiordesign"
+ },
+ {
+  "id": "a005",
+  "due": "2027-01-05T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a005.mp4",
+  "caption": "4 metre ki deewaar 1:100 par kaagaz mein 4 cm honi chahiye. Ruler ka zero ek kinaare se milaao. Doosra kinaara kahaan aa raha hai?\n\nAcrobat mein Fit page ke hisaab se scale badal sakta hai. Actual Size par sahi paper aur chaaron kinaare preview mein check karo. Ye ek sample drawing hai.\n\nTum print ki kaunsi line pehle naapte ho? Comment mein batao.\n\nSource • Adobe Acrobat Help, Adjust page size for printing PDFs\n#WorkingDrawings #ArchitectureStudent #PDF",
+  "ai": true,
+  "thumb_ms": 13820,
+  "first": true,
+  "yt_title": "Print nikalte hi deewaar chhoti kyun hui? | PDF scale check",
+  "series": "Seekho",
+  "sources": [
+   "https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html"
+  ]
  },
  {
   "id": "dd07",
@@ -448,10 +474,48 @@
   "sources": []
  },
  {
+  "id": "c005",
+  "due": "2027-01-05T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c005.mp4",
+  "caption": "Sofa lene se pehle uski poori lambaai aur gehraai tape se farsh par banaao. Ab apni mez rakho aur chaai ki tray lekar guzro. Hamare sketch mein sirf mez khiskaani padi. Samosa phir bhi nahi bacha.\n\nTumhare ghar mein pehle kya khiskega, sofa ya mez? Comment mein batao.\n\nKalpanik room trial • #LivingRoom #Sofa #GharKaTest",
+  "ai": true,
+  "thumb_ms": 3200,
+  "first": true,
+  "yt_title": "Showroom mein chhota, ghar mein bada? Sofa khareedne se pehle tape test",
+  "series": "Ghar ka Test",
+  "sources": []
+ },
+ {
   "id": "mf10",
   "due": "2027-01-05T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf10.mp4",
   "caption": "Ghar ki ret kaise chunein? 3 baatein jo log galat maante hain.\n\nMyth vs Fact, Ep 10: Ret\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d005",
+  "due": "2027-01-05T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d005.mp4",
+  "caption": "Doosri chappal almaari ke sabse peechhe thi. Shelf baahar laane par stool raaste mein aa gaya. Isliye drawer ko kholkar bhi plan dekha.\n\nYe ek concept sketch hai. Asli site par seedhi aur drawer ki jagah alag se check hogi.\n\nTum apni seedhi ke neeche kya rakhoge? Comment mein batao.\n\n#UnderStairStorage #NakshaZinda #InteriorDesign",
+  "ai": true,
+  "thumb_ms": 14670,
+  "first": true,
+  "yt_title": "Seedhi ke neeche storage kaise plan karein? Ek chappal ka raaz",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "day005",
+  "due": "2027-01-05T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day005.mp4",
+  "caption": "30 × 40 ft ke do plot. Shape alag kaise?\n\nSketch mein chaaron side ke saath ek kone se uske opposite kone tak ka naap bhi likhiye. Road aur north dikhaiye. Asli naap site par verify karwaiye.\n\nApne plot ka naksha banwana hai? Comment mein SHURU ke saath plot ka size aur road ki taraf likho.\n\nSource · NCERT Maths, Class 8, Unit 5\n#gharbanana #houseplan #plot #floorplan #homedesign",
+  "ai": true,
+  "thumb_ms": 2967,
+  "first": true,
+  "yt_title": "30 x 40 ft plot ka shape kaise check karein? | Diagonal test",
+  "series": "Paisa Bachao",
+  "sources": [
+   "https://www.ncert.nic.in/pdf/publication/exemplarproblem/classVIII/mathematics/heep205.pdf#page=2"
+  ]
  },
  {
   "id": "kp06",
