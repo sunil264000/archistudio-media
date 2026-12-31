@@ -47,9 +47,20 @@ def main(name, voices):
         with wave.open(p) as w: print(os.path.basename(p), f'{w.getnframes() / w.getframerate():.1f} s')
     return 0
 
+def check_keys():
+    """One spoken word with every key (a few paise). Says which ones Sarvam accepts, never shows a key."""
+    cfg = json.load(open(os.path.join(H, 'config.json'), encoding='utf8')); all_, bad = list(KEYS), 0
+    for i, k in enumerate(all_, 1):
+        KEYS[:] = [k]
+        try: speak('नमस्ते।', cfg['voice'], cfg); print(f'Key {i} of {len(all_)}: works')
+        except Err as e: bad = 1; print(f'Key {i} of {len(all_)}: {e}')
+    if len(set(all_)) < len(all_): print('The same key is saved more than once.')
+    return bad
+
 if __name__ == '__main__':
     try:
         n = os.environ.get('SCRIPT', 'sample')
+        if n == 'check-keys': sys.exit(check_keys())
         names = sorted(f[:-4] for f in os.listdir(os.path.join(H, 'scripts')) if f.endswith('.txt') and f != 'sample.txt') if n == 'all' else [n]
         bad = 0
         for x in names:
