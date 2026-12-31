@@ -1,0 +1,17 @@
+{
+ "id": "c003",
+ "series": "Ghar ka Test",
+ "due": "2027-01-02T16:00",
+ "yt_title": "Chhajja hai, phir bhi kitaab par dhoop kyun? | Pencil se samjho",
+ "caption": "Ek pencil ka chhajja, ek torch ka sooraj. Pencil wahin rahi, lekin torch neeche aayi toh roshni kitaab tak pahunch gayi.\n\nIs sketch mein roshni saamne se aa rahi hai. Asli ghar mein disha, mausam aur waqt bhi dekhne honge.\n\nTumhari khidki se kis waqt seedhi dhoop aati hai? Comment mein batao.\n\nSource • US DOE, The Building Architectural Design, Solar Shading\n#SunStudy #GharKaTest",
+ "ai": true,
+ "approved": true,
+ "cover_ms": 2560,
+ "has_facts": true,
+ "sources": [
+  "https://www.energy.gov/sites/default/files/2013/12/f5/sustainable_guide_ch4.pdf#page=10"
+ ],
+ "screen_text": "Dhoop? Chhaaya, Kis taraf?. Sir, chhajja toh hai. Phir meri kitaab pe dhoop kaise aa gayi? Ek pencil lo. Use khidki ka chhajja maan lo. Ab upar se torch maaro. Dekho, deewaar par parchhaai kahaan tak aayi. Oho, poori khidki dhak gayi! Ab pencil wahin rehne do. Bas torch ko neeche laao. Arre! Parchhaai chhoti ho gayi. Roshni neeche se nikal aayi. Toh sirf chhajje ki lambaai mat dekho. Apni khidki kis taraf hai, aur kis waqt dhoop kahaan se aati hai, ye bhi dekho.",
+ "transcript": "सर, छज्जा तो है। फिर मेरी किताब पे धूप कैसे आ गई?\nएक पेंसिल लो। उसे खिड़की का छज्जा मान लो।\nअब ऊपर से टॉर्च मारो। देखो, दीवार पर परछाई कहाँ तक आई।\nओहो, पूरी खिड़की ढक गई!\nअब पेंसिल वहीं रहने दो। बस टॉर्च को नीचे लाओ।\nअरे! परछाई छोटी हो गई। रोशनी नीचे से निकल आई।\nतो सिर्फ़ छज्जे की लंबाई मत देखो। अपनी खिड़की किस तरफ़ है, और किस वक़्त धूप कहाँ से आती है, ये भी देखो।",
+ "draft": false
+}
