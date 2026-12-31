@@ -30,6 +30,11 @@ jobs:
       - run: python3 voice/voice.py
         env:
           SARVAM_KEY: ${{ secrets.SARVAM_KEY }}
+          SARVAM_KEY_2: ${{ secrets.SARVAM_KEY_2 }}
+          SARVAM_KEY_3: ${{ secrets.SARVAM_KEY_3 }}
+          SARVAM_KEY_4: ${{ secrets.SARVAM_KEY_4 }}
+          SARVAM_KEY_5: ${{ secrets.SARVAM_KEY_5 }}
+          SARVAM_KEY_6: ${{ secrets.SARVAM_KEY_6 }}
           SCRIPT: ${{ inputs.script || 'all' }}
           VOICE: ${{ inputs.voice }}
       - name: Save the clips

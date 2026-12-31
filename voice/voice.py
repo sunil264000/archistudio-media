@@ -6,24 +6,27 @@ Runs on GitHub (.github/workflows/voice.yml). Needs one repository secret, SARVA
 """
 import base64, hashlib, json, os, re, sys, urllib.error, urllib.request, wave
 H = os.path.dirname(os.path.abspath(__file__)); URL = os.environ.get('SARVAM_API', 'https://api.sarvam.ai/text-to-speech')
-KEY = os.environ.get('SARVAM_KEY', '').strip()
+# SARVAM_KEY, then SARVAM_KEY_2 to SARVAM_KEY_6: keys of the owner's one Sarvam account. All share that account's balance.
+# The next key is used only when Sarvam no longer accepts the current one (deleted or replaced), never to get around a limit or an empty balance.
+KEYS = [k for k in (os.environ.get(n, '').strip() for n in ['SARVAM_KEY'] + [f'SARVAM_KEY_{i}' for i in range(2, 7)]) if k]
 class Err(Exception): pass
 class Empty(Err): pass  # the Sarvam balance is used up
 
 def speak(text, voice, cfg, lang_field='language_code'):
     body = {'text': text, lang_field: 'hi-IN', 'model': cfg['model'], 'speaker': voice, 'pace': cfg['pace'], 'temperature': cfg['temperature'], 'speech_sample_rate': 48000}
-    r = urllib.request.Request(URL, json.dumps(body).encode(), {'api-subscription-key': KEY, 'Content-Type': 'application/json'})
+    r = urllib.request.Request(URL, json.dumps(body).encode(), {'api-subscription-key': KEYS[0], 'Content-Type': 'application/json'})
     try:
         with urllib.request.urlopen(r, timeout=120) as f: return base64.b64decode(''.join(json.load(f)['audios']))
     except urllib.error.HTTPError as e:
-        m = e.read().decode('utf8', 'replace')[:300].replace(KEY, '***')
+        m = e.read().decode('utf8', 'replace')[:300].replace(KEYS[0], '***')
         if e.code in (400, 422) and 'target_language_code' in m and lang_field == 'language_code': return speak(text, voice, cfg, 'target_language_code')
+        if e.code in (401, 403) and len(KEYS) > 1: KEYS.pop(0); print(f'::warning::Sarvam did not accept a key ({e.code}), using the next one. {len(KEYS)} left.'); return speak(text, voice, cfg, lang_field)
         if e.code == 402: raise Empty('Sarvam balance khatam. Recharge karo, baaki awaaz apne aap banegi.')
         raise Err(f'Sarvam {e.code}: {m}')
     except urllib.error.URLError as e: raise Err(f'network: {e.reason}')
 
 def main(name, voices):
-    if not KEY: print('::error::No SARVAM_KEY secret yet.'); return 1
+    if not KEYS: print('::error::No SARVAM_KEY secret yet.'); return 1
     if not re.fullmatch(r'[a-z0-9-]+', name): raise Err('bad script name')
     cfg = json.load(open(os.path.join(H, 'config.json'), encoding='utf8'))
     lines = [l.strip() for l in open(os.path.join(H, 'scripts', name + '.txt'), encoding='utf8') if l.strip() and not l.startswith('#')]
