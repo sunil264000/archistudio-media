@@ -3179,5 +3179,316 @@
    "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/oct/image006_20261017112455_42a734.png",
    "https://static.pib.gov.in/WriteReadData/userfiles/image/image003KCVJ.jpg"
   ]
+ },
+ {
+  "id": "a050",
+  "due": "2027-02-19T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a050.mp4",
+  "caption": "Ek model, ek sawaal. Agar jury poochhe ki tumne entry yahin kyun rakhi, toh pehli line kya hogi? Apna jawaab comment karo.",
+  "ai": true,
+  "thumb_ms": 710,
+  "first": true,
+  "yt_title": "Jury mein “why” ka jawab kaise dein? Ek chhajja, do jawaab",
+  "series": "Seekho",
+  "sources": [
+   "https://archistudio.pages.dev/free/"
+  ]
+ },
+ {
+  "id": "d050",
+  "due": "2027-02-19T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d050.mp4",
+  "caption": "Ek hi park mein akhbaar ke liye shaant kona aur chai ke liye baat karne ki jagah. Tum kaunsi seat chunte? Apni jagah comment karo.",
+  "ai": true,
+  "thumb_ms": 1730,
+  "first": true,
+  "yt_title": "Park ki bench khaali kyun? Chai aur akhbaar ka test",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.pps.org/article/generalseating",
+   "https://www.pps.org/article/failedplacefeat"
+  ]
+ },
+ {
+  "id": "c050",
+  "due": "2027-02-19T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c050.mp4",
+  "caption": "Ek close-up ke saath poora kona aur kamre ki pehchaan rakho. Photo se drilling safe hona tay nahi hota. Apne ghar ki drawing ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 2465,
+  "first": true,
+  "yt_title": "Plaster se pehle photo kaise lo? Ek deewar ki do tasveerein",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.electricalsafetyfirst.org.uk/media/nvuhhwe2/how-safe-is-your-home-2025-edition.pdf#page=10",
+   "https://www.hse.gov.uk/Electricity/nearelectric.htm"
+  ]
+ },
+ {
+  "id": "a051",
+  "due": "2027-02-20T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a051.mp4",
+  "caption": "Is section mein thoda paani rukta hai. Apni drawing mein trap ka symbol kaise dikhate ho? Apna tareeka comment karo.",
+  "ai": true,
+  "thumb_ms": 2406,
+  "first": true,
+  "yt_title": "Basin khaali, pipe mein paani kyun? Trap ka cutaway",
+  "series": "Seekho",
+  "sources": [
+   "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/442889/BR_PDF_AD_H_2015.pdf#page=9"
+  ]
+ },
+ {
+  "id": "b051",
+  "due": "2027-02-20T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b051.mp4",
+  "caption": "Yeh apne banaye hue study room ka sample hai. Studio ke liye drawings ya 3D ka kaam chahiye toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 4739,
+  "first": true,
+  "yt_title": "Pehla freelance kaam chahiye? Ek room se portfolio banao",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "c051",
+  "due": "2027-02-20T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c051.mp4",
+  "caption": "Harappa ki do misaalon mein naap badla, lekin motaai, chaudaai aur lambaai ka rishta wahi raha. Aaj ki kaunsi cheez tum isi tarah naapoge? Naam comment karo.",
+  "ai": true,
+  "thumb_ms": 22419,
+  "first": true,
+  "yt_title": "Harappa ki eent ka raaz. Alag size, phir bhi ek anupaat",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.harappa.com/sites/default/files/pdf/Kenoyer%202010%20Measuring%20the%20Harappan%20World.pdf#page=10",
+   "https://www.harappa.com/slide/baked-brick-revetment-granary-platform",
+   "https://www.harappa.com/slide/detail-view-harp-excavated-platform"
+  ]
+ },
+ {
+  "id": "c052",
+  "due": "2027-02-21T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c052.mp4",
+  "caption": "Ek taraf pakde foam ka chhota sa test. Asli balcony ke supports aur steel ki drawing structural engineer se check karayein. Ghar ka plan banwana hai toh SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 12852,
+  "first": true,
+  "yt_title": "Balcony neeche jhuki, khinchaav upar kaise? Foam ka test",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.engineering.iastate.edu/~gkstarns/me325/loadings_simple.pdf#page=3",
+   "https://www.ae.msstate.edu/tupas/exp/A14.3_4_ex1.html",
+   "https://www.concrete.org/topicsinconcrete/topicdetail.aspx?search=reinforcement+in+concrete"
+  ]
+ },
+ {
+  "id": "b053",
+  "due": "2027-02-22T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b053.mp4",
+  "caption": "Maa ne toh bistar se hi kamre ka test le liya. Ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 14592,
+  "first": true,
+  "yt_title": "Maa ki chappal pehle milegi ya bedroom ka switch?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://order.nia.nih.gov/sites/default/files/2024-12/nia-sleep-older-adults-booklet.pdf#page=16"
+  ]
+ },
+ {
+  "id": "d053",
+  "due": "2027-02-22T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d053.mp4",
+  "caption": "Is kalpanik mele mein jhoole se pehle raasta bana. Tum apne mele mein kis nishaan par milte the? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 5177,
+  "first": true,
+  "yt_title": "Mele ka naksha banaya, par jhoola hi kyun hata diya?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2096212&lang=2&reg=48"
+  ]
+ },
+ {
+  "id": "c053",
+  "due": "2027-02-22T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c053.mp4",
+  "caption": "Ek taraf gharon ki kataar, doosri taraf bazaar. Tumhare shehar ki kaunsi sadak upar se dekhni chahiye? Comment karo.",
+  "ai": true,
+  "thumb_ms": 15150,
+  "first": true,
+  "yt_title": "Delhi ke CP ka rishta England ke ek aadhe chaand se",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.delhitourism.gov.in/shopping/connaught_place.html",
+   "https://delhitourism.gov.in/dt/delhi_delicacies/connaught_place.html",
+   "https://www.delhitourism.gov.in/delhitourism/hindi/pdf/small-book.pdf#page=46",
+   "https://historicengland.org.uk/images-books/photos/item/UXC01/01/01/0075/13",
+   "https://www.delhitourism.gov.in/dt/efilm/docs/GlimpsesofDelhi.pdf#page=19"
+  ]
+ },
+ {
+  "id": "a054",
+  "due": "2027-02-23T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a054.mp4",
+  "caption": "Ek hi steel joint ko side aur upar se dekha. Actual detail structural engineer se check karayein. Agli baar kaunsa joint khol ke dikhaun? Comment karo.",
+  "ai": true,
+  "thumb_ms": 4498,
+  "first": true,
+  "yt_title": "Steel beam ka doosra angle side view mein kahaan gaya?",
+  "series": "Seekho",
+  "sources": [
+   "https://archive.nptel.ac.in/content/storage2/courses/105106113/1_beam_column_connection/2_connection_configuration.pdf#page=1",
+   "https://www.steel.org.au/Membership/media/Australian-Steel-Institute/Tech%20Notes/TN012-AngleCleat.pdf#page=6"
+  ]
+ },
+ {
+  "id": "c054",
+  "due": "2027-02-23T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c054.mp4",
+  "caption": "Ye ek model hai. Seelan ki asli wajah site par building expert se check karayein. Ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 3518,
+  "first": true,
+  "yt_title": "Pehli baarish mein khidki ke neeche geela nishaan kyun?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://basc.pnnl.gov/building-science-measures/pan-flashing-doorswindows"
+  ]
+ },
+ {
+  "id": "b055",
+  "due": "2027-02-24T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b055.mp4",
+  "caption": "Is sample mein rasoi ki finish aur entry ka nazara alag sawaal the. Apne ghar ke 3D views ya walkthrough ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 1250,
+  "first": true,
+  "yt_title": "Kitchen ka 3D view maanga tha, ye film kyun bani?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d055",
+  "due": "2027-02-24T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d055.mp4",
+  "caption": "Ye ek model hai. Chowk ka size aur drainage apni site ke hisaab se local expert se check karayein. Ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 13368,
+  "first": true,
+  "yt_title": "Beech ke kamre ki khidki se aasman dikhta hai kya?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.wandsworth.gov.uk/media/m0dfqcxu/cdb11_booker_bre_guide_209_site_layout_planning_for_daylight_and_sunlight_a_guide_to_good_practice_-2022.pdf#page=8",
+   "https://chandigarh.gov.in/sites/default/files/documents/fin2017-not6997.pdf#page=52"
+  ]
+ },
+ {
+  "id": "c055",
+  "due": "2027-02-24T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c055.mp4",
+  "caption": "Fort Kochi ke jaal ka ye animated sketch hai. Tumne aur kahaan patthar ko counterweight ki tarah kaam karte dekha hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 5885,
+  "first": true,
+  "yt_title": "Fort Kochi mein machhli ke jaal se patthar kyun latke hain?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.keralatourism.org/kochi/chinese-fishing-nets-kochi",
+   "https://www.keralatourism.org/ktadmin/img/file_upload/lowres/ebfortkochi.pdf#page=11",
+   "https://commons.wikimedia.org/wiki/File:Chinese_Fishing_Net_(Kochi,_India"
+  ]
+ },
+ {
+  "id": "c071",
+  "due": "2027-03-12T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c071.mp4",
+  "caption": "Is example mein baahar ki hawa thandi aur saaf hai. Ghar ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 28626,
+  "first": true,
+  "yt_title": "Dus foot ya baarah? Kya oonchi chhat se garmi nikal jaayegi?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.beepindia.org/wp-content/uploads/2013/12/Design-Guidelines-for-Energy-Efficient-Multi-Storey-Residential-Buildings-Warm-Humid-Climate_5.pdf#page=90",
+   "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=228",
+   "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling"
+  ]
+ },
+ {
+  "id": "a072",
+  "due": "2027-03-13T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a072.mp4",
+  "caption": "Yeh sirf ek pin-jointed model hai. Agli baar kis joint par bojh rakhkar dekhein? Comment karo.",
+  "ai": true,
+  "thumb_ms": 22055,
+  "first": true,
+  "yt_title": "Wahi wazan, tirchhi patti ulat di. Pratt ya Howe truss?",
+  "series": "Seekho",
+  "sources": [
+   "https://web.ecs.baylor.edu/faculty/grady/_29_trusses.pdf#page=9",
+   "https://www.eng.buffalo.edu/mceer-reports/06/06-SP05.pdf#page=23"
+  ]
+ },
+ {
+  "id": "d072",
+  "due": "2027-03-13T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d072.mp4",
+  "caption": "Yeh ek model hai. Local fire service ki jaanch zaroori hai. Is sketch mein tum pehle kya hataate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 6408,
+  "first": true,
+  "yt_title": "Pandal ki photo mein sabse zaroori kya gayab hai?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://dfs.delhi.gov.in/dfs/temporary-structures",
+   "https://www.suratmunicipal.gov.in/Content/Documents/Departments/FireAndEmergencyServices/NOTIFICATION.pdf#page=7"
+  ]
+ },
+ {
+  "id": "c072",
+  "due": "2027-03-13T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c072.mp4",
+  "caption": "Tumhaari gali mein log kahaan baithkar baat karte hain? Comment karo.",
+  "ai": true,
+  "thumb_ms": 949,
+  "first": true,
+  "yt_title": "Pondicherry ke ghar ka rang mita do. Gali pehchaan loge?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://intachpondicherry.org/About_pondy.php",
+   "https://www.intachpondicherry.org/unesco.php",
+   "https://intachpondicherry.org/flipbook/pdf/Heritage_Conservation_in_Pondicherry_opt.pdf#page=7"
+  ]
+ },
+ {
+  "id": "d073",
+  "due": "2027-03-14T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d073.mp4",
+  "caption": "Din 73/100\n\nTum lift mein sabse pehle kahaan dekhte ho? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 1100,
+  "first": true,
+  "yt_title": "Lift mein phone kyun nikala? Message toh aaya hi nahi",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://garfield.library.upenn.edu/classics1989/A1989T223500001.pdf#page=1",
+   "https://thereader.mitpress.mit.edu/understanding-personal-space-proxemics/"
+  ]
+ },
+ {
+  "id": "c073",
+  "due": "2027-03-14T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c073.mp4",
+  "caption": "Ek dhaage se geometry ka demo. Ghar ka layout aur working drawings banwaane ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 2284,
+  "first": true,
+  "yt_title": "Dhaaga dheela hai. Kya ye kona sach mein 90 degree hai?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://web.mit.edu/blossoms/sites/default/files/video/download/Haupt-Teacher-Guide.pdf#page=5"
+  ]
  }
 ]
