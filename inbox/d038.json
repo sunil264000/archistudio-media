@@ -1,0 +1,20 @@
+{
+ "id": "d038",
+ "series": "Naksha Zinda",
+ "due": "2027-02-07T20:00",
+ "yt_title": "Khidki par 600 watt? Kya ye AC ka bijli bill hai?",
+ "caption": "Din 38/100\n\nEk model mein seedhi dhoop ka test. Pashchim aur uttar ki khidki par sirf seedhi kiran ka hisaab hai. AC ka bill alag sawaal hai. Apni khidki ki planning ke liye SHURU comment karein.\n\nModel inputs • 1 m² vertical glass, direct normal irradiance 800 W/m², sun elevation 30°, azimuth 240°. No site or annual prediction.",
+ "cover_ms": 24800,
+ "ai": true,
+ "screen_text": "Naksha Zinda Khidki par 600 watt? Kya ye AC ka bijli bill hai? Arre, khidki par chhah sau watt! Itni bijli kha rahi hai? Maa, ye bijli ka meter nahi hai. Ye toh dhoop ka hisaab hai. Achha, sooraj waheen rakh. Khidki ghuma ke dikha. Ye ek varg metre ka kaanch hai. Is model mein pashchim ki taraf, seedhi dhoop chhah sau watt. Aur yahi kaanch uttar ki taraf karoon toh? Is waqt seedhi dhoop shoonya. Phir bhi aasmaan se ujaala aa sakta hai. Toh in dono ka farq hi mere AC ki bachat hai? Nahi Maa. Abhi khidki par padti dhoop naapi hai. AC ki bijli nahi.",
+ "transcript": "अरे, खिड़की पर छह सौ वॉट! इतनी बिजली खा रही है?\nमाँ, ये बिजली का मीटर नहीं है। ये तो धूप का हिसाब है।\nअच्छा, सूरज वहीं रख। खिड़की घुमा के दिखा।\nये एक वर्ग मीटर का काँच है। इस मॉडल में पश्चिम की तरफ़, सीधी धूप छह सौ वॉट।\nऔर यही काँच उत्तर की तरफ़ करूँ तो?\nइस वक़्त सीधी धूप शून्य। फिर भी आसमान से उजाला आ सकता है।\nतो इन दोनों का फ़र्क़ ही मेरे एसी की बचत है?\nनहीं माँ। अभी खिड़की पर पड़ती धूप नापी है। एसी की बिजली नहीं।",
+ "sources": [
+  "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.irradiance.aoi_projection.html",
+  "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.irradiance.poa_components.html",
+  "https://www.energy.gov/articles/energy-101-daylighting"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
