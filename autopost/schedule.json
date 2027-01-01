@@ -2793,6 +2793,18 @@
   ]
  },
  {
+  "id": "day036",
+  "due": "2027-02-05T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day036.mp4",
+  "caption": "Din 36/100\n\nNani ke sher ki dahaad se pehle Nana ke kharraate aa gaye. Tumhari chhat ki kaunsi kahani abhi bhi yaad hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 5396,
+  "first": true,
+  "yt_title": "Gadde lapete aur bedroom gayab! Chhat par sone ki ek kahani",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c036",
   "due": "2027-02-05T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c036.mp4",
@@ -2823,6 +2835,18 @@
    "https://www.epa.gov/system/files/documents/2021-08/compendium-august-2021.pdf#page=25",
    "https://www.cdc.gov/drinking-water/prevention/about-choosing-home-water-filters.html"
   ]
+ },
+ {
+  "id": "d037",
+  "due": "2027-02-06T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d037.mp4",
+  "caption": "Raat ki drawing mein sabke bistar aa gaye. Subah ki baari aayi toh seedhi ke neeche koi so raha tha. Is model mein tum seedhi kahaan rakhte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11991,
+  "first": true,
+  "yt_title": "Chhote ghar mein paanch log so gaye. Subah seedhi se kaun utrega?",
+  "series": "Naksha Zinda",
+  "sources": []
  },
  {
   "id": "c037",
@@ -2887,6 +2911,18 @@
    "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors",
    "https://www.fhwa.dot.gov/policy/otps/truck/wusr/chap06.cfm"
   ]
+ },
+ {
+  "id": "b039",
+  "due": "2027-02-08T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b039.mp4",
+  "caption": "Aata aur dono chakle ek hi jagah the. Side ki mez kaam aayi toh gupshup bhi bach gayi. Apni kitchen ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 11323,
+  "first": true,
+  "yt_title": "Kitchen mein do log saath roti belein toh doosra chakla kahaan rakhein?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d039",
@@ -4414,6 +4450,306 @@
    "https://www.redbridge.gov.uk/planning-and-building/building-control/removing-load-bearing-walls/",
    "https://www.buildingcontrolpartnershiphants.gov.uk/guides/taking-down-an-internal-wall/"
   ]
+ },
+ {
+  "id": "a080",
+  "due": "2027-03-21T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a080.mp4",
+  "caption": "Is model mein saare teer palat doon toh laal patti par kya badlega? Comment karo.",
+  "ai": true,
+  "thumb_ms": 15166,
+  "first": true,
+  "yt_title": "Fink truss ke W mein kaunsi patti khinch rahi hai?",
+  "series": "Seekho",
+  "sources": [
+   "https://math.bu.edu/people/if/LinearAlgebraPDF/LAchapter9.pdf#page=28",
+   "https://steelconstruction.info/upload/Wiki-Files/9/90/SBE_SS2.pdf#page=43"
+  ]
+ },
+ {
+  "id": "d080",
+  "due": "2027-03-21T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d080.mp4",
+  "caption": "Din 80/100\n\nApne plot par gaadi ka raasta plan karne ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 14910,
+  "first": true,
+  "yt_title": "Gate 3 metre ka hi raha, phir gaadi kaise mud gayi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://content.toyotabharat.com/v9online/specs/innova-specs-jan-2015.html"
+  ]
+ },
+ {
+  "id": "c080",
+  "due": "2027-03-21T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c080.mp4",
+  "caption": "Tumne Fatehpur Sikri ke baare mein kaunsi kahani suni hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 8367,
+  "first": true,
+  "yt_title": "Fatehpur Sikri ka darbaar sirf paani ki wajah se hata?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.asi.nic.in/pages/WorldHeritageFatehpurSikri",
+   "https://whc.unesco.org/en/list/255/",
+   "https://depts.washington.edu/silkroad/cities/india/fatehpur/fatehpur.html"
+  ]
+ },
+ {
+  "id": "c081",
+  "due": "2027-03-22T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c081.mp4",
+  "caption": "Ghar ke finishes plan karne hain toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 6356,
+  "first": true,
+  "yt_title": "Holi ka daag gaya ya deewar ka paint bhi saath utar gaya?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://store.astm.org/d4828-26.html",
+   "https://store.astm.org/standards/d2486"
+  ]
+ },
+ {
+  "id": "c082",
+  "due": "2027-03-23T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c082.mp4",
+  "caption": "Apne plot par do gharon ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 17350,
+  "first": true,
+  "yt_title": "Upar ka ghar kiraye par diya, neeche ki chaabi kyun maangi?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": []
+ },
+ {
+  "id": "b083",
+  "due": "2027-03-24T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b083.mp4",
+  "caption": "Apne furniture aur room layout ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 3580,
+  "first": true,
+  "yt_title": "Naya bedroom mil gaya, light kaun band karne uthega?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d083",
+  "due": "2027-03-24T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d083.mp4",
+  "caption": "Tumhein raat mein kis public jagah ka design badla hua chahiye? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17045,
+  "first": true,
+  "yt_title": "Raat ka ATM, baahar se kitna dikhna chahiye?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c083",
+  "due": "2027-03-24T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c083.mp4",
+  "caption": "Tumhaare yahaan ghar ke baahar ki is jagah ko kya kehte hain? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19846,
+  "first": true,
+  "yt_title": "Kolkata mein darwaaza band hai, phir bhi baithak kaise lagi?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://isocarp.org/app/uploads/2025/06/ISOCARP_Chatterjee_2023_ISO122.pdf#page=7",
+   "https://www.livemint.com/mint-lounge/ideas/we-are-all-park-circus-now-111641410108319.html"
+  ]
+ },
+ {
+  "id": "b084",
+  "due": "2027-03-25T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b084.mp4",
+  "caption": "Tumne kis hall mein aawaaz ka sabse ajeeb asar suna hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 5550,
+  "first": true,
+  "yt_title": "Theatre mein ek taali, aakhri seat tak do raaste kaise?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/1efbb449d25181c1c2cbb38104847fca_lec17.pdf#page=6"
+  ]
+ },
+ {
+  "id": "c084",
+  "due": "2027-03-25T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c084.mp4",
+  "caption": "Apni site par aur kaunsa test samajhna chaahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 15744,
+  "first": true,
+  "yt_title": "Concrete pe click hua, kya isse poori chhat pass ho gayi?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.bis.gov.in/wp-content/uploads/2023/10/CED_Building-Material-Book-17-For-net.pdf#page=13",
+   "https://www.fhwa.dot.gov/pavement/materials/hmec/pubs/module_g/lab_manual_hardened.pdf#page=90",
+   "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/05038/005.cfm"
+  ]
+ },
+ {
+  "id": "a085",
+  "due": "2027-03-26T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a085.mp4",
+  "caption": "Apne college ka exit yaad karo. Sabse tang hissa kaunsa hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2550,
+  "first": true,
+  "yt_title": "Seedhi chaudi kar di, phir bhi exit par line kyun lagi?",
+  "series": "Seekho",
+  "sources": [
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-small-and-medium-places-of-assembly/fire-safety-risk-assessment-small-and-medium-places-of-assembly-accessible"
+  ]
+ },
+ {
+  "id": "d085",
+  "due": "2027-03-26T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d085.mp4",
+  "caption": "Tumhaari khidki ke baahar kaunsa ped dikhta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 23017,
+  "first": true,
+  "yt_title": "Tree house mein pehla mehmaan kaun? | Neem ki khidki",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.treesaregood.org/Portals/0/TreesAreGood_Avoid%20Damage%20During%20Construction_0721.pdf"
+  ]
+ },
+ {
+  "id": "c085",
+  "due": "2027-03-26T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c085.mp4",
+  "caption": "Delhi ke Lotus Temple mein pehle kya dekha tha, paani ya phool? Comment karo.",
+  "ai": true,
+  "thumb_ms": 5555,
+  "first": true,
+  "yt_title": "Lotus Temple ke talaab se hall tak hawa kaise aati hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://bahaihouseofworship.in/architecture/",
+   "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/lotus-temple",
+   "https://www.ice.org.uk/media/b3udopxv/aerial-view-of-lotus-temple-shutterstock.jpg",
+   "https://www.ice.org.uk/media/gaibbnab/close-up-view-lotus-temple-shutterstock.jpg"
+  ]
+ },
+ {
+  "id": "d086",
+  "due": "2027-03-27T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d086.mp4",
+  "caption": "Tumhaare shehar mein kaunsi jagah raat ko badal jaati hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 5462,
+  "first": true,
+  "yt_title": "Manek Chowk mein haar lene gaya, saamne tawa kaise aa gaya?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://heritage.ahmedabadcity.gov.in/details/97/heritage_site/evening-walk/en"
+  ]
+ },
+ {
+  "id": "c086",
+  "due": "2027-03-27T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c086.mp4",
+  "caption": "Kitchen ki working drawings chahiye toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 1794,
+  "first": true,
+  "yt_title": "Kitchen ka naksha mila, par sink ki pipe kis sheet par hai?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://bsbccl.bihar.gov.in/New_V/UploadedImage/PDF/08062026235237.pdf#page=13"
+  ]
+ },
+ {
+  "id": "a087",
+  "due": "2027-03-28T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a087.mp4",
+  "caption": "Drawing ka kaunsa symbol pehli baar mein samajh nahi aaya? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2878,
+  "first": true,
+  "yt_title": "3-16 aur 8 @ 150 ka matlab kya hai? | Beam drawing padho",
+  "series": "Seekho",
+  "sources": [
+   "https://megurban.gov.in/tenders/ARHC-estt-Plan/Model-I/Drawings/structure%201.pdf#page=1",
+   "https://haryanarera.gov.in/project/view_uploaded_Document_open/d41a9e3aefMjk1MTQ%3D#page=1"
+  ]
+ },
+ {
+  "id": "d087",
+  "due": "2027-03-28T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d087.mp4",
+  "caption": "Din 87/100\n\nLate night padhai mein tumhaara sabse bada jugaad kya hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 6619,
+  "first": true,
+  "yt_title": "Raat ko jury ka model banaun ya behen ko sone doon?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c087",
+  "due": "2027-03-28T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c087.mp4",
+  "caption": "Tumhaare mohalle ke gate ke andar sabse pehle kya dikhta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 14149,
+  "first": true,
+  "yt_title": "Ahmedabad ki pol mein ek darwaaze ke peechhe kitne ghar?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://whc.unesco.org/en/list/1551/",
+   "https://heritage.ahmedabadcity.gov.in/details/620/heritage_site/en",
+   "https://turuhi.com/storage/story/24-Ahmedabad-mahurat-pol.jpeg",
+   "https://i.pinimg.com/originals/cb/5e/53/cb5e53b1dcf1f8bcd452944b3eb83f74.jpg",
+   "https://www.peepultree.world/livehistoryindia/story/places/ahmedabad-live-life-pol-size"
+  ]
+ },
+ {
+  "id": "a088",
+  "due": "2027-03-29T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a088.mp4",
+  "caption": "Kaunsa brick bond khol kar dekhna hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2258,
+  "first": true,
+  "yt_title": "Deewar ke andar khaali jeb kaise bani? | Rat trap bond",
+  "series": "Seekho",
+  "sources": [
+   "https://www.services.bis.gov.in/tmp/news_2024-08-07_111.pdf#page=15",
+   "https://unhabitat.org/sites/default/files/download-manager-files/Community%20Spirit.pdf#page=45"
+  ]
+ },
+ {
+  "id": "d088",
+  "due": "2027-03-29T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d088.mp4",
+  "caption": "Apne ghar ki drawing ka scope samajhna hai toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 1634,
+  "first": true,
+  "yt_title": "Saat chashme, ek ghar | Working drawing kaun kaise padhta hai?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://bsbccl.bihar.gov.in/New_V/UploadedImage/PDF/08062026235237.pdf#page=13"
+  ]
+ },
+ {
+  "id": "c088",
+  "due": "2027-03-29T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c088.mp4",
+  "caption": "Raat mein tum sabse pehle kaunsi light jalaate ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19551,
+  "first": true,
+  "yt_title": "Raat do baje paani ka glass aur ghar ka asli test",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": []
  },
  {
   "id": "c092",
