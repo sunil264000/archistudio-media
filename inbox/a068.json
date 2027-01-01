@@ -1,0 +1,18 @@
+{
+ "id": "a068",
+ "series": "Seekho",
+ "due": "2027-03-09T09:00",
+ "yt_title": "Revit sheet par poori colony aa gayi? Crop Region se kona dikhao",
+ "caption": "Is view mein bas ek kona dikhana tha. Crop ki seema badli toh wahi hissa bacha. Apni sheet par tum kya alag dikhaoge? Comment karo.",
+ "cover_ms": 18700,
+ "ai": true,
+ "screen_text": "JUNIOR / NAKSHU | Sheet | View | Crop Region | Wahi kona | Revit ki sheet mein poori colony kyun hai? | Mujhe toh bas kona dikhana tha. | View kholo. Crop region ke handles andar lao. | Ab wahi kona padha jaa raha hai.",
+ "transcript": "रेविट की शीट में पूरी कॉलोनी क्यों है?\nमुझे तो बस कोना दिखाना था।\nव्यू खोलो। क्रॉप रीजन के हैंडल अंदर लाओ।\nअब वही कोना पढ़ा जा रहा है।",
+ "sources": [
+  "https://help.autodesk.com/cloudhelp/2027/ENU/RevitLT-DocumentPresent/files/GUID-DDD8E523-E1FC-42C5-A89E-488F6DDC5AA4.htm"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
