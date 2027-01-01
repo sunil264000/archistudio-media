@@ -1,7 +1,33 @@
-# Last intake, 01 Jan 2027 09:44 IST
+# Last intake, 01 Jan 2027 12:20 IST
 
-- b009: scheduled for 09 Jan 2027, 13:00. 20.4 s, 12.9 MB, 30 fps
-- b010: scheduled for 10 Jan 2027, 13:00. 22.5 s, 20.6 MB, 30 fps
-- b013: scheduled for 13 Jan 2027, 13:00. 23.4 s, 13.5 MB, 30 fps
-- c011: scheduled for 11 Jan 2027, 16:00. 23.8 s, 20.2 MB, 30 fps
-- c012: scheduled for 12 Jan 2027, 16:00. 27.9 s, 10.3 MB, 30 fps
+- a017: scheduled for 17 Jan 2027, 09:00. 25.5 s, 4.6 MB, 30 fps
+- a019: scheduled for 19 Jan 2027, 09:00. 23.3 s, 12.6 MB, 30 fps
+- a021: scheduled for 21 Jan 2027, 09:00. 21.2 s, 10.6 MB, 30 fps
+- b014: scheduled for 14 Jan 2027, 13:00. 23.9 s, 17.0 MB, 30 fps
+- b017: scheduled for 17 Jan 2027, 13:00. 25.1 s, 11.6 MB, 30 fps
+- b018: scheduled for 18 Jan 2027, 13:00. 27.0 s, 16.6 MB, 30 fps
+- b024: scheduled for 24 Jan 2027, 13:00. 23.1 s, 15.1 MB, 30 fps
+- c013: scheduled for 13 Jan 2027, 16:00. 23.3 s, 12.6 MB, 30 fps
+- c014: scheduled for 14 Jan 2027, 16:00. 24.4 s, 8.2 MB, 30 fps
+- c015: scheduled for 15 Jan 2027, 16:00. 22.2 s, 11.9 MB, 30 fps
+- c016: scheduled for 16 Jan 2027, 16:00. 21.5 s, 21.4 MB, 30 fps
+- c017: scheduled for 17 Jan 2027, 16:00. 26.3 s, 11.4 MB, 30 fps
+- c018: scheduled for 18 Jan 2027, 16:00. 22.4 s, 20.1 MB, 30 fps
+- c019: scheduled for 19 Jan 2027, 16:00. 21.9 s, 12.8 MB, 30 fps
+- c020: scheduled for 20 Jan 2027, 16:00. 22.7 s, 22.6 MB, 30 fps
+- c021: scheduled for 21 Jan 2027, 16:00. 27.2 s, 22.6 MB, 30 fps
+- c022: scheduled for 22 Jan 2027, 16:00. 20.4 s, 17.9 MB, 30 fps
+- c023: scheduled for 23 Jan 2027, 16:00. 28.5 s, 28.4 MB, 30 fps
+- c024: scheduled for 24 Jan 2027, 16:00. 22.7 s, 15.1 MB, 30 fps
+- c025: scheduled for 25 Jan 2027, 16:00. 25.5 s, 24.3 MB, 30 fps
+- d013: scheduled for 13 Jan 2027, 18:00. 22.4 s, 6.5 MB, 30 fps
+- d014: scheduled for 14 Jan 2027, 18:00. 26.1 s, 22.9 MB, 30 fps
+- d015: scheduled for 15 Jan 2027, 18:00. 20.9 s, 6.6 MB, 30 fps
+- d016: scheduled for 16 Jan 2027, 18:00. 20.4 s, 13.4 MB, 30 fps
+- d017: scheduled for 17 Jan 2027, 20:00. 25.6 s, 25.9 MB, 30 fps
+- d018: scheduled for 18 Jan 2027, 18:00. 22.6 s, 21.0 MB, 30 fps
+- d020: scheduled for 20 Jan 2027, 18:00. 23.7 s, 23.6 MB, 30 fps
+- d021: scheduled for 21 Jan 2027, 18:00. 22.6 s, 22.3 MB, 30 fps
+- d022: scheduled for 22 Jan 2027, 18:00. 26.4 s, 14.0 MB, 30 fps
+- d023: scheduled for 23 Jan 2027, 18:00. 23.7 s, 23.3 MB, 30 fps
+- d024: scheduled for 24 Jan 2027, 20:00. 25.0 s, 20.1 MB, 30 fps

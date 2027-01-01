@@ -1169,10 +1169,38 @@
   "sources": []
  },
  {
+  "id": "c013",
+  "due": "2027-01-13T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c013.mp4",
+  "caption": "Jaipur ke Hawa Mahal ko sirf baahari lakeer se dekho. Agla kaunsa shehar uski parchaai se pehchaanoge? Ek naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 2670,
+  "first": true,
+  "yt_title": "Hawa Mahal ka chehra mita do, kya phir bhi pehchaan loge?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.tourism.rajasthan.gov.in/hawa-mahal.html",
+   "https://www.tourism.rajasthan.gov.in/jaipur.html",
+   "https://en.wikipedia.org/wiki/Hawa_Mahal"
+  ]
+ },
+ {
   "id": "mf18",
   "due": "2027-01-13T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf18.mp4",
   "caption": "Seelan pe paint kar diya, theek ho gaya?\n\nMyth vs Fact, Ep 18: Seelan\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d013",
+  "due": "2027-01-13T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d013.mp4",
+  "caption": "Ek hi model, do tareeke. Rasoi ka pass counter pehle socha ya baad mein, farq eenton ke dher par dikh gaya. Asli site par kisi deewar mein badlaav se pehle structural engineer ki review zaroori hai.\n\nApne floor plan ka aisa walkthrough chahiye toh comment mein SHURU likho.\n\n#NakshaZinda #ArchiStudio #GharKaPlan",
+  "ai": true,
+  "thumb_ms": 21340,
+  "first": true,
+  "yt_title": "Ek hi ghar, do baar bana. Eent ka dher kahan se aaya?",
+  "series": "Naksha Zinda",
+  "sources": []
  },
  {
   "id": "day013",
@@ -1213,10 +1241,50 @@
   "caption": "Darwaza hilta hai? Raaz deewar ke andar hai: holdfast.\n\nDetail Decoded, Ep 16\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b014",
+  "due": "2027-01-14T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b014.mp4",
+  "caption": "Kagaz ke darwaze par ek ubhri patti ne paani roka. Usi par suitcase ka pahiya bhi ruk gaya. Ye section model hai. Asli entry mein baarish ka paani aur bina rukawat aana jaana dono site par check hote hain.\n\nApni entry ki planning ke liye comment mein SHURU ke saath roz ka sabse bhaari samaan likhiye.\n\n#ArchiStudio #GharAurKaam #EntranceDesign #Threshold",
+  "ai": true,
+  "thumb_ms": 10030,
+  "first": true,
+  "yt_title": "Dehleez par paani ruka, lekin Maa ka suitcase? Darwaze ka section",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.access-board.gov/aba/guides/chapter-3-floor-and-ground-surfaces/"
+  ]
+ },
+ {
+  "id": "c014",
+  "due": "2027-01-14T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c014.mp4",
+  "caption": "Nayi flooring ke saath chhat ka section bhi badalta hai. Apne ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 4380,
+  "first": true,
+  "yt_title": "Chhat ki munder chhoti kaise hui? | Delhi ka terrace sketch",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://dda.gov.in/sites/default/files/public-notice/COMPENDIUM_OF_UBBL_201605082020.pdf#page=67"
+  ]
+ },
+ {
   "id": "mf19",
   "due": "2027-01-14T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf19.mp4",
   "caption": "Ghar ki wiring ke 3 myths jo mehnge pad sakte hain.\n\nMyth vs Fact, Ep 19: Electrical wiring\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d014",
+  "due": "2027-01-14T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d014.mp4",
+  "caption": "Maa ki sabzi ki tokri neeche thi, rasoi upar. Beech mein dukaan ka taala tha. Is model mein humne ghar ki seedhi dukaan ke bagal mein rakhi. Ab Maa ko upar jaane ke liye shutter nahi kholna padta.\n\nGhar aur dukaan ke alag raaste plan karwane hain toh comment mein SHURU likho.\n\n#NakshaZinda #ArchiStudio #ShopHouse",
+  "ai": true,
+  "thumb_ms": 3810,
+  "first": true,
+  "yt_title": "Dukaan ka shutter gira. Ab ghar kaise jaayengi Maa?",
+  "series": "Naksha Zinda",
+  "sources": []
  },
  {
   "id": "day014",
@@ -1257,10 +1325,39 @@
   "caption": "Darwaze mein deemak? Raasta neeche se hai. Neev ke waqt ka ilaaj dekho.\n\nDetail Decoded, Ep 17\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c015",
+  "due": "2027-01-15T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c015.mp4",
+  "caption": "Daraar ke saath switch bhi bada ho gaya tha. Hamare sketch mein farq zoom ka tha. Asli daraar ki wajah sirf photo se tay nahi hoti. Nayi daraar ki jaanch ke liye structural engineer se jaldi baat karein.\n\nGhar ki drawing aur planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 5450,
+  "first": true,
+  "yt_title": "Deewar ki daraar badh rahi hai? Ek photo se kya pata chalega?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://buildingsafety.campaign.gov.uk/wp-content/uploads/sites/157/2024/02/23_032-Safety-Case-Toolkit-Reasonable-Steps-and-Practical-Examples-Feb-2024.pdf#page=20",
+   "https://www.welhat.gov.uk/housing-garages/cracks-structural-damage"
+  ]
+ },
+ {
   "id": "mf21",
   "due": "2027-01-15T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf21.mp4",
   "caption": "Aag lage to kya karein? 3 galatfehmiyan jo khatarnaak hain.\n\nMyth vs Fact, Ep 21: Fire safety\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d015",
+  "due": "2027-01-15T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d015.mp4",
+  "caption": "Bayein se bayein tak poora cycle hai. Beech ki daayin edi ka nishaan bhi dekho. Ye apni sketch exercise hai, seedhi ka standard nahi.\n\nApne college ke raaste mein kahan kadam badalta hai? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #HumanScale",
+  "ai": true,
+  "thumb_ms": 2230,
+  "first": true,
+  "yt_title": "Ek kadam kaise naapoge? Do ediyon mein chhupa farq",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://jnsbm.org/wp-content/uploads/2021/07/JNatScBiolMed-12-2-203.pdf#page=2"
+  ]
  },
  {
   "id": "day015",
@@ -1303,10 +1400,39 @@
   "caption": "Building ke beech ye gap galti nahi hai. Expansion joint, building ki saans.\n\nDetail Decoded, Ep 18\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c016",
+  "due": "2027-01-16T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c016.mp4",
+  "caption": "Kutch ka bhunga upar se ek gola dikhta hai. Uski halki chhat bhi kahani ka hissa hai. Bhuj ke bhookamp mein kuch gharon ko nuksaan bhi hua. Sirf gol aakaar se mazbooti tay nahi hoti.\n\nAgla kaunsa desi ghar kholkar dekhein? Naam comment mein batao.\n\nWorld Housing Encyclopedia, Report 72",
+  "ai": true,
+  "thumb_ms": 15100,
+  "first": true,
+  "yt_title": "Kutch ka gol Bhunga | Sirf gola banaane se kaam chalega?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://world-housing.net/wp-content/uploads/2024/09/record_72.pdf"
+  ]
+ },
+ {
   "id": "mf22",
   "due": "2027-01-16T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf22.mp4",
   "caption": "Ramp kahin bhi, kaisa bhi bana do?\n\nMyth vs Fact, Ep 22: Ramp\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d016",
+  "due": "2027-01-16T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d016.mp4",
+  "caption": "Chennai ki do sadkein, ek hi study. ITDP India ke The Healthy Street Dividend mein Pondy Bazaar ka tree cover 70% aur South Usman Road ka 5% tha. Ye alag sadkon ki tulna hai. Bikri ya din bhar ki chhaon ka hisaab nahi.\n\nTumhare bazaar ki kis sadak par pedon ki kami hai? Comment mein naam likho.\n\n#NakshaZinda #ArchiStudio #Chennai",
+  "ai": true,
+  "thumb_ms": 1700,
+  "first": true,
+  "yt_title": "Pondy Bazaar aur South Usman Road mein kya farq tha?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://itdp.in/wp-content/uploads/2026/07/THSD_Final-compressedC2A028129.pdf#page=57",
+   "https://itdp.in/type-resources/reports/"
+  ]
  },
  {
   "id": "day016",
@@ -1341,16 +1467,67 @@
   "caption": "Is tower ke har ghar mein 2 manzil ka aangan hai. Kanchanjunga Apartments, Charles Correa.\n\nFollow @the.arch_studio_\n#architecture #indianarchitecture #archistudent #engineering #india"
  },
  {
+  "id": "a017",
+  "due": "2027-01-17T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a017.mp4",
+  "caption": "Khaali rectangle mein gaadi toh aa gayi. Lekin ab uske bagal waali gaadi niklegi kaise?\n\nDemo mein mod ka hissa alag rakhkar is gaadi ko gate tak nikaala. Site par asli gaadi ke saath jaanch hogi.\n\nApne ghar ki planning ke liye SHURU comment karo.\n\n#Parking #FloorPlan",
+  "ai": true,
+  "thumb_ms": 9230,
+  "first": true,
+  "yt_title": "Parking mein ek aur car? Pehle mod kar dikhao",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd19",
   "due": "2027-01-17T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd19.mp4",
   "caption": "Chhat pe paani rukta hai? Khurra dekho, wahi bhool jaate hain.\n\nDetail Decoded, Ep 19\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b017",
+  "due": "2027-01-17T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b017.mp4",
+  "caption": "Ek hi ghar ke teen study plans. Beech ki seedhi rasoi ke paas hai, kone wali mein baithak bachti hai, aangan wali chhat ka raasta dikhati hai. Is parivaar ne baithak ki jagah chuni. Sirf placement ka demo hai.\n\nGhar ki planning ke liye comment mein SHURU ke saath seedhi ki apni jagah likhiye.\n\n#ArchiStudio #GharAurKaam #Staircase #HousePlan",
+  "ai": true,
+  "thumb_ms": 1850,
+  "first": true,
+  "yt_title": "Chhat par kapde kaun le jaayega? Seedhi ki teen jagah",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "c017",
+  "due": "2027-01-17T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c017.mp4",
+  "caption": "Khula aasmaan aur farsh par seedhi dhoop alag cheezein hain. Apne plot ki dhoop aur planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 20180,
+  "first": true,
+  "yt_title": "Chandigarh mein January ki dhoop | Aangan phir bhi chhaon mein kyun?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1",
+   "https://chandigarh.gov.in/cadmin/uploads/statabstract2025opt.pdf#page=20"
+  ]
+ },
+ {
   "id": "mf23",
   "due": "2027-01-17T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf23.mp4",
   "caption": "Solar lagwane se pehle ye 3 myths clear karo.\n\nMyth vs Fact, Ep 23: Solar\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d017",
+  "due": "2027-01-17T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d017.mp4",
+  "caption": "Din 17/100\n\nDadi ki pasand ne plan badal diya. Apni marzi se saath baithna, apni marzi se darwaza band karna. Ye ek family ka kalpanik brief hai.\n\nApni family ke liye layout banwana hai toh comment mein SHURU likho.\n\n#NakshaZinda #ArchiStudio #GharKaNaksha",
+  "ai": true,
+  "thumb_ms": 7370,
+  "first": true,
+  "yt_title": "Dadi ko ghar ka kaunsa kamra chahiye? Unse poochho",
+  "series": "Naksha Zinda",
+  "sources": []
  },
  {
   "id": "kp18",
@@ -1377,10 +1554,51 @@
   "caption": "Naali jaam? Ye chamber na ho to floor todna pad sakta hai.\n\nDetail Decoded, Ep 20\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b018",
+  "due": "2027-01-18T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b018.mp4",
+  "caption": "Ek hi breakfast mein paanch log. Doodh aur dahi lene wale bhi garam tawa paar kar rahe the. Fridge ko entry ke paas laane se is sketch mein unke raaste alag ho gaye. Ye family routine ka demo hai.\n\nApni kitchen ki planning ke liye comment mein SHURU likhiye.\n\n#ArchiStudio #GharAurKaam #KitchenLayout #JointFamily",
+  "ai": true,
+  "thumb_ms": 2090,
+  "first": true,
+  "yt_title": "Joint family ki kitchen ka plan fridge ne kaise badla?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "c018",
+  "due": "2027-01-18T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c018.mp4",
+  "caption": "Khasi samudaay ke haath aur ped ki jaden milkar raasta banate hain. Aapne apne shehar mein kis ped ko bachakar raasta badalte dekha? Jagah comment mein batao.",
+  "ai": true,
+  "thumb_ms": 4850,
+  "first": true,
+  "yt_title": "Meghalaya mein ped ki jad ko nadi paar kisne karaya?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://whc.unesco.org/en/tentativelists/6606/",
+   "https://www.nature.com/articles/s41598-019-48652-w.pdf#page=1"
+  ]
+ },
+ {
   "id": "mf25",
   "due": "2027-01-18T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf25.mp4",
   "caption": "Chhat aur terrace ke baare mein 3 galat baatein.\n\nMyth vs Fact, Ep 25: Terrace\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d018",
+  "due": "2027-01-18T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d018.mp4",
+  "caption": "Is demo mein 900 sq ft RERA carpet hai. Andar ki partition walls ka area ismein judta hai. External walls, service shafts, exclusive balcony ya verandah aur exclusive open terrace nahi judte. Furniture badalne se khaali farsh badla. Source RERA Act 2016, section 2(k).\n\nFurniture lagne ke baad tum kis kaam ki jagah pehle dekhoge? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #CarpetArea",
+  "ai": true,
+  "thumb_ms": 17640,
+  "first": true,
+  "yt_title": "RERA carpet area aur khaali farsh alag kaise nikle?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://reraonline.kerala.gov.in/PDF/RERA%20Act%2C%202016.pdf#page=5"
+  ]
  },
  {
   "id": "day018",
@@ -1416,10 +1634,39 @@
   "caption": "Section kahin se bhi kaat diya? Section line ki 3 galtiyan.\n\nFollow @the.arch_studio_\n#architecturestudent #barch #autocad #workingdrawing #architecture"
  },
  {
+  "id": "a019",
+  "due": "2027-01-19T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a019.mp4",
+  "caption": "Do deewaaron ko sirf unka naam dekhkar compare karna adhoora hai. Ek hi shart par poore wall section ki thermal resistance dekho.\n\nYe sirf concept hai. Structural badlaav ke liye structural engineer se poochho.\n\nTum pehle kaunsi layer check karoge? Comment mein batao.\n\nSource • US DOE, National Best Practices Manual #BuildingScience",
+  "ai": true,
+  "thumb_ms": 1830,
+  "first": true,
+  "yt_title": "Deewaar ka R-value kya batata hai? | Heat flow",
+  "series": "Seekho",
+  "sources": [
+   "https://www.energy.gov/sites/default/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=121"
+  ]
+ },
+ {
   "id": "dd21",
   "due": "2027-01-19T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd21.mp4",
   "caption": "Septic tank sirf gaddha nahi hai. Andar 2 kamre hote hain.\n\nDetail Decoded, Ep 21\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "c019",
+  "due": "2027-01-19T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c019.mp4",
+  "caption": "Mug ka paani concrete milaate waqt ka hai. Curing ke waqt ka paani alag baat hai. Is sketch mein cement aur curing dono same hain. Mix mein zyada paani se jame hue paste mein khaali jagah badh sakti hai. Mix badalne ka faisla site engineer ka hai.\n\nGhar ki drawing aur planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 1470,
+  "first": true,
+  "yt_title": "Concrete mein ek aur mug paani? Boond ke andar dekho",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04150/chapt9.cfm",
+   "https://www.fhwa.dot.gov/pavement/concrete/trailer/resources/MCTC_Water_Reduction.pdf"
+  ]
  },
  {
   "id": "mf26",
@@ -1466,10 +1713,41 @@
   "caption": "Bathroom ke neeche ek chhupa gaddha hota hai. Sunken slab kyun banate hain?\n\nDetail Decoded, Ep 22\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c020",
+  "due": "2027-01-20T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c020.mp4",
+  "caption": "Madurai mein Chithirai ke naam ki sadak Meenakshi mandir ke paas hai. Lekin Chithirai ke kuch juloos baahar ki Masi sadkon par nikalte hain. Phool se bas ye farq dikhaya hai.\n\nAapki gali ke naam ki kahani kya hai? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 7280,
+  "first": true,
+  "yt_title": "Madurai mein mahine ka naam sadak par kyun likha hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://stationeryprinting.tn.gov.in/extraordinary/2011/276%20IV-I.pdf#page=2",
+   "https://q-labo.info/publication/pdf/131010_fromindiacity5.pdf#page=2",
+   "https://www.indiaich-sna.in/sites/default/files/2026-09/Chithirai_detail.pdf"
+  ]
+ },
+ {
   "id": "mf27",
   "due": "2027-01-20T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf27.mp4",
   "caption": "Pul hilta hai to kamzor hai?\n\nMyth vs Fact, Ep 27: Bridge\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d020",
+  "due": "2027-01-20T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d020.mp4",
+  "caption": "Shaam ki dhoop mein sirf chhat ka size kaafi nahi. Is model mein chhaon, bus dekhne ki line aur peeche se guzarte log saath check kiye.\n\nTumhare stop par log asal mein kahan rukte hain? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #BusStop",
+  "ai": true,
+  "thumb_ms": 14160,
+  "first": true,
+  "yt_title": "Bus stop ki chhat hai, log ped ke neeche kyun hain?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-transit-riders/transit-toolbox/",
+   "https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/sidewalks/"
+  ]
  },
  {
   "id": "day020",
@@ -1501,16 +1779,61 @@
   ]
  },
  {
+  "id": "a021",
+  "due": "2027-01-21T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a021.mp4",
+  "caption": "Ek hi scale par do lakeerein. Modte hi ek lambi, ek chhoti. Bahar ki taraf khinchaav hai aur andar ki taraf dabaav.\n\nYe material demo hai. Sariya aur design ke liye structural engineer se poochho.\n\nMod ulta karne par kis rang ki taraf khinchaav aayega? Comment mein batao.\n\nSource • Duke MEMS, Pure Bending #Structures",
+  "ai": true,
+  "thumb_ms": 14260,
+  "first": true,
+  "yt_title": "Scale modne par upar aur neeche kya hota hai?",
+  "series": "Seekho",
+  "sources": [
+   "https://sites.duke.edu/memscapstone/aero-structures-beginner-module/"
+  ]
+ },
+ {
   "id": "dd23",
   "due": "2027-01-21T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd23.mp4",
   "caption": "Bhookamp mein building ko kaun pakadta hai? Shear wall ka kaam.\n\nDetail Decoded, Ep 23\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c021",
+  "due": "2027-01-21T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c021.mp4",
+  "caption": "Paani sokhne ki aur dabaav jhelne ki report alag hoti hain. Ghar ki drawing aur planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 1780,
+  "first": true,
+  "yt_title": "Eent paani mein bhigoyi, kya mazbooti bhi pata chal gayi?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://people.iitism.ac.in/~download/lab%20manuals/civil/Lab%20Manual_Material%20Testing%20Laboratory_CEC204%20%285%29.pdf#page=73",
+   "https://www.bis.gov.in/wp-content/uploads/2023/10/CED_Building-Material-Book-17-For-net.pdf#page=17"
+  ]
+ },
+ {
   "id": "mf29",
   "due": "2027-01-21T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf29.mp4",
   "caption": "Bijli girne ke 3 myths, barsaat se pehle jaan lo.\n\nMyth vs Fact, Ep 29: Lightning\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d021",
+  "due": "2027-01-21T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d021.mp4",
+  "caption": "Abhaneri ki Chand Baori. Neeche jaate hi daayra sikudta hai. Teen taraf utarti seedhiyan aur chauthi taraf jharokhon wala mandap. Source Rajasthan Tourism.\n\nModel mein tumhe pehle kya dikha? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #ChandBaori",
+  "ai": true,
+  "thumb_ms": 6430,
+  "first": true,
+  "yt_title": "Chand Baori mein teen taraf seedhiyan, chauthi taraf kya?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html",
+   "https://www.lasociedadgeografica.com/blog/uploads/2016/12/chand-baori-cc-brandon.jpg",
+   "https://kevinstandagephotography.wordpress.com/wp-content/uploads/2015/03/ksp_2657.jpg"
+  ]
  },
  {
   "id": "day021",
@@ -1545,10 +1868,38 @@
   "caption": "Beam aur column ke joint mein ties chhod di? Bhookamp mein crack yahin se shuru hota hai.\n\nDetail Decoded, Ep 24\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c022",
+  "due": "2027-01-22T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c022.mp4",
+  "caption": "Aap kis purani cheez ki satah ko paas se dekhna chahoge? Naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 11020,
+  "first": true,
+  "yt_title": "Delhi ke lohe ke khambe par zang hi dhaal bani?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://home.iitk.ac.in/~bala/journalpaper/journal/journalpaper_17.pdf",
+   "https://inditales.com/wp-content/uploads/2019/01/iron-pillar-qutub-minar-delhi.jpg",
+   "https://prarang.s3.amazonaws.com/posts/12309_July_2025_687294c5c23c5.jpg"
+  ]
+ },
+ {
   "id": "mf30",
   "due": "2027-01-22T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf30.mp4",
   "caption": "Lakdi ke baare mein ye 3 baatein sab maante hain.\n\nMyth vs Fact, Ep 30: Lakdi\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d022",
+  "due": "2027-01-22T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d022.mp4",
+  "caption": "Sink mein balti aa gayi, lekin nikalte waqt uska handle bhi ghoomega. Iss model mein apne bartan ke hisaab se nal ki jagah dekhi.\n\nApni kitchen layout plan karwani ho toh comment mein SHURU likho.\n\n#NakshaZinda #ArchiStudio #KitchenDesign",
+  "ai": true,
+  "thumb_ms": 5480,
+  "first": true,
+  "yt_title": "Rasoi ka test khaali balti se kyun shuru karein?",
+  "series": "Naksha Zinda",
+  "sources": []
  },
  {
   "id": "day022",
@@ -1584,10 +1935,41 @@
   "caption": "Deewar mein chhed galat nahi, zaroorat hai. Weep holes ka kaam dekho.\n\nDetail Decoded, Ep 25\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c023",
+  "due": "2027-01-23T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c023.mp4",
+  "caption": "Lift se flat tak ki shared lobby baahar hai. Flat ke andar kamre baantne waali partition ki jagah RERA carpet area mein shaamil hai. Is drawing mein peela rang dekho. RERA Act, sections 2(k) aur 2(n).\n\nApne flat ki layout planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 2700,
+  "first": true,
+  "yt_title": "Lift se flat tak, RERA carpet area kahaan se ginte hain?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.haryanarera.gov.in/admincontrol/acts",
+   "https://reraonline.kerala.gov.in/PDF/RERA%20Act,%202016.pdf#page=5"
+  ]
+ },
+ {
   "id": "mf31",
   "due": "2027-01-23T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf31.mp4",
   "caption": "Glass building matlab modern aur thandi?\n\nMyth vs Fact, Ep 31: Glass building\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d023",
+  "due": "2027-01-23T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d023.mp4",
+  "caption": "7 November 2020 se 28 February 2021 ke study period mein Church Street par weekend vehicle restrictions ka test hua. IISc ne pedestrian footfall badhta dekha. Isse har dukaan ki sales ka pata nahi chalta.\n\nTumhare shehar mein ye test kis gali mein hona chahiye? Comment mein naam likho.\n\n#NakshaZinda #ArchiStudio #ChurchStreet",
+  "ai": true,
+  "thumb_ms": 22050,
+  "first": true,
+  "yt_title": "Bengaluru ki Church Street par weekend mein kya badla?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.iisc.ac.in/church-street-first-impact-assessment-of-pedestrianizing-an-urban-street-in-terms-of-quality-of-life/?lang=hi",
+   "https://wordpress.missionstartupkarnataka.org/wp-content/uploads/2021/06/DULT-Letter_COCOSLABS.pdf#page=1",
+   "https://civil.iisc.ac.in/~ashishv/beta/img/1012bcb2a720a736ab1f7a8b87960c5e099b47f9.pdf#page=7"
+  ]
  },
  {
   "id": "day023",
@@ -1626,10 +2008,52 @@
   "caption": "Chajja ka steel neeche daal diya? Ye badi galti hai. Upar kyun aata hai, dekho.\n\nDetail Decoded, Ep 26\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b024",
+  "due": "2027-01-24T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b024.mp4",
+  "caption": "Aangan mein phool hain, par wahin cricket bhi hota hai. Is kalpanik ghar mein Maa ne mandir ke liye woh kona chuna jahaan woh roz chai banaane se pehle rukti hain.\n\nApne ghar ki planning ke liye comment mein SHURU likhiye.\n\n#ArchiStudio #GharAurKaam #MandirDesign #HomePlanning",
+  "ai": true,
+  "thumb_ms": 6300,
+  "first": true,
+  "yt_title": "Ghar ka mandir kahan ho? Maa ki subah se mili jagah",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "c024",
+  "due": "2027-01-24T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c024.mp4",
+  "caption": "Patan ki Rani ki Vav mein neeche jaate hi patthar par kahaaniyaan khulti hain. Aap kis baoli ka section dekhna chahoge? Naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 11520,
+  "first": true,
+  "yt_title": "Rani ki Vav ko ulta mandir kyun kehte hain? | Patan",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://whc.unesco.org/en/list/922/",
+   "https://pub-d8970c901de34c218926ebf4be1ed09a.r2.dev/destinations/rani-ki-vav-w1600.webp",
+   "https://cdn1.tripoto.com/media/filter/nxxl/img/1322140/TripDocument/1577372423_img_20191226_123219_01.jpeg.webp"
+  ]
+ },
+ {
   "id": "mf33",
   "due": "2027-01-24T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf33.mp4",
   "caption": "Cement jitna zyada utna mazboot?\n\nMyth vs Fact, Ep 33: Cement\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d024",
+  "due": "2027-01-24T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d024.mp4",
+  "caption": "Din 24/100\n\nMaa ne ped dekhne ke liye kursi ghumaayi. Ab apni baari dekhne ke liye unhe baar-baar uthna padta tha. Is kalpanik clinic mein humne khidki ke paas doosra display lagaaya.\n\nTum us kursi par baithe hote toh screen kahaan lagaate? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #ClinicDesign",
+  "ai": true,
+  "thumb_ms": 20500,
+  "first": true,
+  "yt_title": "Clinic ki kursi ghumayi, ab apni baari kaise dikhegi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/03_PHC_IPHS_Guidelines-2022.pdf#page=44"
+  ]
  },
  {
   "id": "kp25",
@@ -1643,6 +2067,21 @@
   "series": "Kal Phir Aana",
   "sources": [
    "https://egazette.gov.in/WriteReadData/2026/277154.pdf#page=110"
+  ]
+ },
+ {
+  "id": "c025",
+  "due": "2027-01-25T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c025.mp4",
+  "caption": "AC ko band panel ke peeche chhupa diya. Ab servicing ke liye kaun kholega? Outdoor unit ke liye hawa aur service ki jagah apne model ke installer se check karwaayein.\n\nApne ghar ke elevation aur planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 5850,
+  "first": true,
+  "yt_title": "AC ka outdoor unit chhupaya, servicing kaise hogi?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://manuals.daikinindia.com/uploads/manuals/1740975343_3P724053-2D_PAInverterR410A-Installation%26OperationManual-28-2-2025.pdf#page=5",
+   "https://www.daikinindia.com/faqs"
   ]
  },
  {
