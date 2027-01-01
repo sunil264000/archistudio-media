@@ -2224,6 +2224,20 @@
   ]
  },
  {
+  "id": "d026",
+  "due": "2027-01-26T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d026.mp4",
+  "caption": "Ek hi din aur waqt ka sketch lo. Dhoop ke kinaare ko kagaz par mark karo, aur model ka chhajja bhi dekho. Ye section test hai, real room ka measured match nahi.\n\nTumhari sun study mein kaunsi cheez model se chhoot gayi thi? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #SunStudy",
+  "ai": true,
+  "thumb_ms": 27894,
+  "first": true,
+  "yt_title": "Sun study ko ghar par kaise check karein? Ek pencil ka test",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF"
+  ]
+ },
+ {
   "id": "day026",
   "due": "2027-01-26T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day026.mp4",
@@ -3192,6 +3206,18 @@
   ]
  },
  {
+  "id": "b040",
+  "due": "2027-02-09T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b040.mp4",
+  "caption": "Is kahani mein mistri ne eent rakhi, baaki kaam dhoop ne kiya. Apne ghar ki kisi parchaai ko kya naam doge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19098,
+  "first": true,
+  "yt_title": "Eent ki jaali ne farsh par seedhiyan kaise bana di?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d040",
   "due": "2027-02-09T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d040.mp4",
@@ -3667,6 +3693,18 @@
   "sources": []
  },
  {
+  "id": "d047",
+  "due": "2027-02-16T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d047.mp4",
+  "caption": "Chai rasoi se baithak mein jaani thi. Beech mein bedroom kyun aaya? Apne ghar ka layout banwaane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 12550,
+  "first": true,
+  "yt_title": "Ghar ka bubble diagram aur chai ki tray ka chhota test",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "day047",
   "due": "2027-02-16T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day047.mp4",
@@ -3847,6 +3885,18 @@
   "sources": [
    "https://archistudio.pages.dev/free/"
   ]
+ },
+ {
+  "id": "b050",
+  "due": "2027-02-19T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b050.mp4",
+  "caption": "Kursi peechhe thi. Khuli kitaab ke kone mein ek phool tha. Tumne kisi kitaab ke beech kya sambhaal kar rakha hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1535,
+  "first": true,
+  "yt_title": "Kitaab usi panne par kyun khuli thi? Baarish aur ek daba hua phool",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d050",
@@ -5713,6 +5763,18 @@
   ]
  },
  {
+  "id": "a079",
+  "due": "2027-03-20T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a079.mp4",
+  "caption": "Ped wahi raha. Kursi ghoomi toh sheeshe mein poora jungle aa gaya. Is kalpanik salon ka naam comment karo.",
+  "ai": true,
+  "thumb_ms": 18301,
+  "first": true,
+  "yt_title": "Jungle mein naai ki dukaan. Sheeshe ke beech mein ped ka kya karein?",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "b079",
   "due": "2027-03-20T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b079.mp4",
@@ -5911,6 +5973,18 @@
   "sources": []
  },
  {
+  "id": "d082",
+  "due": "2027-03-23T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d082.mp4",
+  "caption": "Is kagazi dukaan mein pehla panna sadak se padh sakte ho. Agli design parchi ke liye ek jagah aur ek mausam comment karo.",
+  "ai": true,
+  "thumb_ms": 18785,
+  "first": true,
+  "yt_title": "Baarish mein kitaab ki dukaan ka shutter chhat ban jaaye toh?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "day082",
   "due": "2027-03-23T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day082.mp4",
@@ -5996,6 +6070,18 @@
    "https://isocarp.org/app/uploads/2025/06/ISOCARP_Chatterjee_2023_ISO122.pdf#page=7",
    "https://www.livemint.com/mint-lounge/ideas/we-are-all-park-circus-now-111641410108319.html"
   ]
+ },
+ {
+  "id": "a084",
+  "due": "2027-03-25T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a084.mp4",
+  "caption": "Harf wahi rahe. Beech ki jagah badli toh ek naam school jaisa laga, doosra museum jaisa. Tumhe kaunsa pasand aaya? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19052,
+  "first": true,
+  "yt_title": "Sheet par ek hi lafz, do alag ehsaas. Letter spacing ka test",
+  "series": "Seekho",
+  "sources": []
  },
  {
   "id": "b084",
