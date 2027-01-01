@@ -42,57 +42,39 @@ jobs:
     if: github.ref == 'refs/heads/plan500-eleven-jan1' && github.event_name == 'workflow_dispatch' && inputs.script == 'capacity' && github.run_attempt == '1'
     permissions: {}
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 2
     steps:
-      - name: Check for one funded workspace without requesting speech
+      - name: Read the recording workspace quota without generating audio
         id: availability
         shell: python
         env:
-          ACCOUNT_1: ${{ secrets.ELEVENLABS_API_KEY }}
-          ACCOUNT_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}
-          ACCOUNT_3: ${{ secrets.ELEVENLABS_API_KEY_3 }}
-          ACCOUNT_4: ${{ secrets.ELEVENLABS_API_KEY_4 }}
-          ACCOUNT_5: ${{ secrets.ELEVENLABS_API_KEY_5 }}
-          ACCOUNT_6: ${{ secrets.ELEVENLABS_API_KEY_6 }}
+          RECORDING_ACCOUNT: ${{ secrets.ELEVENLABS_API_KEY_4 }}
         run: |
-          import json, os, urllib.request as net, sys
+          import json, os, urllib.request as net
           class Direct(net.HTTPRedirectHandler):
               def redirect_request(self,*args,**kwargs): return None
-          client = net.build_opener(Direct)
-          accounts = set()
-          unreadable = False
-          best = -1
-          for n in range(1,7):
-              key = os.environ['ACCOUNT_'+str(n)].strip()
-              if not key or key in accounts: continue
-              accounts.add(key)
-              try:
-                  req = net.Request('https://api.elevenlabs.io/v1/user/subscription',headers={'xi-api-key':key,'Accept':'application/json'})
-                  with client.open(req,timeout=15) as reply:
-                      data = json.loads(reply.read(262144))
-                  tier = data['tier'].lower()
-                  if tier == 'free': continue
-                  if tier not in ('starter','creator','pro','scale','business','enterprise','independent_publisher','growing_business') or data.get('status') not in ('active','canceled','canceling'):
-                      unreadable = True
-                      continue
-                  best = max(best,max(0,int(data['character_limit'])-int(data['character_count'])))
-              except Exception:
-                  unreadable = True
-          result = 'full' if best >= 39069 else 'partial' if best >= 180 else 'unknown' if not accounts or unreadable else 'insufficient' if best>=0 else 'no-plan'
+          key = os.environ['RECORDING_ACCOUNT'].strip()
+          if not key:
+              raise SystemExit("No assigned recording account.")
+          try:
+              req = net.Request('https://api.elevenlabs.io/v1/user/subscription',headers={'xi-api-key':key,'Accept':'application/json'})
+              with net.build_opener(Direct).open(req,timeout=20) as reply:
+                  data = json.loads(reply.read(262144))
+              left = max(0,int(data['character_limit'])-int(data['character_count']))
+          except Exception:
+              raise SystemExit('No verified quota. Stop.')
+          result = 'batch' if left >= 9891 else 'partial' if left >= 179 else 'smaller' if left >= 137 else 'hold'
           with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf8') as f:
               print('capacity='+result,file=f)
-      - name: Full recording capacity
-        if: steps.availability.outputs.capacity == 'full'
-        run: echo 'Review pending.'
-      - name: Partial recording capacity
+      - name: Quota covers the planned batch estimate
+        if: steps.availability.outputs.capacity == 'batch'
+        run: echo 'Quota check only.'
+      - name: Quota covers the first script only or a shorter batch
         if: steps.availability.outputs.capacity == 'partial'
-        run: echo 'Review pending.'
-      - name: Insufficient remaining capacity
-        if: steps.availability.outputs.capacity == 'insufficient'
-        run: echo 'Hold.'
-      - name: No eligible subscription
-        if: steps.availability.outputs.capacity == 'no-plan'
-        run: echo 'Hold.'
-      - name: Eligibility could not be verified
-        if: steps.availability.outputs.capacity == 'unknown'
-        run: echo 'Hold.'
+        run: echo 'Quota check only.'
+      - name: Quota covers only a smaller script
+        if: steps.availability.outputs.capacity == 'smaller'
+        run: echo 'Quota check only.'
+      - name: Below the smallest remaining Grade A script
+        if: steps.availability.outputs.capacity == 'hold'
+        run: echo 'No speech requested.'
