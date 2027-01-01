@@ -30,24 +30,21 @@ def main():
     need=sum(len(r['text']) for r in rows)
     if not 0<need<=1500:raise v.Err('Length')
     print('PLAN500',k,'lines',len(rows),'characters',need)
-    paid={'starter','creator','pro','scale','business','enterprise','growing_business','independent_publisher','professional'}
-    options=[]
-    for i,key in enumerate(v.ELEVEN,1):
-        try: tier,left=v.eleven_plan(key)
-        except v.Err as e:
-            print('PLAN500 slot',i,'unavailable',getattr(e,'http',0))
-            continue
-        kind='paid' if tier in paid else ('free' if tier=='free' else 'unknown')
-        print('PLAN500 slot',i,kind,'remaining',left)
-        if kind=='paid' and left>=need: options.append((i,key))
-    if not options: raise v.Err('No confirmed production balance. No speech requested.')
-    i,key=options[0]
-    print('PLAN500 selected',i)
+    # Owner confirmed separate permission for the PLAN-500 series. One account, no rollover.
+    if len(v.ELEVEN)!=1 or not os.getenv('ELEVENLABS_API_KEY_4'):
+        raise v.Err('Expected one designated account')
+    key=v.ELEVEN[0]
+    tier,left=v.eleven_plan(key)
+    if not tier or left is None or left<need:
+        raise v.Err('Insufficient confirmed balance for this dialogue')
+    print('PLAN500 initial balance',left)
     for r in rows:
         data=v.eleven_request(r,key)
         v.save_clip(str(folder/r['filename']),data)
         print('PLAN500 recorded',r['role'])
     print('PLAN500 complete',k,len(rows))
+    try: print('PLAN500 remaining',v.eleven_plan(key)[1])
+    except v.Err: print('PLAN500 balance unavailable')
 if __name__=='__main__':
     try:main()
     except v.Err as e:
