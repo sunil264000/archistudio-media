@@ -1,0 +1,18 @@
+{
+ "id": "a025",
+ "series": "Seekho",
+ "due": "2027-01-25T09:00",
+ "yt_title": "AutoCAD mein wahi line do baar hai? -OVERKILL ka test",
+ "caption": "AutoCAD ka ek diagram. Copy mein do ek jaisi lines, ek offset line alag. Tolerance aur properties bhi dekho. Tumhe duplicate line kis drawing mein mili? Comment karo.\n\nAutodesk AutoCAD 2026 Help",
+ "cover_ms": 20225,
+ "ai": true,
+ "screen_text": "JUNIOR / NAKSHU | AutoCAD / Demo | Erase | Phir bhi line? | Neeche dekho | Do lines | 1 | 2 | Copy / poori file? | Copy / ek hissa | Copy.dwg | LINE A | LINE B | Layer WALL | -OVERKILL | Tolerance 0 | Ignore None | 1 line | Offset | 2 → 1 | Maine AutoCAD mein line mitaayi. Wahi line wapas aa gayi! | Wapas nahi aayi. Neeche doosri thi. Pehle file ki copy khol. | Toh poori drawing saaf kar doon? | Sirf ye chhota hissa. Minus overkill likh, dono linein chun. | Dono ki parat aur baaki gun ek jaise hain. | Is misaal mein tolerance shoonya. Koi gun andekha nahi karna. | Ab ek hi line bachi. Paas wali alag line bhi salaamat!",
+ "transcript": "मैंने ऑटोकैड में लाइन मिटाई। वही लाइन वापस आ गई!\nवापस नहीं आई। नीचे दूसरी थी। पहले फ़ाइल की कॉपी खोल।\nतो पूरी ड्रॉइंग साफ़ कर दूँ?\nसिर्फ़ ये छोटा हिस्सा। माइनस ओवरकिल लिख, दोनों लाइनें चुन।\nदोनों की परत और बाकी गुण एक जैसे हैं।\nइस मिसाल में टॉलरेंस शून्य। कोई गुण अनदेखा नहीं करना।\nअब एक ही लाइन बची। पास वाली अलग लाइन भी सलामत!",
+ "sources": [
+  "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-Core/files/GUID-0916FE53-F816-4C40-AA5E-5E8CBFD7F73F.htm"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}

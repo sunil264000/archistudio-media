@@ -1,0 +1,18 @@
+{
+ "id": "a049",
+ "series": "Seekho",
+ "due": "2027-02-18T09:00",
+ "yt_title": "Working drawing mein FFL ka teer tile ke upar kyun hai?",
+ "caption": "Is detail mein FFL ka matlab Finished Floor Level hai. Neeche wali lakeer samajhne ke liye section aur legend saath dekhe. Kaunsa short form uljhaata hai? Comment karo.",
+ "cover_ms": 6542,
+ "ai": true,
+ "screen_text": "JUNIOR / NAKSHU | FFL | Finished Floor Level | ? | Section | Legend | Tile | Neeche ki layer | FFL ka teer tile ke upar kyun hai? | Is drawing mein finished floor level hai. | Toh neeche waali line kiski hai? | Alag layer hai. Legend aur section dono mila.",
+ "transcript": "एफ़ एफ़ एल का तीर टाइल के ऊपर क्यों है?\nइस ड्रॉइंग में फ़िनिश्ड फ़्लोर लेवल है।\nतो नीचे वाली लाइन किसकी है?\nअलग लेयर है। लेजेंड और सेक्शन दोनों मिला।",
+ "sources": [
+  "https://www.cornwall.gov.uk/planning-and-building-control/building-control/common-terms/"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}

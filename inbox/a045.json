@@ -1,0 +1,18 @@
+{
+ "id": "a045",
+ "series": "Seekho",
+ "due": "2027-02-14T09:00",
+ "yt_title": "AutoCAD layout mein kitchen bada kaise dikha? Viewport scale ka farq",
+ "caption": "Drawing ek hi hai. Kitchen ke liye doosre viewport ka scale badla. Apni sheet par tum kaunsi detail badi dikhaoge? Comment karo.",
+ "cover_ms": 18463,
+ "ai": true,
+ "screen_text": "JUNIOR / NAKSHU | Ek model | Kitchen | 1:50 | 1:100 | Ek hi ghar do baar draw kiya? | Nahin, ek model ki do khidkiyaan hain. | Is waali mein kitchen itna bada kaise? | Viewport ka scale badla. Model wahi hai.",
+ "transcript": "एक ही घर दो बार ड्रॉ किया?\nनहीं, एक मॉडल की दो खिड़कियाँ हैं।\nइस वाली में किचन इतना बड़ा कैसे?\nव्यूपोर्ट का स्केल बदला। मॉडल वही है।",
+ "sources": [
+  "https://help.autodesk.com/view/ACD/2026/ENU/?guid=GUID-A576A246-5D21-45C8-8C12-F1FA2F9E373D"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
