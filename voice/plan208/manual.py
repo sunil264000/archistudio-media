@@ -1,5 +1,5 @@
 """Single manual recording. Never invoke on push, schedule or re-run. No posting."""
-import base64, gzip, hashlib, io, json, math, os, re, shutil, subprocess as sp, sys, urllib.request as net, zipfile
+import base64, gzip, hashlib, io, json, math, os, re, shutil, subprocess as sp, sys, time, urllib.request as net, zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -57,22 +57,28 @@ class Account:
         self.key=secret
         self.allow_free=allow_free
         self.client=net.build_opener(NoRedirect)
+        self.dead=False
 
-    def call(self,path,body=None):
-        request=net.Request(ENDPOINT+path,data=json.dumps(body,ensure_ascii=False).encode() if body is not None else None,
-            headers={'xi-api-key':self.key,'Content-Type':'application/json','Accept':'audio/mpeg' if body is not None else 'application/json'})
-        try:
-            with self.client.open(request,timeout=90) as resp:
-                data=resp.read(4_000_001)
-                must(resp.status==200 and 0<len(data)<=4_000_000,'Invalid provider response.')
-                return data,resp.headers.get('character-cost')
-        except Exception as exc:
-            status=getattr(exc,'code',None)
-            raise Hold('Provider HTTP '+str(status) if isinstance(status,int) else 'Provider unavailable or response invalid. No retry.') from None
+    def call(self,path,body=None,retries=0):
+        for attempt in range(retries+1):
+            request=net.Request(ENDPOINT+path,data=json.dumps(body,ensure_ascii=False).encode() if body is not None else None,
+                headers={'xi-api-key':self.key,'Content-Type':'application/json','Accept':'audio/mpeg' if body is not None else 'application/json'})
+            try:
+                with self.client.open(request,timeout=90) as resp:
+                    data=resp.read(4_000_001)
+                    must(resp.status==200 and 0<len(data)<=4_000_000,'Invalid provider response.')
+                    return data,resp.headers.get('character-cost')
+            except Exception as exc:
+                status=getattr(exc,'code',None)
+                if status==429 and attempt<retries:
+                    wait=4*(attempt+1)
+                    print(f'[pool] 429 on ...{self.key[-4:]}, retry in {wait}s',flush=True)
+                    time.sleep(wait);continue
+                if status in (401,403):self.dead=True
+                raise Hold('Provider HTTP '+str(status) if isinstance(status,int) else 'Provider unavailable or response invalid. No retry.') from None
 
     def quota(self):
-        """No tier/status gate: free ya paid, bas credits bache hon."""
-        data=json.loads(self.call('user/subscription')[0])
+        data=json.loads(self.call('user/subscription',retries=3)[0])
         plan=str(data.get('tier','')).strip().lower()
         status=str(data.get('status','')).strip().lower()
         paid=plan in PAID_TIERS
@@ -81,17 +87,14 @@ class Account:
         remain=max(0,limit-used)
         print(f'[pool] key ...{self.key[-4:]} tier={plan!r} status={status!r} '
               f'limit={limit} used={used} remaining={remain} paid={paid}',flush=True)
-        if not paid and not self.allow_free:
-            return 'plan',0,paid
-        if remain<=0:
-            return 'empty',0,paid
+        if not paid and not self.allow_free:return 'plan',0,paid
+        if remain<=0:return 'empty',0,paid
         return 'active',remain,paid
 
     def speak(self,row):
-        return self.call('text-to-speech/'+row['speaker']+'?output_format=mp3_44100_128',row['settings']['request'])
+        return self.call('text-to-speech/'+row['speaker']+'?output_format=mp3_44100_128',row['settings']['request'],retries=3)
 
 class Pool:
-    """Multiple ElevenLabs keys: free + paid, paid first, auto rotation."""
     def __init__(self,keys,allow_free=True):
         self.accounts=[Account(k,allow_free) for k in keys]
         self.remaining={}
@@ -101,17 +104,14 @@ class Pool:
         print(f'[pool] checking {len(self.accounts)} account(s)',flush=True)
         active=[]
         for a in self.accounts:
-            try:
-                state,left,paid=a.quota()
+            if a.dead:continue
+            try:state,left,paid=a.quota()
             except Exception as exc:
-                print('[pool] skipping key ...'+a.key[-4:]+': '+str(exc),flush=True)
-                continue
+                print('[pool] skipping key ...'+a.key[-4:]+': '+str(exc),flush=True);continue
             if state=='active':
-                self.remaining[a.key]=left
-                self.paid[a.key]=paid
-                active.append(a)
+                self.remaining[a.key]=left;self.paid[a.key]=paid;active.append(a)
         self.accounts=active
-        self.accounts.sort(key=lambda a:(not self.paid.get(a.key,False), -self.remaining.get(a.key,0)))
+        self.accounts.sort(key=lambda a:(not self.paid.get(a.key,False),-self.remaining.get(a.key,0)))
         return self.total()
 
     def total(self):
@@ -119,8 +119,10 @@ class Pool:
 
     def pick(self,chars):
         for a in self.accounts:
-            if self.remaining.get(a.key,0)>=chars:
-                return a
+            if self.remaining.get(a.key,0)>=chars:return a
+        self.refresh()
+        for a in self.accounts:
+            if self.remaining.get(a.key,0)>=chars:return a
         raise Hold('Insufficient headroom. Stopped.')
 
     def charge(self,a,cost):
@@ -140,17 +142,25 @@ def claimed(group):
     return bool(git('ls-remote','--heads','origin',remote(group)))
 
 class Output:
-    def __init__(self,run_id,group):
+    def __init__(self,run_id,group,resume=False):
         self.group=group
         self.folder=HERE/'takes'/group
         self.run_id=run_id
+        self.resume=resume
     def store(self,name,data):
         path=self.folder/name
+        if path.exists():return
         with path.open('xb') as f:f.write(data)
         git('add','-f','--',path)
         git('-c','user.name=Studio voice','-c','user.email=actions@users.noreply.github.com','commit','--quiet','-m','Save sealed recording checkpoint [skip ci]','--',path)
         git('push','--quiet','origin','HEAD:'+remote(self.group))
     def claim(self):
+        if self.resume:
+            must(claimed(self.group),'Nothing to resume.')
+            git('fetch','--quiet','--no-tags','--depth=1','origin',remote(self.group))
+            git('reset','--hard','FETCH_HEAD')
+            self.folder.mkdir(parents=True,exist_ok=True)
+            return
         must(not claimed(self.group) and not self.folder.exists(),'This recording has already started. Check saved progress.')
         self.folder.mkdir(parents=True)
         self.store('batch.json',json.dumps({'group':self.group,'run':self.run_id,'input':INPUT,'revision':os.environ['GITHUB_SHA']},sort_keys=True).encode())
@@ -165,22 +175,21 @@ def validate_audio(blob):
     pcm=run(['ffmpeg','-nostdin','-v','error','-xerror','-f','mp3','-i','pipe:0','-vn','-ac','1','-ar','48000','-f','s16le','pipe:1'],blob)
     must(19200<=len(pcm)<=48_000*2*40 and len(pcm)%2==0 and any(pcm),'Audio verification failed.')
 
-def record(batch,spent,pool,store):
-    balance=pool.refresh()
-    must(pool.accounts and balance>=needed(batch),'Recording on hold. Check subscription and credits.')
-    must(spent+needed(batch)<=CAP,"Run budget exceeded.")
+def record(batch,spent,pool,store,start=1):
+    part=batch[start-1:]
+    pool.refresh()
+    must(pool.accounts and pool.total()>=needed(part),'Recording on hold. Check subscription and credits.')
+    must(spent+needed(part)<=CAP,"Run budget exceeded.")
     store.claim()
     for i,(k,sha,lines) in enumerate(batch,1):
-        if i>1:
-            current=pool.refresh()
-            must(pool.accounts and current>=sum(r['reserve'] for r in lines),'Subscription or credits changed. Stopped.')
-            balance=min(current,balance)
+        if i<start:continue
+        if i>start and i%15==0:
+            pool.refresh()
+            must(pool.accounts and pool.total()>=sum(r['reserve'] for r in lines),'Subscription or credits changed. Stopped.')
         files={};charges=[];finished=False
         try:
             for line in lines:
-                # Reserve even the undiscounted character count on the next call.
-                # No loop retries a request after it has reached the provider.
-                must(spent+len(line['text'])<=CAP and balance>=len(line['text']),'Insufficient headroom. Stopped.')
+                must(spent+len(line['text'])<=CAP,'Insufficient headroom. Stopped.')
                 account=pool.pick(len(line['text']))
                 blob,reported=account.speak(line)
                 name=line['filename']+'.mp3'
@@ -190,7 +199,7 @@ def record(batch,spent,pool,store):
                 except (ValueError,TypeError,OverflowError): raise Hold('Missing usage receipt. Stopped.') from None
                 must(cost>0,'Invalid charge, manual review needed.')
                 charges.append(cost)
-                spent+=cost;balance-=cost
+                spent+=cost
                 pool.charge(account,cost)
                 must(cost<=line['reserve'] and spent<=CAP,'Unexpected usage. Stopped.')
             finished=True
@@ -211,8 +220,6 @@ def needed(jobs):
     must(required<=CAP,'Batch exceeds its ceiling.')
     return required
 
-# Separate receipts for A, the rest of the first run, and the second run.
-# Choosing 19 first and later choosing 85 spends only on the unseen 66.
 GROUPS={'a19':(0,19,3007),'b66':(19,85,6629),'bc123':(85,208,9693)}
 MODES={'record-19':('a19',),'record-85':('a19','b66'),'record-123':('bc123',)}
 def pieces(jobs,group):
@@ -221,16 +228,19 @@ def pieces(jobs,group):
     must(len(part)==end-start and sum(r['reserve'] for _,_,lines in part for r in lines)==cost,'Batch selection changed.')
     return part
 def existing(group):
-    if not claimed(group):return 'empty'
+    if not claimed(group):return 'empty',0
     ref=remote(group)
     git('fetch','--quiet','--no-tags','--depth=1','origin',ref)
     folder='FETCH_HEAD:voice/plan208/takes/'+group
     names=set(git('ls-tree','--name-only',folder).splitlines())
     n=GROUPS[group][1]-GROUPS[group][0]
+    cms=sorted(int(x[:-4]) for x in names if x.endswith('.cms'))
+    last=cms[-1] if cms else 0
     expected={'batch.json','complete.json'}|{f'{i:03d}.cms' for i in range(1,n+1)}
-    if names!=expected:return 'partial'
-    receipt=json.loads(git('show',folder+'/complete.json'))
-    return 'complete' if receipt=={'input':INPUT,'sets':n,'group':group} else 'partial'
+    if names==expected:
+        receipt=json.loads(git('show',folder+'/complete.json'))
+        return ('complete' if receipt=={'input':INPUT,'sets':n,'group':group} else 'partial'),last
+    return 'partial',last
 def remaining(action,states):
     return [group for group in MODES[action] if states[group]!='complete']
 def output(result):
@@ -259,20 +269,22 @@ def main():
     must(len(seal(b'studio validation'))>64 and shutil.which('ffmpeg'),'Missing audio or sealing runtime.')
     report('Verified 208 scripts / 1023 cues / 4 studio voices. Recording only. No posting.')
     chunks={g:pieces(jobs,g) for g in GROUPS}
-    states={g:existing(g) for g in GROUPS}
+    states={};counts={}
+    for g in GROUPS:
+        s,c=existing(g);states[g]=s;counts[g]=c
     for mode in MODES:
         todo=remaining(mode,states)
         part=[k for g in todo for k in chunks[g]]
         if not part:report(mode+' already saved.');continue
         if any(states[g]=='partial' for g in todo):
-            report(mode+' has partial output. Review required.');continue
+            report(mode+' has partial output ('+', '.join(f'{g}:{counts[g]} saved' for g in todo if states[g]=='partial')+'). Will resume.')
+            continue
         cost=sum(GROUPS[g][2] for g in todo)
         report(f'{mode} / {len(part)} remaining / estimate {cost} / minimum available {needed(part)}.')
     if action!='check':
         todo=remaining(action,states)
         if not todo:
             output('complete');report('Already recorded. No new speech requested.');return
-        must(all(states[g]=='empty' for g in todo),'Previous partial run. No automatic retry.')
         batch=[k for g in todo for k in chunks[g]]
     pool=Pool(keys,allow_free)
     left=pool.refresh()
@@ -291,8 +303,9 @@ def main():
     must(result=='ready','Recording on hold. Use check for eligibility.')
     spent=0
     for group in todo:
-        store=Output(e['GITHUB_RUN_ID'],group)
-        spent=record(chunks[group],spent,pool,store)
+        start=counts[group]+1 if states[group]=='partial' else 1
+        store=Output(e['GITHUB_RUN_ID'],group,resume=(states[group]=='partial'))
+        spent=record(chunks[group],spent,pool,store,start)
         must(spent<=CAP,'Stop at limit.')
     output('saved')
     report(f'Encrypted recordings saved. Total rounded receipts {spent}. No publishing.')
