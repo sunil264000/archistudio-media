@@ -1,0 +1,19 @@
+{
+ "id": "a080",
+ "series": "Seekho",
+ "due": "2027-03-21T09:00",
+ "yt_title": "Fink truss ke W mein kaunsi patti khinch rahi hai?",
+ "caption": "Is model mein saare teer palat doon toh laal patti par kya badlega? Comment karo.",
+ "cover_ms": 15166,
+ "ai": true,
+ "screen_text": "Seekho Fink truss ke W mein kaunsi patti khinch rahi hai? Dhaage ko dhakka dekar ye rubber aage kyun nahin ja rahi? Kheenchkar dekh. Ab yahi baat chhat ke model pe soch. Ye Fink truss hai. Beech ki dandiyaan toh saari khinch rahi hongi? Pehle bhaar dekh. In teen jod par ek jaisa wazan rakh. Ab baayin taraf waali chhoti dandi ka kya nikla? Hisaab mein us par dabaav hai. Uske theek bagal waali khinch rahi hai. Oh! Ek hi W mein ek dab rahi hai, doosri khinch rahi hai. Haan. Ye nateeja isi bhaar ka hai. Bhaar badle toh phir hisaab lagaao.",
+ "transcript": "धागे को धक्का देकर ये रबड़ आगे क्यों नहीं जा रही?\nखींचकर देख। अब यही बात छत के मॉडल पे सोच।\nये फ़िंक ट्रस है। बीच की डंडियाँ तो सारी खिंच रही होंगी?\nपहले भार देख। इन तीन जोड़ पर एक जैसा वज़न रख।\nअब बाईं तरफ़ वाली छोटी डंडी का क्या निकला?\nहिसाब में उस पर दबाव है। उसके ठीक बग़ल वाली खिंच रही है।\nओह! एक ही डब्ल्यू में एक दब रही है, दूसरी खिंच रही है।\nहाँ। ये नतीजा इसी भार का है। भार बदले तो फिर हिसाब लगाओ।",
+ "sources": [
+  "https://math.bu.edu/people/if/LinearAlgebraPDF/LAchapter9.pdf#page=28",
+  "https://steelconstruction.info/upload/Wiki-Files/9/90/SBE_SS2.pdf#page=43"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
