@@ -1,0 +1,18 @@
+{
+ "id": "a039",
+ "series": "Seekho",
+ "due": "2027-02-08T09:00",
+ "yt_title": "Baans ko kaat kar dekho. Andar ye parda kahaan se aaya?",
+ "caption": "Baahar ki gaanth aur andar ka parda ek hi jagah mile. Section mein tum is node ko kaise dikhaoge? Comment karo.",
+ "cover_ms": 18902,
+ "ai": true,
+ "screen_text": "Gaanth | Parda | Baans ka node | Ye gol pipe hai kya? | Bahar ki ubhri gaanth dekh. | Andar bhi wahin ek parda hai! | Baans ka node hai. Kaat mein aur saaf dikhta hai.",
+ "transcript": "ये गोल पाइप है क्या?\nबाहर की उभरी गाँठ देख।\nअंदर भी वहीं एक पर्दा है!\nबाँस का नोड है। काट में और साफ़ दिखता है।",
+ "sources": [
+  "https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6708e/.%2133933%21x6708e03.htm"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}

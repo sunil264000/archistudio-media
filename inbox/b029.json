@@ -1,0 +1,19 @@
+{
+ "id": "b029",
+ "series": "Ghar aur Kaam",
+ "due": "2027-01-29T13:00",
+ "yt_title": "Mandir ka model neeche se dekha toh aasman kyun dikha?",
+ "caption": "Saamne ki tasveer mein shikhar poora tha. Model ghumaya toh chabootre ki nichli satah gayab thi. Apne project ki modelling ke liye SHURU comment karein.",
+ "cover_ms": 19649,
+ "ai": true,
+ "screen_text": "3D study | Saamne | Neeche | Khula | Satah | Mandir ke neeche se aasman kyun dikh raha hai? | Ye sirf hamara three D abhyaas hai. Saamne se dekho. | Pehle chabootra, phir khambhe. | Ab inke upar chhat aur ye shikhar. | Saamne ki tasveer toh poori lagti hai. | Lekin model ghumao. Neeche ka hissa khula chhod diya tha. | Yahi toh tasveer mein chhoot gaya. | Ab neeche ki satah jodo. Baaki kinaare bhi jaanchenge.",
+ "transcript": "मंदिर के नीचे से आसमान क्यों दिख रहा है?\nये सिर्फ़ हमारा थ्री डी अभ्यास है। सामने से देखो।\nपहले चबूतरा, फिर खंभे।\nअब इनके ऊपर छत और ये शिखर।\nसामने की तस्वीर तो पूरी लगती है।\nलेकिन मॉडल घुमाओ। नीचे का हिस्सा खुला छोड़ दिया था।\nयही तो तस्वीर में छूट गया।\nअब नीचे की सतह जोड़ो। बाकी किनारे भी जाँचेंगे।",
+ "sources": [
+  "https://trimesh.org/trimesh.html",
+  "https://threejs.org/docs/pages/Material.html"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
