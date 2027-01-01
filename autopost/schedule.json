@@ -2195,6 +2195,21 @@
   "fixed": true
  },
  {
+  "id": "b026",
+  "due": "2027-01-26T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b026.mp4",
+  "caption": "Is kagazi mohalle mein park ka gate ghumaya toh school aur park aamne saamne aa gaye. Apne school ke saamne tum kya rakhoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 23075,
+  "first": true,
+  "yt_title": "26 January ka kagazi mohalla. School ke gate ke saamne kya rakhein?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.incredibleindia.gov.in/en/festivals-and-events/republic-day",
+   "https://static2.india.gov.in/npiprod/uploads/Jhanda_H_10102016_8cbedb2796.pdf"
+  ]
+ },
+ {
   "id": "c026",
   "due": "2027-01-26T16:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c026.mp4",
@@ -2709,6 +2724,18 @@
   "sources": []
  },
  {
+  "id": "d033",
+  "due": "2027-02-02T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d033.mp4",
+  "caption": "Parking ki patti utni hi rakhi aur poori gaadi ghumayi. Kis angle par tumhe sabse pehle kona baahar dikha? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18710,
+  "first": true,
+  "yt_title": "Parking ka angle badla toh gaadi ka kaunsa kona baahar nikla?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "day033",
   "due": "2027-02-02T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day033.mp4",
@@ -2896,6 +2923,18 @@
   ]
  },
  {
+  "id": "b036",
+  "due": "2027-02-05T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b036.mp4",
+  "caption": "Is sketch mein kursi wahin rahi aur aangan ka saaya khisak gaya. Apne ghar mein padhne ka kona banwaane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 18824,
+  "first": true,
+  "yt_title": "Aangan ki dhoop deewar par chadh gayi. Padhne ki kursi kahaan rakhein?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d036",
   "due": "2027-02-05T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d036.mp4",
@@ -2952,6 +2991,18 @@
    "https://www.epa.gov/system/files/documents/2021-08/compendium-august-2021.pdf#page=25",
    "https://www.cdc.gov/drinking-water/prevention/about-choosing-home-water-filters.html"
   ]
+ },
+ {
+  "id": "b037",
+  "due": "2027-02-06T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b037.mp4",
+  "caption": "Zoom kiya toh khidki ki patti nikli. Drawing dekhte waqt kaunsa lafz samajhna mushkil laga? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19115,
+  "first": true,
+  "yt_title": "Khidki ke beech pillar ya frame? Render par ek teer lagao",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d037",
@@ -3184,6 +3235,18 @@
   ]
  },
  {
+  "id": "a041",
+  "due": "2027-02-10T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a041.mp4",
+  "caption": "Is sheet mein desk ki batti ka ek gol nishaan hai. Tumhe kaunsa symbol sabse zyada uljhaata hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 12491,
+  "first": true,
+  "yt_title": "Electrical drawing ka gola kis lamp ka hai? Legend se padho",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "b041",
   "due": "2027-02-10T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b041.mp4",
@@ -3327,6 +3390,18 @@
   "sources": [
    "https://help.sketchup.com/en/sketchup/casting-real-world-shadows"
   ]
+ },
+ {
+  "id": "b043",
+  "due": "2027-02-12T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b043.mp4",
+  "caption": "Seedhi ke khule hisse se hawa jaane ka ek andaaza banaya hai. Ise jaanchne ke liye tum kya naapoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18836,
+  "first": true,
+  "yt_title": "Canteen ki khushboo upar kaise aayi? Student Centre ka section sketch",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d043",
@@ -3498,6 +3573,18 @@
   ]
  },
  {
+  "id": "a046",
+  "due": "2027-02-15T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a046.mp4",
+  "caption": "Ek sketch mein ped tha, doosre mein chalne ka raasta. Dono mile toh chhaon mein rukne ki jagah mili. Tum apne pehle diagram se kya samjhaoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19234,
+  "first": true,
+  "yt_title": "Ek building, do diagrams. Ped aur raasta milaaye toh kya mila?",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "b046",
   "due": "2027-02-15T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b046.mp4",
@@ -3566,6 +3653,18 @@
    "https://steelconstruction.info/upload/Wiki-Files/b/b6/NSC_Technical_Digest_2017.pdf#page=8",
    "https://steelconstruction.info/topics/design/trusses/"
   ]
+ },
+ {
+  "id": "b047",
+  "due": "2027-02-16T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b047.mp4",
+  "caption": "Bag ne pehle raasta ghera, phir humne. Lift mein chadhte waqt tum apna bag kahaan rakhte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1333,
+  "first": true,
+  "yt_title": "Lift mein jagah thi, phir bhi darwaza kyun bhara tha?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "day047",
@@ -4191,6 +4290,18 @@
   ]
  },
  {
+  "id": "b057",
+  "due": "2027-02-26T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b057.mp4",
+  "caption": "Ek boond giri aur upar wali khidki hilne lagi. Courtyard House se prerit is sketch ki tarah apna aangan plan karwaane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 12157,
+  "first": true,
+  "yt_title": "Baarish mein aangan ke farsh par khidki kaise aa gayi?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d057",
   "due": "2027-02-26T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d057.mp4",
@@ -4444,6 +4555,18 @@
   "sources": []
  },
  {
+  "id": "d061",
+  "due": "2027-03-02T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d061.mp4",
+  "caption": "Saamne ki lakeer gehri aur peeche ki halki rakhi toh kagaz par depth dikhi. Tumhari drawing mein pehle kya dikhna chahiye? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17539,
+  "first": true,
+  "yt_title": "Model se rang hataaye, khidki bhi gayab! Line weight ka test",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "day061",
   "due": "2027-03-02T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day061.mp4",
@@ -4470,6 +4593,18 @@
    "https://www.archnet.org/sites/5850?media_content_id=90932",
    "https://en.wikipedia.org/wiki/Charminar"
   ]
+ },
+ {
+  "id": "a062",
+  "due": "2027-03-03T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a062.mp4",
+  "caption": "Gali aur north arrow ka aapas ka kona wahi rehna chahiye. Sheet ghumaane ke baad tum disha kaise milate ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19410,
+  "first": true,
+  "yt_title": "Floor plan ghumaya toh north arrow ka kya hoga?",
+  "series": "Seekho",
+  "sources": []
  },
  {
   "id": "b062",
@@ -4862,6 +4997,18 @@
   "sources": [
    "https://help.autodesk.com/cloudhelp/2027/ENU/RevitLT-DocumentPresent/files/GUID-DDD8E523-E1FC-42C5-A89E-488F6DDC5AA4.htm"
   ]
+ },
+ {
+  "id": "b068",
+  "due": "2027-03-09T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b068.mp4",
+  "caption": "Is sketch mein stool matke ke kaam aaya aur lote mein ek daali. Tum ghar ki kis purani cheez ko naya kaam doge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19262,
+  "first": true,
+  "yt_title": "Purana stool, matka aur peetal ka lota. Ek khaali kone ka naya kaam",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d068",
@@ -5312,6 +5459,18 @@
   "first": true,
   "yt_title": "Bedroom mein double bed ka naap lete waqt frame bhool gaye?",
   "series": "Seekho",
+  "sources": []
+ },
+ {
+  "id": "b075",
+  "due": "2027-03-16T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b075.mp4",
+  "caption": "Is studio ki kahani mein concept adrak wala tha. Tum chai ke gol daag ke andar kya banaate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17907,
+  "first": true,
+  "yt_title": "Jury ki sheet par chai gir gayi. Daag se aangan kaise bana?",
+  "series": "Ghar aur Kaam",
   "sources": []
  },
  {
@@ -6858,6 +7017,18 @@
   "first": true,
   "yt_title": "Architecture portfolio ke pehle page par kaunsa sketch rakhein?",
   "series": "Seekho",
+  "sources": []
+ },
+ {
+  "id": "b100",
+  "due": "2027-04-10T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b100.mp4",
+  "caption": "Is studio ki kalpanik baithak mein Somvaar ke liye do cup aur badi sheet tay hain. Agla sketch kis cheez se shuru karein? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18577,
+  "first": true,
+  "yt_title": "Jis chai ke daag se aangan bana tha, agli sheet par kya banega?",
+  "series": "Ghar aur Kaam",
   "sources": []
  },
  {
