@@ -3251,6 +3251,18 @@
   "sources": []
  },
  {
+  "id": "d051",
+  "due": "2027-02-20T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d051.mp4",
+  "caption": "Is model mein dono ke roz ke kapde ek hi khulne wale hisse mein rakhe hain. Apne bedroom ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 184,
+  "first": true,
+  "yt_title": "Sliding almari mein subah ki race. Do log, ek hi palla",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "c051",
   "due": "2027-02-20T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c051.mp4",
@@ -3401,6 +3413,79 @@
   ]
  },
  {
+  "id": "b056",
+  "due": "2027-02-25T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b056.mp4",
+  "caption": "Ek hi sector mein paidal shortcut aur gaadi ki entry alag nikli. Tumhare sector ka favourite paidal raasta kaunsa hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2452,
+  "first": true,
+  "yt_title": "Chandigarh mein V7 par gaadi? Pehle V ka matlab samjho",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://chandigarh.gov.in/cadmin/uploads/statabstract2025opt.pdf#page=28"
+  ]
+ },
+ {
+  "id": "d056",
+  "due": "2027-02-25T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d056.mp4",
+  "caption": "IIM Ahmedabad ke campus se ek sketch study. Agli baar kis material ko sawaal bhejein? Comment karo.",
+  "ai": true,
+  "thumb_ms": 9358,
+  "first": true,
+  "yt_title": "Louis Kahn ki eent ko arch pasand thi. Lintel kaise aaya?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://channel.sciarc.edu/browse/louis-i-kahn-june-6-1972",
+   "https://iima.ac.in/the-institute/campus/iima-Restoration",
+   "https://www.iima.ac.in/news/louis-kahns-iim-ahmedabad-snk-completes-restoration-upgradation-vikram-sarabhai-library",
+   "https://www.iima.ac.in/news/vs-library-opened-iim-ahmedabad"
+  ]
+ },
+ {
+  "id": "c056",
+  "due": "2027-02-25T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c056.mp4",
+  "caption": "Ek hi model aur ek hi dhoop mein do options dekhe. Apne plot par ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 2532,
+  "first": true,
+  "yt_title": "Kamra badhaaya toh purani khidki ki chhaanv kahaan gayi?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.energy.gov/sites/prod/files/guide_to_home_landscaping.pdf#page=1"
+  ]
+ },
+ {
+  "id": "a057",
+  "due": "2027-02-26T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a057.mp4",
+  "caption": "Ek hi unchai aur barabar floor area. Is model mein bahar ka ghera badla. Tum kaunsi shape ko dhaage se naapna chahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2665,
+  "first": true,
+  "yt_title": "Dono ghar 36 m² ke hain. Phir feeta chhota kyun pad gaya?",
+  "series": "Seekho",
+  "sources": [
+   "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/2901/2901-9013/BSE-300.pdf#page=1"
+  ]
+ },
+ {
+  "id": "c057",
+  "due": "2027-02-26T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c057.mp4",
+  "caption": "Bharat Bhavan mein ek taraf jheel, doosri taraf neeche khulta aangan. Tum dono mein se pehle kidhar jaate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 21821,
+  "first": true,
+  "yt_title": "Bhopal ke Bharat Bhavan mein chhat par baagh kaise aa gaya?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://charlescorreafoundation.org/2022/02/23/bharat-bhavan/amp/"
+  ]
+ },
+ {
   "id": "c071",
   "due": "2027-03-12T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c071.mp4",
@@ -3490,5 +3575,29 @@
   "sources": [
    "https://web.mit.edu/blossoms/sites/default/files/video/download/Haupt-Teacher-Guide.pdf#page=5"
   ]
+ },
+ {
+  "id": "b079",
+  "due": "2027-03-20T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b079.mp4",
+  "caption": "Ye practice conversation hai. Apne ghar ki drawing ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 4610,
+  "first": true,
+  "yt_title": "Do din mein ghar ka plan? Pehle ek sawaal likh lo",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "c092",
+  "due": "2027-04-02T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c092.mp4",
+  "caption": "Ghar ka layout banwaana hai toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 2855,
+  "first": true,
+  "yt_title": "Mehmaan ko washroom dikhaana hai, bedroom kyun khola?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": []
  }
 ]
