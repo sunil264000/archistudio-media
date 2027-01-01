@@ -1,0 +1,18 @@
+{
+ "id": "d040",
+ "series": "Naksha Zinda",
+ "due": "2027-02-09T18:00",
+ "yt_title": "Weather chart mein classroom ki garmi ke liye kaunse ghante dekhein?",
+ "caption": "Is example mein pehle sirf class ke ghante alag kiye. Tum studio mein sabse zyada kis waqt baithte ho? Comment karo.",
+ "cover_ms": 19073,
+ "ai": true,
+ "screen_text": "Sample | Har din | 08:00 | 14:00 | 6 ghante | Ek chart mein itni lakeerein kyun? | Har din ki line ko ghanton mein baanta hai. | Poora saal ek saath dekhoon toh class ki garmi kaise samjhoon? | Pehle class ke waqt waale ghante alag dekh.",
+ "transcript": "एक चार्ट में इतनी लकीरें क्यों?\nहर दिन की लाइन को घंटों में बाँटा है।\nपूरा साल एक साथ देखूँ, तो क्लास की गर्मी कैसे समझूँ?\nपहले क्लास के वक़्त वाले घंटे अलग देख।",
+ "sources": [
+  "https://bigladdersoftware.com/epx/docs/23-2/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
