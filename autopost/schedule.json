@@ -3500,6 +3500,18 @@
   ]
  },
  {
+  "id": "b058",
+  "due": "2027-02-27T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b058.mp4",
+  "caption": "Sketch mein gamlon ki jagah thi, par khulne wale palle ko bhi wahi jagah chahiye thi. Tum kaunsi khidki chunte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1425,
+  "first": true,
+  "yt_title": "Khidki ke neeche gamle rakhne se pehle palla khol kar dekho",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d058",
   "due": "2027-02-27T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d058.mp4",
@@ -3515,6 +3527,18 @@
   ]
  },
  {
+  "id": "day058",
+  "due": "2027-02-27T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day058.mp4",
+  "caption": "Din 58/100\n\nOrder lene aur chai dene ki jagah alag karke dekhi. Tum apne first year ke kiosk mein kya bechte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 8152,
+  "first": true,
+  "yt_title": "Chai ke kiosk mein cup tak ka raasta kiski line ne roka?",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c058",
   "due": "2027-02-27T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c058.mp4",
@@ -3524,6 +3548,18 @@
   "first": true,
   "yt_title": "Bachche ka kamra pandrah saal baad kis kaam aayega?",
   "series": "Ghar Banwane Se Pehle",
+  "sources": []
+ },
+ {
+  "id": "a059",
+  "due": "2027-02-28T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a059.mp4",
+  "caption": "Patte ki beech wali nas gali bani. Dono taraf class tak chhote raaste nikle. Tumhari mez par kis cheez mein aisa naksha chhupa hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 4794,
+  "first": true,
+  "yt_title": "Architecture concept kahaan se laayein? Ek patte se school ka naksha",
+  "series": "Seekho",
   "sources": []
  },
  {
@@ -3555,6 +3591,151 @@
    "https://www.sahapedia.org/sites/default/files/styles/sp_inline_images/public/6a.jpg?itok=mczpz8YW",
    "https://www.sahapedia.org/sites/default/files/styles/sp_inline_images/public/6b.jpg?itok=_v7s9mhX",
    "https://www.sahapedia.org/sites/default/files/styles/sp_inline_images/public/6c.jpg?itok=VQ7_seIa"
+  ]
+ },
+ {
+  "id": "a060",
+  "due": "2027-03-01T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a060.mp4",
+  "caption": "Study mein chadhte waqt joote aur oonche step ke beech ka gap ghata tha. Apni seedhi ka kaunsa detail samajhna hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 3333,
+  "first": true,
+  "yt_title": "Seedhi par joota usi jagah kyun atakta hai? | Riser",
+  "series": "Seekho",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/32501252/",
+   "https://www.chandigarh.gov.in/sites/default/files/documents/fin2017-not6997.pdf#page=13"
+  ]
+ },
+ {
+  "id": "b060",
+  "due": "2027-03-01T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b060.mp4",
+  "caption": "Ye ek kalpanik family ka concept hai. Apne plot ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 2008,
+  "first": true,
+  "yt_title": "Do bhaiyon ke do ghar, lekin nashta kis ghar mein?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d060",
+  "due": "2027-03-01T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d060.mp4",
+  "caption": "Ye ghar se kaam karne ka ek demo hai. Aapki video call mein peeche kya dikhta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1377,
+  "first": true,
+  "yt_title": "Video call par poora ghar dikh raha hai? Mez ghumao",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.chandigarh.gov.in/sites/default/files/documents/fin2017-not6997.pdf"
+  ]
+ },
+ {
+  "id": "c060",
+  "due": "2027-03-01T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c060.mp4",
+  "caption": "Chandigarh ki ek model chhat par sirf ek din ka demo hai. Ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 19452,
+  "first": true,
+  "yt_title": "Solar panel ki jagah chhat par dopahar mein kyun na chunein?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://chandigarh.gov.in/cadmin/uploads/statabstract2025opt.pdf#page=20",
+   "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1",
+   "https://aeda.assam.gov.in/sites/default/files/swf_utility_folder/departments/aeda_snt_uneecopscloud_com_oid_5/latest/sop_gcpv_installation_c.pdf#page=11"
+  ]
+ },
+ {
+  "id": "c061",
+  "due": "2027-03-02T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c061.mp4",
+  "caption": "Charminar ko kabhi upar se socha tha? Agli baar kis imaarat ka naksha kholun? Comment karo.",
+  "ai": true,
+  "thumb_ms": 9076,
+  "first": true,
+  "yt_title": "Hyderabad ke Charminar mein masjid kahaan hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://asi.nic.in/admin/tender/download/1105#page=38",
+   "https://www.archnet.org/sites/5850?media_content_id=90932",
+   "https://en.wikipedia.org/wiki/Charminar"
+  ]
+ },
+ {
+  "id": "b062",
+  "due": "2027-03-03T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b062.mp4",
+  "caption": "Ye kalpanik kamra hai. Apni furniture aur window planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 2949,
+  "first": true,
+  "yt_title": "Khidki ko thoda sa khiskaane ka sahi waqt kab hai?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d062",
+  "due": "2027-03-03T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d062.mp4",
+  "caption": "Ye ek model hai. Aapke school ke baahar bachchon ke liye rukne ki jagah kahaan hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2101,
+  "first": true,
+  "yt_title": "School ki chhutti par gate se pehle kya badal sakta hai?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://content.tfl.gov.uk/cycling-action-plan.pdf#page=41",
+   "https://globaldesigningcities.org/resource/transforming-streets-near-schools/"
+  ]
+ },
+ {
+  "id": "c062",
+  "due": "2027-03-03T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c062.mp4",
+  "caption": "Ye ghar ki ek kalpanik kahani hai. Apni kitchen planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 19526,
+  "first": true,
+  "yt_title": "Kitchen khula ya band? Maa ka sawaal toh kuch aur tha",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm"
+  ]
+ },
+ {
+  "id": "d063",
+  "due": "2027-03-04T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d063.mp4",
+  "caption": "Majuli ke Mising samudaay ke chang ghar ki ek jhalak. Aapke ilaake mein ghar mausam ke saath kaise badalta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 13800,
+  "first": true,
+  "yt_title": "Majuli mein ghar ke neeche kapda kaise bunta hai?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://india.mongabay.com/2023/01/how-assams-mising-community-is-coping-with-floods-through-architectural-design/",
+   "https://www.researchgate.net/publication/397098190_COMMUNITY-BASED_DISASTER_RISK_REDUCTION_STRATEGIES_IN_MAJULI_ISLAND_A_CASE_STUDY_OF_MISING_COMMUNITY"
+  ]
+ },
+ {
+  "id": "c063",
+  "due": "2027-03-04T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c063.mp4",
+  "caption": "Kashi ke ghaat ka ek sketch. Apne shehar mein mausam ke saath kaunsi jagah badalti dekhi hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2333,
+  "first": true,
+  "yt_title": "Banaras ke ghaat par aakhri seedhi kahaan hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://kashi.gov.in/listing-details/ghat-walk",
+   "https://newsonair.gov.in/up-water-level-of-ganga-river-continuously-rising-ghats-submerged-in-flood-water-in-varanasi/",
+   "https://en.wikipedia.org/wiki/Ghats_in_Varanasi"
   ]
  },
  {
