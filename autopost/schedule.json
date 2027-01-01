@@ -6411,6 +6411,18 @@
   ]
  },
  {
+  "id": "b089",
+  "due": "2027-03-30T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b089.mp4",
+  "caption": "Is kalpanik mohalle ki baithak paidal hogi. Tumhari building group mein pehla message kya bhejti? Comment karo.",
+  "ai": true,
+  "thumb_ms": 12117,
+  "first": true,
+  "yt_title": "Haveli, parking aur station ek group mein hote toh kya likhte?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d089",
   "due": "2027-03-30T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d089.mp4",
@@ -6608,6 +6620,18 @@
   "sources": [
    "https://www.incredibleindia.gov.in/en/uttar-pradesh/lucknow/rumi-darwaza"
   ]
+ },
+ {
+  "id": "b092",
+  "due": "2027-04-02T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b092.mp4",
+  "caption": "Is family sketch mein jhoola Nani ke hisaab se neeche aaya. Apne parivaar ke liye aangan ki planning karwaane ko SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 18644,
+  "first": true,
+  "yt_title": "Aangan ke jhoole par Nani ke pair zameen tak kyun nahi pahunche?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d092",
@@ -6911,6 +6935,18 @@
   "first": true,
   "yt_title": "Ghar ki parking mein sabse pehle nikalne wali gaadi kahaan rakhein?",
   "series": "Seekho",
+  "sources": []
+ },
+ {
+  "id": "b097",
+  "due": "2027-04-07T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b097.mp4",
+  "caption": "Is kahani mein pehli chai aur subah ki dhoop ek hi jagah mili. Tumhare ghar mein sab kahaan milte hain? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18732,
+  "first": true,
+  "yt_title": "Naye ghar ki asli baithak rasoi ke baahar kaise pahunchi?",
+  "series": "Ghar aur Kaam",
   "sources": []
  },
  {
