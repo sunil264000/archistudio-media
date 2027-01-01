@@ -1,0 +1,59 @@
+name: "PLAN 55 - ElevenLabs"
+run-name: "PLAN 55 / ${{ inputs.mode }}"
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check is free. record-55 uses one active paid account, up to 10,000 credits. No posting."
+        type: choice
+        required: true
+        default: check
+        options:
+          - check
+          - record-55
+permissions:
+  contents: write
+concurrency:
+  group: archi-studio-plan55-v1
+  cancel-in-progress: false
+jobs:
+  studio:
+    name: "Studio - 55 reels"
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.run_attempt == '1' && github.repository == 'sunil264000/archistudio-media'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /voice/casting.py
+            /voice/plan55/
+          filter: blob:none
+          fetch-depth: 1
+      - name: Check audio conversion tools
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          openssl version
+      - name: Verify batch and follow the selected mode
+        id: take
+        run: python3 -B voice/plan55/manual.py
+        env:
+          PLAN_ACTION: ${{ inputs.mode }}
+          PLAN_INPUT: ${{ secrets.PLAN55_INPUT_V1 }}
+          RECORDING_ACCOUNT: ${{ secrets.ELEVENLABS_API_KEY_4 }}
+      - name: Waiting for active paid plan
+        if: always() && steps.take.outputs.result == 'hold-plan'
+        run: echo 'An active paid subscription is needed on the assigned PLAN account. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Waiting for sufficient included credits
+        if: always() && steps.take.outputs.result == 'hold-balance'
+        run: echo 'Insufficient included credits for this batch. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Ready for manual recording
+        if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'check'
+        run: echo 'Ready. To record, start a fresh run with record-55. This check requested no speech.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Recordings saved privately
+        if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'record-55'
+        run: echo '55 audio sets saved encrypted for the studio. Nothing posted.' >> "$GITHUB_STEP_SUMMARY"
