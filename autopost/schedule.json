@@ -4169,6 +4169,137 @@
   ]
  },
  {
+  "id": "b074",
+  "due": "2027-03-15T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b074.mp4",
+  "caption": "Is ghar ki kahani kalpanik hai. Apne ghar ka plan discuss karne ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 19258,
+  "first": true,
+  "yt_title": "Duplex ki khaali lobby mein aaj meri kitaab kisne kholi?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d074",
+  "due": "2027-03-15T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d074.mp4",
+  "caption": "Tumhaare raaste ka kaunsa hissa sabse lamba lagta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 24173,
+  "first": true,
+  "yt_title": "Metro se ghar tak wahi 700 metre aaj chhote kaise ho gaye?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://cdn.plst.dk/plst/Media/637914075129427724/pedestrian_access_to_public_transport_university_of_stavanger_2016.pdf#page=198"
+  ]
+ },
+ {
+  "id": "c074",
+  "due": "2027-03-15T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c074.mp4",
+  "caption": "Tum apne shehar ka kaunsa hissa andar se dekhna chaahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2580,
+  "first": true,
+  "yt_title": "GIFT City ki sadak ke neeche ye doosra raasta kiska hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.giftgujarat.in/infrastructure/tunnel",
+   "https://www.giftgujarat.in/infrastructure/world-class-infrastructure",
+   "https://api.giftgujarat.in/public/tool-guiedes-for-setting/DoingBusinessInGIFTCity.pdf#page=9",
+   "https://api.giftgujarat.in/public/downloads/ifsc/4.%20Insurance/5.%20Overview%20in%20GIFT%20IFSC/Insurance%20company%20in%20GIFT%20IFSC.pdf#page=5"
+  ]
+ },
+ {
+  "id": "c075",
+  "due": "2027-03-16T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c075.mp4",
+  "caption": "Ghar ka plan discuss karna hai toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 16279,
+  "first": true,
+  "yt_title": "Ghar ka budget ghata toh is ek tile ko kyun bachaaya?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/463113/20150224-FOI01147-Annex2.pdf#page=35"
+  ]
+ },
+ {
+  "id": "b076",
+  "due": "2027-03-17T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b076.mp4",
+  "caption": "Ye ek kalpanik parivaar hai. Apne plot ka plan discuss karne ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 19016,
+  "first": true,
+  "yt_title": "Internet ka plan ghumaya toh Dadi ka kamra kahaan gaya?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d076",
+  "due": "2027-03-17T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d076.mp4",
+  "caption": "Film dekhte waqt tumhaari favourite seat kahaan hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1272,
+  "first": true,
+  "yt_title": "TV bada kar diya? Bas sofa khiska hai, popcorn toh de!",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://eeweb.engineering.nyu.edu/~yao/EL6123_s16/VideoBasics.pdf#page=14"
+  ]
+ },
+ {
+  "id": "c076",
+  "due": "2027-03-17T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c076.mp4",
+  "caption": "Tum kis aur imaarat ki kahani ka model test dekhna chaahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 7542,
+  "first": true,
+  "yt_title": "Konark ke patthar ke pahiye se time padh sakte hain?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://whc.unesco.org/en/list/246/",
+   "https://odishatourism.gov.in/en/places/konark-sun-temple",
+   "https://www.mapsofindia.com/my-india/india/the-magnanimous-chariot-of-sun-god-konark-temple",
+   "https://commons.wikimedia.org/wiki/File:Chariot_wheel_of_Konark_temple.JPG"
+  ]
+ },
+ {
+  "id": "b077",
+  "due": "2027-03-18T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b077.mp4",
+  "caption": "Tumhaare shehar mein garmi ke din kis gali se jaana pasand hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 20594,
+  "first": true,
+  "yt_title": "Jaisalmer ki tang gali mein bina chhatri chhaon kaise mili?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://cpwd-qa.cpwdcld.net/documents/126193/188ebf19-796a-7168-9e53-927dbd52c9c1#page=51",
+   "https://www.mit.edu/people/spirn/Public/Ulises-11-308/UrbanMicroclimates.pdf#page=11"
+  ]
+ },
+ {
+  "id": "d077",
+  "due": "2027-03-18T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d077.mp4",
+  "caption": "Tum kis imaarat ka raaz jaanana chaahte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 9699,
+  "first": true,
+  "yt_title": "Hampi ke sangeet waale khambe kya andar se khaali hain?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://repository.ias.ac.in/91296/1/Nondestructivecharacterizationofmusicalpillars.pdf#page=2",
+   "https://www.asi.nic.in/admin/tender/download/1274#page=31",
+   "https://www.tripoto.com/hospet/trips/majestic-mystical-magical-hampi-58c8ee976e725"
+  ]
+ },
+ {
   "id": "b079",
   "due": "2027-03-20T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b079.mp4",
