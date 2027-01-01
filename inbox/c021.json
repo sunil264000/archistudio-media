@@ -1,0 +1,19 @@
+{
+ "id": "c021",
+ "series": "Ghar Banwane Se Pehle",
+ "due": "2027-01-21T16:00",
+ "yt_title": "Eent paani mein bhigoyi, kya mazbooti bhi pata chal gayi?",
+ "caption": "Paani sokhne ki aur dabaav jhelne ki report alag hoti hain. Ghar ki drawing aur planning ke liye SHURU comment karein.",
+ "cover_ms": 1780,
+ "ai": true,
+ "screen_text": "IS 3495 brick absorption compressive strength burnt clay bricks Raat bhar eent bhigoyi hai. Ab toh mazbooti pata chal gayi na? Maa, bhigone se pehle taula tha kya? Nahi. Pehle ka wazan kyun chahiye bhala? Lab mein sookhi eent taulte hain. Bhigokar upar ka paani ponchhkar phir taulte hain. Toh wazan ka farq bataata hai, paani kitna sokha! Haan. Kitna dabaav sehti hai, uske liye alag jaanch hai. Ab samjhi. Paani ki jaanch se mazbooti ka faisla nahi hota.",
+ "transcript": "रात भर ईंट भिगोई है। अब तो मज़बूती पता चल गई ना?\nमाँ, भिगोने से पहले तौला था क्या?\nनहीं। पहले का वज़न क्यों चाहिए भला?\nलैब में सूखी ईंट तौलते हैं। भिगोकर, ऊपर का पानी पोंछकर फिर तौलते हैं।\nतो वज़न का फ़र्क बताता है, पानी कितना सोखा!\nहाँ। कितना दबाव सहती है, उसके लिए अलग जाँच है।\nअब समझी। पानी की जाँच से मज़बूती का फ़ैसला नहीं होता।",
+ "sources": [
+  "https://people.iitism.ac.in/~download/lab%20manuals/civil/Lab%20Manual_Material%20Testing%20Laboratory_CEC204%20%285%29.pdf#page=73",
+  "https://www.bis.gov.in/wp-content/uploads/2023/10/CED_Building-Material-Book-17-For-net.pdf#page=17"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
