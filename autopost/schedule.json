@@ -2529,6 +2529,32 @@
   ]
  },
  {
+  "id": "a031",
+  "due": "2027-01-31T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a031.mp4",
+  "caption": "Ek hi building, do camera choices. Seedhi vertical lines chahiye toh SketchUp ka Two-Point Perspective dekh sakte ho.\n\nTum kaunsa frame rakhoge, A ya B? Comment mein batao.\n\n#SketchUp #Rendering",
+  "ai": true,
+  "thumb_ms": 22623,
+  "first": true,
+  "yt_title": "Building kyun jhuk rahi hai? | SketchUp Two-Point Perspective",
+  "series": "Seekho",
+  "sources": [
+   "https://help.sketchup.com/en/sketchup/viewing-model"
+  ]
+ },
+ {
+  "id": "b031",
+  "due": "2027-01-31T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b031.mp4",
+  "caption": "Basin aur aaina wahi rakhe. Ek baar patti kone par mudi, doosri baar tirchhi lakeerein aaine mein mili. Apne bathroom ke design ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 20092,
+  "first": true,
+  "yt_title": "Bathroom tiles ke teen patterns mein aaine ne kya badla?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d031",
   "due": "2027-01-31T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d031.mp4",
@@ -2556,6 +2582,20 @@
   "sources": [
    "https://scert.telangana.gov.in/PDF/publication/ebooks/5EM_MAT.pdf#page=177",
    "https://hyderabad.telangana.gov.in/tourist-place/golconda-fort/"
+  ]
+ },
+ {
+  "id": "a032",
+  "due": "2027-02-01T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a032.mp4",
+  "caption": "Ek chhat mein seedhi dhaariyan, doosri mein barfi ke khaane. Waffle slab ki ribs do dishaon mein chalti hain. Tumne aisi chhat kahaan dekhi? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18993,
+  "first": true,
+  "yt_title": "Waffle slab ko neeche se kaise pehchaanein? Ribs ka pattern",
+  "series": "Seekho",
+  "sources": [
+   "https://www.concretecentre.com/Building-Elements/Floors/Ribbed-Waffle-Slabs.aspx"
   ]
  },
  {
@@ -2885,6 +2925,20 @@
   "yt_title": "Chhote ghar mein paanch log so gaye. Subah seedhi se kaun utrega?",
   "series": "Naksha Zinda",
   "sources": []
+ },
+ {
+  "id": "day037",
+  "due": "2027-02-06T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day037.mp4",
+  "caption": "Din 37/100\n\nIs tile mein kaanch ka powder mishran mein hi tha. D’Source ki Jaipur blue pottery study se. Agli baar kis shehar ka hunar dekhein? Comment karo.",
+  "ai": true,
+  "thumb_ms": 12557,
+  "first": true,
+  "yt_title": "Jaipur ki blue pottery mein kaanch rang chadhne se pehle kaise aaya?",
+  "series": "100 din ka challenge",
+  "sources": [
+   "https://dsource.in/sites/default/files/resource/blue-pottery-jaipur/downloads/file/blue_pottery.pdf#page=7"
+  ]
  },
  {
   "id": "c037",
@@ -3293,6 +3347,18 @@
   ]
  },
  {
+  "id": "day044",
+  "due": "2027-02-13T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day044.mp4",
+  "caption": "Din 44/100\n\nPeechhe ki deewar, chhat aur neeche ek patti. Ab baithne par aasman kitna dikhta hai? Is model mein khidki kahaan kaatoge, comment karo.",
+  "ai": true,
+  "thumb_ms": 17396,
+  "first": true,
+  "yt_title": "Kagaz ki ek patti se library ka model kaise banaayein?",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c044",
   "due": "2027-02-13T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c044.mp4",
@@ -3365,6 +3431,18 @@
   ]
  },
  {
+  "id": "b046",
+  "due": "2027-02-15T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b046.mp4",
+  "caption": "Kad ke nishaan wala palla is sketch mein bed ke peechhe pahunch gaya. Tum puraane ghar se kya saath laate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 6462,
+  "first": true,
+  "yt_title": "Nani ki almari nahi aayi, par uske palle par mera bachpan aa gaya",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d046",
   "due": "2027-02-15T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d046.mp4",
@@ -3378,6 +3456,18 @@
    "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/148500/Wayfinding.pdf#page=64",
    "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/01-SDH_DH_IPHS_Guidelines-2022.pdf#page=48"
   ]
+ },
+ {
+  "id": "day046",
+  "due": "2027-02-15T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day046.mp4",
+  "caption": "Din 46/100\n\nKursi ki peeth ki kamaan pehle counter tak gayi, phir chhat tak. Tum apne cafe ki pehli line kis cheez se loge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11537,
+  "first": true,
+  "yt_title": "Cafe design ka pehla curve ek kursi se kaise nikla?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c046",
@@ -3411,6 +3501,18 @@
   ]
  },
  {
+  "id": "day047",
+  "due": "2027-02-16T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day047.mp4",
+  "caption": "Din 47/100\n\nKhidki ke paas purani kursi aur ghar ka dupatta. Tumhare kamre ki kaunsi cheez dekhte hi ghar yaad aata hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1928,
+  "first": true,
+  "yt_title": "Kiraye ke kamre ko apna banane ke liye ek dupatta kaafi tha",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c047",
   "due": "2027-02-16T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c047.mp4",
@@ -3426,6 +3528,18 @@
    "https://sudhagee.com/2015/06/17/the-painted-towns-of-shekhawati-1-nawalgarh/",
    "https://ficci.in/public/storage/publications/indian-bussiness.pdf#page=146"
   ]
+ },
+ {
+  "id": "a048",
+  "due": "2027-02-17T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a048.mp4",
+  "caption": "Is flight mein aakhri kadam seedha upar ke farsh par hai. Apne sketch mein tumne upar ka farsh kaise gina? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1910,
+  "first": true,
+  "yt_title": "Seedhi par 12 baar chadhe, par 11 paaydaan kyun? Riser aur tread",
+  "series": "Seekho",
+  "sources": []
  },
  {
   "id": "b048",
@@ -3511,6 +3625,18 @@
    "https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/pedestrian-crossings/",
    "https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/pedestrian-toolbox/"
   ]
+ },
+ {
+  "id": "day049",
+  "due": "2027-02-18T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day049.mp4",
+  "caption": "Din 49/100\n\nChaar tiles ki pankhudiyan ek hi kone par mili toh beech mein phool bana. Tum tile ke kone par kya banaate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17805,
+  "first": true,
+  "yt_title": "Ek tile par ek pankhudi. Poora phool farsh par kaise bana?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c049",
@@ -3720,6 +3846,20 @@
   ]
  },
  {
+  "id": "b054",
+  "due": "2027-02-23T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b054.mp4",
+  "caption": "Is room sketch mein pehle dekha kis kone par kitni roshni hai. Tum kis paudhe ke liye jagah dhoondh rahe ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19297,
+  "first": true,
+  "yt_title": "Ghar ki sabse dhoop wali seat par kaunsa gamla rakhein?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants"
+  ]
+ },
+ {
   "id": "c054",
   "due": "2027-02-23T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c054.mp4",
@@ -3731,6 +3871,20 @@
   "series": "Ghar Banwane Se Pehle",
   "sources": [
    "https://basc.pnnl.gov/building-science-measures/pan-flashing-doorswindows"
+  ]
+ },
+ {
+  "id": "a055",
+  "due": "2027-02-24T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a055.mp4",
+  "caption": "Roughness badli toh chamak ki lakeer phaili. Kapde ki bunaai dikhana abhi baaki hai. Tumhare render mein kaunsa material nakli lagta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 10986,
+  "first": true,
+  "yt_title": "Sofa render mein plastic jaisa kyun lagta hai? Roughness ka test",
+  "series": "Seekho",
+  "sources": [
+   "https://threejs.org/docs/pages/MeshStandardMaterial.html"
   ]
  },
  {
