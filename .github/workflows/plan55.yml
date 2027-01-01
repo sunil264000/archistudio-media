@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check is free. record-55 uses one active paid account, up to 10,000 credits. No posting."
+        description: "check is free. record-55 uses the key pool (free + paid accounts). No posting."
         type: choice
         required: true
         default: check
@@ -45,12 +45,20 @@ jobs:
           PLAN_ACTION: ${{ inputs.mode }}
           PLAN_INPUT: ${{ secrets.PLAN55_INPUT_V1 }}
           RECORDING_ACCOUNT: ${{ secrets.ELEVENLABS_API_KEY_4 }}
-      - name: Waiting for active paid plan
+          RECORDING_POOL: |
+            ${{ secrets.ELEVENLABS_API_KEY_1 }}
+            ${{ secrets.ELEVENLABS_API_KEY_2 }}
+            ${{ secrets.ELEVENLABS_API_KEY_3 }}
+            ${{ secrets.ELEVENLABS_API_KEY_4 }}
+            ${{ secrets.ELEVENLABS_API_KEY_5 }}
+            ${{ secrets.ELEVENLABS_API_KEY_6 }}
+          ALLOW_FREE_TIER: "true"
+      - name: Waiting for an active account
         if: always() && steps.take.outputs.result == 'hold-plan'
-        run: echo 'An active paid subscription is needed on the assigned PLAN account. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'No usable ElevenLabs key found in the pool (or all are free and free tier is disabled). No audio requested.' >> "$GITHUB_STEP_SUMMARY"
       - name: Waiting for sufficient included credits
         if: always() && steps.take.outputs.result == 'hold-balance'
-        run: echo 'Insufficient included credits for this batch. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'Insufficient combined credits across the key pool for this batch. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
       - name: Ready for manual recording
         if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'check'
         run: echo 'Ready. To record, start a fresh run with record-55. This check requested no speech.' >> "$GITHUB_STEP_SUMMARY"
