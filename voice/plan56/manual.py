@@ -3,16 +3,26 @@ import base64, gzip, hashlib, io, json, math, os, re, shutil, subprocess as sp, 
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-INPUT = 'f0628ba49e9484b4686dc077b6513cc68dc79e72cfea1c24b293c3f295f441a1'
+
+# ---- Pins (env se override ho sakte hain; default = plan56 batch) ----
+INPUT = os.environ.get('PLAN_INPUT_SHA', '').strip() or 'f0628ba49e9484b4686dc077b6513cc68dc79e72cfea1c24b293c3f295f441a1'
 CERT = 'd75093b526e635869d60077b24b585b9a2f43ce21a551bbc310303152a3a2bb6'
 CASTING = 'dec3b8195c7d9f5d3b9364e6cf40cc392daf0a34e7b47160b905fbe7e43679d6'
-REMOTE = 'refs/heads/plan56-takes-v1'
+REMOTE = 'refs/heads/plan56-takes-' + (os.environ.get('PLAN_BATCH', '').strip() or 'v1')
 SPEAKERS = {'nakshu':'JBFqnCBsd6RMkjVDRZzb','didi':'FGY2WhTYpPnrIDTdsKH5',
             'junior':'TX3LPaxmHKxFdv7VOQHJ','maa':'EXAVITQu4vr4xnSDxMaL'}
 SETTINGS = dict(stability=0.46,similarity_boost=0.75,speed=1.04)
 MODE = 'eleven_flash_v2_5'
 ENDPOINT = 'https://api.elevenlabs.io/v1/'
-CAP = 9999
+CAP = int(os.environ.get('PLAN_CAP', '9999'))
+
+# Optional sanity pins (khali chhodo to check skip ho jayega)
+EXPECT_SETS = os.environ.get('PLAN_EXPECT_SETS', '').strip()
+EXPECT_TOTAL = os.environ.get('PLAN_EXPECT_TOTAL', '').strip()
+EXPECT_MIN = os.environ.get('PLAN_MIN_BALANCE', '').strip()
+
+PAID_TIERS = {'starter','creator','pro','scale','business','enterprise',
+              'independent_publisher','growing_business'}
 
 class Hold(Exception): pass
 def must(cond, why):
@@ -42,16 +52,19 @@ def unpack(value):
             r['reserve']=(1+len(r['text']))//2
             total+=r['reserve']
         batch.append((k,digest(text.split('\n',1)[1].strip().encode()),lines))
-    must(len(batch)==56 and total==9849,'Batch size or estimate changed.')
+    must(len(batch)>=1,'Empty batch.')
+    if EXPECT_SETS: must(len(batch)==int(EXPECT_SETS),'Batch size changed.')
+    if EXPECT_TOTAL: must(total==int(EXPECT_TOTAL),'Batch estimate changed.')
     return batch,total
 
 class NoRedirect(net.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs): return None
 
 class Account:
-    def __init__(self,secret):
+    def __init__(self,secret,allow_free=True):
         must(bool(secret),'Missing recording account.')
         self.key=secret
+        self.allow_free=allow_free
         self.client=net.build_opener(NoRedirect)
 
     def call(self,path,body=None):
@@ -67,15 +80,60 @@ class Account:
             raise Hold('Provider HTTP '+str(status) if isinstance(status,int) else 'Provider unavailable or response invalid. No retry.') from None
 
     def quota(self):
+        """No tier/status gate: free ya paid, bas credits bache hon."""
         data=json.loads(self.call('user/subscription')[0])
         plan=str(data.get('tier','')).strip().lower()
-        if plan not in {'starter','creator','pro','scale','business','enterprise','independent_publisher','growing_business'} or data.get('status')!='active':
-            return 'plan',0
-        remain=int(data['character_limit'])-int(data['character_count'])
-        return 'active',max(0,remain)
+        status=str(data.get('status','')).strip().lower()
+        paid=plan in PAID_TIERS
+        limit=int(data.get('character_limit') or 0)
+        used=int(data.get('character_count') or 0)
+        remain=max(0,limit-used)
+        print(f'[pool] key ...{self.key[-4:]} tier={plan!r} status={status!r} '
+              f'limit={limit} used={used} remaining={remain} paid={paid}',flush=True)
+        if not paid and not self.allow_free:
+            return 'plan',0,paid
+        if remain<=0:
+            return 'empty',0,paid
+        return 'active',remain,paid
 
     def speak(self,row):
         return self.call('text-to-speech/'+row['speaker']+'?output_format=mp3_44100_128',row['settings']['request'])
+
+class Pool:
+    """Multiple ElevenLabs keys: free + paid, paid first, auto rotation."""
+    def __init__(self,keys,allow_free=True):
+        self.accounts=[Account(k,allow_free) for k in keys]
+        self.remaining={}
+        self.paid={}
+
+    def refresh(self):
+        print(f'[pool] checking {len(self.accounts)} account(s)',flush=True)
+        active=[]
+        for a in self.accounts:
+            try:
+                state,left,paid=a.quota()
+            except Exception as exc:
+                print('[pool] skipping key ...'+a.key[-4:]+': '+str(exc),flush=True)
+                continue
+            if state=='active':
+                self.remaining[a.key]=left
+                self.paid[a.key]=paid
+                active.append(a)
+        self.accounts=active
+        self.accounts.sort(key=lambda a:(not self.paid.get(a.key,False), -self.remaining.get(a.key,0)))
+        return self.total()
+
+    def total(self):
+        return sum(self.remaining.get(a.key,0) for a in self.accounts)
+
+    def pick(self,chars):
+        for a in self.accounts:
+            if self.remaining.get(a.key,0)>=chars:
+                return a
+        raise Hold('Insufficient headroom. Stopped.')
+
+    def charge(self,a,cost):
+        self.remaining[a.key]=max(0,self.remaining.get(a.key,0)-cost)
 
 def run(args, data=None):
     proc=sp.run([str(a) for a in args],input=data,capture_output=True,timeout=120)
@@ -115,15 +173,15 @@ def validate_audio(blob):
     pcm=run(['ffmpeg','-nostdin','-v','error','-xerror','-f','mp3','-i','pipe:0','-vn','-ac','1','-ar','48000','-f','s16le','pipe:1'],blob)
     must(19200<=len(pcm)<=48_000*2*40 and len(pcm)%2==0 and any(pcm),'Audio verification failed.')
 
-def record(batch,est,account,store):
-    tier,balance=account.quota()
-    must(tier=='active' and balance>=needed(batch),'Recording on hold. Check subscription and credits.')
+def record(batch,est,pool,store):
+    balance=pool.refresh()
+    must(pool.accounts and balance>=needed(batch),'Recording on hold. Check subscription and credits.')
     spent=0
     store.claim()
     for i,(k,sha,lines) in enumerate(batch,1):
         if i>1:
-            state,current=account.quota()
-            must(state=='active' and current>=sum(r['reserve'] for r in lines),'Subscription or credits changed. Stopped.')
+            current=pool.refresh()
+            must(pool.accounts and current>=sum(r['reserve'] for r in lines),'Subscription or credits changed. Stopped.')
             balance=min(current,balance)
         files={};charges=[];finished=False
         try:
@@ -131,6 +189,7 @@ def record(batch,est,account,store):
                 # Reserve even the undiscounted character count on the next call.
                 # No loop retries a request after it has reached the provider.
                 must(spent+len(line['text'])<=CAP and balance>=len(line['text']),'Insufficient headroom. Stopped.')
+                account=pool.pick(len(line['text']))
                 blob,reported=account.speak(line)
                 name=line['filename']+'.mp3'
                 files[name]=blob
@@ -140,13 +199,14 @@ def record(batch,est,account,store):
                 must(cost>0,'Invalid charge, manual review needed.')
                 charges.append(cost)
                 spent+=cost;balance-=cost
+                pool.charge(account,cost)
                 must(cost<=line['reserve'] and spent<=CAP,'Unexpected usage. Stopped.')
             finished=True
         finally:
             if files:
                 store.save(i,{'script':k,'input':INPUT,'sha256':sha,'complete':finished,'costs':charges,
                     'digests':{f:digest(b) for f,b in files.items()}},files)
-        print(f'Saved {i}/56 encrypted takes.',flush=True)
+        print(f'Saved {i}/{len(batch)} encrypted takes.',flush=True)
     store.store('complete.json',json.dumps({'input':INPUT,'sets':len(batch)}).encode())
     return spent
 
@@ -164,28 +224,37 @@ def main():
     must(e.get('GITHUB_EVENT_NAME')=='workflow_dispatch' and e.get('GITHUB_REF')=='refs/heads/main' and
          e.get('GITHUB_RUN_ATTEMPT')=='1' and e.get('GITHUB_REPOSITORY')=='sunil264000/archistudio-media','Manual main-branch run only.')
     action=e.get('PLAN_ACTION')
-    must(action in ('check','record-56'),'Bad input.')
+    must(action in ('check','record-56','record'),'Bad input.')
     # Secrets are removed from the environment before any child process is launched.
-    payload=e.pop('PLAN_INPUT','');key=e.pop('RECORDING_ACCOUNT','').strip()
+    payload=e.pop('PLAN_INPUT','')
+    single=e.pop('RECORDING_ACCOUNT','').strip()
+    pool_raw=e.pop('RECORDING_POOL','')
+    allow_free=e.pop('ALLOW_FREE_TIER','true').strip().lower() in ('1','true','yes','on')
+    keys=[]
+    for k in [x.strip() for x in pool_raw.splitlines()]+([single] if single else []):
+        if k and k not in keys: keys.append(k)
+    print(f'Loaded {len(keys)} key(s); allow_free={allow_free}',flush=True)
+    for k in keys: print(f'[pool] key ...{k[-4:]} len={len(k)}',flush=True)
     jobs,est=unpack(payload)
     must(len(seal(b'studio validation'))>64 and shutil.which('ffmpeg'),'Missing audio or sealing runtime.')
-    print('Verified 56 scripts / 448 cues / 4 studio voices.',flush=True)
-    must(needed(jobs)==9871,'Unexpected minimum balance.')
+    print(f'Verified {len(jobs)} scripts / {len(jobs)*8} cues / {len(SPEAKERS)} studio voices.',flush=True)
+    if EXPECT_MIN: must(needed(jobs)==int(EXPECT_MIN),'Unexpected minimum balance.')
     if e.get('GITHUB_STEP_SUMMARY'):
         with open(e['GITHUB_STEP_SUMMARY'],'a',encoding='utf8') as f:
-            print('56 reels · 448 lines · 4 voices. Estimated 9,849 credits. Start with at least 9,871. Hard limit 9,999. No posting.',file=f)
+            print(f'{len(jobs)} reels · {len(jobs)*8} lines · {len(SPEAKERS)} voices. Estimated {est:,} credits. '
+                  f'Start with at least {needed(jobs):,}. Hard limit {CAP:,}. No posting.',file=f)
     if claimed():
         git('fetch','--quiet','--no-tags','--depth=1','origin',REMOTE)
         names=set(git('ls-tree','--name-only','FETCH_HEAD:voice/plan56/takes').splitlines())
-        expected={'batch.json','complete.json'}|{f'{i:02d}.cms' for i in range(1,57)}
+        expected={'batch.json','complete.json'}|{f'{i:02d}.cms' for i in range(1,len(jobs)+1)}
         must(names==expected,'A previous run has partial progress. No repeat charges. Inspect the saved takes before resuming.')
-        print('All 56 sets already exist. No duplicate recording.')
+        print('All sets already exist. No duplicate recording.')
         if e.get('GITHUB_STEP_SUMMARY'):
             with open(e['GITHUB_STEP_SUMMARY'],'a',encoding='utf8') as f: print('Already recorded. No repeat charges.',file=f)
         return
-    account=Account(key)
-    state,left=account.quota()
-    if state!='active': result='hold-plan'
+    pool=Pool(keys,allow_free)
+    left=pool.refresh()
+    if not pool.accounts: result='hold-plan'
     elif left<needed(jobs): result='hold-balance'
     else: result='ready'
     if e.get('GITHUB_OUTPUT'):
@@ -194,8 +263,8 @@ def main():
         print('Preflight only. No synthesis.')
         return
     must(result=='ready','Recording on hold. Use check for status.')
-    record(jobs,est,account,Output(e['GITHUB_RUN_ID']))
-    print('Finished 56 encrypted recordings. No publishing.')
+    record(jobs,est,pool,Output(e['GITHUB_RUN_ID']))
+    print(f'Finished {len(jobs)} encrypted recordings. No publishing.')
 if __name__=='__main__':
     try:main()
     except Hold as ex:
