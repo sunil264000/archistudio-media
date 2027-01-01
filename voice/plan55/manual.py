@@ -77,9 +77,14 @@ class Account:
         status=str(data.get('status','')).strip().lower()
         paid=plan in PAID_TIERS
         allowed=paid or (plan in FREE_TIERS and self.allow_free)
-        if status!='active' or not allowed:
+        print(f'[pool] key ...{self.key[-4:]} tier={plan!r} status={status!r} '
+              f'limit={data.get("character_limit")} used={data.get("character_count")} '
+              f'allowed={allowed}',flush=True)
+        if not allowed:
             return 'plan',0,paid
-        remain=int(data['character_limit'])-int(data['character_count'])
+        if status and status not in ('active','trialing'):
+            return 'plan',0,paid
+        remain=int(data.get('character_limit') or 0)-int(data.get('character_count') or 0)
         return 'active',max(0,remain),paid
 
     def speak(self,row):
@@ -93,6 +98,7 @@ class Pool:
         self.paid={}
 
     def refresh(self):
+        print(f'[pool] checking {len(self.accounts)} account(s)',flush=True)
         active=[]
         for a in self.accounts:
             try:
@@ -218,6 +224,8 @@ def main():
     keys=[]
     for k in [x.strip() for x in pool_raw.splitlines()]+([single] if single else []):
         if k and k not in keys: keys.append(k)
+    print(f'Loaded {len(keys)} key(s); allow_free={allow_free}',flush=True)
+    for k in keys: print(f'[pool] key ...{k[-4:]} len={len(k)}',flush=True)
     jobs,est=unpack(payload)
     must(len(seal(b'studio validation'))>64 and shutil.which('ffmpeg'),'Missing audio or sealing runtime.')
     print('Verified 55 scripts / 440 cues / 4 studio voices.',flush=True)
