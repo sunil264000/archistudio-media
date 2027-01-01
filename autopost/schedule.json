@@ -2200,6 +2200,18 @@
   ]
  },
  {
+  "id": "a027",
+  "due": "2027-01-27T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a027.mp4",
+  "caption": "L ka kona wahi rakha. Farsh aur chhat judte hi khidki ki jagah dikhi. Tum apne agle sketch mein kya jodoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 25389,
+  "first": true,
+  "yt_title": "Ek L se poora section kaise banaayein? Drawing practice",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "b027",
   "due": "2027-01-27T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b027.mp4",
@@ -2421,6 +2433,18 @@
   "first": true,
   "yt_title": "Kal Phir Aana ka aakhri episode | Do glass chai aur ek chitthi",
   "series": "Kal Phir Aana",
+  "sources": []
+ },
+ {
+  "id": "a030",
+  "due": "2027-01-30T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a030.mp4",
+  "caption": "Is sketch mein har mez par chaar kursiyan hain. Bhari tray aur khaali plate ka raasta alag dekha. Asli cafe ki capacity aur exits project professionals check karenge. Tum tray ki waapsi kis taraf rakhoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1825,
+  "first": true,
+  "yt_title": "60 seat ka cafe. Pehle waiter ka ek chakkar dekho",
+  "series": "Seekho",
   "sources": []
  },
  {
@@ -3921,6 +3945,18 @@
   ]
  },
  {
+  "id": "d068",
+  "due": "2027-03-09T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d068.mp4",
+  "caption": "Is practice model mein dono floors gine hain. Apne shehar mein kaunsa area gina jaata hai, woh alag check hota hai. Apne plot ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 10774,
+  "first": true,
+  "yt_title": "FAR ka hisaab kaise karein? Do floors ka ek example",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "c068",
   "due": "2027-03-09T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c068.mp4",
@@ -3934,6 +3970,111 @@
    "https://ncert.nic.in/textbook/pdf/eesa106.pdf#page=2",
    "https://www.thisiscolossal.com/2024/07/rajesh-vora-punjabi-sculptures/",
    "https://www.vogue.in/content/new-campaign-designer-kanika-goyal-creative-community-jandiala-punjab"
+  ]
+ },
+ {
+  "id": "b069",
+  "due": "2027-03-10T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b069.mp4",
+  "caption": "Cooking ka demo cardboard par sirf haath ke ishaare se hai. Apni kitchen ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 21022,
+  "first": true,
+  "yt_title": "Kitchen counter ka naap kiski kohni se shuru karein?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://arc.lib.montana.edu/msu-extension/objects/ext1-000104.pdf#page=38",
+   "https://ehs.ucsc.edu/programs/ergo/documents/uc-diningservices-ergonomics.pdf#page=26"
+  ]
+ },
+ {
+  "id": "d069",
+  "due": "2027-03-10T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d069.mp4",
+  "caption": "Ye ek kalpanik gali hai. Tumhaare raaste mein kis dukaan se ghar paas lagne lagta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 831,
+  "first": true,
+  "yt_title": "Raat das baje kaunsi gali chunogi? | Jane Jacobs",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://files.eportfolios.macaulay.cuny.edu/wp-content/uploads/sites/6914/2020/01/16233304/Jacobs-uses-of-sidewalks.pdf#page=4"
+  ]
+ },
+ {
+  "id": "c069",
+  "due": "2027-03-10T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c069.mp4",
+  "caption": "Chandigarh mein khuli east window ka model hai. Bedroom layout ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 2659,
+  "first": true,
+  "yt_title": "Alarm band tha. Chandigarh mein subah chhe baje kisne jagaya?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1",
+   "https://www.chandigarh.gov.in/sites/default/files/documents/r2i_adm.pdf#page=12"
+  ]
+ },
+ {
+  "id": "b070",
+  "due": "2027-03-11T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b070.mp4",
+  "caption": "Ye khilaune ka test hai. Asli imaarat ka faisla structural engineer karega. Agli baar kaunsa model banaaun? Comment karo.",
+  "ai": true,
+  "thumb_ms": 20734,
+  "first": true,
+  "yt_title": "Minar jhuki toh giregi? Pisa aur ek lakdi ka khilauna",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://web.pa.msu.edu/people/vashtis/Teaching/fl2014/Course%20pack/LB273_FS14_CoursePack.pdf#page=70",
+   "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/stabilising-the-leaning-tower-of-pisa"
+  ]
+ },
+ {
+  "id": "d070",
+  "due": "2027-03-11T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d070.mp4",
+  "caption": "Ye ek family ka concept sketch hai. Apne ghar ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 5624,
+  "first": true,
+  "yt_title": "Ek bathroom, chaar log. Brush ke liye line kyun?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.jaquar.com/download/sample/2342#page=1",
+   "https://jaquar.com/main/flip/plumber/flip_book_files/DumashankarDB_BackUpPlumber_Guide_editable1/Plumber_Guide_editable1.pdf#page=12"
+  ]
+ },
+ {
+  "id": "c070",
+  "due": "2027-03-11T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c070.mp4",
+  "caption": "Kabhi class ke baahar koi baat zyada achchhi samajh aayi? Apni jagah comment karo.",
+  "ai": true,
+  "thumb_ms": 12700,
+  "first": true,
+  "yt_title": "IIM Ahmedabad mein class ke baad bhi class kahaan lagi?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://archives.iima.ac.in/public/documents/1969_Subramaniam_M_K_IIMA_Alumnus.pdf#page=2",
+   "https://iima.ac.in/the-institute/campus/iima-Restoration"
+  ]
+ },
+ {
+  "id": "d071",
+  "due": "2027-03-12T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d071.mp4",
+  "caption": "Ek gap saamne se dikhta hai, doosra sirf upar se. Agla kaunsa brick pattern kholun? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2285,
+  "first": true,
+  "yt_title": "Eent gayab hai, par deewar ke paar dikhta kyun nahi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.doccentre.net/docsweb/Lawriebaker/3-The%20Legacy/3g-RAT_TRAP_BOND_Gram_Vikas.pdf#page=1",
+   "https://practicalactionpublishing.com/book/2801/download?type=download#page=1",
+   "https://www.doccentre.net/docsweb/Lawriebaker/3-The%20Legacy/3a-The%20brick%20master%20of%20kerala.pdf#page=2"
   ]
  },
  {
