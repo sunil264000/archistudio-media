@@ -4,13 +4,15 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check is free. record-208 uses the key pool (free + paid), ~36,700 credits required. No posting."
+        description: "check is free. record-19 / record-85 / record-123 use the key pool (free + paid). No posting."
         type: choice
         required: true
         default: check
         options:
           - check
-          - record-208
+          - record-19
+          - record-85
+          - record-123
 permissions:
   contents: write
 concurrency:
@@ -44,9 +46,7 @@ jobs:
         env:
           PLAN_ACTION: ${{ inputs.mode }}
           PLAN_INPUT: ${{ secrets.PLAN208_INPUT_V1 }}
-          PLAN_INPUT_SHA: ${{ secrets.PLAN208_INPUT_SHA }}
-          PLAN_CAP: ${{ vars.PLAN_CAP_208 || '38000' }}
-          PLAN_BATCH: ${{ vars.PLAN_BATCH_208 }}
+          PLAN_CAP: ${{ vars.PLAN_CAP_208 || '9999' }}
           RECORDING_ACCOUNT: ${{ secrets.ELEVENLABS_API_KEY_4 }}
           RECORDING_POOL: |
             ${{ secrets.ELEVENLABS_API_KEY_1 }}
@@ -64,7 +64,7 @@ jobs:
         run: echo 'Insufficient combined credits across the key pool for this batch. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
       - name: Ready for manual recording
         if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'check'
-        run: echo 'Ready. To record, start a fresh run with record-208. This check requested no speech.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'Ready. To record, start a fresh run with record-19, record-85 or record-123. This check requested no speech.' >> "$GITHUB_STEP_SUMMARY"
       - name: Recordings saved privately
-        if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'record-208'
-        run: echo '208 audio sets saved encrypted for the studio. Nothing posted.' >> "$GITHUB_STEP_SUMMARY"
+        if: success() && steps.take.outputs.result == 'saved'
+        run: echo 'Audio sets saved encrypted for the studio. Nothing posted.' >> "$GITHUB_STEP_SUMMARY"
