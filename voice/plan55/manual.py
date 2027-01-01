@@ -82,7 +82,7 @@ class Account:
               f'allowed={allowed}',flush=True)
         if not allowed:
             return 'plan',0,paid
-        if status and status not in ('active','trialing'):
+        if status and status not in ('active','trialing','free'):
             return 'plan',0,paid
         remain=int(data.get('character_limit') or 0)-int(data.get('character_count') or 0)
         return 'active',max(0,remain),paid
