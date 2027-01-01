@@ -2592,6 +2592,18 @@
   ]
  },
  {
+  "id": "a033",
+  "due": "2027-02-02T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a033.mp4",
+  "caption": "Radius dugna karte hi gola chaar guna jagah lene laga. Apne bubble diagram mein tum area kaise milate ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 5492,
+  "first": true,
+  "yt_title": "Bubble diagram mein area dugna karna hai? Radius ki galti dekho",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "day033",
   "due": "2027-02-02T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day033.mp4",
@@ -2620,6 +2632,18 @@
    "https://www.wmf.org/sites/default/files/article/pdfs/Jaisalmer_Fort_Third_Technical_Mission_Identification_of_a_Pilot_Project.pdf",
    "https://www.tourism.rajasthan.gov.in/jaisalmer.html"
   ]
+ },
+ {
+  "id": "a034",
+  "due": "2027-02-03T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a034.mp4",
+  "caption": "Ek ko jaldi uthna hai, doosra abhi so raha hai. Is layout mein chai tak pahunchne ka raasta bed se alag rakha. Apne flat ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 18791,
+  "first": true,
+  "yt_title": "Khaali flat mein furniture se pehle subah ki chai ka raasta banao",
+  "series": "Seekho",
+  "sources": []
  },
  {
   "id": "b034",
@@ -2681,6 +2705,18 @@
    "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04127/04127.pdf#page=29",
    "https://tnrd.tn.gov.in/buildings_design/Buildings.pdf#page=102"
   ]
+ },
+ {
+  "id": "a035",
+  "due": "2027-02-04T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a035.mp4",
+  "caption": "School ki khidki ke neeche rukne ki jagah thi. Wahi khayaal library mein padhne ka kona bana. Tumhari case study mein log kahaan rukte the? Comment karo.",
+  "ai": true,
+  "thumb_ms": 12047,
+  "first": true,
+  "yt_title": "Architecture case study mein khidki ki photo se aage kya dekhein?",
+  "series": "Seekho",
+  "sources": []
  },
  {
   "id": "b035",
@@ -4300,6 +4336,47 @@
   ]
  },
  {
+  "id": "c077",
+  "due": "2027-03-18T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c077.mp4",
+  "caption": "Apne ghar ke plan par baat karne ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 14212,
+  "first": true,
+  "yt_title": "Padosi ko bathroom ka peela tauliya kaise dikh gaya?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": []
+ },
+ {
+  "id": "d078",
+  "due": "2027-03-19T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d078.mp4",
+  "caption": "Chupchaap baithne ki kisi jagah mein tumne kya achha paaya? Comment karo.",
+  "ai": true,
+  "thumb_ms": 16636,
+  "first": true,
+  "yt_title": "Shamshaan mein bheed se thodi door bhi saath kaise baithein?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c078",
+  "due": "2027-03-19T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c078.mp4",
+  "caption": "Tum kis aur structure ka working model dekhna chaahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11096,
+  "first": true,
+  "yt_title": "Statue of Unity mein hawa ke liye do wazan kyun rakhe?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.arup.com/en-us/projects/statue-of-unity/",
+   "https://www.larsentoubro.com/media/37828/2018-10-31-lt-built-statue-of-unity-inaugurated-by-hon-pm-narendra-modi.pdf#page=2",
+   "https://www.mit.edu/course/2/2.70/Lecture%20Materials/Documents/Week%2003/PMD%20Topic%2011%20Damping.pdf#page=16",
+   "https://michaelgraves.com/project/the-statue-of-unity/"
+  ]
+ },
+ {
   "id": "b079",
   "due": "2027-03-20T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b079.mp4",
@@ -4310,6 +4387,33 @@
   "yt_title": "Do din mein ghar ka plan? Pehle ek sawaal likh lo",
   "series": "Ghar aur Kaam",
   "sources": []
+ },
+ {
+  "id": "d079",
+  "due": "2027-03-20T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d079.mp4",
+  "caption": "Apne mohalle mein tum kis jagah tak paidal jaana aasaan banaate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11470,
+  "first": true,
+  "yt_title": "School saamne hai, phir bhi ek kilometre ka chakkar kyun?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c079",
+  "due": "2027-03-20T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c079.mp4",
+  "caption": "Purane ghar ke layout par baat karne ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 6474,
+  "first": true,
+  "yt_title": "Deewar thok kar bata sakte ho ki use hata sakte hain?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.redbridge.gov.uk/planning-and-building/building-control/removing-load-bearing-walls/",
+   "https://www.buildingcontrolpartnershiphants.gov.uk/guides/taking-down-an-internal-wall/"
+  ]
  },
  {
   "id": "c092",
