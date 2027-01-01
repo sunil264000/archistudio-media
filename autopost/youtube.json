@@ -54,9 +54,12 @@
   "privacy": "public"
  },
  "a001": {
-  "state": "sending",
+  "state": "sent",
   "at": "2027-01-01T09:04:45+05:30",
   "title": "Plan ghumaya ya render palta? A ya B | SketchUp camera test #shorts",
-  "tries": 1
+  "tries": 1,
+  "post": "ZJ9WoiSnjKY",
+  "link": "https://www.youtube.com/shorts/ZJ9WoiSnjKY",
+  "privacy": "public"
  }
 }
