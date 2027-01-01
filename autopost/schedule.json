@@ -732,10 +732,36 @@
   "caption": "Samundar mein railway pul jo upar uthta hai. New Pamban Bridge.\n\nFollow @the.arch_studio_\n#architecture #indianarchitecture #archistudent #engineering #india"
  },
  {
+  "id": "a008",
+  "due": "2027-01-08T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a008.mp4",
+  "caption": "Pehle dono kinaare mark karo. Ab yahi patti ghumakar dekho, kitaab jitni jagah kitni baar aati hai?\n\nTum apni desk par kis cheez ko unit banaoge? Comment mein batao.\n\n#DesignStudio #ArchitectureStudent",
+  "ai": true,
+  "thumb_ms": 17550,
+  "first": true,
+  "yt_title": "Kagaz ki patti se desk ka naap? | First year studio",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd10",
   "due": "2027-01-08T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd10.mp4",
   "caption": "Ek deewar ke andar doosri deewar. Beech ki hawa ka kya kaam?\n\nDetail Decoded, Ep 10\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "b008",
+  "due": "2027-01-08T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b008.mp4",
+  "caption": "Sofa ke pair dekho. Jagah wahi hai, lekin farsh, deewar aur kapda badalte hi kamra kitna alag lagta hai. Ye hamara concept sketch hai.\n\nApne interiors ke liye SHURU comment karein.\n#ArchiStudio #InteriorDesign #MaterialStudy",
+  "ai": true,
+  "thumb_ms": 9360,
+  "first": true,
+  "yt_title": "Courtyard House ka material test. Pehle farsh, phir deewar ya kapda?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://archistudio.pages.dev/house/"
+  ]
  },
  {
   "id": "c008",
@@ -887,10 +913,36 @@
   "caption": "Is masterpiece ko todne wale the. IIM Ahmedabad, Louis Kahn.\n\nFollow @the.arch_studio_\n#architecture #indianarchitecture #archistudent #engineering #india"
  },
  {
+  "id": "a010",
+  "due": "2027-01-10T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a010.mp4",
+  "caption": "Doosre view mein wahi khidki dikh rahi hai. Hamare example mein use element ke taur par hide kiya tha. Reveal Hidden Elements mein select karke Unhide in View → Elements.\n\nTumhare view mein kya gayab hua tha? Comment mein batao.\n\nSource • Autodesk Revit Help #Revit #BIM",
+  "ai": true,
+  "thumb_ms": 13200,
+  "first": true,
+  "yt_title": "Revit mein khidki gayab? | Reveal Hidden Elements",
+  "series": "Seekho",
+  "sources": [
+   "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-B61C4920-0F8D-4243-9AD5-C75EC5BF0C53"
+  ]
+ },
+ {
   "id": "dd12",
   "due": "2027-01-10T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd12.mp4",
   "caption": "Tile ke neeche kya kya chhupa hai? Floor ki poori kahani, layer by layer.\n\nDetail Decoded, Ep 12\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "c010",
+  "due": "2027-01-10T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c010.mp4",
+  "caption": "Mehmaan seedha upar ja sakein aur Maa ki rasoi bhi bache. Apne plot ka layout banwaane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 1040,
+  "first": true,
+  "yt_title": "30 x 40 ka ghar | Seedhi pehle kyun rakhein?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": []
  },
  {
   "id": "mf15",
@@ -931,6 +983,20 @@
   "caption": "Grid mein \"I\" kyun nahi hota? Grid lines ki 3 galtiyan.\n\nFollow @the.arch_studio_\n#architecturestudent #barch #autocad #workingdrawing #architecture"
  },
  {
+  "id": "a011",
+  "due": "2027-01-11T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a011.mp4",
+  "caption": "Tile upar hai, slab neeche. Is sample section mein beech ki jagah mein pipe aur trap dikhte hain. Waterproofing apna alag detail hai.\n\nApne ghar ki drawing ke liye SHURU comment karo.\n\nSource • RDSO/WKS/2015/1 Rev. 2, Section 5 #Bathroom #WorkingDrawing",
+  "ai": true,
+  "thumb_ms": 2250,
+  "first": true,
+  "yt_title": "Bathroom ki tile ke neeche itni jagah kyun? | Sunken slab",
+  "series": "Seekho",
+  "sources": [
+   "https://iricen.gov.in/iricen/otm/Guidelines_On_Water_Proofing%20.pdf#page=12"
+  ]
+ },
+ {
   "id": "dd13",
   "due": "2027-01-11T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd13.mp4",
@@ -953,6 +1019,20 @@
   "yt_title": "Hostel mein room baanta, khidki kaise baantoge?",
   "series": "Naksha Zinda",
   "sources": []
+ },
+ {
+  "id": "day011",
+  "due": "2027-01-11T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day011.mp4",
+  "caption": "Ek shutter ke beech mein lakeer thi. Darwaza wahan se khulta hi nahi tha.\n\nYe veneer ka jod hai. Is model mein shutter ke centres 600 mm door hain. Dono kinaaron par 2.5 mm chhodne se face 595 mm ka hua. Drawing mein grain ke saath matching ka tareeka bhi likhna tha.\n\nIn chhe shutters ke liye book match ya slip match? Apni choice ki wajah comment mein likhiye.\n\nSource · Woodwork Institute, Architectural Woodwork Standards, §4, p. 81\n#DetailJury #WorkingDrawings #Veneer #KitchenDesign #ArchitectureIndia",
+  "ai": true,
+  "thumb_ms": 790,
+  "first": true,
+  "yt_title": "Book match ya slip match? Kitchen veneer detail aur 595 mm shutter | Detail Jury 01",
+  "series": "Detail Jury",
+  "sources": [
+   "https://woodworkinstitute.com/wp-content/uploads/2015/02/08-2nd-AWS-Section-04-Part1.pdf#page=13"
+  ]
  },
  {
   "id": "kp12",
@@ -985,6 +1065,20 @@
   "caption": "Famous buildings ki ye 3 kahaniyan sach hain ya jhooth?\n\nMyth vs Fact, Ep 17: Famous buildings\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day012",
+  "due": "2027-01-12T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day012.mp4",
+  "caption": "Chhat nahi badli. Giraffe ek step chadha aur uske kaan gayab ho gaye.\n\nIs demo mein slab ke neeche tak chhathe step par 188 cm bache, saatve par 171 cm. Gatte ka giraffe 180 cm ka tha. Asli site ka headroom engineer se verify karwana zaroori hai.\n\nGhar ka plan aur section banwane ke liye comment mein SHURU ke saath likhiye ki seedhi andar chahiye ya bahar.\n\nReference · Autodesk Revit Help, Adjust Headroom Clearance\n#Staircase #HousePlan #SectionDrawing #HomeDesign #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 820,
+  "first": true,
+  "yt_title": "Staircase section kaise padhein? Step 7 par giraffe ke kaan kahan gaye?",
+  "series": "Paisa Bachao",
+  "sources": [
+   "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-ArchDesign/files/GUID-0FD4C314-E5AE-4937-ABAB-8EBD95A45695.htm"
+  ]
+ },
+ {
   "id": "kp13",
   "due": "2027-01-12T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp13.mp4",
@@ -1013,6 +1107,20 @@
   "due": "2027-01-13T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf18.mp4",
   "caption": "Seelan pe paint kar diya, theek ho gaya?\n\nMyth vs Fact, Ep 18: Seelan\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "day013",
+  "due": "2027-01-13T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day013.mp4",
+  "caption": "Sofa se towel chhupa. Kursi badli toh wapas dikh gaya.\n\nIs concept mein camera dono baar 1.20 m par tha. Screen se dono seats ka towel view ruk gaya. Kursi B se basin ka kona ab bhi dikhta hai. Peechhe ka 1.15 m gap isi model ka hai.\n\nChalne ka raasta khula rakhte hue aap screen kahan lagayenge? Apni jagah comment mein batayein.\n\nReference · Autodesk, Create a Perspective 3D View\n#DetailJury #FloorPlan #Sightlines #InteriorDesign #ArchitectureIndia",
+  "ai": true,
+  "thumb_ms": 1100,
+  "first": true,
+  "yt_title": "Bathroom privacy ka plan test | Sofa se towel gayab, chair se wapas? | Detail Jury 02",
+  "series": "Detail Jury",
+  "sources": [
+   "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-DocumentPresent/files/GUID-BE8BAB99-53E3-4B8E-856A-20286FF8F8BB.htm"
+  ]
  },
  {
   "id": "kp14",
@@ -1045,6 +1153,20 @@
   "caption": "Ghar ki wiring ke 3 myths jo mehnge pad sakte hain.\n\nMyth vs Fact, Ep 19: Electrical wiring\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day014",
+  "due": "2027-01-14T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day014.mp4",
+  "caption": "Nalka wahi tha. Tile ka jod uske peeche kaise aa gaya?\n\nTap ka centre 105 cm par hai. Layout 02 mein jod 90 aur 120 cm par hain. Dono tap se 15 cm door. Grid 15 cm khisaki toh layout 03 mein ek jod seedha tap ke peeche aaya. Ye naap jod samet isi model ke hain.\n\nApne room ke 3D options ke liye comment mein SHURU ke saath room ka naam likhiye.\n\nReference · Marazzi Wall Tile Installation, p. 4\n#BathroomDesign #TileLayout #InteriorDesign #3DVisualization #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 2440,
+  "first": true,
+  "yt_title": "Bathroom tile layout | Basin ke peeche joint ya tile ka centre? 3D Lab",
+  "series": "3D Lab",
+  "sources": [
+   "https://digitalassets.daltile.com/content/dam/Marazzi/website/documents/content/MZ_Installing_Tile_web.pdf#page=4"
+  ]
+ },
+ {
   "id": "kp15",
   "due": "2027-01-14T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp15.mp4",
@@ -1073,6 +1195,20 @@
   "due": "2027-01-15T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf21.mp4",
   "caption": "Aag lage to kya karein? 3 galatfehmiyan jo khatarnaak hain.\n\nMyth vs Fact, Ep 21: Fire safety\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "day015",
+  "due": "2027-01-15T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day015.mp4",
+  "caption": "Dono sheets par 1:50. Ek mein 5 m ki deewar 100 mm, doosri mein sirf 80 mm.\n\nDoosri sheet mein scale bar bhi 40 se 32 mm hua. Dono ek saath 80% par resize hue toh aapas ka ratio 2.5 hi raha. Print ke waqt Actual size purane resize ko theek nahi karta.\n\nSite copy bhejne se pehle aap kaunsa jaana hua naap jaanchenge? Comment mein apna pehla check likhiye.\n\nReference · Adobe Acrobat Help, Adjust page size for printing\n#DetailJury #WorkingDrawings #ScaleDrawing #ArchitectureIndia #Drafting",
+  "ai": true,
+  "thumb_ms": 1630,
+  "first": true,
+  "yt_title": "PDF scale check | 1:50 par bhi wall 20 mm chhoti kaise? Detail Jury 03",
+  "series": "Detail Jury",
+  "sources": [
+   "https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html"
+  ]
  },
  {
   "id": "kp16",
@@ -1105,6 +1241,20 @@
   "due": "2027-01-16T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf22.mp4",
   "caption": "Ramp kahin bhi, kaisa bhi bana do?\n\nMyth vs Fact, Ep 22: Ramp\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "day016",
+  "due": "2027-01-16T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day016.mp4",
+  "caption": "Professor Parkaar ne thesis ka title maanga. Nakshu ne shaadi ka tent khol diya.\n\nCollege bus stop par student sookha tha, uska model bheeg raha tha. Bas yahin se sawaal mila. Baarish mein dono kaise bachein? Ab site par iski jaanch ho sakti hai.\n\nTumhare project mein kiski, kahan, kya dikkat hai? Comment mein ek line ki brief likho.\n\nReading · Stanford d.school, Ethnography Expedition\n#ArchitectureStudents #Thesis #DesignJury #StudioLife #BArch",
+  "ai": true,
+  "thumb_ms": 2080,
+  "first": true,
+  "yt_title": "Architecture thesis jury | Professor Parkaar aur shaadi ka tent",
+  "series": "Studio Life",
+  "sources": [
+   "https://dschool.stanford.edu/tools/ethnography-expedition"
+  ]
  },
  {
   "id": "kp17",
@@ -1167,6 +1317,21 @@
   "caption": "Chhat aur terrace ke baare mein 3 galat baatein.\n\nMyth vs Fact, Ep 25: Terrace\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day018",
+  "due": "2027-01-18T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day018.mp4",
+  "caption": "Dono drawer khule aur kitchen ke beech ke 90 cm chale gaye.\n\nIs model mein 120 − 45 − 45 = 30 cm. Ek drawer unit khisaki toh do alag jagah 75 cm bache. Ye drawer ke saamne ke naap hain. Chalne ka raasta alag se dekhna padega. Isliye dono renders ke saath khuli daraazon ka plan bhi hai.\n\nApni team ke liye drawing ya 3D support chahiye toh comment mein SHURU ke saath kaam ka type likhiye.\n\nLayout reference · IKEA Canada aur UK. Naap apne concept model ke hain.\n#KitchenDesign #WorkingDrawings #KitchenLayout #ArchViz #3DRendering",
+  "ai": true,
+  "thumb_ms": 1210,
+  "first": true,
+  "yt_title": "L vs Parallel Kitchen | Do drawer khulte hi 90 cm kahan gaye?",
+  "series": "Freelance Team",
+  "sources": [
+   "https://www.ikea.com/ca/en/rooms/kitchen/gallery/l-shaped-kitchens-pubec5cf310/",
+   "https://www.ikea.com/gb/en/rooms/kitchen/parallel-kitchens-pubda80b1d0/"
+  ]
+ },
+ {
   "id": "kp19",
   "due": "2027-01-18T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp19.mp4",
@@ -1195,6 +1360,20 @@
   "due": "2027-01-19T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf26.mp4",
   "caption": "Zameen sakht lagti hai, matlab neev safe?\n\nMyth vs Fact, Ep 26: Mitti\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "day019",
+  "due": "2027-01-19T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day019.mp4",
+  "caption": "9 baje screen ke beech chhaon thi. Ghadi aadha ghanta peeche ki toh usi nishaan par dhoop aa gayi.\n\nPehle screen 60° ghumayi. Phir use seedha rakh kar khidki ki gehraai 15 se 60 cm ki. Doosre option mein 9 baje bhi ek kinara dhoop mein tha. Glare ka test alag hoga.\n\nIsi desk ka ek aur view lena ho toh kis waqt ka? Apna waqt aur wajah comment mein likhiye.\n\n19 Jan 2027 · IST · 30.75° N, 76.80° E\nSun angles · NOAA. Studio model mein sirf direct sun check kiya hai.\n#DetailJury #SunStudy #Architecture #WorkingDrawings #Daylight",
+  "ai": true,
+  "thumb_ms": 1310,
+  "first": true,
+  "yt_title": "Sun study | 9 baje chhaon, 8:30 par dhoop kyun? Detail Jury 05",
+  "series": "Detail Jury",
+  "sources": [
+   "https://gml.noaa.gov/grad/solcalc/solareqns.PDF"
+  ]
  },
  {
   "id": "kp20",
@@ -1227,6 +1406,21 @@
   "caption": "Pul hilta hai to kamzor hai?\n\nMyth vs Fact, Ep 27: Bridge\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day020",
+  "due": "2027-01-20T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day020.mp4",
+  "caption": "Dono khidkiyan khuli thi. Raat ko bedroom ka darwaza band hua toh plan ka teer beech mein ruk gaya.\n\nRoshandaan ki wajah se is section mein ek doosra raasta dikhta hai. Hawa ki disha aur pressure yahan maan kar chale hain. Sirf teer se pata nahi chalta ki kitni hawa guzregi.\n\nAapke ghar mein raat ko kaunsa darwaza band hone se ye raasta badalta hai? Comment mein room ka naam likhiye.\n\nYour Home · Passive cooling\nNZ Building Performance · Passive ventilation\n#CrossVentilation #HousePlan #BedroomDesign #WindLab #ArchitectureIndia",
+  "ai": true,
+  "thumb_ms": 1710,
+  "first": true,
+  "yt_title": "Cross ventilation | Do khidkiyan khuli hain, phir bhi plan ka teer galat kyun?",
+  "series": "Wind Lab",
+  "sources": [
+   "https://www.yourhome.gov.au/passive-design/passive-cooling",
+   "https://www.building.govt.nz/getting-started/smarter-homes-guides/air-quality-moisture-and-ventilation/passive-ventilation"
+  ]
+ },
+ {
   "id": "kp21",
   "due": "2027-01-20T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp21.mp4",
@@ -1253,6 +1447,20 @@
   "caption": "Bijli girne ke 3 myths, barsaat se pehle jaan lo.\n\nMyth vs Fact, Ep 29: Lightning\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day021",
+  "due": "2027-01-21T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day021.mp4",
+  "caption": "Render mein gol lamp ande jaisa kyun dikha?\n\nHamare model mein 16 mm frame ke kinaare par tasveer mein lamp ki chaudai uski height se kareeb 27% zyada thi. Usi jagah se 32 mm ke do views liye, 38° baayein aur 38° daayein. Lamp gol hua, beech ki painting dono views se gayab.\n\nClient ko layout samjhana ho toh A ya B? Apni choice ki wajah comment mein likhiye.\n\nArchi Studio concept · camera lens test · Nikon, Understanding Focal Length\n#DetailJury #ArchViz #InteriorRendering #WorkingDrawings #ArchitectureIndia",
+  "ai": true,
+  "thumb_ms": 2530,
+  "first": true,
+  "yt_title": "Interior rendering | Gol lamp oval kyun dikha? Detail Jury 06",
+  "series": "Detail Jury",
+  "sources": [
+   "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length"
+  ]
+ },
+ {
   "id": "kp22",
   "due": "2027-01-21T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp22.mp4",
@@ -1277,6 +1485,21 @@
   "caption": "Lakdi ke baare mein ye 3 baatein sab maante hain.\n\nMyth vs Fact, Ep 30: Lakdi\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "day022",
+  "due": "2027-01-22T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day022.mp4",
+  "caption": "Light palti toh ek lakeer ne side badal li. Doosri wahi rahi.\n\nIs model mein 4 mm ka khula jod hai. Paas mein 2 mm ubhri patti hai. Roshni satah se 10° par aayi toh uski chhaaya kareeb 11 mm lambi hui. Room ki light mein patti aur jod saath dekhne se fark samajh aaya.\n\nApne interior ke liye comment mein SHURU ke saath us finish ka naam likhiye jiska sample aap dekhna chahenge.\n\nArchi Studio model · USG WB2625 · CGC J2010\n#MaterialLab #InteriorDesign #WallFinish #LightingDesign #GharBanana",
+  "ai": true,
+  "thumb_ms": 1730,
+  "first": true,
+  "yt_title": "Wall finish ka sample kaise dekhein? Jod ya chhaaya | Material Lab",
+  "series": "Material Lab",
+  "sources": [
+   "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/wallboard-finished-appearance-managing-expectations-best-practices-white-paper-en-WB2625.pdf",
+   "https://www.usg.com/content/dam/USG/pdpmovedocuments/cgc-finishing-decorating-gypsum-panels-white-paper-en-j2010.pdf"
+  ]
+ },
+ {
   "id": "kp23",
   "due": "2027-01-22T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp23.mp4",
@@ -1299,6 +1522,21 @@
   "due": "2027-01-23T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf31.mp4",
   "caption": "Glass building matlab modern aur thandi?\n\nMyth vs Fact, Ep 31: Glass building\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "day023",
+  "due": "2027-01-23T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day023.mp4",
+  "caption": "Dabba wahi tha, dhakkan wahi tha. Shelf 2 cm upar hui aur 3 mm ki kami pad gayi.\n\nIs kitchen model mein dabba dhakkan samet 295 mm ka hai. Section mein gap 312 se 292 mm hua. Exploded view mein beech wala board alag dikhta hai. Shelf wapas rakhne par 17 mm bache.\n\nSite par pehle dono sections bhejenge ya exploded view? Comment mein apni wajah likhiye.\n\nArchi Studio concept K-01 · Detail Jury 07\n#KitchenDesign #WorkingDrawings #InteriorDetails #DetailJury #ArchViz",
+  "ai": true,
+  "thumb_ms": 620,
+  "first": true,
+  "yt_title": "Kitchen working drawing | 3 mm se dabba kyun atka? Detail Jury 07",
+  "series": "Detail Jury",
+  "sources": [
+   "https://visualizingarchitecture.com/exploded-axon/",
+   "https://www.showitbetter.co/blog/how-to-create-a-perspective-section-in-photoshop/"
+  ]
  },
  {
   "id": "kp24",
@@ -1342,6 +1580,21 @@
   ]
  },
  {
+  "id": "day025",
+  "due": "2027-01-25T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day025.mp4",
+  "caption": "“Balcony beech mein rakhna.” Ghar ke beech ya darwaze ke?\n\nStudio model mein teeno views par balcony 3 m chaudi thi. Baayi deewar ke baahari kinaare se naapa toh plan aur seedhe render mein 900 mm, elevation mein 1500 mm aaye. Darwaze ki centre line pakdi toh dono taraf 300 mm bache.\n\nApni drawing mein aap kaunsa naap likhenge taaki “beech mein” ka matlab saaf ho? Comment mein apna note likhiye.\n\nArchi Studio concept · Detail Jury 08\nRevision cloud ka reference · Autodesk Revit Help\n#BalconyDesign #WorkingDrawings #HouseElevation #DetailJury #ArchitectureIndia",
+  "ai": true,
+  "thumb_ms": 640,
+  "first": true,
+  "yt_title": "Balcony design | Width sahi thi, phir balcony 600 mm kyun khisak gayi?",
+  "series": "Detail Jury",
+  "sources": [
+   "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-GetStarted/files/GUID-19AC932D-048E-4C5B-BB76-22F13BE51E5C.htm",
+   "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-Model/files/GUID-4E36EDA0-2F4E-4619-B568-AC758E8D9770.htm"
+  ]
+ },
+ {
   "id": "kp26",
   "due": "2027-01-25T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp26.mp4",
@@ -1361,6 +1614,20 @@
   "fixed": true
  },
  {
+  "id": "day026",
+  "due": "2027-01-26T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day026.mp4",
+  "caption": "Dadi ne poti ki kavita record ki. Beech mein laddoo ka dibba aa gaya.\n\nIs practice aangan mein do lakeerein hain. Pehli Maa ke chalne ki, doosri Dadi ke phone se kaagaz ke taare tak. Bench bachayi toh 11 m chalna pada. Kursi badli toh 6 m ka seedha raasta aur taara dono mil gaye.\n\nApne ghar ki planning ke liye comment mein SHURU ke saath likhiye ki aap aangan mein kya karna chahenge.\n\nArchi Studio ki kalpanik kahani. Republic Day ki tareekh ka source Incredible India hai.\n\n#GharKaNaksha #Aangan #HomePlanning #RepublicDay #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 1610,
+  "first": true,
+  "yt_title": "Dadi ki video mein laddoo kaise aa gaye? | Aangan ki planning",
+  "series": "Republic Day",
+  "sources": [
+   "https://www.incredibleindia.gov.in/en/festivals-and-events/republic-day"
+  ]
+ },
+ {
   "id": "kp27",
   "due": "2027-01-26T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp27.mp4",
@@ -1376,6 +1643,22 @@
   ]
  },
  {
+  "id": "day027",
+  "due": "2027-01-27T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day027.mp4",
+  "caption": "Band darwaza theek. Poora khula bhi theek. Phir bed se takraya kab?\n\nIs demo mein B ka palla kareeb 51° par frame ko chhoo gaya. Bed 20 cm khisakaya toh palla nikal gaya, par doosri taraf chalne ki jagah kam hui. Sirf gadde ke naap se ye baat chhoot jaati.\n\nApne bedroom ki planning ke liye comment mein SHURU ke saath bed ke frame ka baahari naap likhiye.\n\n20 × 50 ft ka practice plot. Sirf door swing ka test hai. Site par handle, palle ki motai aur chalne ki jagah alag se check hongi. Frame ke naap IKEA India ke BRIMNES aur MALM ke hain. Unit conversion NIST se hai.\n\n#GharKaNaksha #BedroomLayout #FloorPlan #FurnitureDesign #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 4310,
+  "first": true,
+  "yt_title": "Darwaza beech mein kyun atka? | 20 × 50 ft par bed ka test",
+  "series": "Naksha Doctor",
+  "sources": [
+   "https://www.ikea.com/in/en/p/brimnes-bed-frame-with-storage-white-30354354/",
+   "https://www.ikea.com/in/en/p/malm-bed-frame-high-black-brown-10290508/",
+   "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors"
+  ]
+ },
+ {
   "id": "kp28",
   "due": "2027-01-27T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp28.mp4",
@@ -1386,6 +1669,23 @@
   "yt_title": "College ki deewar neem ke paas kyun mudi? | KP 28",
   "series": "Kal Phir Aana",
   "sources": []
+ },
+ {
+  "id": "day028",
+  "due": "2027-01-28T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day028.mp4",
+  "caption": "Almari khadi thi toh upar 50 mm bache the. Khadi karte waqt uska kona kahan se gaya?\n\nIs sketch mein almari 2300 mm aur chhat 2350 mm par hai. Ghoomte kone ka raasta chhat se kareeb 27 mm upar jaata hai. Doosri jagah ghumaya toh chhat bach gayi, lekin letee hui almari ab bhi D01 ke raaste mein hai.\n\nAapki pehli laal marking darwaze ke raaste par hogi ya chhat ke section par? Comment mein apni wajah likhiye.\n\nArchi Studio ka 3-sheet model test. Site ka naap aur fitting ka tareeka project team ko check karna hai. Drawing terms ke liye Autodesk Revit Help aur CoA Interior Architecture dekhe.\n\n#WorkingDrawings #FurniturePlan #InteriorDetailing #WardrobeDesign #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 2890,
+  "first": true,
+  "yt_title": "Wardrobe ke upar 50 mm. Phir bhi kyun phansi? | Drawing Room",
+  "series": "Drawing Room",
+  "sources": [
+   "https://coa.gov.in/contprintcont.php?lang=1&level=2&lid=82&sublinkid=295",
+   "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-DocumentPresent/files/GUID-D14C26D1-0BE6-41E4-A4CC-870459A0819B.htm",
+   "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-DocumentPresent/files/GUID-73090B70-8A13-4E12-909C-F25D724D5BA7.htm",
+   "https://www.ikea.com/in/en/p/pax-wardrobe-frame-white-60355130/"
+  ]
  },
  {
   "id": "kp29",
@@ -1400,6 +1700,22 @@
   "sources": []
  },
  {
+  "id": "day029",
+  "due": "2027-01-29T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day029.mp4",
+  "caption": "Ek gypsum board ke do alag section. Dono sahi nikle.\n\nIs sample mein lambe kinaare par motaai ghatti hai, chhota sira seedha hai. Kaagaz ki patti ko ek khaana daayein khisakaya toh uska daaya kona pehle tika. Upar aadha khaana bach gaya.\n\nFirst-year sheet par pehle A dikhaoge ya B? Comment mein kinaara aur wajah likho.\n\nGyproc India PB03 aur jointing diagram, USG MH1216. Sketch mein dhalaan badi karke dikhayi hai. Laal patti sirf kaagaz ki hai. Ye board ya tape ki asli thickness nahi hai.\n\n#ArchitectureStudents #MaterialLab #GypsumBoard #SectionDrawing #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 2310,
+  "first": true,
+  "yt_title": "Gypsum board ke do section, kaunsa sahi hai? | First year Material Lab",
+  "series": "Material Lab",
+  "sources": [
+   "https://www.gyproc.in/pdf/PB03_GyprocFirelineBoard.pdf",
+   "https://www.gyproc.in/pdf/all-product-catalogue.pdf",
+   "https://assemblies-tools.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/manufactured-housing-handbook-en-MH1216.pdf"
+  ]
+ },
+ {
   "id": "kp30",
   "due": "2027-01-29T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp30.mp4",
@@ -1410,5 +1726,68 @@
   "yt_title": "Kal Phir Aana ka aakhri episode | Do glass chai aur ek chitthi",
   "series": "Kal Phir Aana",
   "sources": []
+ },
+ {
+  "id": "day030",
+  "due": "2027-01-30T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day030.mp4",
+  "caption": "Display ka dot kursi se dikha, wheelchair ke point se gayab.\n\nIs paper model mein dono lines plan par partition ko kaat rahi thi. Section mein ek uske top se 60 mm upar nikli aur doosri 60 mm neeche. 47 second par points fix hain. Entry se reception dikhe, waiting ke dono points chhupe rahein aur dono se display ka beech dikhe.\n\nPartition ki height ghataoge ya length? Comment mein apne sketch ki ek wajah likho.\n\nArchi Studio ka paper model hai. Saare naap isi sawaal ke hain. Sirf marked points check hue. Brief ka context NHM IPHS 2022 PHC se, section ka reference Autodesk Help se.\n\n#SketchJury #FirstYearArchitecture #PlanAndSection #ArchitectureStudents #ArchiStudio",
+  "ai": true,
+  "thumb_ms": 1700,
+  "first": true,
+  "yt_title": "Dispensary plan mein dot dikha, section mein kyun chhupa? | First year jury",
+  "series": "Sketch Jury",
+  "sources": [
+   "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/03_PHC_IPHS_Guidelines-2022.pdf#page=44",
+   "https://help.autodesk.com/view/RVT/2025/ENU/?guid=GUID-0B7C5662-43EE-4E96-9140-CB346AF6ED5F"
+  ]
+ },
+ {
+  "id": "day032",
+  "due": "2027-02-01T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day032.mp4",
+  "caption": "Dono drawings par +2500. Phir takkar sirf ek mein kyun?\n\nPoint P se section kaata. Finished floor L0 ko zero rakha. Beam ka neeche wala face +2550 mm pe hai.\n\nA · Duct ka TOP +2500 hai. Dono boxes ke beech 50 mm bache.\nB · Duct ki CENTRE LINE +2500 hai. 300 mm unchi duct ka top +2650 hua. Ab 100 mm overlap.\n\nYeh studio model hai. Insulation aur supports abhi model mein nahi hain. 50 mm ko site clearance mat samajhna.\n\nPoint P par aap kaunsa level aur reference likhoge? Apna site note comment mein likho.\n\nRefs · Autodesk Revit Help aur Council of Architecture. Model aur hisaab apne hain.\n@the.arch_studio_\n#WorkingDrawings #MEPCoordination #HVAC #ArchitectureIndia #DetailDrawing",
+  "ai": true,
+  "thumb_ms": 2900,
+  "first": true,
+  "yt_title": "Beam aur duct ka clash | +2500 ka matlab top ya centre line?",
+  "series": "Drawing Room",
+  "sources": [
+   "https://coa.gov.in/index1.php?lang=1&level=2&lid=81&sublinkid=294",
+   "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-DocumentPresent/files/GUID-0B7C5662-43EE-4E96-9140-CB346AF6ED5F.htm",
+   "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-33D54198-C4E1-4E79-97BB-15E25C236E87",
+   "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-StructEng/files/GUID-89D4AB0D-4D2E-4391-802E-F8AF478637FC.htm",
+   "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-890A9FE0-EFF4-4CFB-9E81-B0DE1A132BEC"
+  ]
+ },
+ {
+  "id": "day033",
+  "due": "2027-02-02T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day033.mp4",
+  "caption": "Baarish mein ghar laute. Geela jhola bahar reh gaya, par dhaniya kitchen pahunch gaya. Kaise?\n\nIs ghar ke model mein Nakshu ne dono baar 10.4 m ka raasta liya.\n\nPehli baar woh jhola saath le gaya. Darwaze ke andar se kitchen tak 4.2 m.\nDoosri baar usne jhola verandah ki tray par rakha. Khuli khidki ke aar-paar ek hi level ka counter tha. Laal tokri us par 700 mm sarak gayi. Is baar sabzi bahar hi nikaalni padi.\n\nShortcut dhaniye ko mila! Plan pe insaan aur uske samaan ki alag line kheenchne se ye farq dikha.\n\nApne ghar ka layout banwaane ke liye SHURU comment karein.\n\nStudio concept · Saare naap isi model ke hain. Refs · Andersen pass-through window aur YourHome concept design.\n#GharKaNaksha #KitchenPlanning #FloorPlan #IndianHomes #Verandah",
+  "ai": true,
+  "thumb_ms": 2020,
+  "first": true,
+  "yt_title": "Geela jhola bahar, dhaniya kitchen mein kaise? | Ghar ka layout",
+  "series": "Paisa Bachao",
+  "sources": [
+   "https://www.andersenwindows.com/ideas-and-inspiration/blog/tips/what-are-pass-through-windows",
+   "https://www.yourhome.gov.au/buy-build-renovate/design-house"
+  ]
+ },
+ {
+  "id": "day034",
+  "due": "2027-02-03T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day034.mp4",
+  "caption": "Mehmaan ke joote saamne hain. Phir gharwaalon ko bulaana kyun pada?\n\nIs practice brief mein parivaar ki ek Vastu pasand maani. Main door east ki deewar par, north wale kone ke paas. Dono sketches mein wahi darwaza hai.\n\nA mein joote family side se milte hain. Aate waqt mehmaan andar gaye, joote rakhe aur baithak mein laut aaye. Jaate waqt beech ka door band mila toh joote us paar reh gaye.\n\nB mein bas ek khaana foyer ki taraf khula. Ab mehmaan seedhe nikal sakte hain. Lekin is khaane ko use karne ke liye gharwaalon ko foyer mein aana hoga.\n\nIs drawing ki moti laal line rack ki peeth hai. Vastu yahan parivaar ki pasand hai. Dhoop aur hawa alag check honge.\n\nApne ghar ka layout banwaane ke liye SHURU comment karein.\n\n#HousePlanning #GharKaNaksha #ShoeRackDesign #IndianHomes #FloorPlan",
+  "ai": true,
+  "thumb_ms": 940,
+  "first": true,
+  "yt_title": "Mehmaan ke joote kahaan hain? | Main door wahi, shoe rack ki ek line badli",
+  "series": "Ghar ka brief",
+  "sources": [
+   "https://www.yourhome.gov.au/buy-build-renovate/design-house",
+   "https://coa.gov.in/contprintcont.php?lang=1&level=2&lid=82&sublinkid=295"
+  ]
  }
 ]

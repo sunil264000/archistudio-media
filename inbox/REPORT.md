@@ -1,11 +1,28 @@
-# Last intake, 01 Jan 2027 09:30 IST
+# Last intake, 01 Jan 2027 09:43 IST
 
-- a009: scheduled for 09 Jan 2027, 09:00. 26.1 s, 18.9 MB, 30 fps
-- c008: scheduled for 08 Jan 2027, 16:00. 27.5 s, 26.0 MB, 30 fps
-- c009: scheduled for 09 Jan 2027, 16:00. 25.1 s, 16.1 MB, 30 fps
-- d008: scheduled for 08 Jan 2027, 18:00. 31.8 s, 22.3 MB, 30 fps
-- d009: scheduled for 09 Jan 2027, 18:00. 27.3 s, 12.1 MB, 30 fps
-- d010: scheduled for 10 Jan 2027, 20:00. 20.9 s, 11.6 MB, 30 fps
-- d011: scheduled for 11 Jan 2027, 18:00. 24.6 s, 24.4 MB, 30 fps
-- day008: scheduled for 08 Jan 2027, 20:00. 27.8 s, 7.0 MB, 30 fps
-- day009: scheduled for 09 Jan 2027, 20:00. 28.4 s, 7.1 MB, 30 fps
+- a008: scheduled for 08 Jan 2027, 09:00. 22.1 s, 6.7 MB, 30 fps
+- a010: scheduled for 10 Jan 2027, 09:00. 20.8 s, 2.7 MB, 30 fps
+- a011: scheduled for 11 Jan 2027, 09:00. 22.4 s, 13.0 MB, 30 fps
+- b008: scheduled for 08 Jan 2027, 13:00. 24.7 s, 17.2 MB, 30 fps
+- c010: scheduled for 10 Jan 2027, 16:00. 27.1 s, 15.1 MB, 30 fps
+- day011: scheduled for 11 Jan 2027, 20:00. 68.2 s, 13.3 MB, 30 fps
+- day012: scheduled for 12 Jan 2027, 20:00. 49.9 s, 6.0 MB, 30 fps
+- day013: scheduled for 13 Jan 2027, 20:00. 61.4 s, 11.0 MB, 30 fps
+- day014: scheduled for 14 Jan 2027, 20:00. 36.9 s, 7.8 MB, 30 fps
+- day015: scheduled for 15 Jan 2027, 20:00. 56.6 s, 4.7 MB, 30 fps
+- day016: scheduled for 16 Jan 2027, 20:00. 32.6 s, 9.4 MB, 30 fps
+- day018: scheduled for 18 Jan 2027, 20:00. 52.4 s, 7.1 MB, 30 fps
+- day019: scheduled for 19 Jan 2027, 20:00. 57.6 s, 13.2 MB, 30 fps
+- day020: scheduled for 20 Jan 2027, 20:00. 55.5 s, 12.3 MB, 30 fps
+- day021: scheduled for 21 Jan 2027, 20:00. 63.4 s, 9.1 MB, 30 fps
+- day022: scheduled for 22 Jan 2027, 20:00. 50.3 s, 12.8 MB, 30 fps
+- day023: scheduled for 23 Jan 2027, 20:00. 58.3 s, 9.8 MB, 30 fps
+- day025: scheduled for 25 Jan 2027, 20:00. 58.3 s, 20.5 MB, 30 fps
+- day026: scheduled for 26 Jan 2027, 20:00. 44.1 s, 11.9 MB, 30 fps
+- day027: scheduled for 27 Jan 2027, 20:00. 57.5 s, 13.1 MB, 30 fps
+- day028: scheduled for 28 Jan 2027, 20:00. 64.5 s, 15.9 MB, 30 fps
+- day029: scheduled for 29 Jan 2027, 20:00. 53.6 s, 7.9 MB, 30 fps
+- day030: scheduled for 30 Jan 2027, 20:00. 53.1 s, 8.6 MB, 30 fps
+- day032: scheduled for 01 Feb 2027, 20:00. 59.8 s, 9.7 MB, 30 fps
+- day033: scheduled for 02 Feb 2027, 20:00. 48.3 s, 22.5 MB, 30 fps
+- day034: scheduled for 03 Feb 2027, 20:00. 46.6 s, 18.8 MB, 30 fps
