@@ -1,21 +1,22 @@
-# Last intake, 02 Jan 2027 01:56 IST
+# Last intake, 02 Jan 2027 02:00 IST
 
-- a089: scheduled for 30 Mar 2027, 09:00. 23.7 s, 15.0 MB, 30 fps
-- b038: scheduled for 07 Feb 2027, 13:00. 20.3 s, 5.7 MB, 30 fps
-- b090: scheduled for 31 Mar 2027, 13:00. 22.6 s, 20.7 MB, 30 fps
-- b091: scheduled for 01 Apr 2027, 13:00. 24.1 s, 17.2 MB, 30 fps
-- b093: scheduled for 03 Apr 2027, 13:00. 27.9 s, 19.5 MB, 30 fps
-- c089: scheduled for 30 Mar 2027, 21:00. 27.6 s, 22.1 MB, 30 fps
-- c090: scheduled for 31 Mar 2027, 21:00. 25.0 s, 19.7 MB, 30 fps
-- c093: scheduled for 03 Apr 2027, 21:00. 25.1 s, 13.7 MB, 30 fps
-- c094: scheduled for 04 Apr 2027, 21:00. 20.7 s, 12.7 MB, 30 fps
-- c095: scheduled for 05 Apr 2027, 21:00. 20.9 s, 16.9 MB, 30 fps
-- d089: scheduled for 30 Mar 2027, 18:00. 24.1 s, 14.7 MB, 30 fps
-- d090: scheduled for 31 Mar 2027, 18:00. 22.0 s, 10.2 MB, 30 fps
-- d091: scheduled for 01 Apr 2027, 18:00. 23.3 s, 15.3 MB, 30 fps
-- d092: scheduled for 02 Apr 2027, 18:00. 22.0 s, 12.6 MB, 30 fps
-- d093: scheduled for 03 Apr 2027, 18:00. 21.8 s, 15.9 MB, 30 fps
-- d094: scheduled for 04 Apr 2027, 20:00. 24.2 s, 19.2 MB, 30 fps
-- d095: scheduled for 05 Apr 2027, 18:00. 20.3 s, 11.3 MB, 30 fps
-- day039: scheduled for 08 Feb 2027, 20:00. 20.3 s, 9.0 MB, 30 fps
-- day041: scheduled for 10 Feb 2027, 20:00. 20.3 s, 8.7 MB, 30 fps
+- a042: scheduled for 11 Feb 2027, 09:00. 20.3 s, 8.5 MB, 30 fps
+- a096: scheduled for 06 Apr 2027, 09:00. 23.2 s, 21.8 MB, 30 fps
+- a098: scheduled for 08 Apr 2027, 09:00. 22.7 s, 17.2 MB, 30 fps
+- a099: scheduled for 09 Apr 2027, 09:00. 27.2 s, 17.5 MB, 30 fps
+- b042: scheduled for 11 Feb 2027, 13:00. 20.3 s, 9.1 MB, 30 fps
+- b096: scheduled for 06 Apr 2027, 13:00. 25.5 s, 19.4 MB, 30 fps
+- b099: scheduled for 09 Apr 2027, 13:00. 21.5 s, 8.4 MB, 30 fps
+- c091: scheduled for 01 Apr 2027, 21:00. 27.9 s, 15.7 MB, 30 fps
+- c096: scheduled for 06 Apr 2027, 21:00. 20.3 s, 19.8 MB, 30 fps
+- c097: scheduled for 07 Apr 2027, 21:00. 21.7 s, 21.7 MB, 30 fps
+- c098: scheduled for 08 Apr 2027, 21:00. 26.0 s, 25.3 MB, 30 fps
+- c099: scheduled for 09 Apr 2027, 21:00. 21.1 s, 19.8 MB, 30 fps
+- c100: scheduled for 10 Apr 2027, 21:00. 29.5 s, 27.7 MB, 30 fps
+- d096: scheduled for 06 Apr 2027, 18:00. 22.7 s, 17.5 MB, 30 fps
+- d097: scheduled for 07 Apr 2027, 18:00. 20.4 s, 20.1 MB, 30 fps
+- d098: scheduled for 08 Apr 2027, 18:00. 25.7 s, 12.2 MB, 30 fps
+- d099: scheduled for 09 Apr 2027, 18:00. 22.8 s, 22.0 MB, 30 fps
+- d100: scheduled for 10 Apr 2027, 18:00. 25.2 s, 22.6 MB, 30 fps
+- day035: scheduled for 04 Feb 2027, 20:00. 20.3 s, 11.6 MB, 30 fps
+- day042: scheduled for 11 Feb 2027, 20:00. 20.3 s, 6.6 MB, 30 fps
