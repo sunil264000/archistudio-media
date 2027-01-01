@@ -12,9 +12,9 @@ concurrency:
   group: voice
 jobs:
   voice:
-    if: github.ref == 'refs/heads/plan500-eleven-jan1' && github.event_name == 'workflow_dispatch' && inputs.script == 'd025'
+    if: github.ref == 'refs/heads/plan500-eleven-jan1' && github.event_name == 'workflow_dispatch' && inputs.script == 'jan26'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +33,7 @@ jobs:
       - name: Save the clips
         if: always()
         run: |
-          git add -- voice/out/d025
+          git add -- voice/out/
           git diff --cached --quiet && exit 0
           git -c user.name=archistudio-voice -c user.email=actions@users.noreply.github.com commit -m "voice clips"
           for i in 1 2 3 4; do git push && exit 0; git pull --rebase; done
