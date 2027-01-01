@@ -1,0 +1,18 @@
+{
+ "id": "day086",
+ "series": "100 din ka challenge",
+ "due": "2027-03-27T20:00",
+ "yt_title": "SketchUp mein ek kursi ki peeth badli toh saari kyun badal gayin?",
+ "caption": "Din 86/100\n\nYe ek hi component ki copies thi. Sirf ek badalni ho toh Make Unique ka option hai. Classroom model mein tum kis cheez ko component banaoge? Comment karo.",
+ "cover_ms": 18891,
+ "ai": true,
+ "screen_text": "DIDI / NAKSHU | Component | Make Unique | Arre, ek kursi ki peeth badli. Saari badal gayin! | SketchUp mein ye alag kursiyan thi? | Ek hi component ki copies. Maine definition badli. | Tab toh ek hi kursi alag karni ho toh Make Unique dekho.",
+ "transcript": "अरे, एक कुर्सी की पीठ बदली। सारी बदल गईं!\nस्केचअप में ये अलग कुर्सियाँ थीं?\nएक ही कंपोनेंट की कॉपियाँ। मैंने डेफ़िनिशन बदली।\nतब तो एक ही कुर्सी अलग करनी हो तो मेक यूनीक देखो।",
+ "sources": [
+  "https://help.sketchup.com/en/sketchup/editing-components"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
