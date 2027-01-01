@@ -2407,6 +2407,21 @@
   "sources": []
  },
  {
+  "id": "b029",
+  "due": "2027-01-29T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b029.mp4",
+  "caption": "Saamne ki tasveer mein shikhar poora tha. Model ghumaya toh chabootre ki nichli satah gayab thi. Apne project ki modelling ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 19649,
+  "first": true,
+  "yt_title": "Mandir ka model neeche se dekha toh aasman kyun dikha?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://trimesh.org/trimesh.html",
+   "https://threejs.org/docs/pages/Material.html"
+  ]
+ },
+ {
   "id": "c029",
   "due": "2027-01-29T16:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c029.mp4",
@@ -3014,6 +3029,20 @@
   "sources": [
    "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors",
    "https://www.fhwa.dot.gov/policy/otps/truck/wusr/chap06.cfm"
+  ]
+ },
+ {
+  "id": "a039",
+  "due": "2027-02-08T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a039.mp4",
+  "caption": "Baahar ki gaanth aur andar ka parda ek hi jagah mile. Section mein tum is node ko kaise dikhaoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18902,
+  "first": true,
+  "yt_title": "Baans ko kaat kar dekho. Andar ye parda kahaan se aaya?",
+  "series": "Seekho",
+  "sources": [
+   "https://www.fao.org/fishery/docs/CDrom/FAO_Training/FAO_Training/General/x6708e/.%2133933%21x6708e03.htm"
   ]
  },
  {
@@ -4911,6 +4940,18 @@
   ]
  },
  {
+  "id": "day070",
+  "due": "2027-03-11T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day070.mp4",
+  "caption": "Din 70/100\n\nGaanth ek hi jagah dikh rahi thi. Texture ka alag hissa liya toh line toot gayi. Tumne pehli baar repeat kahaan pakda? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2185,
+  "first": true,
+  "yt_title": "Wood texture repeat kaise pakdein? Teen pattiyon ki gaanth dekho",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c070",
   "due": "2027-03-11T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c070.mp4",
@@ -4940,6 +4981,18 @@
   ]
  },
  {
+  "id": "b071",
+  "due": "2027-03-12T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b071.mp4",
+  "caption": "Furniture sheet mein takiya mila. Usi jagah electrical sheet rakhi toh point bed ke peechhe tha. Apni working drawings ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 17923,
+  "first": true,
+  "yt_title": "Bed ke peechhe charger ka point? Do working drawings saath rakho",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d071",
   "due": "2027-03-12T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d071.mp4",
@@ -4954,6 +5007,18 @@
    "https://practicalactionpublishing.com/book/2801/download?type=download#page=1",
    "https://www.doccentre.net/docsweb/Lawriebaker/3-The%20Legacy/3a-The%20brick%20master%20of%20kerala.pdf#page=2"
   ]
+ },
+ {
+  "id": "day071",
+  "due": "2027-03-12T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day071.mp4",
+  "caption": "Din 71/100\n\nPehle sketch mein Dadi ki jagah hi nahi thi. Dono tasveerein mili toh aangan ki wajah dikhi. Tum kaunsa purana sketch bachaoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1964,
+  "first": true,
+  "yt_title": "Portfolio se rejected sketch kyun bachaaya? Dadi ke aangan ki kahani",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c071",
@@ -4987,6 +5052,18 @@
   ]
  },
  {
+  "id": "b072",
+  "due": "2027-03-13T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b072.mp4",
+  "caption": "Sirf sundar kamre se nahi dikha ki desk kisne aur kyun khiskayi. Dono sketches mile toh faisla dikha. Tum pehli sheet par kaunsa badlaav dikhaoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 6436,
+  "first": true,
+  "yt_title": "Architecture portfolio mein pehle ka sketch kyun rakhein?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d072",
   "due": "2027-03-13T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d072.mp4",
@@ -5000,6 +5077,18 @@
    "https://dfs.delhi.gov.in/dfs/temporary-structures",
    "https://www.suratmunicipal.gov.in/Content/Documents/Departments/FireAndEmergencyServices/NOTIFICATION.pdf#page=7"
   ]
+ },
+ {
+  "id": "day072",
+  "due": "2027-03-13T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day072.mp4",
+  "caption": "Din 72/100\n\nNaam neeche gaya, naap baahar aaya. Tab jaakar palla dikha. Tum apne test print mein pehle kya dekhte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 829,
+  "first": true,
+  "yt_title": "Architecture jury ka test print. Darwaza naam ke neeche kyun chhupa?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c072",
@@ -5016,6 +5105,30 @@
    "https://www.intachpondicherry.org/unesco.php",
    "https://intachpondicherry.org/flipbook/pdf/Heritage_Conservation_in_Pondicherry_opt.pdf#page=7"
   ]
+ },
+ {
+  "id": "a073",
+  "due": "2027-03-14T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a073.mp4",
+  "caption": "Kona wahi raha, revision ko thodi aur jagah mili. Sheet haath mein aate hi tum kya dhoondhte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17818,
+  "first": true,
+  "yt_title": "Drawing ka naya revision kaunsa hai? Title block mein R03 dhoondo",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
+  "id": "b073",
+  "due": "2027-03-14T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b073.mp4",
+  "caption": "Shelf aur paudha hataaya toh khidki ne deewar par tasveer bana di. Tum yahaan kya rakhte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1993,
+  "first": true,
+  "yt_title": "Khaali deewar ko shelf chahiye ya dopahar ki dhoop?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d073",
@@ -5085,6 +5198,18 @@
   "sources": [
    "https://cdn.plst.dk/plst/Media/637914075129427724/pedestrian_access_to_public_transport_university_of_stavanger_2016.pdf#page=198"
   ]
+ },
+ {
+  "id": "day074",
+  "due": "2027-03-15T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day074.mp4",
+  "caption": "Din 74/100\n\nIs practice model mein tyre aur bumper ke raaste alag dikhe. Asli turn site aur gaadi ke hisaab se check hota hai. Tumne kis mod par video roka? Comment karo.",
+  "ai": true,
+  "thumb_ms": 6352,
+  "first": true,
+  "yt_title": "Parking animation mein bumper deewar ke andar kaise gaya?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c074",
@@ -5708,6 +5833,18 @@
   ]
  },
  {
+  "id": "b085",
+  "due": "2027-03-26T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b085.mp4",
+  "caption": "Khidki ke paas apni kursi aur kitaab ki jagah nikli. Tumhare kamre mein kaunsa kona apna lagta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19143,
+  "first": true,
+  "yt_title": "Kiraye ka kamra bina khareedaari kaise badlein? Bed ghuma kar dekha",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d085",
   "due": "2027-03-26T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d085.mp4",
@@ -5720,6 +5857,18 @@
   "sources": [
    "https://www.treesaregood.org/Portals/0/TreesAreGood_Avoid%20Damage%20During%20Construction_0721.pdf"
   ]
+ },
+ {
+  "id": "day085",
+  "due": "2027-03-26T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day085.mp4",
+  "caption": "Din 85/100\n\nEk file purani thi. R02 se R02 milaya toh darwaze ka naam bhi mila. Handoff se pehle tum kaunsi do sheets saath dekhte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 4275,
+  "first": true,
+  "yt_title": "Door schedule mein D4, drawing mein D7. Kaunsa revision khula hai?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c085",
@@ -5751,6 +5900,18 @@
   "sources": [
    "https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html"
   ]
+ },
+ {
+  "id": "b086",
+  "due": "2027-03-27T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b086.mp4",
+  "caption": "Darwaze se pehla nazara dekha, shelf ghumayi aur wahin se dobara dekha. Tumhe studio mein kaunsi feedback yaad rahi? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19022,
+  "first": true,
+  "yt_title": "Junior ko sirf “galat hai” bola toh woh kya sudhaarega?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d086",
@@ -5810,6 +5971,18 @@
   ]
  },
  {
+  "id": "b087",
+  "due": "2027-03-28T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b087.mp4",
+  "caption": "Parda sameta toh wahi chhat shaam ki baithak ban gayi. Apni chhat par tum kya karna chahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19365,
+  "first": true,
+  "yt_title": "Chhat par cinema, dhaniya aur shaam ki hawa ek saath?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d087",
   "due": "2027-03-28T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d087.mp4",
@@ -5855,6 +6028,18 @@
   ]
  },
  {
+  "id": "b088",
+  "due": "2027-03-29T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b088.mp4",
+  "caption": "Ek khidki se sirf deewar, doosri se chidiya dikhi. Tumhare pet ki pasandeeda jagah kaunsi hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19131,
+  "first": true,
+  "yt_title": "Pet ki chatai kahaan rakhein? Uski aankh ki unchai se dekho",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d088",
   "due": "2027-03-29T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d088.mp4",
@@ -5867,6 +6052,18 @@
   "sources": [
    "https://bsbccl.bihar.gov.in/New_V/UploadedImage/PDF/08062026235237.pdf#page=13"
   ]
+ },
+ {
+  "id": "day088",
+  "due": "2027-03-29T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day088.mp4",
+  "caption": "Din 88/100\n\nSeedhi ki jagah tay thi. Lift ke dono options par abhi baat honi hai. Tum apne studio mein pending faisla kaise dikhate ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18704,
+  "first": true,
+  "yt_title": "Lift kal yahaan thi, aaj udhar? Do options ek drawing mein kaise padhein",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c088",
@@ -5907,6 +6104,18 @@
   "sources": [
    "https://cpheeo.gov.in/upload/whatsnew/5c0a08232e7afAdvisory%20on%20public%20toilet.pdf#page=38"
   ]
+ },
+ {
+  "id": "day089",
+  "due": "2027-03-30T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day089.mp4",
+  "caption": "Din 89/100\n\nPehle woh samaan gina jo lagna tha, phir woh jo uthakar laana tha. Apni kitchen ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 19291,
+  "first": true,
+  "yt_title": "Kitchen budget ki list mein cabinet tha, chai ki ketli kahaan gayi?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c089",
@@ -5967,6 +6176,18 @@
   "sources": []
  },
  {
+  "id": "day090",
+  "due": "2027-03-31T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day090.mp4",
+  "caption": "Din 90/100\n\nIs practice drawing mein teeno ko farsh ka ek hi hissa chahiye tha. Tum sabse pehle kya khiskaate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 12940,
+  "first": true,
+  "yt_title": "Bedroom ka palla, fridge aur kursi ek saath chalaaye toh kya hua?",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c090",
   "due": "2027-03-31T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c090.mp4",
@@ -5980,6 +6201,20 @@
    "https://edis.ifas.ufl.edu/publication/IN1277/pdf#page=9",
    "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them",
    "https://www.services.bis.gov.in/tmp/SR6313_3.pdf#page=1"
+  ]
+ },
+ {
+  "id": "a091",
+  "due": "2027-04-01T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a091.mp4",
+  "caption": "Kursi isi view mein chhupi thi. Doosri banaane ki baari nahi aayi. Tumhe aakhri minute mein kya chhupa mila? Comment karo.",
+  "ai": true,
+  "thumb_ms": 12482,
+  "first": true,
+  "yt_title": "Revit mein kursi gayab? Reveal Hidden Elements ka ek test",
+  "series": "Seekho",
+  "sources": [
+   "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-B61C4920-0F8D-4243-9AD5-C75EC5BF0C53"
   ]
  },
  {
@@ -6030,6 +6265,20 @@
   ]
  },
  {
+  "id": "a092",
+  "due": "2027-04-02T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a092.mp4",
+  "caption": "Bagal se dekha toh pata chala kitna hissa deewar se baahar nikla hai. Apne shehar ki kisi purani imaarat ki ek khaas cheez comment karo.",
+  "ai": true,
+  "thumb_ms": 19078,
+  "first": true,
+  "yt_title": "Jharokha saamne se khidki jaisa laga. Side se kya dikha?",
+  "series": "Seekho",
+  "sources": [
+   "https://www.incredibleindia.gov.in/en/uttar-pradesh/lucknow/rumi-darwaza"
+  ]
+ },
+ {
   "id": "d092",
   "due": "2027-04-02T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d092.mp4",
@@ -6052,6 +6301,21 @@
   "yt_title": "Mehmaan ko washroom dikhaana hai, bedroom kyun khola?",
   "series": "Ghar Banwane Se Pehle",
   "sources": []
+ },
+ {
+  "id": "a093",
+  "due": "2027-04-03T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a093.mp4",
+  "caption": "Is sector sketch mein park aur school andar hain. Tum apne sector mein paidal kahaan tak jaate ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17744,
+  "first": true,
+  "yt_title": "Chandigarh ke sector mein school tak badi sadak paar kiye bina?",
+  "series": "Seekho",
+  "sources": [
+   "https://chandigarh.gov.in/edict-of-chandigarh",
+   "https://chandigarh.gov.in/sites/default/files/documents/physical-setting.pdf#page=6"
+  ]
  },
  {
   "id": "b093",
@@ -6124,6 +6388,20 @@
   "series": "Ghar Banwane Se Pehle",
   "sources": [
    "https://www.nhbc.co.uk/binaries/content/assets/nhbc/tech-guidance/gtynh-guide-to-your-new-home-2024.pdf#page=6"
+  ]
+ },
+ {
+  "id": "b095",
+  "due": "2027-04-05T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b095.mp4",
+  "caption": "Deewar mein badlaav se pehle structural engineer ki site jaanch zaroori hai. Layout ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 19109,
+  "first": true,
+  "yt_title": "Kamra kholna hai? Deewar chhoone se pehle sofa ghumakar dekha",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.planningportal.co.uk/permission/common-projects/internal-walls/building-regulations-load-bearing-walls/"
   ]
  },
  {
@@ -6209,6 +6487,18 @@
   "sources": []
  },
  {
+  "id": "a097",
+  "due": "2027-04-07T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a097.mp4",
+  "caption": "Jis gaadi ko subah nikalna tha, woh sabse andar thi. Tumhare ghar mein sabse pehle kaun nikalta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1355,
+  "first": true,
+  "yt_title": "Ghar ki parking mein sabse pehle nikalne wali gaadi kahaan rakhein?",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "d097",
   "due": "2027-04-07T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d097.mp4",
@@ -6222,6 +6512,18 @@
    "https://www.bis.gov.in/wp-content/uploads/2024/01/SP-73-2023-Press-release-15th-Jan-.pdf#page=159",
    "https://irc.nic.in/admnis/admin/showimg.aspx?ID=3546#page=9"
   ]
+ },
+ {
+  "id": "day097",
+  "due": "2027-04-07T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day097.mp4",
+  "caption": "Din 97/100\n\nIs model mein mez wahi rahi. Sirf kursi peechhe aayi. Apna dining layout test karwaane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 10424,
+  "first": true,
+  "yt_title": "Dining chair khinchte hi raasta aadha kaise hua? Pehle aur baad ka naap",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c097",
@@ -6258,6 +6560,18 @@
   ]
  },
  {
+  "id": "b098",
+  "due": "2027-04-08T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b098.mp4",
+  "caption": "Is design game mein parde ke peechhe chaand bhi dikhna chahiye. Tum is ghar mein kya badalte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18515,
+  "first": true,
+  "yt_title": "Ek ghar mein gol khidki, lambi mez aur chhat par cinema?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d098",
   "due": "2027-04-08T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d098.mp4",
@@ -6271,6 +6585,18 @@
    "https://www.epa.gov/sites/default/files/2021-04/documents/green_streets_design_manual_feb_2021_web_res_small_508.pdf#page=46",
    "https://www.epa.gov/sites/default/files/2021-04/documents/green_streets_design_manual_feb_2021_web_res_small_508.pdf#page=86"
   ]
+ },
+ {
+  "id": "day098",
+  "due": "2027-04-08T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day098.mp4",
+  "caption": "Din 98/100\n\nEk hi frame mein teen alag pasand dekhi. Tum apne kamre mein sabse pehle kya badalte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 16905,
+  "first": true,
+  "yt_title": "Ek hi camera se khidki, tile aur furniture ke badlaav kaise dekhein?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c098",
@@ -6329,6 +6655,18 @@
   ]
  },
  {
+  "id": "day099",
+  "due": "2027-04-09T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day099.mp4",
+  "caption": "Din 99/100\n\nDarwaza saamne tha, khidki bagal ki deewar par mili. Tum is kagaz ke ghar par kya banaate? Comment karo.",
+  "ai": true,
+  "thumb_ms": 8107,
+  "first": true,
+  "yt_title": "Nakshu ke kagaz wale ghar ki khidki kidhar hai? Front aur side jodo",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c099",
   "due": "2027-04-09T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c099.mp4",
@@ -6338,6 +6676,18 @@
   "first": true,
   "yt_title": "Sau saal baad tumhari gali ka guide kya dikhaayega?",
   "series": "Shehar ke Raaz",
+  "sources": []
+ },
+ {
+  "id": "a100",
+  "due": "2027-04-10T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a100.mp4",
+  "caption": "Kursi dhoop mein thi, isliye chhajja badha. Ek badlaav ne poore page ki kahani keh di. Tum apna kaunsa faisla dikhaoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 18923,
+  "first": true,
+  "yt_title": "Architecture portfolio ke pehle page par kaunsa sketch rakhein?",
+  "series": "Seekho",
   "sources": []
  },
  {
