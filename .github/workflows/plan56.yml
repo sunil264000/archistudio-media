@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check is free. record-56 uses one active paid account, 9,871 available credits required, 9,999 max. No posting."
+        description: "check is free. record-56 uses the key pool (free + paid accounts), 9,871 credits required, 9,999 max. No posting."
         type: choice
         required: true
         default: check
@@ -44,13 +44,24 @@ jobs:
         env:
           PLAN_ACTION: ${{ inputs.mode }}
           PLAN_INPUT: ${{ secrets.PLAN56_INPUT_V1 }}
+          PLAN_INPUT_SHA: ${{ secrets.PLAN56_INPUT_SHA }}
+          PLAN_CAP: ${{ vars.PLAN_CAP || '9999' }}
+          PLAN_BATCH: ${{ vars.PLAN_BATCH_56 }}
           RECORDING_ACCOUNT: ${{ secrets.ELEVENLABS_API_KEY_4 }}
-      - name: Waiting for active paid plan
+          RECORDING_POOL: |
+            ${{ secrets.ELEVENLABS_API_KEY_1 }}
+            ${{ secrets.ELEVENLABS_API_KEY_2 }}
+            ${{ secrets.ELEVENLABS_API_KEY_3 }}
+            ${{ secrets.ELEVENLABS_API_KEY_4 }}
+            ${{ secrets.ELEVENLABS_API_KEY_5 }}
+            ${{ secrets.ELEVENLABS_API_KEY_6 }}
+          ALLOW_FREE_TIER: "true"
+      - name: Waiting for an active account
         if: always() && steps.take.outputs.result == 'hold-plan'
-        run: echo 'An active paid subscription is needed on the assigned PLAN account. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'No usable ElevenLabs key found in the pool. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
       - name: Waiting for sufficient included credits
         if: always() && steps.take.outputs.result == 'hold-balance'
-        run: echo 'At least 9,871 available credits are needed for this batch. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'At least 9,871 combined credits are needed for this batch. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
       - name: Ready for manual recording
         if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'check'
         run: echo 'Ready. To record, start a fresh run with record-56. This check requested no speech.' >> "$GITHUB_STEP_SUMMARY"
