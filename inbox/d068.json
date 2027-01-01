@@ -1,0 +1,16 @@
+{
+ "id": "d068",
+ "series": "Naksha Zinda",
+ "due": "2027-03-09T18:00",
+ "yt_title": "FAR ka hisaab kaise karein? Do floors ka ek example",
+ "caption": "Is practice model mein dono floors gine hain. Apne shehar mein kaunsa area gina jaata hai, woh alag check hota hai. Apne plot ki planning ke liye SHURU comment karein.",
+ "cover_ms": 10774,
+ "ai": true,
+ "screen_text": "DIDI / NAKSHU | 100 m² | 60 m² | 60 + 60 = 120 | 120 ÷ 100 = ? | (60 + 60) / 100 = 1.2 | Practice model | Plot ka area aur dono floors ka area ek hai kya? | Is exercise mein plot 100 m², har floor 60 m². | Toh 60 aur 60, yaani 120. 100 se baanta? | 1.2. Apne shehar mein kya count hoga, woh alag check karo.",
+ "transcript": "प्लॉट का एरिया और दोनों फ़्लोर का एरिया एक है क्या?\nइस एक्सरसाइज़ में प्लॉट सौ वर्ग मीटर। हर फ़्लोर साठ वर्ग मीटर।\nतो साठ और साठ, यानी एक सौ बीस। सौ से बाँटा?\nएक दशमलव दो। अपने शहर में क्या काउंट होगा, वो अलग चेक करो।",
+ "sources": [],
+ "has_facts": false,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
