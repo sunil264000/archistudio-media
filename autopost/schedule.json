@@ -2882,6 +2882,18 @@
   ]
  },
  {
+  "id": "b038",
+  "due": "2027-02-07T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b038.mp4",
+  "caption": "Dono kamron ka naap ek hai. Sirf parde ki unchai badli. Tape hatne ke baad kaunsa kamra bada laga? Comment karo.",
+  "ai": true,
+  "thumb_ms": 613,
+  "first": true,
+  "yt_title": "Parda upar kiya toh kamra bada laga? Ek hi naap ke do kamre",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "d038",
   "due": "2027-02-07T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d038.mp4",
@@ -2940,6 +2952,18 @@
    "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
    "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=223"
   ]
+ },
+ {
+  "id": "day039",
+  "due": "2027-02-08T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day039.mp4",
+  "caption": "Din 39/100\n\nChai lene wale ko teer chahiye tha. Counter banane wale ko usi drawing mein naap. Apne kiosk ki drawing ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 838,
+  "first": true,
+  "yt_title": "Chai ka counter pehle grahak ko dikhao, phir banaane wale ko",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c039",
@@ -3015,6 +3039,18 @@
    "https://chandigarh.gov.in/sites/default/files/documents/fin2017-not6997.pdf",
    "https://chandigarh.gov.in/sites/default/files/documents/finnot20-9664.pdf"
   ]
+ },
+ {
+  "id": "day041",
+  "due": "2027-02-10T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day041.mp4",
+  "caption": "Din 41/100\n\nMachine ko apna kona mila toh phool wahin se poora ho sakta tha. Tumhare ghar mein khaane se pehle kiska kaam sametna padta hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11906,
+  "first": true,
+  "yt_title": "Maa ki silai aur khaane ki mez ke beech aadhi pankhudi kyun chhooti?",
+  "series": "100 din ka challenge",
+  "sources": []
  },
  {
   "id": "c041",
@@ -4752,6 +4788,136 @@
   "sources": []
  },
  {
+  "id": "a089",
+  "due": "2027-03-30T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a089.mp4",
+  "caption": "Office plan mein core beech mein rakhoge ya ek taraf? Wajah comment karo.",
+  "ai": true,
+  "thumb_ms": 12103,
+  "first": true,
+  "yt_title": "Lift ke bagal mein kya hai? | Office tower ka core",
+  "series": "Seekho",
+  "sources": [
+   "https://www.steelconstruction.info/images/4/45/Steel_Spotlight-7.pdf#page=2"
+  ]
+ },
+ {
+  "id": "d089",
+  "due": "2027-03-30T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d089.mp4",
+  "caption": "Safar mein tumhe kaunsi chhoti suvidha sabse zyada yaad aati hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 16570,
+  "first": true,
+  "yt_title": "Highway ke toilet ka sabse chhota sawaal, bag kahaan rakhoon?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://cpheeo.gov.in/upload/whatsnew/5c0a08232e7afAdvisory%20on%20public%20toilet.pdf#page=38"
+  ]
+ },
+ {
+  "id": "c089",
+  "due": "2027-03-30T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c089.mp4",
+  "caption": "Apne station ki kaunsi detail tumhe yaad hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 21245,
+  "first": true,
+  "yt_title": "Mumbai CSMT par train se pehle sher aur baagh kyun dikhe?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.incredibleindia.gov.in/en/maharashtra/mumbai/chhatrapati-shivaji-terminus",
+   "https://whc.unesco.org/en/list/945/",
+   "https://www.lonelyplanet.com/destinations/india/mumbai-bombay",
+   "https://www.tripadvisor.co.uk/Attraction_Review-g304554-d20200520-Reviews-Mumbai_CST_Heritage_Tour-Mumbai_Maharashtra.html",
+   "https://hobletsonthego.com/where-weve-been/asia-2/india-2/maharashtra/chhatrapati-shivaji-maharaj-terminus/"
+  ]
+ },
+ {
+  "id": "b090",
+  "due": "2027-03-31T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b090.mp4",
+  "caption": "Apne project ki working drawings banwaani hain toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 17392,
+  "first": true,
+  "yt_title": "Drawing aur site alag nikli toh pehla sawaal kya bhejein?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.fhwa.dot.gov/majorprojects/pmp/pmp_zoo_ic_042514.pdf"
+  ]
+ },
+ {
+  "id": "d090",
+  "due": "2027-03-31T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d090.mp4",
+  "caption": "Tumhaare ghar mein jhaadu ka sabse lamba chakkar kahaan hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17103,
+  "first": true,
+  "yt_title": "Ghar bada hua ya jhaadu ka raasta? Sofa khiska ke dekho",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c090",
+  "due": "2027-03-31T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c090.mp4",
+  "caption": "Ghar ki kaunsi chhupi detail agle cut mein dekhein? Comment karo.",
+  "ai": true,
+  "thumb_ms": 17143,
+  "first": true,
+  "yt_title": "Chaukhat chamak rahi hai, phir ye mitti ki lakeer kaisi?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://edis.ifas.ufl.edu/publication/IN1277/pdf#page=9",
+   "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them",
+   "https://www.services.bis.gov.in/tmp/SR6313_3.pdf#page=1"
+  ]
+ },
+ {
+  "id": "b091",
+  "due": "2027-04-01T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b091.mp4",
+  "caption": "Tumhaare ghar mein baarish ki pehli boond kahaan tapakti hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 13608,
+  "first": true,
+  "yt_title": "Sirf chhat dekhkar bata sakte ho, Kerala hai ya Kashmir?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.asdma.gov.in/pdf/publication/undp/manual_hazard_resistant_construction_in_india.pdf#page=70",
+   "https://document.kerala.gov.in/Porteddata/extensionpdf/documents/10180/1b2d7ecb-d957-465a-9a2c-c3041fa63f38.pdf#page=13"
+  ]
+ },
+ {
+  "id": "d091",
+  "due": "2027-04-01T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d091.mp4",
+  "caption": "Tumne kabhi parchaai se waqt ka andaaza lagaaya hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2755,
+  "first": true,
+  "yt_title": "Jaipur ki is ghadi ki sui kaun chalaata hai? | Samrat Yantra",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://whc.unesco.org/uploads/activities/documents/activity-631-1.pdf#page=112",
+   "https://jantarmantar.org/learn/observatories/instruments/samrat/index.html"
+  ]
+ },
+ {
+  "id": "d092",
+  "due": "2027-04-02T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d092.mp4",
+  "caption": "Padosi ki chhat tak aisa raasta ho toh kya bhejoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 10601,
+  "first": true,
+  "yt_title": "Achaar ka dabba pados tak bhejne ke liye do chhatein jod dein?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "c092",
   "due": "2027-04-02T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c092.mp4",
@@ -4762,5 +4928,106 @@
   "yt_title": "Mehmaan ko washroom dikhaana hai, bedroom kyun khola?",
   "series": "Ghar Banwane Se Pehle",
   "sources": []
+ },
+ {
+  "id": "b093",
+  "due": "2027-04-03T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b093.mp4",
+  "caption": "Render mein tumhaara sabse zyada waqt kis kaam mein jaata hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 26312,
+  "first": true,
+  "yt_title": "Freelance render ka quote dost se copy kiya? Ek farq dekho",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://finance.rajasthan.gov.in/PDFDOCS/EAD/14616.pdf#page=34"
+  ]
+ },
+ {
+  "id": "d093",
+  "due": "2027-04-03T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d093.mp4",
+  "caption": "Lunch break mein tum kis jagah baithna pasand karte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 20512,
+  "first": true,
+  "yt_title": "Factory ki canteen kahaan rakhein? Tiffin se poochho",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.goa.gov.in/wp-content/uploads/2026/10/The-Goa-Factories-Rules-1985-updated-upto-18th-Amendment-English.pdf#page=136"
+  ]
+ },
+ {
+  "id": "c093",
+  "due": "2027-04-03T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c093.mp4",
+  "caption": "Raat ki baarish ka paani tumhaari gali se kahaan jaata hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 23903,
+  "first": true,
+  "yt_title": "Dholavira mein paani ki tijori kahaan thi? | Harappan city",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://whc.unesco.org/en/list/1645/",
+   "https://whc.unesco.org/document/184543#page=14",
+   "https://surfacesreporter.com/articles/102866/what-made-the-harappan-era-city-dholavira-gujarat-bag-the-unesco-world-heritage-site-tag",
+   "https://www.beyondyatra.com/assets/images/imgtg/gandhidham/nr/dholavira_gandhidham_gujarat_india.jpg"
+  ]
+ },
+ {
+  "id": "d094",
+  "due": "2027-04-04T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d094.mp4",
+  "caption": "Din 94/100\n\nTumhaare ghar mein subah ki roshni sabse pehle kahaan aati hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 9315,
+  "first": true,
+  "yt_title": "Khidki hataayi, Dadi ka akhbaar bhi gaayab? | Daylight",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://bsesc.energy.gov/energy-basics/natural-light-and-daylighting"
+  ]
+ },
+ {
+  "id": "c094",
+  "due": "2027-04-04T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c094.mp4",
+  "caption": "Chaabi milne par tum sabse pehle kya check karoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 12830,
+  "first": true,
+  "yt_title": "Naye ghar ki chaabi mili, par ye kundi lagi bhi hai?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.nhbc.co.uk/binaries/content/assets/nhbc/tech-guidance/gtynh-guide-to-your-new-home-2024.pdf#page=6"
+  ]
+ },
+ {
+  "id": "d095",
+  "due": "2027-04-05T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d095.mp4",
+  "caption": "Is chalti class mein tum kya jodoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 9883,
+  "first": true,
+  "yt_title": "School ki ghanti cycle par? | Ek chalti class ka model",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c095",
+  "due": "2027-04-05T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c095.mp4",
+  "caption": "Tumne apne shehar ka sabse anokha naksha kahaan dekha? Comment karo.",
+  "ai": true,
+  "thumb_ms": 5877,
+  "first": true,
+  "yt_title": "Chandigarh ka naksha tumhaare jooton ke neeche kaise aaya?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.christies.com/en/lot/lot-4928015",
+   "https://www.bada.org/object/le-corbusier-chandigarh-manhole-cover",
+   "https://indianexpress.com/article/cities/chandigarh/furniture-to-manhole-covers-how-rare-artefacts-found-their-way-out-of-chandigarh-8270407/"
+  ]
  }
 ]
