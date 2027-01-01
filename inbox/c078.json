@@ -1,0 +1,21 @@
+{
+ "id": "c078",
+ "series": "Shehar ke Raaz",
+ "due": "2027-03-19T21:00",
+ "yt_title": "Statue of Unity mein hawa ke liye do wazan kyun rakhe?",
+ "caption": "Tum kis aur structure ka working model dekhna chaahoge? Comment karo.",
+ "cover_ms": 11096,
+ "ai": true,
+ "screen_text": "Shehar ke Raaz Statue of Unity mein hawa ke liye do wazan kyun rakhe? Is chhote wazan ko pakad! Poora model hil raha hai. Baandh diya. Ab oopar ka nishaan dekh. Arre, ab toh aur zyaada hil raha hai! Donon model ko ek jaisa dhakka baar baar mil raha hai. Fark dekh. Jismein wazan alag hil sakta hai, uska oopar waala nishaan kam hil raha hai. Is chaal ke liye set kiya hai. Ise tuned mass damper kehte hain. Ye asli imaarat mein kahaan dekhoonga? Statue of Unity mein aise do damper hain. Hawa se gallery ka kampan kam karne ke liye.",
+ "transcript": "इस छोटे वज़न को पकड़! पूरा मॉडल हिल रहा है।\nबाँध दिया। अब ऊपर का निशान देख।\nअरे, अब तो और ज़्यादा हिल रहा है!\nदोनों मॉडल को एक जैसा धक्का बार बार मिल रहा है। फ़र्क़ देख।\nजिसमें वज़न अलग हिल सकता है, उसका ऊपर वाला निशान कम हिल रहा है।\nइस चाल के लिए सेट किया है। इसे ट्यून्ड मास डैम्पर कहते हैं।\nये असली इमारत में कहाँ देखूँगा?\nस्टैच्यू ऑफ़ यूनिटी में ऐसे दो डैम्पर हैं। हवा से गैलरी का कंपन कम करने के लिए।",
+ "sources": [
+  "https://www.arup.com/en-us/projects/statue-of-unity/",
+  "https://www.larsentoubro.com/media/37828/2018-10-31-lt-built-statue-of-unity-inaugurated-by-hon-pm-narendra-modi.pdf#page=2",
+  "https://www.mit.edu/course/2/2.70/Lecture%20Materials/Documents/Week%2003/PMD%20Topic%2011%20Damping.pdf#page=16",
+  "https://michaelgraves.com/project/the-statue-of-unity/"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
