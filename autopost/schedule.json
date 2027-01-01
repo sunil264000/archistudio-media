@@ -2026,6 +2026,18 @@
   ]
  },
  {
+  "id": "a024",
+  "due": "2027-01-24T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a024.mp4",
+  "caption": "Do kursiyon ka rukh badla, ek ladke ko kitaab ke liye uska kona mila. Tum kaunsi kursi par baithte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 25650,
+  "first": true,
+  "yt_title": "Chhe kursiyan, do padosi aur ek kitaab. Kis taraf baithein?",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd26",
   "due": "2027-01-24T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd26.mp4",
@@ -2685,6 +2697,18 @@
   "sources": []
  },
  {
+  "id": "b033",
+  "due": "2027-02-02T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b033.mp4",
+  "caption": "Drawing ke naye panne par ek gola tha. Usi ne sabko ek hi jagah dikha di. Tum site par location kaise confirm karte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19005,
+  "first": true,
+  "yt_title": "Site par pipe ki jagah poochhi toh sabki ungli alag taraf kyun gayi?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "day033",
   "due": "2027-02-02T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day033.mp4",
@@ -3114,6 +3138,20 @@
    "https://archistudio.pages.dev/free/",
    "https://chandigarh.gov.in/sites/default/files/documents/civild18-cdmp.pdf#page=28",
    "https://jsactr.mowr.gov.in/website/help-documents/English_Final_260125.pdf#page=14"
+  ]
+ },
+ {
+  "id": "d040",
+  "due": "2027-02-09T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d040.mp4",
+  "caption": "Is example mein pehle sirf class ke ghante alag kiye. Tum studio mein sabse zyada kis waqt baithte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19073,
+  "first": true,
+  "yt_title": "Weather chart mein classroom ki garmi ke liye kaunse ghante dekhein?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://bigladdersoftware.com/epx/docs/23-2/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html"
   ]
  },
  {
@@ -3810,6 +3848,18 @@
   ]
  },
  {
+  "id": "a052",
+  "due": "2027-02-21T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a052.mp4",
+  "caption": "Patte seedhe sir mein aa rahe the. Neeche insaan rakha toh shaakh ki unchai par nazar gayi. Tum model ke ped kis cheez se banaate ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11996,
+  "first": true,
+  "yt_title": "Architecture model mein ped ka scale kaise jaanchein? Ek cutout rakho",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "b052",
   "due": "2027-02-21T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b052.mp4",
@@ -3947,6 +3997,18 @@
   "sources": [
    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants"
   ]
+ },
+ {
+  "id": "d054",
+  "due": "2027-02-23T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d054.mp4",
+  "caption": "Bus se utarkar class tak bachche ka raasta dekha. Tumhari jury ka kaunsa sawaal yaad reh gaya? Comment karo.",
+  "ai": true,
+  "thumb_ms": 19400,
+  "first": true,
+  "yt_title": "Jury ne poochha school ka gate yahin kyun hai. Jawaab sketch mein tha",
+  "series": "Naksha Zinda",
+  "sources": []
  },
  {
   "id": "day054",
@@ -4367,6 +4429,18 @@
   "first": true,
   "yt_title": "Cove light mein strip dikh rahi hai? Kursi se nazar ki line dekho",
   "series": "Seekho",
+  "sources": []
+ },
+ {
+  "id": "b061",
+  "due": "2027-03-02T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b061.mp4",
+  "caption": "Is kahani mein TV badla, sofa badla. “Pair neeche rakho” aaj bhi wahi hai. Apne ghar ki ek aisi line comment karo.",
+  "ai": true,
+  "thumb_ms": 17842,
+  "first": true,
+  "yt_title": "Nani ke TV ka cover gaya, lekin Maa ki ek line reh gayi",
+  "series": "Ghar aur Kaam",
   "sources": []
  },
  {
@@ -6248,6 +6322,18 @@
   ]
  },
  {
+  "id": "day091",
+  "due": "2027-04-01T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day091.mp4",
+  "caption": "Din 91/100\n\nCamera apni jagah raha. Zyada deewar dikhne lagi, farsh par wahi chaar khaane rahe. Photo ke saath tum kaunsi drawing maangoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2245,
+  "first": true,
+  "yt_title": "Interior photo mein kamra bada dikha. Lens badla ya farsh?",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c091",
   "due": "2027-04-01T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c091.mp4",
@@ -6288,6 +6374,18 @@
   "first": true,
   "yt_title": "Achaar ka dabba pados tak bhejne ke liye do chhatein jod dein?",
   "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "day092",
+  "due": "2027-04-02T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day092.mp4",
+  "caption": "Din 92/100\n\nChandigarh se prerit is kalpanik block mein gate ki jagah badli. Apni gali se tum kahaan tak seedha raasta chahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1687,
+  "first": true,
+  "yt_title": "Park saamne hai, phir bhi itna lamba chakkar? Gali ka ek naya sketch",
+  "series": "100 din ka challenge",
   "sources": []
  },
  {
@@ -6346,6 +6444,18 @@
   ]
  },
  {
+  "id": "day093",
+  "due": "2027-04-03T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day093.mp4",
+  "caption": "Din 93/100\n\nRender mein dhoop dikhi, lekin uski wajah chhoti si drawing mein kho gayi. Tum apni sheet par kaunsa sketch bada rakhoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11902,
+  "first": true,
+  "yt_title": "Architecture jury sheet par aangan pehle kaise dikhega?",
+  "series": "100 din ka challenge",
+  "sources": []
+ },
+ {
   "id": "c093",
   "due": "2027-04-03T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c093.mp4",
@@ -6361,6 +6471,30 @@
    "https://surfacesreporter.com/articles/102866/what-made-the-harappan-era-city-dholavira-gujarat-bag-the-unesco-world-heritage-site-tag",
    "https://www.beyondyatra.com/assets/images/imgtg/gandhidham/nr/dholavira_gandhidham_gujarat_india.jpg"
   ]
+ },
+ {
+  "id": "a094",
+  "due": "2027-04-04T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a094.mp4",
+  "caption": "Ek hi building ke kone par khidki ka rukh badal gaya. Tum corner room loge ya seedha sea view? Comment karo.",
+  "ai": true,
+  "thumb_ms": 6210,
+  "first": true,
+  "yt_title": "Hotel ke har kamre se samandar dikhega? Kone ki khidki se dekho",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
+  "id": "b094",
+  "due": "2027-04-04T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b094.mp4",
+  "caption": "Is model mein toh pahunchi. Maa phir bhi uthaane aayengi. Apne bedroom ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 647,
+  "first": true,
+  "yt_title": "Bed ghumaaya toh subah ki dhoop takiye tak pahunchi?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "d094",
@@ -6391,6 +6525,18 @@
   ]
  },
  {
+  "id": "a095",
+  "due": "2027-04-05T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a095.mp4",
+  "caption": "Guda, chhilka, patta aur daali. Har rang ko kamre mein ek jagah mili. Tum apne ghar ke rang kis cheez se chunte? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1324,
+  "first": true,
+  "yt_title": "Interior colour palette ek aam se? Chhilke se cushion tak",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "b095",
   "due": "2027-04-05T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b095.mp4",
@@ -6414,6 +6560,18 @@
   "first": true,
   "yt_title": "School ki ghanti cycle par? | Ek chalti class ka model",
   "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "day095",
+  "due": "2027-04-05T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day095.mp4",
+  "caption": "Din 95/100\n\nPed ki jagah gola tha. File kholte hi pata chala ki preview nikla hai. Apne studio ka aakhri export check comment karo.",
+  "ai": true,
+  "thumb_ms": 632,
+  "first": true,
+  "yt_title": "Render bhejne se pehle khidki dekhi? Preview aur final ka ek test",
+  "series": "100 din ka challenge",
   "sources": []
  },
  {
@@ -6472,6 +6630,18 @@
   "first": true,
   "yt_title": "Papa ki purani photo se kamre ka rang kaise chuna?",
   "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "day096",
+  "due": "2027-04-06T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day096.mp4",
+  "caption": "Din 96/100\n\nGaane aur padhne ka waqt ek hi tha. Kamron ki ginti se pehle dono ki subah suni. Apne routine ke hisaab se ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 11211,
+  "first": true,
+  "yt_title": "Ghar ke brief mein bedroom aur kitchen the. Riyaaz kahaan karein?",
+  "series": "100 din ka challenge",
   "sources": []
  },
  {
