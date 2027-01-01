@@ -2485,6 +2485,33 @@
   ]
  },
  {
+  "id": "b032",
+  "due": "2027-02-01T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b032.mp4",
+  "caption": "Practice brief. Khidki ki jagah wahi rakhi. Neeche ka khilona box nikla, padhne ki jagah badhi aur aakhir mein wahi kona kaam aaya.\n\nApne ghar ka layout banwane ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 1285,
+  "first": true,
+  "yt_title": "Bachpan ki mez par job interview | Badalta hua bedroom",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d032",
+  "due": "2027-02-01T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d032.mp4",
+  "caption": "Ek kalpanik ghar mein seedhi tak pahunchne se pehle drawing room dikh raha tha. Humne entry ka mod badla. Meter ke liye local bijli company aur plan ke liye local authority se check karein.\n\nApna layout banwane ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 6920,
+  "first": true,
+  "yt_title": "Ek gate, do ghar | Darwaaza khula toh kiski chai dikhi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://chandigarh.gov.in/sites/default/files/up2023/eng23-der16062023.pdf#page=187",
+   "https://www.chandigarhpower.com/contact-us"
+  ]
+ },
+ {
   "id": "day032",
   "due": "2027-02-01T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day032.mp4",
@@ -2503,6 +2530,20 @@
   ]
  },
  {
+  "id": "c032",
+  "due": "2027-02-01T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c032.mp4",
+  "caption": "Concept model. Gaadi ke liye Alto K10 brochure ke body dimensions liye hain. Turning radius se akela parking fit decide nahi hota. Structure ka faisla structural engineer ke saath hoga.\n\nApne plot ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 1480,
+  "first": true,
+  "yt_title": "Bonnet par column? Parking aur upar ka plan saath dekho",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.marutisuzuki.com/content/dam/msil/arena/in/en/assets/cars/alto-k10/documents/AltoK10-KV-Brochure.pdf#page=5"
+  ]
+ },
+ {
   "id": "day033",
   "due": "2027-02-02T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day033.mp4",
@@ -2518,6 +2559,50 @@
   ]
  },
  {
+  "id": "c033",
+  "due": "2027-02-02T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c033.mp4",
+  "caption": "Jaisalmer Fort par World Monuments Fund ki study mein seepage aur kuch band nikaas ka zikr hai. Report samajhne ke liye humne ye section banaya hai. Aaj ke har hisse ki condition alag se jaanchni hogi.\n\nTum apne shehar ki kis purani imaarat ka section dekhna chahoge? Comment mein naam likho.",
+  "ai": true,
+  "thumb_ms": 4100,
+  "first": true,
+  "yt_title": "Jaisalmer ke sunehre kile mein paani kahaan gaya?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.wmf.org/sites/default/files/article/pdfs/Jaisalmer_Fort_Third_Technical_Mission_Identification_of_a_Pilot_Project.pdf",
+   "https://www.tourism.rajasthan.gov.in/jaisalmer.html"
+  ]
+ },
+ {
+  "id": "b034",
+  "due": "2027-02-03T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b034.mp4",
+  "caption": "Practice brief mein khaane ki mez rasoi ke paas thi. Beech ki partition ka sketch badla toh roti seedhi mez tak pahunchi. Rasoi se dining tak ka raasta apne plan mein check karwana hai? SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 12700,
+  "first": true,
+  "yt_title": "Ek lakeer ki fees? Garam roti ka poora raasta dekho",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d034",
+  "due": "2027-02-03T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d034.mp4",
+  "caption": "Is model mein Maa ne apni chair ka mod, basin tak pahunch aur bahar ka switch khud test kiya. Asli layout user, chair aur local access requirements ke saath check hota hai. Ghar ka layout wheelchair istemaal karne wale ke saath plan karne ke liye SHURU comment karein.\n\nSketch reference • MoHUA Harmonised Guidelines 2021, Chapter 2.",
+  "ai": true,
+  "thumb_ms": 8270,
+  "first": true,
+  "yt_title": "Darwaaza paar ho gaya. Wheelchair ab kaise mudegi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://depwd.gov.in/en/document/harmonised-guidelines-and-space-standard-for-universal-accessibility-in-india-2021/",
+   "https://scpwd.telangana.gov.in/documents/Acts_legislations_rules_regulations/Harmonised%20guidelines%20%26%20standards%20for%20universal%20accessibility%20in%20India%202021%20by%20Ministry%20of%20Housing%20and%20Urban%20Affairs.pdf#page=94",
+   "https://egazette.gov.in/WriteReadData/2023/247921.pdf#page=16",
+   "https://divyangjan.depwd.gov.in/upload/uploadfiles/2262.pdf"
+  ]
+ },
+ {
   "id": "day034",
   "due": "2027-02-03T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day034.mp4",
@@ -2530,6 +2615,569 @@
   "sources": [
    "https://www.yourhome.gov.au/buy-build-renovate/design-house",
    "https://coa.gov.in/contprintcont.php?lang=1&level=2&lid=82&sublinkid=295"
+  ]
+ },
+ {
+  "id": "c034",
+  "due": "2027-02-03T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c034.mp4",
+  "caption": "Geeli bori nami banaye rakhne ka ek tareeka hai. Mix, mausam aur site ke hisaab se curing ka tareeka aur waqt apne engineer se confirm karein. Site par kaam shuru hone se pehle ghar ki working drawings chahiye? Comment mein SHURU likhein.\n\nReferences • ACI curing FAQs 789, 793 aur TN Rural Development building manual 4.2.10.",
+  "ai": true,
+  "thumb_ms": 11400,
+  "first": true,
+  "yt_title": "Chhat par geeli bori kyun? Concrete curing ka science",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.concrete.org/frequentlyaskedquestions/faqid/793.aspx",
+   "https://www.concrete.org/frequentlyaskedquestions/faqid/789.aspx",
+   "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/04127/04127.pdf#page=29",
+   "https://tnrd.tn.gov.in/buildings_design/Buildings.pdf#page=102"
+  ]
+ },
+ {
+  "id": "b035",
+  "due": "2027-02-04T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b035.mp4",
+  "caption": "Adalaj ki vav mein neeche roshni aati hai, lekin kai seedhiyan chhaanv mein rehti hain. Tumhare ghar mein aisi jagah kahaan hai? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 790,
+  "first": true,
+  "yt_title": "Dhoop seedhiyon se gayab kaise hui? Adalaj ki baoli",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://gujarattourism.com/central-zone/gandhinagar/adalaj-ni-vav.html",
+   "https://www.gujarattourism.com/content/dam/gujrattourism/images/ebroucher/50GoldenDestinationofGujarat.pdf"
+  ]
+ },
+ {
+  "id": "d035",
+  "due": "2027-02-04T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d035.mp4",
+  "caption": "BaLA se inspired school ka paper model. Guzarne ki patti khaali hai. Saath ki jagah mein farsh se maths seekh rahe hain. Tum isi farsh par kya sikhaoge? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 23200,
+  "first": true,
+  "yt_title": "School ki maths class baramde mein kaise aa gayi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://ssa.uk.gov.in/files/pdf/80_BALA.pdf",
+   "https://cdnbbsr.s3waas.gov.in/s3kv031300f598bc4b434733f9be7ca888/uploads/2024/10/20241013100.pdf"
+  ]
+ },
+ {
+  "id": "c035",
+  "due": "2027-02-04T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c035.mp4",
+  "caption": "Srinagar ke gharon se inspired model. Dhajji mein lakdi aur bharai saath kaam karte hain. Sirf photo se kisi imaarat ki safety tay nahi hoti. Agli baar kis shehar ki banawat dekhein? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 7310,
+  "first": true,
+  "yt_title": "Kashmir ki Dhajji Deewari mein lakdi ke khaane kyun?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://world-housing.net/report-146-dhajji-dewari/",
+   "https://world-housing.net/wp-content/uploads/WHEReports/wh100164.pdf#page=3"
+  ]
+ },
+ {
+  "id": "a036",
+  "due": "2027-02-05T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a036.mp4",
+  "caption": "Is practice plan mein shelf ke upar se guzarta dhaaga chhota hai. Chalne wali line ko seedha karke dekho. Tum apne studio mein kahan se ghoomoge? Comment mein batao.\n\nIllustration only. Local fire requirements project ke hisaab se verify karayein.",
+  "ai": true,
+  "thumb_ms": 13700,
+  "first": true,
+  "yt_title": "Exit kitna door hai? Scale chhodo, dhaaga bichhao",
+  "series": "Seekho",
+  "sources": [
+   "https://www.london-fire.gov.uk/media/zx5p4zkv/fire-safety-risk-assessment-guide-from-hm-government.pdf#page=71",
+   "https://archistudio.pages.dev/free/"
+  ]
+ },
+ {
+  "id": "d036",
+  "due": "2027-02-05T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d036.mp4",
+  "caption": "Ek kalpanik chai delivery aur flyover ke neeche milne ka ek naya pata. Inspiration Mumbai ka One Green Mile. Apne shehar mein aisi jagah ko kya naam doge? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 23300,
+  "first": true,
+  "yt_title": "Flyover ke neeche milna hai. Par kis pillar par?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://mvrdv.com/media/uploads/MVRDV_Portfolio_General_LQ%281%29.pdf#page=93"
+  ]
+ },
+ {
+  "id": "c036",
+  "due": "2027-02-05T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c036.mp4",
+  "caption": "Ghar mein jo log roz kaam karte hain, unke saath model par alag kaam try kiye. Apni rasoi ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 12910,
+  "first": true,
+  "yt_title": "Kitchen ki height kiski kohni se tay karoge?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.ccohs.ca/oshanswers/ergonomics/standing/standing_basic.html"
+  ]
+ },
+ {
+  "id": "a037",
+  "due": "2027-02-06T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a037.mp4",
+  "caption": "Is model mein paani bajri ke neeche se guzarta hai. Sirf dekh kar paani ki safety pata nahi chalti. Ye peene ka paani nahi hai. Agla section kis cheez ka kholein? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 12600,
+  "first": true,
+  "yt_title": "Baagiche mein paani gayab? Reed bed ka section dekho",
+  "series": "Seekho",
+  "sources": [
+   "https://swachhbharatmission.ddws.gov.in/sites/default/files/Guidelines/SBMG%20Phase-II%20Operational%20Guidelines.pdf#page=97",
+   "https://archistudio.pages.dev/free/",
+   "https://www.swachhbharatmission.ddws.gov.in/sites/default/files/Technical-Notes/Greywater_Management_Manual_English.pdf#page=76",
+   "https://www.epa.gov/system/files/documents/2021-08/compendium-august-2021.pdf#page=25",
+   "https://www.cdc.gov/drinking-water/prevention/about-choosing-home-water-filters.html"
+  ]
+ },
+ {
+  "id": "c037",
+  "due": "2027-02-06T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c037.mp4",
+  "caption": "Jaipur mein chaukri ek ilaaka hai, chaupar sadkon par khulne wali jagah. Yeh purane shehar ki samjhaane wali drawing hai. Tumhare shehar mein aise chowk ko kya bulate hain? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 12500,
+  "first": true,
+  "yt_title": "Jaipur ke nau hisse ek barabar kyun nahi dikhte?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/Heritage_Walk_Mail.pdf#page=6",
+   "https://whc.unesco.org/document/168584",
+   "https://whc.unesco.org/en/list/1605"
+  ]
+ },
+ {
+  "id": "a038",
+  "due": "2027-02-07T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a038.mp4",
+  "caption": "Bolt dikhta hai. Grout ki patli parat mushkil se dikhti hai. Is model mein hum sirf seedhe dabaav ka raasta dekh rahe hain. Asli joint ka design structural engineer karein. Tum section kaat kar pehle kya dekhte, plate ya grout? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 13600,
+  "first": true,
+  "yt_title": "Steel column ka bojh bolts lete hain ya base plate?",
+  "series": "Seekho",
+  "sources": [
+   "https://steelconstruction.info/topics/design/simple-connections/",
+   "https://www.aisc.org/globalassets/modern-steel/steelwise/062010_june10_steelwise_web.pdf#page=2",
+   "https://steelconstruction.info/topics/design/moment-resisting-connections",
+   "https://www.steelconstruction.info/images/8/86/SCI_P365.pdf#page=78"
+  ]
+ },
+ {
+  "id": "d038",
+  "due": "2027-02-07T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d038.mp4",
+  "caption": "Din 38/100\n\nEk model mein seedhi dhoop ka test. Pashchim aur uttar ki khidki par sirf seedhi kiran ka hisaab hai. AC ka bill alag sawaal hai. Apni khidki ki planning ke liye SHURU comment karein.\n\nModel inputs • 1 m² vertical glass, direct normal irradiance 800 W/m², sun elevation 30°, azimuth 240°. No site or annual prediction.",
+  "ai": true,
+  "thumb_ms": 24800,
+  "first": true,
+  "yt_title": "Khidki par 600 watt? Kya ye AC ka bijli bill hai?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.irradiance.aoi_projection.html",
+   "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.irradiance.poa_components.html",
+   "https://www.energy.gov/articles/energy-101-daylighting"
+  ]
+ },
+ {
+  "id": "c038",
+  "due": "2027-02-07T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c038.mp4",
+  "caption": "Dono baar gate 12 ft ka hai. Doosri baar humne gate thoda andar liya, taaki mudte waqt gaadi ko jagah mile. Ye isi model ka test hai. Apni gali se parking tak ka turn plan karwana hai toh SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 7250,
+  "first": true,
+  "yt_title": "12 ft gate ka asli test peeche waala pahiya kyun hai?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors",
+   "https://www.fhwa.dot.gov/policy/otps/truck/wusr/chap06.cfm"
+  ]
+ },
+ {
+  "id": "d039",
+  "due": "2027-02-08T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d039.mp4",
+  "caption": "Do chhatriyon ke model mein dhoop aur hawa ka raasta alag alag dekha. Tumhari mandi mein sabse zaroori badlaav kya hai? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 22800,
+  "first": true,
+  "yt_title": "Mandi mein chhaanv mil gayi. Hawa ka raasta kahaan hai?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.fao.org/fileadmin/templates/ags/docs/MUFN/DOCUMENTS/dt4300e/food_for_cities_guide.pdf#page=33",
+   "https://www.fao.org/4/v8390e/v8390e08.htm",
+   "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
+   "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=223"
+  ]
+ },
+ {
+  "id": "c039",
+  "due": "2027-02-08T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c039.mp4",
+  "caption": "Mumbai, Kanchanjunga Apartments. Charles Correa ke design mein double-height terrace garden ko section mein dekho. Aise aangan mein tum kya lagaoge? Comment mein batao.\n\nDesign reference • Charles Correa Foundation",
+  "ai": true,
+  "thumb_ms": 10200,
+  "first": true,
+  "yt_title": "Mumbai ke is tower ke kone khaali kyun hain?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://charlescorreafoundation.org/2022/03/13/kanchanjunga/"
+  ]
+ },
+ {
+  "id": "a040",
+  "due": "2027-02-09T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a040.mp4",
+  "caption": "Chandigarh ka purana ausat, round karke 1,100 mm. 100 m² ki chhat par saal bhar mein lagbhag 1,10,000 litre baarish. Misaal mein 80% mile toh kareeb 88,000 litre. Ye tank ka size nahi hai. Tumhari chhat ka area kitna hai? Comment mein likho.\n\nHisaab • Chandigarh CDMP §3.3 aur Jal Shakti ki rainwater harvesting guide.",
+  "ai": true,
+  "thumb_ms": 5100,
+  "first": true,
+  "yt_title": "Chandigarh ki 100 m² chhat par kitni baarish girti hai? Saal ka ausat",
+  "series": "Seekho",
+  "sources": [
+   "https://archistudio.pages.dev/free/",
+   "https://chandigarh.gov.in/sites/default/files/documents/civild18-cdmp.pdf#page=28",
+   "https://jsactr.mowr.gov.in/website/help-documents/English_Final_260125.pdf#page=14"
+  ]
+ },
+ {
+  "id": "c040",
+  "due": "2027-02-09T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c040.mp4",
+  "caption": "Ek kalpanik misaal. Photo mein ek palla dikha. Poori almari dekhi toh doosra laga hi nahi tha. Humne tay kiya ki agli kisht se pehle dono palle khol kar dekhenge. Apne ghar ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 11200,
+  "first": true,
+  "yt_title": "Thekedar ne aadha advance maanga. Almari ki photo ka raaz",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam",
+   "https://cpwd.gov.in/Publication/worksmanual2014.PDF#page=95"
+  ]
+ },
+ {
+  "id": "b041",
+  "due": "2027-02-10T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b041.mp4",
+  "caption": "Ek hi bathroom ka demo. Tile ke sample ke saath pipe, fitting aur wiring ka scope bhi dekho. Ghar ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 1500,
+  "first": true,
+  "yt_title": "Ghar ka budget ban gaya? Is cake mein nal khol kar dekho",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.cpwd.gov.in/newsitem/latestnewspdf/PlinthAreaRates.pdf",
+   "https://cpwd.gov.in/newsitem/instructionvaluation2006.pdf#page=20"
+  ]
+ },
+ {
+  "id": "d041",
+  "due": "2027-02-10T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d041.mp4",
+  "caption": "Chandigarh ke 2017 plotted housing rules ka ek purana example, hamare model mein. Beam ke neeche ka naap aur chhat ka naap alag hai. Aaj ke project par current local rules check karna zaroori hai. Agar tum is section par ek hi naap gherte, kaunsa hota? Comment mein likho.",
+  "ai": true,
+  "thumb_ms": 17600,
+  "first": true,
+  "yt_title": "Wahi farsh, phir kamra chhota kyun laga? Chhat ka section",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://chandigarh.gov.in/sites/default/files/documents/fin2017-not6997.pdf",
+   "https://chandigarh.gov.in/sites/default/files/documents/finnot20-9664.pdf"
+  ]
+ },
+ {
+  "id": "c041",
+  "due": "2027-02-10T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c041.mp4",
+  "caption": "ASI ke mutabik 80 ton waali slab shikhar ke neeche hai. Lakdi ki chadhaai ek lok katha hai. Baaki model bhi sambhaavnayein hain. Tum kis model ko pehle parakhoge? Comment mein batao.\n\nPadhai • ASI, IGNCA archive aur ISGHS 2019.",
+  "ai": true,
+  "thumb_ms": 4700,
+  "first": true,
+  "yt_title": "Thanjavur mein 80 ton ki slab itni upar kaise pahunchi?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://asi.nic.in/pages/WorldHeritageCholaTemples",
+   "https://whc.unesco.org/en/list/250/",
+   "https://thanjavur.nic.in/gallery/big-brihadisvara-temple-thanjavur/",
+   "https://ignca.gov.in/Asi_data/73821.pdf#page=162",
+   "https://www.researchgate.net/publication/336639953_STABILITY_ANALYSIS_OF_POSSIBLE_EMBANKMENT_CONSTRUCTION_FOR_PLACEMENT_OF_GRANITE_CAPSTONE_ON_BRIHADEESHWARA_TEMPLE_TANJAVUR",
+   "https://civil.iitm.ac.in/admin/civilcont/Anupadma%20Ramachandran.pdf#page=205"
+  ]
+ },
+ {
+  "id": "d042",
+  "due": "2027-02-11T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d042.mp4",
+  "caption": "Vijayapura ki Whispering Gallery mein awaaz ka ek mumkin raasta. Is natak mein kaunsi baat Junior ko dheere bhi nahi bolni chahiye thi? Comment mein batao.\n\nSource • On Whispering Galleries, C V Raman.",
+  "ai": true,
+  "thumb_ms": 730,
+  "first": true,
+  "yt_title": "Gol Gumbaz mein itni door se phusphusahat kaise suni?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://dspace.rri.res.in/server/api/core/bitstreams/edc9cab1-95f2-43cb-b264-6e1743f9b6a5/content",
+   "https://www.incredibleindia.gov.in/en/karnataka/vijayapura/gol-gumbaz",
+   "https://ignca.gov.in/Asi_data/22591.pdf#page=42"
+  ]
+ },
+ {
+  "id": "c042",
+  "due": "2027-02-11T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c042.mp4",
+  "caption": "Kapurthala ki Basant se inspired ek light test. Dupatta hata, deewar ka peela bhi gaya. Tumhare ghar ka kaunsa rang shaam ko sabse zyada badalta hai? Comment mein uska naam likho.\n\nKapurthala District • Culture and Heritage. Light study • UW–Madison.",
+  "ai": true,
+  "thumb_ms": 1250,
+  "first": true,
+  "yt_title": "Basant ka peela dupatta aur ek hi paint ke do rang",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://kapurthala.gov.in/culture-heritage/",
+   "https://hindi.icfre.gov.in/institute_update_file/inst_update761.pdf#page=20",
+   "https://kapurthala.gov.in/tourist-place/name-of-tourist-place-to-visit/",
+   "https://www.incredibleindia.gov.in/en/punjab/kapurthala",
+   "https://www.physics.wisc.edu/ingersollmuseum/exhibits/opticscolor/colorofobject/"
+  ]
+ },
+ {
+  "id": "d043",
+  "due": "2027-02-12T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d043.mp4",
+  "caption": "Seoul ka Cheonggyecheon. Purane plan se sadak ke neeche ki dhaara tak, phir khule kinaare tak. Tumhare shehar mein kaunsi jagah ka purana naksha kholun? Comment mein batao.\n\nSeoul Museum of History • Seoul Metropolitan Government",
+  "ai": true,
+  "thumb_ms": 670,
+  "first": true,
+  "yt_title": "Seoul ki sadak ke neeche kaunsi dhaara chhupi thi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://museum.seoul.go.kr/archive/archiveNew/NR_archiveView.do?ctgryId=CTGRY788&fileId=H-TRNS-67563-788&fileSn=300&type=C&upperNodeId=CTGRY788",
+   "https://seoulsolution.kr/sites/default/files/gettoknowus/Role%20of%20Governance%20in%20Urban%20Transformation%20of%20Seoul_Chang%20Yi_2017-BR-04.pdf#page=12",
+   "https://english.seoul.go.kr/service/amusement/stream/1-cheonggyecheon/"
+  ]
+ },
+ {
+  "id": "c043",
+  "due": "2027-02-12T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c043.mp4",
+  "caption": "Is practice plan mein pooja ka kona parivaar ne chuna. Hawa ka teer sirf ek mumkin raasta hai. Apne ghar ka layout banwana hai toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 21100,
+  "first": true,
+  "yt_title": "Vastu ka kona bhi rahe, khidki bhi khule. Kaise?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://bsesc.energy.gov/energy-basics/natural-ventilation-and-cooling",
+   "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf#page=223",
+   "https://bsesc.energy.gov/energy-basics/natural-light-and-daylighting"
+  ]
+ },
+ {
+  "id": "d044",
+  "due": "2027-02-13T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d044.mp4",
+  "caption": "Maa ko drawing room ke saare chutkule sunne the. Is model mein chai ke liye khisakti khidki hai aur tadke ke liye baahar hawa nikaalne wali chimney. Apni rasoi plan karwane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 4400,
+  "first": true,
+  "yt_title": "Open kitchen ya band? Maa ki chai ne teesra plan banaya",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.epa.gov/indoor-air-quality-iaq/strategies-improving-indoor-air-quality-while-cooking-infographic",
+   "https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm"
+  ]
+ },
+ {
+  "id": "c044",
+  "due": "2027-02-13T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c044.mp4",
+  "caption": "Howrah Bridge ke purane steel jod ka simplified section. Garam rivet thanda hote waqt plates ko kaise jakadta hai? Agla kaunsa pul kholkar dekhein, comment mein batao.\n\nSource • PIB aur Bridge Inspector’s Reference Manual.",
+  "ai": true,
+  "thumb_ms": 14200,
+  "first": true,
+  "yt_title": "Howrah Bridge ke is jod mein nut kahaan gaya? Rivet ka raaz",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1599170&lang=2&reg=48",
+   "https://asiaticsociety.culture.gov.in/sites/default/files/2026-01/Bulletin%20September%202025_compressed.pdf#page=10",
+   "https://howrah.gov.in/tourist-place/howrah-bridge/",
+   "https://www.dot.state.mn.us/bridge/pdf/insp/birm/birmchapt3-basicbridgeterminology.pdf#page=22"
+  ]
+ },
+ {
+  "id": "d045",
+  "due": "2027-02-14T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d045.mp4",
+  "caption": "Din 45/100\n\nAranya Low Cost Housing, Indore. Ek ghar ko waqt ke saath badhte dekho. Ye hamari website ka Aranya House nahi hai. Tum apne ghar mein sabse pehle kya jodte? Comment mein batao.\n\nSource • McGill Minimum Cost Housing Group.",
+  "ai": true,
+  "thumb_ms": 25400,
+  "first": true,
+  "yt_title": "Indore ke Aranya mein ek ghar kitni baar bana?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.mcgill.ca/mchg/projects/post-occupancy-study-aranya-housing-project",
+   "https://www.pritzkerprize.com/sites/default/files/inline-files/2018PritzkerPrize_ImageBook.pdf#page=46"
+  ]
+ },
+ {
+  "id": "c045",
+  "due": "2027-02-14T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c045.mp4",
+  "caption": "Neha aur Ravi ki kalpanik kahani. Camera ki privacy aur awaaz ki privacy ko alag check kiya. Ghar mein work corner plan karna hai toh SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 1550,
+  "first": true,
+  "yt_title": "Ek desk, do video calls. Valentine ka ghar se kaam test",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.gsa.gov/system/files/GSA_Sound_Matters_%28Dec_2011%29_508.pdf#page=34"
+  ]
+ },
+ {
+  "id": "d046",
+  "due": "2027-02-15T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d046.mp4",
+  "caption": "Hospital ke is model mein lab ka board aur ek ped saath dikhte hain. Tum raasta samjhate waqt kis nishaani ka naam lete ho? Ek naam comment karo.",
+  "ai": true,
+  "thumb_ms": 15700,
+  "first": true,
+  "yt_title": "Hospital mein phir wahi mod? Maa ko ek ped se raasta mila",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/148500/Wayfinding.pdf#page=64",
+   "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/01-SDH_DH_IPHS_Guidelines-2022.pdf#page=48"
+  ]
+ },
+ {
+  "id": "c046",
+  "due": "2027-02-15T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c046.mp4",
+  "caption": "Is sketch mein 3 ft sirf Didi ka andaaza hai. Khidki se aasman dikhna aur plot par kitni jagah chhodni hai, dono alag sawaal hain. Setback ke liye plot ke local rules dekhne honge. Apne plot ki planning ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 2900,
+  "first": true,
+  "yt_title": "Setback kitna chhodein? Khidki se aasman ka ek test",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://bsesc.energy.gov/energy-basics/natural-light-and-daylighting",
+   "https://www.chandigarh.gov.in/sites/default/files/documents/fin2017-not6997.pdf#page=12"
+  ]
+ },
+ {
+  "id": "a047",
+  "due": "2027-02-16T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a047.mp4",
+  "caption": "Is model mein steel ke do frames ek hi hall ko paar karte hain. Agli studio jury mein tum pehle kaunsa section dikhaoge? Apni wajah comment karo.",
+  "ai": true,
+  "thumb_ms": 22500,
+  "first": true,
+  "yt_title": "Badminton hall mein 20 metre ka span. AC ki duct kahaan?",
+  "series": "Seekho",
+  "sources": [
+   "https://steelconstruction.info/upload/Wiki-Files/c/c5/SCI_P167.pdf#page=11",
+   "https://steelconstruction.info/upload/Wiki-Files/b/b6/NSC_Technical_Digest_2017.pdf#page=8",
+   "https://steelconstruction.info/topics/design/trusses/"
+  ]
+ },
+ {
+  "id": "c047",
+  "due": "2027-02-16T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c047.mp4",
+  "caption": "Shekhawati ki ek deewar, do safar. Aaj uske neeche teesri patti banti toh tum apne shehar ki kaunsi sawaari paint karte? Comment mein batao.",
+  "ai": true,
+  "thumb_ms": 13100,
+  "first": true,
+  "yt_title": "Nawalgarh ki Podar Haveli mein train ke upar Gangaur?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://podarhavelimuseum.org/visit-2/",
+   "https://youngintach.org/files/architectural_monuments29.pdf#page=1",
+   "https://sudhagee.com/2015/06/17/the-painted-towns-of-shekhawati-1-nawalgarh/",
+   "https://ficci.in/public/storage/publications/indian-bussiness.pdf#page=146"
+  ]
+ },
+ {
+  "id": "b048",
+  "due": "2027-02-17T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b048.mp4",
+  "caption": "Is demo mein darwaaze par khade doodh waale ko seedha bistar dikh raha tha. Parda pasand tha, par humne pehle plan badla. Apne ghar ka layout banwane ke liye SHURU comment karo.",
+  "ai": true,
+  "thumb_ms": 9230,
+  "first": true,
+  "yt_title": "Ghar ka plan pehle ya parda? Maa ka darwaaze wala test",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "d048",
+  "due": "2027-02-17T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d048.mp4",
+  "caption": "Camera neeche aaya toh sofa poori tasveer chhupa gaya. Apne ghar mein neeche baithkar dekho, kya gaayab hua? Ek cheez comment karo.",
+  "ai": true,
+  "thumb_ms": 730,
+  "first": true,
+  "yt_title": "Ghar mein haathi gaayab! Bachche ki nazar se ek design test",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://vanleerfoundation.org/urban95/"
+  ]
+ },
+ {
+  "id": "c048",
+  "due": "2027-02-17T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c048.mp4",
+  "caption": "Geeli chaadar ka safar chhota hua jab dhulai aur sukhane ki jagah paas aayi. Is example mein khuli balcony par baarish aati hai. Machine ki jagah apne model ki manual aur installer se check karein. Utility plan karwani hai toh SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 5900,
+  "first": true,
+  "yt_title": "Washing machine balcony mein? Pehle geeli chaadar ka raasta",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.lg.com/in/support/product-support/troubleshoot/help-library/cs-CT52006627-20155028330322/",
+   "https://www.lg.com/ae/home-appliances/installation-guide/washing-machine/",
+   "https://www.lg.com/content/dam/channel/wcms/au/support/products/documents/WD-1238C.pdf#page=3"
+  ]
+ },
+ {
+  "id": "d049",
+  "due": "2027-02-18T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d049.mp4",
+  "caption": "Yeh ek kalpanik bus stop ka model hai. Tumhare shehar mein kis jagah paidal logon ko sabse lamba chakkar lagta hai? Jagah ka naam comment karo.",
+  "ai": true,
+  "thumb_ms": 10300,
+  "first": true,
+  "yt_title": "Bus saamne, crossing door. Footpath par ye line kisne banaayi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/pedestrian-crossings/",
+   "https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/pedestrian-toolbox/"
+  ]
+ },
+ {
+  "id": "c049",
+  "due": "2027-02-18T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c049.mp4",
+  "caption": "Chenab ki patri aur Eiffel ki choti ko ek hi base se naapne ka sketch. Agli baar kaun si do jagah ek scale par dekhni hain? Naam comment karo.",
+  "ai": true,
+  "thumb_ms": 16000,
+  "first": true,
+  "yt_title": "Chenab Rail Bridge aur Eiffel Tower ko ek scale par dekho",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160489&lang=6&reg=17",
+   "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=154553&lang=1&reg=6",
+   "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size",
+   "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/oct/image006_20261017112455_42a734.png",
+   "https://static.pib.gov.in/WriteReadData/userfiles/image/image003KCVJ.jpg"
   ]
  }
 ]
