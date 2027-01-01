@@ -1,0 +1,18 @@
+{
+ "id": "day060",
+ "series": "100 din ka challenge",
+ "due": "2027-03-01T20:00",
+ "yt_title": "Lumion Clip Plane se andar ka kamra dikha toh ped bhi kyun kat gaya?",
+ "caption": "Din 60/100\n\nIs sketch mein building aur ped alag layers par hain. Cutaway mein tum kaunsi layer bachaana chahoge? Comment karo.",
+ "cover_ms": 19245,
+ "ai": true,
+ "screen_text": "DIDI / NAKSHU | Clip Plane | Sab layers | Sirf building | Ped | Lumion mein andar ka kamra chahiye. Chhat uda doon? | Delete kyun? Clip Plane neeche lao. | Arre, ped bhi kat gaya! | Sirf building ki layer chuno. Ped wapas aa gaya.",
+ "transcript": "लूमियन में अंदर का कमरा चाहिए। छत उड़ा दूँ?\nडिलीट क्यों? क्लिप प्लेन नीचे लाओ।\nअरे, पेड़ भी कट गया!\nसिर्फ़ बिल्डिंग की लेयर चुनो। पेड़ वापस आ गया।",
+ "sources": [
+  "https://support.lumion.com/knowledge-base/api/v2/help-center/en-us/articles/how-does-the-clipping-plane-work-in-lumion-2026"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
