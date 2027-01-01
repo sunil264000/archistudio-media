@@ -1,0 +1,19 @@
+{
+ "id": "d058",
+ "series": "Naksha Zinda",
+ "due": "2027-02-27T18:00",
+ "yt_title": "Train lambi, bheed ek darwaaze par hi kyun?",
+ "caption": "Ye kalpanik platform ka model hai. Tumhare station par log kis jagah ikatthe ho jaate hain? Comment karo.",
+ "cover_ms": 2032,
+ "ai": true,
+ "screen_text": "Naksha Zinda Train lambi, bheed ek darwaaze par hi kyun? Itni lambi train aur sabko isi dibbe mein jaana hai? Train ko peechhe kar. Ye log platform par aaye kahaan se? Is seedhi se. Arre, sab yahin aakar ruk gaye. Isi model mein platform par aane ka ek aur raasta kholein? Log utne hi hain. Ab do jagah se aa rahe hain. Ab wahi train bula. Is baar dono taraf waale dibbon ke paas bhi log hain. Dekha? Bheed ki kahaani train se pehle, seedhi se shuru hui thi.",
+ "transcript": "इतनी लंबी ट्रेन और सबको इसी डिब्बे में जाना है?\nट्रेन को पीछे कर। ये लोग प्लेटफ़ॉर्म पर आए कहाँ से?\nइस सीढ़ी से। अरे, सब यहीं आकर रुक गए।\nइसी मॉडल में प्लेटफ़ॉर्म पर आने का एक और रास्ता खोलें?\nलोग उतने ही हैं। अब दो जगह से आ रहे हैं।\nअब वही ट्रेन बुला।\nइस बार दोनों तरफ़ वाले डिब्बों के पास भी लोग हैं।\nदेखा? भीड़ की कहानी ट्रेन से पहले, सीढ़ी से शुरू हुई थी।",
+ "sources": [
+  "https://www.networkrail.co.uk/wp-content/uploads/2021/06/NR_GN_CIV_100_02_Station-Design.pdf#page=65",
+  "https://www.networkrail.co.uk/wp-content/uploads/2021/06/NR_GN_CIV_100_02_Station-Design.pdf#page=68"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
