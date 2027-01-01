@@ -2133,6 +2133,20 @@
   "fixed": true
  },
  {
+  "id": "c026",
+  "due": "2027-01-26T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c026.mp4",
+  "caption": "Burail aur Attawa, do naam jo sector ke andar bhi zinda hain. Aapke shehar mein aisa kaunsa puraana naam hai? Ek naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 12520,
+  "first": true,
+  "yt_title": "Chandigarh ke Sector 45 mein Burail gaon ka naam kyun dikhta hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.chandigarh.gov.in/sites/default/files/documents/villages.pdf#page=3"
+  ]
+ },
+ {
   "id": "day026",
   "due": "2027-01-26T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day026.mp4",
@@ -2159,6 +2173,50 @@
   "sources": [
    "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2024/07/202407021392105215.pdf#page=77",
    "https://www.ugc.gov.in/pdfnews/8572354_Final-Accessibility-Guidelines.pdf#page=74"
+  ]
+ },
+ {
+  "id": "b027",
+  "due": "2027-01-27T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b027.mp4",
+  "caption": "Dono nal tapke. Kahani ke ek model mein washer mil gaya. Doosre ka spare abhi dhoondhna hai. Khareedne se pehle part ka naam aur service ki jaankari bhi kaam aati hai.\n\nApne bathroom ke design ke liye comment mein SHURU likhiye.\n\n#ArchiStudio #GharAurKaam #BathroomFittings #InteriorDetails",
+  "ai": true,
+  "thumb_ms": 8120,
+  "first": true,
+  "yt_title": "Do nal ek saath tapke. Badlega nal ya sirf chhota sa washer?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.epa.gov/watersense/fix-leak-week"
+  ]
+ },
+ {
+  "id": "c027",
+  "due": "2027-01-27T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c027.mp4",
+  "caption": "Purani Mumbai ke saat taapu aur aaj ka juda hua kinaara. Aap kis shehar ka puraana naksha dekhna chahoge? Naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 10300,
+  "first": true,
+  "yt_title": "Mumbai ke purane nakshe par sadak ki jagah samundar?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/BMC%20ENGLISH%20ESR%202025-26.pdf#page=14",
+   "https://www.mmrda.maharashtra.gov.in/sites/default/files/2021-10/Metro%20Line%202B_0.pdf#page=55",
+   "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Public%20Relation%20Officer/Press%20Release/Tourism%20Development%20Plan%20%20Mumbai%20Suburban.pdf#page=15"
+  ]
+ },
+ {
+  "id": "d027",
+  "due": "2027-01-27T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d027.mp4",
+  "caption": "Library ka ek seat test. Khidki ki khadi patti ko modkar dhoop ka tukda page se hataya. Phone padhne wale ne apni marzi se doosri mez par charge kiya.\n\nTum kis library seat ke liye jaldi pahunchte ho? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #LibraryDesign",
+  "ai": true,
+  "thumb_ms": 12000,
+  "first": true,
+  "yt_title": "Library mein phone chhoda ya bas uski jagah badli?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://nalandauniv.edu.in/wp-content/uploads/2021/11/Concept-Note_LIB.pdf#page=101"
   ]
  },
  {
@@ -2190,6 +2248,62 @@
   "sources": []
  },
  {
+  "id": "a028",
+  "due": "2027-01-28T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a028.mp4",
+  "caption": "Is composite deck model mein sheet casting ke waqt form hai. Baad mein woh isi slab ka hissa hai. Har steel sheet ka yeh kaam nahi hota. Structural engineer se design check karao.\n\nIs section mein pehle kaunsi layer dikhi? Comment mein batao.\n\nSource • Steel Deck Institute #BuildingConstruction #CompositeDeck",
+  "ai": true,
+  "thumb_ms": 16030,
+  "first": true,
+  "yt_title": "Concrete ke neeche steel sheet kyun chhodi? | Composite deck",
+  "series": "Seekho",
+  "sources": [
+   "https://sdi.org/publications/publications/misc-publications/ansi-sdi-c-2017-standard-for-composite-steel-floor-deck-slabs/"
+  ]
+ },
+ {
+  "id": "b028",
+  "due": "2027-01-28T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b028.mp4",
+  "caption": "Kagaz ke model mein 50 mm ka chhed aur 54 mm ka dhakkan. Gol hole ke aar paar sabse lambi seedhi line 50 mm hai. Chaukor hole ka kona se kona kareeb 70.7 mm hua. Usi kaagaz se tiles ka farsh bhi ban gaya.\n\nComment mein woh shape likhiye jo bina gap ke farsh bhar de aur chaukor bhi na ho.\n\n#ArchiStudio #GharAurKaam #Geometry #DesignBasics",
+  "ai": true,
+  "thumb_ms": 1570,
+  "first": true,
+  "yt_title": "Gol dhakkan aur chaukor tile. Shakal ka raaz ek kagaz par",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
+  "id": "c028",
+  "due": "2027-01-28T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c028.mp4",
+  "caption": "Cover ki detail drawing aur site dono par check hoti hai. Ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 9820,
+  "first": true,
+  "yt_title": "Sariye ke neeche ka chhota tukda | Concrete cover kya hai?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://keralapwd.gov.in/keralapwd/eknowledge/Upload/manuals/2540.pdf#page=72",
+   "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/98088/results.cfm"
+  ]
+ },
+ {
+  "id": "d028",
+  "due": "2027-01-28T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d028.mp4",
+  "caption": "Chandigarh High Court ke office block par doosri chhat bahar ko nikli hai. Dhoop aur baarish ka ek section test. Sources Chandigarh Tourism aur World Heritage nomination dossier.\n\nApne shehar mein tum kis building ka section dekhna chahoge? Comment mein naam likho.\n\n#NakshaZinda #ArchiStudio #Chandigarh",
+  "ai": true,
+  "thumb_ms": 3950,
+  "first": true,
+  "yt_title": "Chandigarh High Court ki chhat ke upar doosri chhat kyun?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://chandigarhtourism.gov.in/assets-tourism/pdf/chandigarh_architecture.pdf#page=2",
+   "https://lecorbusier-worldheritage.org/wp-content/uploads/2019/08/dossier-de-candidature-en.pdf#page=166"
+  ]
+ },
+ {
   "id": "day028",
   "due": "2027-01-28T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day028.mp4",
@@ -2216,6 +2330,45 @@
   "first": true,
   "yt_title": "Final architecture jury mein Kishan ka pehla jawaab | KP 29",
   "series": "Kal Phir Aana",
+  "sources": []
+ },
+ {
+  "id": "a029",
+  "due": "2027-01-29T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a029.mp4",
+  "caption": "Saamne se ek jaise do chhed. Bagal se dekho toh ek gehra hai. Is model ki tirchhi kiran ek se nikalti hai, doosre ke kinaare par rukti hai.\n\nApne ghar ki jaali ke liye SHURU comment karo.\n\n#Jaali #SunStudy #Facade",
+  "ai": true,
+  "thumb_ms": 2010,
+  "first": true,
+  "yt_title": "Jaali ki gehraai badli toh dhoop kahaan gayi? | Sun study",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
+  "id": "c029",
+  "due": "2027-01-29T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c029.mp4",
+  "caption": "Chandigarh ki Assembly ke saamne do chhatein dikh rahi hain. Agli baar Capitol Complex ka kaunsa hissa sketch karein? Ek naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 7180,
+  "first": true,
+  "yt_title": "Chandigarh Assembly | Paani ke us paar asli chhat kaunsi hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://lecorbusier-worldheritage.org/wp-content/uploads/2019/08/dossier-de-candidature-en.pdf#page=171",
+   "https://chandigarhtourism.gov.in/assets-tourism/pdf/chandigarh_architecture.pdf#page=2"
+  ]
+ },
+ {
+  "id": "d029",
+  "due": "2027-01-29T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d029.mp4",
+  "caption": "Chai ka thela wahi raha. Log chhaon ke saath khisakte rahe. Is kalpanik chowk mein bada ped hata toh naya paudha utni chhaon aaj nahi de saka.\n\nTumhare mohalle mein kis ped ke neeche mehfil lagti hai? Comment mein likho.\n\n#NakshaZinda #ArchiStudio #PedKiChhaon",
+  "ai": true,
+  "thumb_ms": 7200,
+  "first": true,
+  "yt_title": "Ek ped ki chhaon din bhar mein kitni baar pata badalti hai?",
+  "series": "Naksha Zinda",
   "sources": []
  },
  {
@@ -2247,6 +2400,32 @@
   "sources": []
  },
  {
+  "id": "b030",
+  "due": "2027-01-30T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b030.mp4",
+  "caption": "Kalpanik practice brief. Bedroom ke do still views, JPG, ek round ke badlaav, Friday delivery. Model file aur extra rooms alag scope mein. Advance ki shart kaam se pehle tay hogi. Ye example hai, payment ka vaada nahi.\n\nFreelancers, aap apne brief mein kaunsi ek cheez pehle saaf karte hain? Comment mein likhiye.\n\n#ArchiStudio #GharAurKaam #Freelance #ArchViz",
+  "ai": true,
+  "thumb_ms": 4860,
+  "first": true,
+  "yt_title": "Freelancer ka brief. Ek bedroom render se poora ghar kaise ban gaya?",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://www.aia.org/sites/default/files/2025-12/AIA_BestPractices_Settingfees-Whattoconsider.pdf"
+  ]
+ },
+ {
+  "id": "d030",
+  "due": "2027-01-30T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d030.mp4",
+  "caption": "Buffet ki mez ke dono taraf serve hua. Wapas jaati plates ke liye alag raasta bana toh is model mein saamne se aati bheed se milna bach gaya.\n\nTum photo bachane ke liye plate ki trolley kahaan rakhte? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #Shaadi",
+  "ai": true,
+  "thumb_ms": 1610,
+  "first": true,
+  "yt_title": "Shaadi mein khaane ki line kis taraf se chalni chahiye?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
   "id": "day030",
   "due": "2027-01-30T20:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day030.mp4",
@@ -2259,6 +2438,50 @@
   "sources": [
    "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2022/03_PHC_IPHS_Guidelines-2022.pdf#page=44",
    "https://help.autodesk.com/view/RVT/2025/ENU/?guid=GUID-0B7C5662-43EE-4E96-9140-CB346AF6ED5F"
+  ]
+ },
+ {
+  "id": "c030",
+  "due": "2027-01-30T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c030.mp4",
+  "caption": "Machine ka istemaal aur uski charging ki jagah alag ho sakti hain. Apne ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 6940,
+  "first": true,
+  "yt_title": "Naye ghar ka socket plan | Raat ko vacuum kahaan soya?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.electricalsafetyfirst.org.uk/safety-advice/home-and-people/house-maintenance/extension-leads-cable-reels-and-block-adaptors"
+  ]
+ },
+ {
+  "id": "d031",
+  "due": "2027-01-31T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d031.mp4",
+  "caption": "Din 31/100\n\n2011 Census mein urban India ke 11.09 million, yaani lagbhag 1 crore 10 lakh 90 hazaar census houses vacant darj the. Ye 2011 ki ginti thi. Isse aaj kiraye ke liye uplabdh flats ki ginti nahi milti. Source NBO, Housing in India, Table 1.\n\nIs ginti ke baad tum kaunsa sawaal poochhoge? Comment mein likho.\n\n#NakshaZinda #ArchiStudio #Census2011",
+  "ai": true,
+  "thumb_ms": 10220,
+  "first": true,
+  "yt_title": "2011 ke khaali census houses ka matlab kya tha?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://nbo.gov.in/pdf/Housing_in_India_Compendium_English_Version.pdf#page=27",
+   "https://pmay-urban.gov.in/component4_hfa_kl/Research%20Report/Housing_in_India_Compendium_English_Version2.pdf#page=27"
+  ]
+ },
+ {
+  "id": "c031",
+  "due": "2027-01-31T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c031.mp4",
+  "caption": "Telangana ki school book mein Golconda ki taali ka zikr hai. Aapne kis imaarat mein aisi awaaz suni? Naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 15110,
+  "first": true,
+  "yt_title": "Golconda Fort mein ek taali kahaan tak sunai deti hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://scert.telangana.gov.in/PDF/publication/ebooks/5EM_MAT.pdf#page=177",
+   "https://hyderabad.telangana.gov.in/tourist-place/golconda-fort/"
   ]
  },
  {
