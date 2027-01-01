@@ -4,15 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "check is free. Pick record-85 then record-123, or just record-19 for A. One active paid account. Max 9,999 per run. No posting."
+        description: "check is free. record-208 uses the key pool (free + paid), ~36,700 credits required. No posting."
         type: choice
         required: true
         default: check
         options:
           - check
-          - record-85
-          - record-123
-          - record-19
+          - record-208
 permissions:
   contents: write
 concurrency:
@@ -23,7 +21,7 @@ jobs:
     name: "Studio - 208 reels"
     if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && github.run_attempt == '1' && github.repository == 'sunil264000/archistudio-media'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,16 +44,27 @@ jobs:
         env:
           PLAN_ACTION: ${{ inputs.mode }}
           PLAN_INPUT: ${{ secrets.PLAN208_INPUT_V1 }}
+          PLAN_INPUT_SHA: ${{ secrets.PLAN208_INPUT_SHA }}
+          PLAN_CAP: ${{ vars.PLAN_CAP_208 || '38000' }}
+          PLAN_BATCH: ${{ vars.PLAN_BATCH_208 }}
           RECORDING_ACCOUNT: ${{ secrets.ELEVENLABS_API_KEY_4 }}
-      - name: Waiting for active paid plan
+          RECORDING_POOL: |
+            ${{ secrets.ELEVENLABS_API_KEY_1 }}
+            ${{ secrets.ELEVENLABS_API_KEY_2 }}
+            ${{ secrets.ELEVENLABS_API_KEY_3 }}
+            ${{ secrets.ELEVENLABS_API_KEY_4 }}
+            ${{ secrets.ELEVENLABS_API_KEY_5 }}
+            ${{ secrets.ELEVENLABS_API_KEY_6 }}
+          ALLOW_FREE_TIER: "true"
+      - name: Waiting for an active account
         if: always() && steps.take.outputs.result == 'hold-plan'
-        run: echo 'The assigned account needs an active paid plan. No recording.' >> "$GITHUB_STEP_SUMMARY"
-      - name: Check included credit availability
+        run: echo 'No usable ElevenLabs key found in the pool. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Waiting for sufficient included credits
         if: always() && steps.take.outputs.result == 'hold-balance'
-        run: echo 'See available recording options above.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'Insufficient combined credits across the key pool for this batch. No audio requested.' >> "$GITHUB_STEP_SUMMARY"
       - name: Ready for manual recording
-        if: success() && steps.take.outputs.result == 'ready'
-        run: echo 'Choose a recording mode in a new run.' >> "$GITHUB_STEP_SUMMARY"
-      - name: Saved private audio
-        if: success() && steps.take.outputs.result == 'saved'
-        run: echo 'Private recordings saved. No posting.' >> "$GITHUB_STEP_SUMMARY"
+        if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'check'
+        run: echo 'Ready. To record, start a fresh run with record-208. This check requested no speech.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Recordings saved privately
+        if: success() && steps.take.outputs.result == 'ready' && inputs.mode == 'record-208'
+        run: echo '208 audio sets saved encrypted for the studio. Nothing posted.' >> "$GITHUB_STEP_SUMMARY"
