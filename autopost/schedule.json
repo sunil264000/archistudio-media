@@ -738,10 +738,50 @@
   "caption": "Ek deewar ke andar doosri deewar. Beech ki hawa ka kya kaam?\n\nDetail Decoded, Ep 10\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c008",
+  "due": "2027-01-08T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c008.mp4",
+  "caption": "Frame, sheesha aur fitting ek hi khidki ke teen alag sawaal hain. Ghar ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 1130,
+  "first": true,
+  "yt_title": "Thekedaar ka quote sasta hai? Khidki ka sheesha kisne joda?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.building.govt.nz/projects-and-consents/planning-a-successful-build/scope-and-design/choosing-the-right-people-for-your-type-of-building-work/tenders-and-quotes"
+  ]
+ },
+ {
   "id": "mf13",
   "due": "2027-01-08T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf13.mp4",
   "caption": "Bhookamp ke baare mein ye 3 baatein sab maante hain.\n\nMyth vs Fact, Ep 13: Bhookamp\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d008",
+  "due": "2027-01-08T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d008.mp4",
+  "caption": "Kursi par poora phool, dari par khaali deewar. Is ground-floor model mein pehle Dadi ki nazar kheechi. Neechi khidki ki guarding aur emergency exit ka design local expert se check karayein. Machhar ki jaali fall guard ka kaam nahi karti.\n\nTum apni khidki se baith kar kya dekhna chahoge? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #Khidki",
+  "ai": true,
+  "thumb_ms": 1290,
+  "first": true,
+  "yt_title": "Dadi ki khidki se genda kahan gaya? Baith ke dekho",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.cpsc.gov/safety-education/safety-guides/kids-and-babies/Childproofing-Your-Home?language=en"
+  ]
+ },
+ {
+  "id": "day008",
+  "due": "2027-01-08T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day008.mp4",
+  "caption": "Corner plot par ek parking aur do sadkein. Nakshu seedha aa gaya. Feeta ko mod lena pada.\n\nChandigarh ke is practice plot mein parking wahi rahi. Asli site par gaadi ka mod aur kis taraf se entry mil sakti hai, dono jaanchne honge.\n\nApne corner plot ki planning ke liye comment mein SHURU ke saath likhiye ki sadkein kin do taraf hain.\n\n#cornerplot #houseplan #parking #gharbanana #chandigarh",
+  "ai": true,
+  "thumb_ms": 3080,
+  "first": true,
+  "yt_title": "Corner plot par gate kahan lagayein? Parking ke do raaste",
+  "series": "Chandigarh",
+  "sources": []
  },
  {
   "id": "kp09",
@@ -762,16 +802,71 @@
   "caption": "Kitchen plan ki 3 galtiyan. Naya kitchen banwane se pehle ye check kar lo.\n\nFollow @the.arch_studio_\n#houseplan #homedesign #gharkanaksha #homeconstruction #interiordesign"
  },
  {
+  "id": "a009",
+  "due": "2027-01-09T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a009.mp4",
+  "caption": "Chidiya udd gayi. Uska wazan ab bhi is chhat par hai kya?\n\nIs frame mein slab se beam, column aur footing tak raasta dekho. Structural design ke liye structural engineer se poochho.\n\nApne model mein pehla arrow kahaan rakhoge? Comment mein batao.\n\nSource • Stanford AEC, Team Pacific, slide 47 #Structure #ArchitectureStudent",
+  "ai": true,
+  "thumb_ms": 11840,
+  "first": true,
+  "yt_title": "Chidiya ka wazan zameen tak kaise gaya? | Load path",
+  "series": "Seekho",
+  "sources": [
+   "https://pbl.stanford.edu/AEC%20projects/Year%202014-2015/Pacific_WinterPresentation.pdf#page=47"
+  ]
+ },
+ {
   "id": "dd11",
   "due": "2027-01-09T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd11.mp4",
   "caption": "Chhat tapakti hai? Galti in 6 layers mein se kisi ek mein hai.\n\nDetail Decoded, Ep 11\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "c009",
+  "due": "2027-01-09T16:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c009.mp4",
+  "caption": "Chandigarh ki V Chair ka hostel se naata Christie’s ke auction record mein milta hai. Apne hostel ki kaunsi cheez aap sambhaalte? Ek naam comment mein likho.",
+  "ai": true,
+  "thumb_ms": 13710,
+  "first": true,
+  "yt_title": "Auction mein Chandigarh ke hostel ki V Chairs | Pierre Jeanneret",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://www.christies.com/en/lot/lot-4928054",
+   "https://onlineonly.christies.com/s/creating-space-design-online/pierre-jeanneret-1896-1967-97/86648"
+  ]
+ },
+ {
   "id": "mf14",
   "due": "2027-01-09T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf14.mp4",
   "caption": "Plaster jitna mota utna achha?\n\nMyth vs Fact, Ep 14: Plaster\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d009",
+  "due": "2027-01-09T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d009.mp4",
+  "caption": "Gali ka tempo badla toh ek hi jagah do kaam aaye. Ye kalpanik gali hai. Khel ke liye traffic ka bandobast local permission aur nigrani ke saath dikhaya hai.\n\nTumhari gali ka sabse yaadgaar cricket rule kya tha? Comment mein likho.\n\n#NakshaZinda #ArchiStudio #GaliCricket",
+  "ai": true,
+  "thumb_ms": 22490,
+  "first": true,
+  "yt_title": "Gali cricket ka match Aunty ne kaise bacha liya?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.manchester.gov.uk/roads-and-transport/play-street-scheme"
+  ]
+ },
+ {
+  "id": "day009",
+  "due": "2027-01-09T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/day009.mp4",
+  "caption": "Jury mein chhat par chai kaise pahunchi? Nakshu bola, “Drone se, sir!”\n\nPractice sheet ki laal line entry se seedhi tak gayi. A–A ka cut seedhi ke beech se nikla toh wahi line section mein chhat tak pahunch gayi.\n\nApni jury sheet mein kaunsi jagah samjhane ke liye section loge? Comment mein us jagah ka naam likho.\n\n#architecturestudent #jury #sectiondrawing #floorplan #studiolife",
+  "ai": true,
+  "thumb_ms": 721,
+  "first": true,
+  "yt_title": "Architecture jury mein plan se section tak | Chhat pe chai",
+  "series": "Studio Life",
+  "sources": []
  },
  {
   "id": "kp10",
@@ -804,6 +899,20 @@
   "caption": "Tile khokhli bajti hai? Ye 3 myths dekho.\n\nMyth vs Fact, Ep 15: Tiles aur flooring\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
  },
  {
+  "id": "d010",
+  "due": "2027-01-10T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d010.mp4",
+  "caption": "Din 10/100\n\nIss gali mein dukaan ka board aur khambe ke beech seedhi jagah kam pad gayi. Ek hi raaste par poora safar dekhna kaam aaya.\n\nTumhare raste par footpath kahan tootta hai? Comment mein jagah batao.\n\n#NakshaZinda #ArchiStudio #Footpath",
+  "ai": true,
+  "thumb_ms": 2450,
+  "first": true,
+  "yt_title": "Footpath hai toh sab sadak par kyun chal rahe hain?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/sidewalks/"
+  ]
+ },
+ {
   "id": "kp11",
   "due": "2027-01-10T21:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/kp11.mp4",
@@ -832,6 +941,18 @@
   "due": "2027-01-11T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf16.mp4",
   "caption": "Oonchi chhat matlab thanda ghar?\n\nMyth vs Fact, Ep 16: Chhat ki oonchai\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d011",
+  "due": "2027-01-11T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d011.mp4",
+  "caption": "Do roommates, ek khidki. Almari ko ghumaya toh dono ko roshni ka rasta mila aur chips ko beech mein jagah.\n\nTum apne hostel mein kaunsi cheez baantne ko tayyar the? Comment mein batao.\n\n#NakshaZinda #ArchiStudio #HostelRoom",
+  "ai": true,
+  "thumb_ms": 17480,
+  "first": true,
+  "yt_title": "Hostel mein room baanta, khidki kaise baantoge?",
+  "series": "Naksha Zinda",
+  "sources": []
  },
  {
   "id": "kp12",
