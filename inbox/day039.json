@@ -1,0 +1,16 @@
+{
+ "id": "day039",
+ "series": "100 din ka challenge",
+ "due": "2027-02-08T20:00",
+ "yt_title": "Chai ka counter pehle grahak ko dikhao, phir banaane wale ko",
+ "caption": "Din 39/100\n\nChai lene wale ko teer chahiye tha. Counter banane wale ko usi drawing mein naap. Apne kiosk ki drawing ke liye SHURU comment karein.",
+ "cover_ms": 838,
+ "ai": true,
+ "screen_text": "DIDI / NAKSHU | Chai kahaan? | Counter / mm | VISITOR | STAFF | ORDER | CHAI | PICKUP | IN | QUEUE | OUT | SETTING-OUT | 1000 | 3000 | 600 | 3000 mm | Bhaiya, chai kahaan se loon? | Yahaan. Tum tape kyun laayi ho? | Mujhe cup nahi, counter banana hai! | Wahi drawing kholo. Ab teer hatao aur naap dikhao.",
+ "transcript": "भैया, चाय कहाँ से लूँ?\nयहाँ। तुम टेप क्यों लाई हो?\nमुझे कप नहीं, काउंटर बनाना है!\nवही ड्रॉइंग खोलो। अब तीर हटाओ और नाप दिखाओ।",
+ "sources": [],
+ "has_facts": false,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
