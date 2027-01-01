@@ -1929,6 +1929,18 @@
   "sources": []
  },
  {
+  "id": "a023",
+  "due": "2027-01-23T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a023.mp4",
+  "caption": "Sabke sir ek line mein chipkaana har render ka rule nahi. Is misaal mein zameen seedhi hai aur camera teen logon ki aankhon ki unchai par hai. Chhote bachche ki aankh neeche rahegi.\n\nTumhare render mein camera kiski nazar par hai? Comment mein batao.\n\n#ArchViz #Perspective",
+  "ai": true,
+  "thumb_ms": 1929,
+  "first": true,
+  "yt_title": "Render mein log tair rahe hain? Pehle horizon dekho",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd25",
   "due": "2027-01-23T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd25.mp4",
@@ -2068,6 +2080,18 @@
   "sources": [
    "https://egazette.gov.in/WriteReadData/2026/277154.pdf#page=110"
   ]
+ },
+ {
+  "id": "b025",
+  "due": "2027-01-25T13:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b025.mp4",
+  "caption": "Parda khiska toh darwaze se kapde dikhne band ho gaye. Tah toh ab bhi karne padenge. Apne ghar ki entry design ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 710,
+  "first": true,
+  "yt_title": "Mehmaan darwaze par. Sofa par poore hafte ke kapde!",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "c025",
@@ -3736,6 +3760,180 @@
    "https://kashi.gov.in/listing-details/ghat-walk",
    "https://newsonair.gov.in/up-water-level-of-ganga-river-continuously-rising-ghats-submerged-in-flood-water-in-varanasi/",
    "https://en.wikipedia.org/wiki/Ghats_in_Varanasi"
+  ]
+ },
+ {
+  "id": "a064",
+  "due": "2027-03-05T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a064.mp4",
+  "caption": "Ye samjhane ka model hai. Apne plot ke liye kaunsi baat pehle check karoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2250,
+  "first": true,
+  "yt_title": "Plot khareed liya toh poore plot par ghar ban sakta hai?",
+  "series": "Seekho",
+  "sources": [
+   "https://chandigarh.gov.in/sites/default/files/documents/fin2017-not6997.pdf#page=12"
+  ]
+ },
+ {
+  "id": "d064",
+  "due": "2027-03-05T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d064.mp4",
+  "caption": "Ye kalpanik verandah hai. Aapke ghar mein sabse achhi seat kiski hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 11881,
+  "first": true,
+  "yt_title": "Verandah ek, Dadi ki kursi aur scooter dono kahaan?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c064",
+  "due": "2027-03-05T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c064.mp4",
+  "caption": "Ek hi kamre mein do alag sofa sizes ka demo hai. Apne furniture ke hisaab se layout aur 3D ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 2642,
+  "first": true,
+  "yt_title": "3D mein hall bada kyun laga? Sofa naap kar dekho",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.ikea.com/in/en/files/pdf/b3/5f/b35f8e75/kivik.pdf#page=2"
+  ]
+ },
+ {
+  "id": "d065",
+  "due": "2027-03-06T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d065.mp4",
+  "caption": "Ye ek kalpanik plot ka design exercise hai. Apne plot ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 19701,
+  "first": true,
+  "yt_title": "Tedhe plot ka bacha hua kona sabse khaas kaise bana?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c065",
+  "due": "2027-03-06T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c065.mp4",
+  "caption": "Kailasa mein khaali jagah bhi tarashi gayi. Agli baar kis imaarat ka model kholun? Comment karo.",
+  "ai": true,
+  "thumb_ms": 25876,
+  "first": true,
+  "yt_title": "Ellora ka Kailasa mandir upar se kaise tarasha gaya?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://asi.nic.in/pages/WorldHeritageElloraCaves",
+   "https://whc.unesco.org/en/list/243/",
+   "https://ignca.gov.in/Asi_data/18060.pdf#page=163",
+   "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
+  ]
+ },
+ {
+  "id": "a066",
+  "due": "2027-03-07T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a066.mp4",
+  "caption": "Ye sirf hisaab ka example hai. Agli baar kaunsa planning term rasoi mein samjhaaun? Comment karo.",
+  "ai": true,
+  "thumb_ms": 25983,
+  "first": true,
+  "yt_title": "Ek thaali aur teen roti se FAR kaise samjhein?",
+  "series": "Seekho",
+  "sources": [
+   "https://www.bis.gov.in/wp-content/uploads/2024/02/SP-732023-Standardized-Development-and-Building-Regulations-2023.pdf#page=37"
+  ]
+ },
+ {
+  "id": "d066",
+  "due": "2027-03-07T20:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d066.mp4",
+  "caption": "Din 66/100\n\nYe kalpanik studio ki kahani hai. Aapki team chhote faisle kahaan leti hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 2042,
+  "first": true,
+  "yt_title": "Office mein meeting khatam hui ya chai thandi ho gayi?",
+  "series": "Naksha Zinda",
+  "sources": []
+ },
+ {
+  "id": "c066",
+  "due": "2027-03-07T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c066.mp4",
+  "caption": "Jaipur ke Samrat Yantra ka model hai. Agla kaunsa yantra paas se dekhna chahoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 24378,
+  "first": true,
+  "yt_title": "Jaipur ki is ghadi mein sui ki jagah kya chalta hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://whc.unesco.org/en/list/1338/",
+   "https://jantarmantar.org/learn/observatories/instruments/samrat/index.html",
+   "https://www.jantarmantar.org/gallery/renderingsSamrat/",
+   "https://obms-tourist.rajasthan.gov.in/place-details/Jantar-Mantar/exhibits/vrihat-samrat-yantra",
+   "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+  ]
+ },
+ {
+  "id": "a067",
+  "due": "2027-03-08T09:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a067.mp4",
+  "caption": "Ye Chandigarh ke ek khule plot ka solar model hai. Apne ghar ki kaunsi side ka sun study dekhna hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 1080,
+  "first": true,
+  "yt_title": "Chandigarh ki north window par bhi seedhi dhoop?",
+  "series": "Seekho",
+  "sources": [
+   "https://chandigarh.gov.in/sites/default/files/documents/r2i_adm.pdf#page=12",
+   "https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF#page=1"
+  ]
+ },
+ {
+  "id": "d067",
+  "due": "2027-03-08T18:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d067.mp4",
+  "caption": "England ki guidance ka ek model hai. Apne project ke local rules professional se check karayein. Agla kaunsa detail samjhaaun? Comment karo.",
+  "ai": true,
+  "thumb_ms": 6229,
+  "first": true,
+  "yt_title": "Balcony ki railing mein ek sakht gend kya check karti hai?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://www.gov.uk/government/publications/protection-from-falling-collision-and-impact-approved-document-k",
+   "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/996860/Approved_Document_K.pdf#page=34"
+  ]
+ },
+ {
+  "id": "c067",
+  "due": "2027-03-08T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c067.mp4",
+  "caption": "Ye ek kamre ka example hai. Interior ki planning aur working drawings ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 2301,
+  "first": true,
+  "yt_title": "Tile kal kategi. Aaj paint ka final coat laga dein?",
+  "series": "Ghar Banwane Se Pehle",
+  "sources": [
+   "https://www.worksafe.qld.gov.au/safety-and-prevention/hazards/hazardous-exposures/stationary-masonry-saws",
+   "https://www.asianpaints.com/blogs/how-professional-painting-teams-minimise-dust-odour-disruption.html"
+  ]
+ },
+ {
+  "id": "c068",
+  "due": "2027-03-09T21:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c068.mp4",
+  "caption": "Doaba ke kuch gharon ki chhat bhi kahani sunaati hai. Tum apni tanki ko kaunsi shakal dete? Comment karo.",
+  "ai": true,
+  "thumb_ms": 8206,
+  "first": true,
+  "yt_title": "Punjab ki chhat par khade jahaaz ke andar kya hai?",
+  "series": "Shehar ke Raaz",
+  "sources": [
+   "https://ncert.nic.in/textbook/pdf/eesa106.pdf#page=2",
+   "https://www.thisiscolossal.com/2024/07/rajesh-vora-punjabi-sculptures/",
+   "https://www.vogue.in/content/new-campaign-designer-kanika-goyal-creative-community-jandiala-punjab"
   ]
  },
  {
