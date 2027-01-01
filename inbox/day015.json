@@ -1,0 +1,16 @@
+{
+ "id": "day015",
+ "due": "2027-01-15T20:00",
+ "series": "Detail Jury",
+ "caption": "Dono sheets par 1:50. Ek mein 5 m ki deewar 100 mm, doosri mein sirf 80 mm.\n\nDoosri sheet mein scale bar bhi 40 se 32 mm hua. Dono ek saath 80% par resize hue toh aapas ka ratio 2.5 hi raha. Print ke waqt Actual size purane resize ko theek nahi karta.\n\nSite copy bhejne se pehle aap kaunsa jaana hua naap jaanchenge? Comment mein apna pehla check likhiye.\n\nReference · Adobe Acrobat Help, Adjust page size for printing\n#DetailJury #WorkingDrawings #ScaleDrawing #ArchitectureIndia #Drafting",
+ "yt_title": "PDF scale check | 1:50 par bhi wall 20 mm chhoti kaise? Detail Jury 03",
+ "ai": true,
+ "cover_ms": 1630,
+ "transcript": "दोनों ड्रॉइंग पर लिखा है, एक अनुपात पचास।\nलेकिन एक में पाँच मीटर की दीवार बीस मिलीमीटर छोटी कैसे हो गई?\nडिटेल ज्यूरी में आज दो पी डी एफ पन्ने जाँचते हैं।\nये डिजिटल टेस्ट है। दोनों पन्नों का साइज़ एक है।\nपहले पन्ने पर ये दीवार पाँच हज़ार मिलीमीटर की है।\nपचास से भाग दीजिए। काग़ज़ पर आने चाहिए सौ मिलीमीटर।\nफ़ाइल में नापा। पूरे सौ।\nअब दूसरा पन्ना। उसी दीवार पर सिर्फ़ अस्सी मिलीमीटर।\nऔर मज़े की बात, नीचे वाली स्केल भी सही लग रही है।\nदेखिए, दो मीटर की ये पट्टी पहले चालीस मिलीमीटर थी।\nअब बत्तीस है।\nदोनों में दीवार, पट्टी की ढाई गुनी है।\nक्योंकि मैंने दूसरी ड्रॉइंग और पट्टी, दोनों को अस्सी प्रतिशत पर छोटा किया।\nअंदर लिखा अनुपात अपने आप नहीं बदला।\nअब प्रिंट करते वक़्त ये फ़र्क याद रखिए।\nफ़िट चुनेंगे तो ड्रॉइंग प्रिंट की जगह के हिसाब से छोटी या बड़ी हो सकती है।\nएक्चुअल साइज़ फ़ाइल को और छोटा नहीं करता।\nपर पहले से छोटी ड्रॉइंग भी अपने आप ठीक नहीं होगी।\nइसलिए कॉपी पर एक जाना हुआ नाप फिर से जाँचिए।\nआर्किटेक्ट्स, साइट पर कॉपी भेजने से पहले कौन सा नाप जाँचेंगे और क्यों?",
+ "screen_text": "ARCHI STUDIO | DETAIL JURY 03 | DAY 15 | Dono 1:50? | 1:50 | A | 0 | 20 | 40 | 60 | 80 | 100 | Wahi deewar | 100 mm | B | 80 mm | 20 mm | 20 mm chhoti? | Do PDF pages | DIGITAL TEST | Same page size | 210 x 297 mm | Asli naap | 5000 mm | Sheet par? | 5000 / 50 | 5000 / 50 = 100 mm | Sheet A | MEASURE | Sheet B | SAME RULER | Scale bar sahi? | 2 m  /  GRAPHIC SCALE | Pehle 40 mm | 2 m = 40 mm ON A | Ab 32 mm | B  /  32 mm | Dono mein 2.5x | WALL / BAR | 100 / 40 = 2.5 | 80 / 32 = 2.5 | Dono saath | 100% | RESIZE | 80% size | 100 x 0.8 = 80 mm | Label ab bhi wahi | B  /  80 mm | Print settings | Fit | FIT TO PRINT AREA | Actual size | NO RESIZING | Ab bhi 80 mm | B  /  AS EXPORTED | Copy par naap lo | 1:50 PAR 100 mm | Architects, aap? | KAUN SA NAAP AUR KYUN? | Pehla check?",
+ "has_facts": true,
+ "sources": [
+  "https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html"
+ ],
+ "approved": true
+}

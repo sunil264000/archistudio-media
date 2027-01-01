@@ -1,0 +1,20 @@
+{
+ "id": "day032",
+ "due": "2027-02-01T20:00",
+ "series": "Drawing Room",
+ "caption": "Dono drawings par +2500. Phir takkar sirf ek mein kyun?\n\nPoint P se section kaata. Finished floor L0 ko zero rakha. Beam ka neeche wala face +2550 mm pe hai.\n\nA · Duct ka TOP +2500 hai. Dono boxes ke beech 50 mm bache.\nB · Duct ki CENTRE LINE +2500 hai. 300 mm unchi duct ka top +2650 hua. Ab 100 mm overlap.\n\nYeh studio model hai. Insulation aur supports abhi model mein nahi hain. 50 mm ko site clearance mat samajhna.\n\nPoint P par aap kaunsa level aur reference likhoge? Apna site note comment mein likho.\n\nRefs · Autodesk Revit Help aur Council of Architecture. Model aur hisaab apne hain.\n@the.arch_studio_\n#WorkingDrawings #MEPCoordination #HVAC #ArchitectureIndia #DetailDrawing",
+ "yt_title": "Beam aur duct ka clash | +2500 ka matlab top ya centre line?",
+ "ai": true,
+ "cover_ms": 2900,
+ "transcript": "दोनों ड्रॉइंग पर प्लस पच्चीस सौ। फिर टक्कर सिर्फ़ एक में क्यों?\nइस टैग का एक हिस्सा छुपा है।\nनीली बीम। हरी डक्ट। ऊपर से देखो तो दोनों प्लान एक जैसे।\nइस गोले के बीच से सेक्शन खोलते हैं।\nमॉडल में तैयार फ़र्श का लेवल ज़ीरो है। सारे नाप मिलीमीटर में।\nबीम की निचली सतह, पच्चीस सौ पचास।\nपहला टैग खोलो। टॉप!\nयानी डक्ट का ऊपरी किनारा पच्चीस सौ पर है।\nबीच में पचास खाली। लेकिन सिर्फ़ इन दो डिब्बों के बीच।\nदूसरे टैग पर लिखा है, सेंटर लाइन।\nडक्ट की ऊँचाई तीन सौ है। आधा कितना? डेढ़ सौ।\nअब पच्चीस सौ में डेढ़ सौ जोड़ो। ऊपर का किनारा छब्बीस सौ पचास!\nयानी सौ मिलीमीटर का टकराव।\nमॉडल में दोनों डिब्बे गायब कर दो।\nये नारंगी हिस्सा, दोनों ने एक साथ घेर लिया था।\nइसमें पचास मिलीमीटर की भुजा वाले कितने घन आएँगे?\nआठ गुना छह गुना दो। छियानवे!\nअब ड्रॉइंग पर वापस आओ। ये मुद्दा अभी खुला है।\nस्ट्रक्चर टीम से बीम का निचला लेवल पक्का करना है।\nऔर डक्ट की टीम से, ऊपर के नाप में इंसुलेशन शामिल है या नहीं।\nदूसरी टीम यही जगह ढूँढ सके, इसके लिए आप अपने नोट में कौन सा लेवल, किस रेफ़रेंस से लिखेंगे?",
+ "screen_text": "DRAWING ROOM   /   03 | Takkar kis mein? | TOP | +2500 | CL | A | B | Kya chhupa hai? | M-D01   /   S-B01 | Dono plan same | Beam | Duct | P | P se section | X | North | X-X   /   mm | Ek hi zero | Floor +0 | L0 | Beam ke neeche | S-B01 | +2550 | A    /    X-X    /    mm | Pehla tag | Duct ka top | 50 mm gap | 50 mm | Sirf 2 boxes | B    /    X-X    /    mm | Centre line | Aadha kitna? | 300 | 150 | 2500 + 150 | Top +2650 | 100 mm overlap | 100 | 2650 − 2550 | B   /   OVERLAP | Dono hataao | Dono ke andar | 400 × 300 × 100 mm | Kitne cube? | 8 × 6 × 2 | 8 | 6 | 2 | 96 | DR32-01   /   R0 | Issue khula hai | OPEN | P   /   STRUCTURAL | Underside? | M-D01 | Level confirm? | P   /   HVAC | Insulation bhi? | ? | Outer top? | Wahi crossing | 1800, 1500 | Aapka note? | Level? | Reference?",
+ "has_facts": true,
+ "sources": [
+  "https://coa.gov.in/index1.php?lang=1&level=2&lid=81&sublinkid=294",
+  "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-DocumentPresent/files/GUID-0B7C5662-43EE-4E96-9140-CB346AF6ED5F.htm",
+  "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-33D54198-C4E1-4E79-97BB-15E25C236E87",
+  "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-StructEng/files/GUID-89D4AB0D-4D2E-4391-802E-F8AF478637FC.htm",
+  "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-890A9FE0-EFF4-4CFB-9E81-B0DE1A132BEC"
+ ],
+ "approved": true
+}

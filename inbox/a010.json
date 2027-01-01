@@ -1,0 +1,17 @@
+{
+ "id": "a010",
+ "due": "2027-01-10T09:00",
+ "series": "Seekho",
+ "yt_title": "Revit mein khidki gayab? | Reveal Hidden Elements",
+ "caption": "Doosre view mein wahi khidki dikh rahi hai. Hamare example mein use element ke taur par hide kiya tha. Reveal Hidden Elements mein select karke Unhide in View → Elements.\n\nTumhare view mein kya gayab hua tha? Comment mein batao.\n\nSource • Autodesk Revit Help #Revit #BIM",
+ "cover_ms": 13200,
+ "ai": true,
+ "screen_text": "Empty reveal flashes Slide second elevation Match edges Toggle reveal Highlight hidden element Select element action Ghost of duplicate dissolves Sir, khidki gaayab hai. Nayi laga doon? Ruko. Yahi deewaar doosre view mein kholo. Yahaan toh khidki hai! Pehle view mein waapas. Neeche waala bulb dabaao. Reveal Hidden Elements. Gulaabi khidki! Maine isi ko hide kiya tha. Ise chuno. Right click, Unhide in View, phir Elements. Bulb band. Khidki waapas. Aaj ek duplicate bach gaya!",
+ "transcript": "सर, खिड़की गायब है। नई लगा दूँ?\nरुको। यही दीवार दूसरे व्यू में खोलो।\nयहाँ तो खिड़की है!\nपहले व्यू में वापस। नीचे वाला बल्ब दबाओ। रिवील हिडन एलिमेंट्स।\nगुलाबी खिड़की! मैंने इसी को हाइड किया था।\nइसे चुनो। राइट क्लिक, अनहाइड इन व्यू, फिर एलिमेंट्स।\nबल्ब बंद। खिड़की वापस। आज एक डुप्लीकेट बच गया!",
+ "has_facts": true,
+ "sources": [
+  "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-B61C4920-0F8D-4243-9AD5-C75EC5BF0C53"
+ ],
+ "approved": true,
+ "draft": false
+}

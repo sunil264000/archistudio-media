@@ -1,0 +1,16 @@
+{
+ "id": "day019",
+ "due": "2027-01-19T20:00",
+ "series": "Detail Jury",
+ "caption": "9 baje screen ke beech chhaon thi. Ghadi aadha ghanta peeche ki toh usi nishaan par dhoop aa gayi.\n\nPehle screen 60° ghumayi. Phir use seedha rakh kar khidki ki gehraai 15 se 60 cm ki. Doosre option mein 9 baje bhi ek kinara dhoop mein tha. Glare ka test alag hoga.\n\nIsi desk ka ek aur view lena ho toh kis waqt ka? Apna waqt aur wajah comment mein likhiye.\n\n19 Jan 2027 · IST · 30.75° N, 76.80° E\nSun angles · NOAA. Studio model mein sirf direct sun check kiya hai.\n#DetailJury #SunStudy #Architecture #WorkingDrawings #Daylight",
+ "yt_title": "Sun study | 9 baje chhaon, 8:30 par dhoop kyun? Detail Jury 05",
+ "ai": true,
+ "cover_ms": 1310,
+ "transcript": "नौ बजे इस लाल निशान पर छाँव है।\nतो क्या इस डिज़ाइन को पास कर दूँ?\nज़रा घड़ी आधा घंटा पीछे घुमाओ।\nअरे! उसी निशान पर धूप।\nये उन्नीस जनवरी की सुबह का हमारा कंप्यूटर मॉडल है।\nप्लान में ऊपर उत्तर है। खिड़की पूरब में है।\nमेज़ यहीं रहेगी। ये निशान स्क्रीन के ठीक बीच में है।\nनौ बजे की धूप से शुरू करते हैं।\nखिड़की की गहराई पंद्रह सेंटीमीटर। धूप सीधे निशान तक पहुँची।\nपहला तरीका। स्क्रीन का चेहरा उत्तर की तरफ़ साठ डिग्री घुमाया।\nअब धूप इसकी पीठ पर है।\nपर यहाँ बैठकर काम करना है। कुर्सी का रुख भी जाँचना पड़ेगा।\nदूसरा तरीका। स्क्रीन वापस सीधी।\nखिड़की की चौड़ाई वही रखी। गहराई बढ़ाकर साठ सेंटीमीटर की।\nनिशान से सूरज तक ये लाइन खींचिए।\nनौ बजे लाइन यहाँ किनारे से टकराई। बीच में छाँव है।\nस्क्रीन का एक सिरा अभी भी धूप में है।\nअब साढ़े आठ बजे देखिए। ये लाइन किनारे से करीब सात सेंटीमीटर दूर निकली।\nऔर धूप वापस बीच में।\nये सीधी धूप की जाँच है। स्क्रीन पर चमक का पूरा हिसाब अलग है।\nमैं अपनी शीट पर ये दोनों तस्वीरें साथ रखूँगा।\nआप किस वक़्त की तस्वीर और लगाएँगे? और क्यों?",
+ "screen_text": "09:00  /  Pass? | Design pass? | 30 min pehle | 08:30  /  Dhoop | 19 JAN 2027  /  IST | 30.75 N   76.80 E | ARCHI STUDIO | DETAIL JURY 05 | DAY 19 | North upar | TOP VIEW | N | East window | E | Fixed desk | Screen ka centre | 09:00  IST | BASE  /  09:00 | 15 cm gehra | 09:00  /  DHOOP | A  /  Screen | 60 DEG  /  NORTH KI TARAF | A  /  FRONT | A  /  BACK | Screen mud gayi | VIEWPOINT | Kursi ka rukh? | ? | B  /  Reset | SCREEN SEEDHI | Wahi width | B  /  DEPTH | 60 cm gehra | Dot se sooraj | B  /  09:00 | Yahan ruki | 09:00  /  Chhaon | Kinare par dhoop | 09:00 TO 08:30 | B  /  08:30 | Kinare se paar | ~ 7 cm | DIRECT SUN TEST | Glare alag jaancho | 08:30 | 09:00 | Dono waqt | Agla waqt? | KYUN?",
+ "has_facts": true,
+ "sources": [
+  "https://gml.noaa.gov/grad/solcalc/solareqns.PDF"
+ ],
+ "approved": true
+}

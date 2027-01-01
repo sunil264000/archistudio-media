@@ -1,0 +1,17 @@
+{
+ "id": "day020",
+ "due": "2027-01-20T20:00",
+ "series": "Wind Lab",
+ "caption": "Dono khidkiyan khuli thi. Raat ko bedroom ka darwaza band hua toh plan ka teer beech mein ruk gaya.\n\nRoshandaan ki wajah se is section mein ek doosra raasta dikhta hai. Hawa ki disha aur pressure yahan maan kar chale hain. Sirf teer se pata nahi chalta ki kitni hawa guzregi.\n\nAapke ghar mein raat ko kaunsa darwaza band hone se ye raasta badalta hai? Comment mein room ka naam likhiye.\n\nYour Home · Passive cooling\nNZ Building Performance · Passive ventilation\n#CrossVentilation #HousePlan #BedroomDesign #WindLab #ArchitectureIndia",
+ "yt_title": "Cross ventilation | Do khidkiyan khuli hain, phir bhi plan ka teer galat kyun?",
+ "ai": true,
+ "cover_ms": 1710,
+ "transcript": "दोनों खिड़कियाँ खुली हैं। फिर ये तीर ग़लत क्यों है?\nये हमारे मॉडल का लिविंग रूम है। पीछे बेडरूम।\nदोनों को जोड़ता है ये दरवाज़ा।\nदिन में ये खुला रहता है।\nलेकिन रात को? प्राइवेसी के लिए आप इसे बंद कर देते हैं।\nऔर इस प्लान में हमने इसे खुला दिखाया था।\nअब ऊपर से देखिए।\nमान लीजिए हवा लिविंग रूम की खिड़की की तरफ़ से चल रही है।\nइस तरफ़ हवा का दबाव ज़्यादा है, दूसरी तरफ़ कम।\nदरवाज़ा खुला हो, तो हवा यहाँ से बेडरूम तक जा सकती है।\nऔर इस दूसरी खिड़की से बाहर।\nअब सिर्फ़ दरवाज़ा बंद कीजिए।\nयहीं टूटा हमारे तीर का रास्ता।\nइसका मतलब ये नहीं कि कमरे में हवा आनी बंद हो गई।\nबस इन दोनों खिड़कियों के बीच का ये खुला रास्ता गया।\nएक और विकल्प देखिए। ये उसी घर का सेक्शन है।\nदरवाज़े के ऊपर अलग से खुलने वाला रोशनदान।\nदरवाज़ा बंद है, लेकिन रोशनदान खुला है।\nतो यहाँ से हवा गुज़र सकती है।\nकितनी गुज़रेगी? सिर्फ़ तीर से पता नहीं चलता।\nबाहर की हवा और खुली जगहों का साइज़ भी मायने रखता है।\nअपने प्लान की एक कॉपी लीजिए। रात में जो दरवाज़े बंद रहते हैं, उन पर लाइन खींचिए।\nअब खिड़की से खिड़की तक रास्ता बचा?",
+ "screen_text": "Teer galat kyun? | LIVING ROOM | BEDROOM | DIN  /  OPEN | RAAT  /  PRIVACY | DOOR CLOSED | Plan par khula | Upar se | Maan lijiye | ZYAADA DABAAV | KAM DABAAV | Mumkin raasta | Ab band karo | Yahaan toota | Hawa bilkul band? | ZAROORI NAHI | W1 | W2 | Sirf yeh raasta | A | Section A-A | LIVING | Ek aur option | ROSHANDAAN | DARWAZA BAND | Kitni hawa? | AIRFLOW  =  ? | DISHA + OPENING | Raat ka plan | Raasta bacha?",
+ "has_facts": true,
+ "sources": [
+  "https://www.yourhome.gov.au/passive-design/passive-cooling",
+  "https://www.building.govt.nz/getting-started/smarter-homes-guides/air-quality-moisture-and-ventilation/passive-ventilation"
+ ],
+ "approved": true
+}

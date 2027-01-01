@@ -1,0 +1,19 @@
+{
+ "id": "day028",
+ "due": "2027-01-28T20:00",
+ "series": "Drawing Room",
+ "caption": "Almari khadi thi toh upar 50 mm bache the. Khadi karte waqt uska kona kahan se gaya?\n\nIs sketch mein almari 2300 mm aur chhat 2350 mm par hai. Ghoomte kone ka raasta chhat se kareeb 27 mm upar jaata hai. Doosri jagah ghumaya toh chhat bach gayi, lekin letee hui almari ab bhi D01 ke raaste mein hai.\n\nAapki pehli laal marking darwaze ke raaste par hogi ya chhat ke section par? Comment mein apni wajah likhiye.\n\nArchi Studio ka 3-sheet model test. Site ka naap aur fitting ka tareeka project team ko check karna hai. Drawing terms ke liye Autodesk Revit Help aur CoA Interior Architecture dekhe.\n\n#WorkingDrawings #FurniturePlan #InteriorDetailing #WardrobeDesign #ArchiStudio",
+ "yt_title": "Wardrobe ke upar 50 mm. Phir bhi kyun phansi? | Drawing Room",
+ "ai": true,
+ "cover_ms": 2890,
+ "transcript": "इस अलमारी के ऊपर पचास मिलीमीटर खाली हैं। फिर भी ये फँसेगी?\nपहचाना? वही चाय वाला स्टूडियो!\nइस बार टेबल पर हैं तीन वर्किंग ड्रॉइंग।\nपहली, फ़र्नीचर प्लान। यहाँ अलमारी, और ये दरवाज़ा।\nइसी शीट की टेबल में दरवाज़े का नंबर और नाप है।\nइसे कहते हैं डोर शेड्यूल।\nकाम की मात्रा का हिसाब, यानी बी ओ क्यू, इस सेट से अलग है।\nदूसरी, छत का प्लान। ठीक अलमारी के ऊपर छत नीचे आ रही है।\nतीसरी, सेक्शन। यहीं से कमरा काटकर देखिए।\nअलमारी तेईस सौ। ऊपर की लाइन तेईस सौ पचास मिलीमीटर।\nगुलाबी निशान पर नज़र रखिए। ये सबसे ऊपर कब पहुँचेगा?\nमॉडल में अलमारी का एक कोना यहीं रोककर इसे घुमाया।\nओहो, किनारा छत से टकरा गया!\nनिशान का रास्ता आगे खींचें, तो ये करीब सत्ताईस मिलीमीटर ऊपर निकलता है।\nदूसरे स्केच में घूमने का सेंटर छह सौ मिलीमीटर बाईं तरफ़ लिया।\nअब निशान ऊँची छत के नीचे है।\nमॉडल में छत तो बच गई। लेकिन दरवाज़ा?\nप्लान पर वापस आइए। लेटी अलमारी तो दोनों बार दरवाज़े के रास्ते में थी!\nसाइट का नाप और लगाने का तरीका, टीम को अभी जाँचना है।\nअब लाल पेंसिल आपकी। पहली मार्किंग कहाँ करेंगे?\nदरवाज़े के रास्ते पर, या छत के सेक्शन पर? और क्यों?",
+ "screen_text": "DRAWING ROOM   /   02 | Phir bhi phasegi? | 50 mm | YAAD AAYA? | Chai studio | WORKING DRAWINGS | 3 sheets | 01    /    A-02 | Furniture plan | D01 | A-02    /    LEAF | 900 × 2100 mm | Door schedule | IS SET MEIN | BOQ alag hai | BOQ | Item | Unit | Qty | 02    /    C-02 | Ceiling plan | C-02    /    RCP | Low patch | 03    /    J-02 | Section | y = 900 mm | J-02    /    FLOOR | Ek hi zero | 0 | 2300 mm | 2350 mm | PINK DOT | Kab sabse upar? | A   /   MODEL | Ek kona fix. | Darwaza band | Pehla touch. | Edge | A   /   DOTTED | Aage ka andaaza | ~27 mm | B   /   MODEL | Pivot badla. | 600 mm | Yahaan jagah hai. | 2900 mm | Chhat clear | A-02    /    D01 | Darwaza? | D01   /   A | Swing mein hai! | A | D01   /   B | B | TEAM REVIEW | Check baaki hai | SITE + FIT | LAAL PENCIL | Pehli marking? | AAPKI SHEET | Pehle kya? | Entry | Kyun?",
+ "has_facts": true,
+ "sources": [
+  "https://coa.gov.in/contprintcont.php?lang=1&level=2&lid=82&sublinkid=295",
+  "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-DocumentPresent/files/GUID-D14C26D1-0BE6-41E4-A4CC-870459A0819B.htm",
+  "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-DocumentPresent/files/GUID-73090B70-8A13-4E12-909C-F25D724D5BA7.htm",
+  "https://www.ikea.com/in/en/p/pax-wardrobe-frame-white-60355130/"
+ ],
+ "approved": true
+}
