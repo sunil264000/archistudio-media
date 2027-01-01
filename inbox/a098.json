@@ -1,0 +1,20 @@
+{
+ "id": "a098",
+ "series": "Seekho",
+ "due": "2027-04-08T09:00",
+ "yt_title": "Darwaaze ka naap liya, par kya fridge ka raasta bhi naapa?",
+ "caption": "Door schedule mein tum clear opening kahaan dikhaate ho? Comment karo.",
+ "cover_ms": 1815,
+ "ai": true,
+ "screen_text": "Seekho Darwaaze ka naap liya, par kya fridge ka raasta bhi naapa? Arey, fridge ka raasta ghoom kaise gaya? Toone feeta kahaan lagaaya tha? Palle par. Uski chaudaai hi toh chaahiye. Darwaaza poora khol. Palla ab bhi kuch jagah le raha hai? Haan! Us taraf chaukhat ka ubhra hissa bhi hai. Ab inke beech ki khaali chaudaai naap. Toh list mein palle ka naap aur khula raasta alag likhoon? Haan. Aur dibbe samet fridge ko poora mod bhi dilaakar dekh.",
+ "transcript": "अरे, फ्रिज का रास्ता घूम कैसे गया?\nतूने फीता कहाँ लगाया था?\nपल्ले पर। उसकी चौड़ाई ही तो चाहिए।\nदरवाज़ा पूरा खोल। पल्ला अब भी कुछ जगह ले रहा है?\nहाँ! उस तरफ़ चौखट का उभरा हिस्सा भी है।\nअब इनके बीच की खाली चौड़ाई नाप।\nतो लिस्ट में पल्ले का नाप और खुला रास्ता अलग लिखूँ?\nहाँ। और डिब्बे समेत फ्रिज को पूरा मोड़ भी दिलाकर देख।",
+ "sources": [
+  "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-ArchDesign/files/GUID-29905EE0-3D7D-422E-A627-5A7A8AC34D7B.htm",
+  "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-GetStarted/files/GUID-4E74B262-0555-4FBC-B26D-3F8B4A69A6AA.htm",
+  "https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/"
+ ],
+ "has_facts": true,
+ "approved": true,
+ "draft": false,
+ "local_only": false
+}
