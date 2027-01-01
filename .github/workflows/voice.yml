@@ -1,25 +1,18 @@
 name: voice
-# The daily run makes what is still missing, for example after a recharge. With nothing missing it costs nothing.
 on:
-  schedule:
-    - cron: '17 1,7,13 * * *'
-  push:
-    branches: [main]
-    paths: ['voice/scripts/**']
   workflow_dispatch:
     inputs:
       script:
-        description: 'script name without .txt, check-eleven for a free look at the ElevenLabs keys, or sounds for the effects'
-        default: all
-      voice:
-        description: 'voice name, "audition" for all test voices, empty for the chosen one'
-        default: ''
+        required: true
+        description: One approved PLAN-500 id
+        type: string
 permissions:
   contents: write
 concurrency:
   group: voice
 jobs:
   voice:
+    if: github.ref == 'refs/heads/plan500-eleven-jan1' && github.event_name == 'workflow_dispatch' && inputs.script == 'd025'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -35,7 +28,7 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y --no-install-recommends ffmpeg
           fi
-      - run: python3 voice/voice.py
+      - run: python3 voice/plan500_eleven.py
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_API_KEY_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}
@@ -43,86 +36,11 @@ jobs:
           ELEVENLABS_API_KEY_4: ${{ secrets.ELEVENLABS_API_KEY_4 }}
           ELEVENLABS_API_KEY_5: ${{ secrets.ELEVENLABS_API_KEY_5 }}
           ELEVENLABS_API_KEY_6: ${{ secrets.ELEVENLABS_API_KEY_6 }}
-          ELEVENLABS_API_KEY_7: ${{ secrets.ELEVENLABS_API_KEY_7 }}
-          ELEVENLABS_API_KEY_8: ${{ secrets.ELEVENLABS_API_KEY_8 }}
-          ELEVENLABS_API_KEY_9: ${{ secrets.ELEVENLABS_API_KEY_9 }}
-          ELEVENLABS_API_KEY_10: ${{ secrets.ELEVENLABS_API_KEY_10 }}
-          ELEVENLABS_API_KEY_11: ${{ secrets.ELEVENLABS_API_KEY_11 }}
-          ELEVENLABS_API_KEY_12: ${{ secrets.ELEVENLABS_API_KEY_12 }}
-          ELEVENLABS_API_KEY_13: ${{ secrets.ELEVENLABS_API_KEY_13 }}
-          ELEVENLABS_API_KEY_14: ${{ secrets.ELEVENLABS_API_KEY_14 }}
-          ELEVENLABS_API_KEY_15: ${{ secrets.ELEVENLABS_API_KEY_15 }}
-          ELEVENLABS_API_KEY_16: ${{ secrets.ELEVENLABS_API_KEY_16 }}
-          ELEVENLABS_API_KEY_17: ${{ secrets.ELEVENLABS_API_KEY_17 }}
-          ELEVENLABS_API_KEY_18: ${{ secrets.ELEVENLABS_API_KEY_18 }}
-          ELEVENLABS_API_KEY_19: ${{ secrets.ELEVENLABS_API_KEY_19 }}
-          ELEVENLABS_API_KEY_20: ${{ secrets.ELEVENLABS_API_KEY_20 }}
-          SARVAM_KEY: ${{ secrets.SARVAM_KEY }}
-          SARVAM_KEY_2: ${{ secrets.SARVAM_KEY_2 }}
-          SARVAM_KEY_3: ${{ secrets.SARVAM_KEY_3 }}
-          SARVAM_KEY_4: ${{ secrets.SARVAM_KEY_4 }}
-          SARVAM_KEY_5: ${{ secrets.SARVAM_KEY_5 }}
-          SARVAM_KEY_6: ${{ secrets.SARVAM_KEY_6 }}
-          SARVAM_KEY_7: ${{ secrets.SARVAM_KEY_7 }}
-          SARVAM_KEY_8: ${{ secrets.SARVAM_KEY_8 }}
-          SARVAM_KEY_9: ${{ secrets.SARVAM_KEY_9 }}
-          SARVAM_KEY_10: ${{ secrets.SARVAM_KEY_10 }}
-          SARVAM_KEY_11: ${{ secrets.SARVAM_KEY_11 }}
-          SARVAM_KEY_12: ${{ secrets.SARVAM_KEY_12 }}
-          SARVAM_KEY_13: ${{ secrets.SARVAM_KEY_13 }}
-          SARVAM_KEY_14: ${{ secrets.SARVAM_KEY_14 }}
-          SARVAM_KEY_15: ${{ secrets.SARVAM_KEY_15 }}
-          SARVAM_KEY_16: ${{ secrets.SARVAM_KEY_16 }}
-          SARVAM_KEY_17: ${{ secrets.SARVAM_KEY_17 }}
-          SARVAM_KEY_18: ${{ secrets.SARVAM_KEY_18 }}
-          SARVAM_KEY_19: ${{ secrets.SARVAM_KEY_19 }}
-          SARVAM_KEY_20: ${{ secrets.SARVAM_KEY_20 }}
-          SARVAM_KEY_21: ${{ secrets.SARVAM_KEY_21 }}
-          SARVAM_KEY_22: ${{ secrets.SARVAM_KEY_22 }}
-          SARVAM_KEY_23: ${{ secrets.SARVAM_KEY_23 }}
-          SARVAM_KEY_24: ${{ secrets.SARVAM_KEY_24 }}
-          SARVAM_KEY_25: ${{ secrets.SARVAM_KEY_25 }}
-          SARVAM_KEY_26: ${{ secrets.SARVAM_KEY_26 }}
-          SARVAM_KEY_27: ${{ secrets.SARVAM_KEY_27 }}
-          SARVAM_KEY_28: ${{ secrets.SARVAM_KEY_28 }}
-          SARVAM_KEY_29: ${{ secrets.SARVAM_KEY_29 }}
-          SARVAM_KEY_30: ${{ secrets.SARVAM_KEY_30 }}
-          SARVAM_KEY_31: ${{ secrets.SARVAM_KEY_31 }}
-          SARVAM_KEY_32: ${{ secrets.SARVAM_KEY_32 }}
-          SARVAM_KEY_33: ${{ secrets.SARVAM_KEY_33 }}
-          SARVAM_KEY_34: ${{ secrets.SARVAM_KEY_34 }}
-          SARVAM_KEY_35: ${{ secrets.SARVAM_KEY_35 }}
-          SARVAM_KEY_36: ${{ secrets.SARVAM_KEY_36 }}
-          SARVAM_KEY_37: ${{ secrets.SARVAM_KEY_37 }}
-          SARVAM_KEY_38: ${{ secrets.SARVAM_KEY_38 }}
-          SARVAM_KEY_39: ${{ secrets.SARVAM_KEY_39 }}
-          SARVAM_KEY_40: ${{ secrets.SARVAM_KEY_40 }}
-          SARVAM_KEY_41: ${{ secrets.SARVAM_KEY_41 }}
-          SARVAM_KEY_42: ${{ secrets.SARVAM_KEY_42 }}
-          SARVAM_KEY_43: ${{ secrets.SARVAM_KEY_43 }}
-          SARVAM_KEY_44: ${{ secrets.SARVAM_KEY_44 }}
-          SARVAM_KEY_45: ${{ secrets.SARVAM_KEY_45 }}
-          SARVAM_KEY_46: ${{ secrets.SARVAM_KEY_46 }}
-          SARVAM_KEY_47: ${{ secrets.SARVAM_KEY_47 }}
-          SARVAM_KEY_48: ${{ secrets.SARVAM_KEY_48 }}
-          SARVAM_KEY_49: ${{ secrets.SARVAM_KEY_49 }}
-          SARVAM_KEY_50: ${{ secrets.SARVAM_KEY_50 }}
-          SARVAM_KEY_51: ${{ secrets.SARVAM_KEY_51 }}
-          SARVAM_KEY_52: ${{ secrets.SARVAM_KEY_52 }}
-          SARVAM_KEY_53: ${{ secrets.SARVAM_KEY_53 }}
-          SARVAM_KEY_54: ${{ secrets.SARVAM_KEY_54 }}
-          SARVAM_KEY_55: ${{ secrets.SARVAM_KEY_55 }}
-          SARVAM_KEY_56: ${{ secrets.SARVAM_KEY_56 }}
-          SARVAM_KEY_57: ${{ secrets.SARVAM_KEY_57 }}
-          SARVAM_KEY_58: ${{ secrets.SARVAM_KEY_58 }}
-          SARVAM_KEY_59: ${{ secrets.SARVAM_KEY_59 }}
-          SARVAM_KEY_60: ${{ secrets.SARVAM_KEY_60 }}
-          SCRIPT: ${{ inputs.script || 'all' }}
-          VOICE: ${{ inputs.voice }}
+          SCRIPT: ${{ inputs.script }}
       - name: Save the clips
         if: always()
         run: |
-          git add voice/out voice/made.json || true
+          git add -- voice/out/d025
           git diff --cached --quiet && exit 0
           git -c user.name=archistudio-voice -c user.email=actions@users.noreply.github.com commit -m "voice clips"
           for i in 1 2 3 4; do git push && exit 0; git pull --rebase; done
