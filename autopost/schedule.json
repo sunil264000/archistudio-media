@@ -1027,6 +1027,18 @@
   "caption": "Pochhe se deewar neeche se kharab ho jaati hai? Skirting ka kaam yahi hai.\n\nDetail Decoded, Ep 13\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b011",
+  "due": "2027-01-11T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b011.mp4",
+  "caption": "Dadi ko bagicha dikhta tha. Munni ki rail bhi farsh par chalti thi. Is sketch mein do chhoti seats se dono ki jagah bach gayi. Apni baithak ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 22741,
+  "first": true,
+  "yt_title": "Living room mein bada sofa tha, phir Dadi stool par kyun baithin?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "c011",
   "due": "2027-01-11T16:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c011.mp4",
@@ -1093,10 +1105,36 @@
   "caption": "182 metre ka ek insaan. Statue of Unity.\n\nFollow @the.arch_studio_\n#architecture #indianarchitecture #archistudent #engineering #india"
  },
  {
+  "id": "a012",
+  "due": "2027-01-12T10:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a012.mp4",
+  "caption": "Ulrich ki study mein ped dekhne wale group ko operation ke baad hospital mein kam din rukna pada. Sirf nazara iski wajah tha, ye study pakka nahi batati.\n\nTum waiting room ki khidki se kya dikhana chahoge? Comment mein batao.\n\nSource • R. S. Ulrich, Science 1984, PMID 6143402",
+  "ai": true,
+  "thumb_ms": 6824,
+  "first": true,
+  "yt_title": "Hospital ki khidki mein ped ya deewaar? | Ulrich study",
+  "series": "Seekho",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/6143402/"
+  ]
+ },
+ {
   "id": "dd14",
   "due": "2027-01-12T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd14.mp4",
   "caption": "Bathroom mein paani ruk jaata hai? Saara khel dhalaan ka hai.\n\nDetail Decoded, Ep 14\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "b012",
+  "due": "2027-01-12T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b012.mp4",
+  "caption": "Bhains uthkar chali gayi toh? Is sketch mein tubewell ke baad ka mod aur peela ghar kaam aaye. Apne plot ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 4241,
+  "first": true,
+  "yt_title": "Plot ka pin khet mein hai? Bhains ko landmark mat banao",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "c012",
@@ -1117,6 +1155,20 @@
   "due": "2027-01-12T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf17.mp4",
   "caption": "Famous buildings ki ye 3 kahaniyan sach hain ya jhooth?\n\nMyth vs Fact, Ep 17: Famous buildings\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d012",
+  "due": "2027-01-12T19:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d012.mp4",
+  "caption": "Chai ki line college ki chhutti par dikhi. Hamare sketch mein use alag layer mili. Apni site par kya cheez aap sirf ek khaas waqt pe dekh sakte ho? Comment karo.",
+  "ai": true,
+  "thumb_ms": 22836,
+  "first": true,
+  "yt_title": "CADMapper se site nikali, chai ki line kahan gayi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://cadmapper.com/"
+  ]
  },
  {
   "id": "day012",
@@ -1149,6 +1201,18 @@
   "due": "2027-01-13T09:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/db25.mp4",
   "caption": "Darwaza WC se takraya? Toilet plan ki 3 galtiyan.\n\nFollow @the.arch_studio_\n#houseplan #homedesign #gharkanaksha #homeconstruction #interiordesign"
+ },
+ {
+  "id": "a013",
+  "due": "2027-01-13T10:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a013.mp4",
+  "caption": "Unchai wahi, badla sirf model mein kiran ka kon. Isliye farsh par roshni ka tukda apni jagah badalta hai.\n\nTumhare kamre mein dhoop sabse andar kab tak aati hai? Comment mein batao.\n\n#SunStudy #Section",
+  "ai": true,
+  "thumb_ms": 14923,
+  "first": true,
+  "yt_title": "Ek hi khidki se dhoop kitni andar aayegi? Sun angle ka chhota test",
+  "series": "Seekho",
+  "sources": []
  },
  {
   "id": "dd15",
@@ -1235,6 +1299,18 @@
   "caption": "Same plan, do chehre: classical ya glass box? 40x60 West. Aapka vote comment mein.\n\nConcept design hai, client project nahi.\n\nFollow @the.arch_studio_\n#houseplan #homedesign #gharkanaksha #homeconstruction #interiordesign"
  },
  {
+  "id": "a014",
+  "due": "2027-01-14T10:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a014.mp4",
+  "caption": "Chaukor ki copy ko usi centre par ghumao. Dono ki baahar ki lakeer bachaao.\n\nTum jaali mein beech ka hissa bharoge ya khaali rakhoge? Comment mein batao.\n\n#Geometry #Jaali #DesignStudio",
+  "ai": true,
+  "thumb_ms": 13570,
+  "first": true,
+  "yt_title": "Ek chaukor ko ghumaao, aath nok ki jaali banao",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd16",
   "due": "2027-01-14T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd16.mp4",
@@ -1319,10 +1395,36 @@
   "caption": "Plan pe D1 ka matlab kya? Door-window schedule ki 3 galtiyan.\n\nFollow @the.arch_studio_\n#architecturestudent #barch #autocad #workingdrawing #architecture"
  },
  {
+  "id": "a015",
+  "due": "2027-01-15T10:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a015.mp4",
+  "caption": "Din mein drawing, raat ko padhai. Aur khidki apni jagah rahegi. Tumhare kamre ki kaunsi cheez bilkul nahi hilni chahiye? Comment karo.",
+  "ai": true,
+  "thumb_ms": 29897,
+  "first": true,
+  "yt_title": "AI se room design maanga toh khidki gayab! Brief mein kya likhein?",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd17",
   "due": "2027-01-15T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd17.mp4",
   "caption": "Darwaze mein deemak? Raasta neeche se hai. Neev ke waqt ka ilaaj dekho.\n\nDetail Decoded, Ep 17\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "b015",
+  "due": "2027-01-15T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b015.mp4",
+  "caption": "Ek hi jagah se pehle rasoi dikhi, phir deck. Sirf camera ka rukh badla. Apne ghar ke walkthrough ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 21432,
+  "first": true,
+  "yt_title": "Apartment walkthrough mein pehla view kaise chunein? Camera ka ek teer",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://threejs.org/docs/pages/Object3D.html"
+  ]
  },
  {
   "id": "c015",
@@ -1394,10 +1496,34 @@
   "caption": "1963 mein itni oonchi deewar khadi kar di. Bhakra Dam.\n\nFollow @the.arch_studio_\n#architecture #indianarchitecture #archistudent #engineering #india"
  },
  {
+  "id": "a016",
+  "due": "2027-01-16T10:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a016.mp4",
+  "caption": "Sustainable design se shuru kiya. Sawaal bacha ki baarish mein bastaa kahaan rakhein.\n\nApni thesis ka sawaal ek line mein comment karo.\n\n#Thesis #BArch",
+  "ai": true,
+  "thumb_ms": 18251,
+  "first": true,
+  "yt_title": "Thesis ka topic bada hai? Bus stop par ek sawaal chuno",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd18",
   "due": "2027-01-16T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd18.mp4",
   "caption": "Building ke beech ye gap galti nahi hai. Expansion joint, building ki saans.\n\nDetail Decoded, Ep 18\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "b016",
+  "due": "2027-01-16T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b016.mp4",
+  "caption": "Naam badle toh faisla aasaan hua. Itvaar ko Mama aate hain, isliye khulne wali badi mez jeet gayi. Apne parivaar ka layout banwaane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 25637,
+  "first": true,
+  "yt_title": "Maa ne ghar ke teen layouts dekhe aur poochha, ismein Sunday kaunsa hai?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "c016",
@@ -1548,6 +1674,18 @@
   "caption": "Drawing pe TYP ka matlab? Short forms ki 3 galtiyan.\n\nFollow @the.arch_studio_\n#architecturestudent #barch #autocad #workingdrawing #architecture"
  },
  {
+  "id": "a018",
+  "due": "2027-01-18T10:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a018.mp4",
+  "caption": "Khade hone aur paalthi maarne mein alag jagah lagi. Thaali aur parosne ka raasta bhi sketch mein aaya. Tumhare ghar mein khaane ki jagah kaise badalti hai? Comment karo.",
+  "ai": true,
+  "thumb_ms": 24361,
+  "first": true,
+  "yt_title": "Farsh par khaana khaate ho? Thaali se pehle paalthi ka sketch banao",
+  "series": "Seekho",
+  "sources": []
+ },
+ {
   "id": "dd20",
   "due": "2027-01-18T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd20.mp4",
@@ -1654,6 +1792,18 @@
   "caption": "Septic tank sirf gaddha nahi hai. Andar 2 kamre hote hain.\n\nDetail Decoded, Ep 21\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b019",
+  "due": "2027-01-19T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b019.mp4",
+  "caption": "Haveli mein mehmaan chowk par ruk gaye. Metro ne line banwa di. Tum kis building ko is kalpanik party mein bulaoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 27858,
+  "first": true,
+  "yt_title": "Agar haveli aur metro ek party mein milen toh darwaze kya kahenge?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "c019",
   "due": "2027-01-19T16:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c019.mp4",
@@ -1673,6 +1823,21 @@
   "due": "2027-01-19T18:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/mf26.mp4",
   "caption": "Zameen sakht lagti hai, matlab neev safe?\n\nMyth vs Fact, Ep 26: Mitti\nTum kaunsa maante the? Comment mein 1, 2 ya 3.\n\nFollow @the.arch_studio_\n#mythvsfact #homeconstruction #gharbanana #civilengineering #architecture"
+ },
+ {
+  "id": "d019",
+  "due": "2027-01-19T19:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/d019.mp4",
+  "caption": "Methi ka gamla wahin hai. Subah aur shaam ki tasveer mein dhoop alag jagah hai. Apni balcony mein kis waqt ki chhaon check karoge? Comment karo.",
+  "ai": true,
+  "thumb_ms": 8393,
+  "first": true,
+  "yt_title": "Dhoop wali balcony ka ek screenshot kyon kaafi nahi?",
+  "series": "Naksha Zinda",
+  "sources": [
+   "https://shadowmap.org/pricing",
+   "https://www.gml.noaa.gov/grad/solcalc/glossary.html"
+  ]
  },
  {
   "id": "day019",
@@ -1707,10 +1872,36 @@
   "caption": "Elevation banayi, sir ne kaat di? Ye 3 galtiyan dekho.\n\nFollow @the.arch_studio_\n#architecturestudent #barch #autocad #workingdrawing #architecture"
  },
  {
+  "id": "a020",
+  "due": "2027-01-20T10:00:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/a020.mp4",
+  "caption": "Upar se band dikha, side se ek kona utha mila. Is model mein har endpoint ek hi plane par hona tha.\n\nTumhe galti kis view mein dikhi? Comment mein batao.\n\n#SketchUp #ModelMaking",
+  "ai": true,
+  "thumb_ms": 9628,
+  "first": true,
+  "yt_title": "SketchUp ki line hawa mein? Ek baar Orbit karo",
+  "series": "Seekho",
+  "sources": [
+   "https://help.sketchup.com/en/sketchup/introducing-drawing-basics-and-concepts"
+  ]
+ },
+ {
   "id": "dd22",
   "due": "2027-01-20T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd22.mp4",
   "caption": "Bathroom ke neeche ek chhupa gaddha hota hai. Sunken slab kyun banate hain?\n\nDetail Decoded, Ep 22\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "b020",
+  "due": "2027-01-20T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b020.mp4",
+  "caption": "Chaand toh mez ke upar ka lamp nikla. Baithi hui aankh ki unchai se hi dikha ki woh screen ke beech aa raha hai. Apni baithak ke layout ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 16334,
+  "first": true,
+  "yt_title": "Sofa TV ke saamne tha. Match ke beech mein chaand kahaan se aaya?",
+  "series": "Ghar aur Kaam",
+  "sources": []
  },
  {
   "id": "c020",
@@ -1799,6 +1990,20 @@
   "caption": "Bhookamp mein building ko kaun pakadta hai? Shear wall ka kaam.\n\nDetail Decoded, Ep 23\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b021",
+  "due": "2027-01-21T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b021.mp4",
+  "caption": "Mez band ho gayi. Kitaab aur chai ka cup ab kahaan rakhen? Is sketch mein unki jagah bhi nikali. Apne chhote kamre ki planning ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 25632,
+  "first": true,
+  "yt_title": "Train ki folding table se chhote kamre ki study desk tak",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://scr.indianrailways.gov.in/uploads/files/1341895678067-Int_fitg.pdf#page=7"
+  ]
+ },
+ {
   "id": "c021",
   "due": "2027-01-21T16:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c021.mp4",
@@ -1880,6 +2085,18 @@
   "caption": "Beam aur column ke joint mein ties chhod di? Bhookamp mein crack yahin se shuru hota hai.\n\nDetail Decoded, Ep 24\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
  },
  {
+  "id": "b022",
+  "due": "2027-01-22T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b022.mp4",
+  "caption": "Is kahani mein ghar so gaya. Maa ki kitaab ka ek panna abhi baaki tha.\n\nApne ghar ka night view banwaane ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 20888,
+  "first": true,
+  "yt_title": "Aangan wale ghar mein raat ko bas ek bulb kyun jala?",
+  "series": "Ghar aur Kaam",
+  "sources": []
+ },
+ {
   "id": "c022",
   "due": "2027-01-22T16:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/c022.mp4",
@@ -1957,6 +2174,20 @@
   "due": "2027-01-23T13:00:00+05:30",
   "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/dd25.mp4",
   "caption": "Deewar mein chhed galat nahi, zaroorat hai. Weep holes ka kaam dekho.\n\nDetail Decoded, Ep 25\nSave karo, ghar banate waqt kaam aayega.\n\nFollow @the.arch_studio_\n#homeconstruction #civilengineering #buildingconstruction #architecturestudent #gharbanana"
+ },
+ {
+  "id": "b023",
+  "due": "2027-01-23T14:30:00+05:30",
+  "video": "https://raw.githubusercontent.com/sunil264000/archistudio-media/main/v/b023.mp4",
+  "caption": "Darwaza nayi jagah pahunch gaya, switch ab bhi purani drawing par tha. Door list mein naap wahi raha. Apne studio ki working drawings ke liye SHURU comment karein.",
+  "ai": true,
+  "thumb_ms": 29295,
+  "first": true,
+  "yt_title": "Partition khiska toh switch kahan gaya? Working drawings ka revision",
+  "series": "Ghar aur Kaam",
+  "sources": [
+   "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-GetStarted/files/GUID-19AC932D-048E-4C5B-BB76-22F13BE51E5C.htm"
+  ]
  },
  {
   "id": "c023",
