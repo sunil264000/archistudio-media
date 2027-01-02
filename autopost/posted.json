@@ -96,7 +96,9 @@
   "link": "https://www.instagram.com/reel/DhsYw5yhgCw/"
  },
  "day002": {
-  "state": "publishing",
-  "at": "2027-01-02T20:02:57+05:30"
+  "state": "posted",
+  "at": "2027-01-02T20:02:57+05:30",
+  "media": "18105553229408760",
+  "link": "https://www.instagram.com/reel/DhsmdDfvo0I/"
  }
 }
