@@ -144,9 +144,12 @@
   "privacy": "public"
  },
  "day002": {
-  "state": "sending",
+  "state": "sent",
   "at": "2027-01-02T20:03:57+05:30",
   "title": "AutoCAD ke 4 shortcuts se ek kamra banao | L, O, TR, I #shorts",
-  "tries": 1
+  "tries": 1,
+  "post": "Y3CQX4GdvRc",
+  "link": "https://www.youtube.com/shorts/Y3CQX4GdvRc",
+  "privacy": "public"
  }
 }
