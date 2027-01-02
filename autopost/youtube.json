@@ -117,9 +117,12 @@
   "privacy": "public"
  },
  "b002": {
-  "state": "sending",
+  "state": "sent",
   "at": "2027-01-02T13:03:48+05:30",
   "title": "Final_final ya R04? Drawing revisions kaise sambhalein #shorts",
-  "tries": 1
+  "tries": 1,
+  "post": "2dUk6dGqptc",
+  "link": "https://www.youtube.com/shorts/2dUk6dGqptc",
+  "privacy": "public"
  }
 }
