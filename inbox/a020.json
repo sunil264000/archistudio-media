@@ -1,0 +1,16 @@
+{
+ "id": "a020",
+ "due": "2027-01-20T10:00",
+ "series": "Seekho",
+ "approved": true,
+ "yt_title": "SketchUp ki line hawa mein? Ek baar Orbit karo",
+ "caption": "Upar se band dikha, side se ek kona utha mila. Is model mein har endpoint ek hi plane par hona tha.\n\nTumhe galti kis view mein dikhi? Comment mein batao.\n\n#SketchUp #ModelMaking",
+ "transcript": "सर, लाइन तो पूरी मिल गई। इसमें फ़र्श क्यों नहीं बना?\nऊपर से सब मिला हुआ है। ऑर्बिट करके नीचे से दिखाना।\nअरे! ये कोना हवा में कैसे चला गया?\nनीले वाले अक्ष पर इसकी ऊँचाई देख।\nतो आख़िरी लाइन मिटाकर नीचे वाले कोने तक खींचूँ?\nहाँ। अब सारे किनारे एक ही तल पर मिले।\nचलो, अब हर बार ऊपर से भरोसा करने से पहले एक चक्कर लगाऊँगा।",
+ "screen_text": "JUNIOR / NAKSHU | SketchUp | Orbit | Neela axis | Ek hi tal | Sir, line toh poori mil gayi. Ismein farsh kyun nahi bana? | Oopar se sab mila hua hai. Orbit karke neeche se dikhaana. | Arre! Ye kona hawa mein kaise chala gaya? | Neele waale aksh par iski oonchaai dekh. | Toh aakhiri line mitaakar neeche waale kone tak kheechoon? | Haan. Ab saare kinaare ek hi tal par mile. | Chalo, ab har baar oopar se bharosa karne se pehle ek chakkar lagaaunga.",
+ "cover_ms": 9628,
+ "ai": true,
+ "sources": [
+  "https://help.sketchup.com/en/sketchup/introducing-drawing-basics-and-concepts"
+ ],
+ "has_facts": true
+}

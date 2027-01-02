@@ -1,0 +1,16 @@
+{
+ "id": "b015",
+ "due": "2027-01-15T14:30",
+ "series": "Ghar aur Kaam",
+ "approved": true,
+ "yt_title": "Apartment walkthrough mein pehla view kaise chunein? Camera ka ek teer",
+ "caption": "Ek hi jagah se pehle rasoi dikhi, phir deck. Sirf camera ka rukh badla. Apne ghar ke walkthrough ke liye SHURU comment karein.",
+ "transcript": "इस छोटे से तीर में पूरा कमरा कैसे घुस गया?\nये कमरे का नक्शा है। इसकी नोक देखो।\nरसोई की तरफ़ है।\nतो कैमरा यहीं उतारते हैं।\nअरे, बाईं तरफ़ खिड़की भी है!\nअब पैर वहीं रखो। नज़र दाईं तरफ़ घुमाओ।\nवो सामने खुली जगह क्या है?\nडेक। ऊपर से देखो, घूमा सिर्फ़ तीर है।",
+ "screen_text": "Is chhote se teer mein poora kamra kaise ghus gaya? | Ye kamre ka naksha hai. Iski nok dekho. | Rasoi ki taraf hai. | Toh camera yahin utaarte hain. | Arre, baayi taraf khidki bhi hai! | Ab pair wahin rakho. Nazar daayi taraf ghumao. | Woh saamne khuli jagah kya hai? | Deck. Upar se dekho, ghooma sirf teer hai.",
+ "cover_ms": 21432,
+ "ai": true,
+ "sources": [
+  "https://threejs.org/docs/pages/Object3D.html"
+ ],
+ "has_facts": true
+}

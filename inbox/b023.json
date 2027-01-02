@@ -1,0 +1,16 @@
+{
+ "id": "b023",
+ "due": "2027-01-23T14:30",
+ "series": "Ghar aur Kaam",
+ "approved": true,
+ "yt_title": "Partition khiska toh switch kahan gaya? Working drawings ka revision",
+ "caption": "Darwaza nayi jagah pahunch gaya, switch ab bhi purani drawing par tha. Door list mein naap wahi raha. Apne studio ki working drawings ke liye SHURU comment karein.",
+ "transcript": "बस छह इंच की बात थी। इतनी शीट क्यों गिर गईं?\nइस नक्शे में तुमने कौन सी दीवार खिसकाई?\nये वाली। इसके साथ दरवाज़ा भी गया।\nतो इस दीवार का सामने वाला चित्र?\nओह, यहाँ स्विच अब भी पुरानी जगह है।\nऔर दरवाज़े की लिस्ट में क्या बदला?\nनाप तो वही है। जाँच लिया, इसे नहीं बदलूँगा।\nबस, जो बदला उसके चारों तरफ़ ये बादल बनाओ।\nऔर साथ में बदलाव का नंबर और वजह। अब भेजूँगा।",
+ "screen_text": "JUNIOR / NAKSHU | Partition 6 inch | D01 | R2 | Bas chhe inch ki baat thi. Itni sheet kyun gir gayin? | Is nakshe mein tumne kaunsi deewar khiskayi? | Ye wali. Iske saath darwaza bhi gaya. | Toh is deewar ka saamne wala chitra? | Oh, yahan switch ab bhi purani jagah hai. | Aur darwaze ki list mein kya badla? | Naap toh wahi hai. Jaanch liya, ise nahi badloonga. | Bas, jo badla uske chaaron taraf ye baadal banao. | Aur saath mein badlaav ka number aur wajah. Ab bhejoonga.",
+ "cover_ms": 29295,
+ "ai": true,
+ "sources": [
+  "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-GetStarted/files/GUID-19AC932D-048E-4C5B-BB76-22F13BE51E5C.htm"
+ ],
+ "has_facts": true
+}

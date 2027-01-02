@@ -1,0 +1,17 @@
+{
+ "id": "d019",
+ "due": "2027-01-19T19:00",
+ "series": "Naksha Zinda",
+ "approved": true,
+ "yt_title": "Dhoop wali balcony ka ek screenshot kyon kaafi nahi?",
+ "caption": "Methi ka gamla wahin hai. Subah aur shaam ki tasveer mein dhoop alag jagah hai. Apni balcony mein kis waqt ki chhaon check karoge? Comment karo.",
+ "transcript": "मेथी का गमला वहीं रखना। पूरी बालकनी में धूप है।\nमाँ, ये तस्वीर सुबह की है। शाम वाली देखी?\nजगह तो वही है। इतना फ़र्क़?\nशैडोमैप में आज का वक़्त बदलकर देख सकते हैं।\nअपने मॉडल में सामने वाला मकान भी रखना।\nअब एक ही नज़ारे के तीन स्केच। सुबह, दोपहर और शाम।\nगमला वहीं रखा है। जगह धूप ने बदली है!",
+ "screen_text": "MAA / NAKSHU | Subah / dopahar / shaam | Shadowmap | Sketch | Methi ka gamla wahin rakhna. Poori balcony mein dhoop hai. | Maa, ye tasveer subah ki hai. Shaam wali dekhi? | Jagah toh wahi hai. Itna farq? | Shadowmap mein aaj ka waqt badalkar dekh sakte hain. | Apne model mein saamne wala makaan bhi rakhna. | Ab ek hi nazaare ke teen sketch. Subah, dopahar aur shaam. | Gamla wahin rakha hai. Jagah dhoop ne badli hai!",
+ "cover_ms": 8393,
+ "ai": true,
+ "sources": [
+  "https://shadowmap.org/pricing",
+  "https://www.gml.noaa.gov/grad/solcalc/glossary.html"
+ ],
+ "has_facts": true
+}

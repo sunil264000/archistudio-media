@@ -1,0 +1,16 @@
+{
+ "id": "d012",
+ "due": "2027-01-12T19:00",
+ "series": "Naksha Zinda",
+ "approved": true,
+ "yt_title": "CADMapper se site nikali, chai ki line kahan gayi?",
+ "caption": "Chai ki line college ki chhutti par dikhi. Hamare sketch mein use alag layer mili. Apni site par kya cheez aap sirf ek khaas waqt pe dekh sakte ho? Comment karo.",
+ "transcript": "सर, ये नक़्शा तो खाली है! मेरी चाय की लाइन कहाँ गई?\nतूने बनाया कैसे?\nकैडमैपर पर ये हिस्सा चुना। फ़ाइल खोली।\nसड़क वाली परत रहने दे। अब इमारतें दिखा।\nजहाँ ऊँचाई मिली, वहाँ मॉडल भी उठ गया। लेकिन भीड़?\nकल कॉलेज की छुट्टी के वक़्त वहीं खड़े होकर देख।\nअरे, कतार तो मोड़ तक है! इसे अलग परत पर बनाता हूँ।\nबस। नक़्शे से जगह मिली, वहाँ जाकर वक़्त मिला।",
+ "screen_text": "JUNIOR / NAKSHU | CADMapper | Sketch | Sadak | Imaaratein | Chhutti | Chai ki line | ? | Sir, ye naksha toh khaali hai! Meri chai ki line kahan gayi? | Tune banaya kaise? | Cadmapper par ye hissa chuna. File kholi. | Sadak wali parat rehne de. Ab imaaratein dikha. | Jahan unchai mili, wahan model bhi uth gaya. Lekin bheed? | Kal college ki chhutti ke waqt wahin khade hokar dekh. | Arre, qataar toh mod tak hai! Ise alag parat par banata hoon. | Bas. Nakshe se jagah mili, wahan jaakar waqt mila.",
+ "cover_ms": 22836,
+ "ai": true,
+ "sources": [
+  "https://cadmapper.com/"
+ ],
+ "has_facts": true
+}
